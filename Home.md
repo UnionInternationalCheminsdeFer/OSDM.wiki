@@ -6,4 +6,11 @@
 * generated java code for bulk data using jsonschema2pojo
 
 
+Upcoming:
+
+* Prototyping for conversion and editing
+
+
+
+
 
