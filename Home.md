@@ -10,6 +10,8 @@
 
 * Prototyping for conversion and editing
 * Eclipse EMF based application
+* eclipse version 2019
+
 ### GTM data converter - data model and resource implementation
 * model:  ecore data model
 * src: generated code
