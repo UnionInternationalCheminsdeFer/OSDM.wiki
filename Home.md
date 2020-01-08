@@ -6,7 +6,7 @@
 * generated java code for bulk data using jsonschema2pojo
 
 
-## editor and data conversion:
+## editor and data conversion (GTM data converter):
 
 * Prototyping for conversion and editing
 * Eclipse EMF generated RCP application
