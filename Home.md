@@ -19,7 +19,7 @@
 * img: generated images
 
 ### GTM data converter.editor - eclipse RCP application
-* src/presentation - generated code (with a few changes)
+* src/GTM/presentation - generated code (with a few changes)
 * src/actions - user actions to be implemented (import/export, format conversions)
 * img: generated images
 
