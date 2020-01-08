@@ -6,9 +6,25 @@
 * generated java code for bulk data using jsonschema2pojo
 
 
-Upcoming:
+## editor and data conversion:
 
 * Prototyping for conversion and editing
+* Eclipse EMF based application
+### GTM data converter - data model and resource implementation
+* model:  ecore data model
+* src: generated code
+
+### GTM data converter.edit - editing support for the data model
+* src: generated code
+
+### GTM data converter.editor - eclipse RCP application
+* src/presentation - generated code (with a few changes)
+* src/actions - user actions to be implemented (import/export, format conversions)
+
+
+
+
+
 
 
 
