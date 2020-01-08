@@ -9,7 +9,7 @@
 ## editor and data conversion:
 
 * Prototyping for conversion and editing
-* Eclipse EMF based application
+* Eclipse EMF generated RCP application
 * eclipse version 2019
 
 ### GTM data converter - data model and resource implementation
