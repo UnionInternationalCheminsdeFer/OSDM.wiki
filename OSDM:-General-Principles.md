@@ -12,10 +12,10 @@
 - offers cover the whole request: the whole passenger in party and the totality of the segment. If no admission is proposed for a passenger it implies it is not needed (e.g. babies)
 - return trips are supported in the API as two-step shopping process, but implementation of return trip support will not be required for an MVP 
 - decided flow: 
--- offer 
--- pre-booking: secures the inventory and the prices. Input: 1 or 2 offerIds, optional accommodationIds related to passengers and accommodationOptions for passengers and segments.
--- booking: confirms the pre-booking. All required passenger information must be available at this time (provided with the booking message or updated in the pre-book resource)
--- ticket retrieval:
+  - offer 
+  - pre-booking: secures the inventory and the prices. Input: 1 or 2 offerIds, optional accommodationIds related to passengers and accommodationOptions for passengers and segments.
+  - booking: confirms the pre-booking. All required passenger information must be available at this time (provided with the booking message or updated in the pre-book resource)
+  - ticket retrieval:
 
 h2. Temporary scope and implementation limitations:
 2-step shopping will not be part of the MVP implementation
