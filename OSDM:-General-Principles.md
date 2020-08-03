@@ -34,9 +34,5 @@
 * swagger (Hirzel Peter (IT-SCP-BP-VTP), Schlapbach Andreas (IT-SCP-MVD-ETS))
 * functional document, with some meaningful examples (Schlapbach Andreas (IT-SCP-MVD-ETS))
 
-
-Delivery date: July, 26th
-
-
-Multi-layered eco-system
+# Multi-layered eco-system
 <the same protocol on different levels in the hierarchy
