@@ -6,20 +6,18 @@ OSDM Specification IRS 90918-10
 
 see online content on: https://unioninternationalcheminsdefer.github.io/OSDM/
 
+## editor and data conversion (GTM data converter):
 
-## GTM model:
+* Data conversion and editing for data formats: UIC IRS 10108-1 (old) and IRS 90918-10 (new)
+* Eclipse EMF generated RCP application
+* eclipse version 2019
+
+### GTM model:
 
 * JSON schema
 * generated java code for bulk data using jsonschema2pojo
 
-
-## editor and data conversion (GTM data converter):
-
-* Prototyping for conversion and editing
-* Eclipse EMF generated RCP application
-* eclipse version 2019
-
-### GTM data converter - data model and resource implementation
+### GTM data converter - conversion data model and resource implementation
 * model:  ecore data model
 * src: generated code
 
@@ -30,6 +28,7 @@ see online content on: https://unioninternationalcheminsdefer.github.io/OSDM/
 ### GTM data converter.editor - eclipse RCP application
 * src/GTM/presentation - generated code (with a few changes)
 * src/actions - user actions to be implemented (import/export, format conversions)
+* html: - integrated help pages
 * img: generated images
 
 
