@@ -6,7 +6,7 @@
 
 - I-12 Add support for Universal Rail Ticket
 
-- I.14 Let the customer choose offers per segments independently
+- I-14 Let the customer choose offers per segments independently
 
 - I-15 Add support for stock control numbers
 
