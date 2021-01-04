@@ -1,4 +1,4 @@
-### Description
+-### Description
 
 *Name*:   Add a notion of a fee
 
@@ -26,15 +26,15 @@ our solution <does something better — the ‘why’>
 
 ### Business Outcomes
 
-<The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.>
+The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.
 
 ### Leading Indicators
 
-<The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.>
+The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.
 
 ### Nonfunctional Requirements
 
-<Nonfunctional requirements (NFRs) associated with the epic.
+Nonfunctional requirements (NFRs) associated with the epic.
 
 ## Context
 
