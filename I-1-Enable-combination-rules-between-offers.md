@@ -1,28 +1,27 @@
 ### Description
 
-*Name*: Enable the API offer reply to provide in a structured manner the minimal information that is necessary for the allocator or distributor to combine offers received from different OSDM content providers into a global offer for the final traveler.
+ Enable the API offer reply to provide in a structured manner the minimal information that is necessary for the allocator or distributor to combine offers received from different OSDM content providers into a global offer for the final traveler.
 
 ### Owner
 
-- Parmigiani Elisa (IT-SCP-MVD-ETS - Extern),
-- Nieuwerth Johan (IT-SCP-MVD-ETS - Extern),
-- Schlapbach Andreas (IT-SCP-MVD-ETS)
+- Parmigiani Elisa (Amadeus)
+- Schlapbach Andreas (SBB)
 
-### Description
+### Business Value
 
-For
+For *customers*
 
-who
+who *do something*
 
-the
+the *solution*
 
-is a <something – the ‘how’>
+is a *something – the ‘how’*
 
-that
+that *provides this value*
 
-unlike <competitor, current solution or non-existing solution>
+unlike *competitor, current solution or non-existing solution*
 
-our solution <does something better — the ‘why’>
+our solution *does something better — the ‘why’*.
 
 ### Business Outcomes
 
@@ -38,4 +37,8 @@ The early measures that will help predict the business outcome hypothesis. For m
 
 ### Nonfunctional Requirements
 
-Nonfunctional requirements (NFRs) associated with the epic.
+*Nonfunctional requirements (NFRs) associated with the epic.*
+
+### Context
+
+To do
