@@ -38,4 +38,43 @@ our solution *does something better — the ‘why’*.
 
 ### Context
 
-To do
+Assumption is that even with the use of the documentLink, this would point to a protected area that cannot be included into a website facing to the final customer
+
+### Idea
+
+Modify the FulfillmentDocument structure to add another attribute which can transport the fulfillment document in the same call and removes the need for an additional call via the document link, i.e.
+
+```yaml
+FulfillmentDocument:
+  type: object
+  description: >-
+    document created for fulfillment. Providers should include either the documentLink OR the documentContent
+  properties:
+    medium:
+      $ref: '#/components/schemas/FulfillmentMediaType'
+    documentType:
+     type: string
+     x-extensible-enum:
+        - BOOKING_RECEIPT
+        - TICKET
+        - BOARDING_PASS
+        - INFORMATION
+        - VOUCHER
+    documentLink:
+      type: string
+      format: uri
+    documentContent:
+      type: string
+      format: base64
+      description: >-
+        base64 encoded binary of the actual fulfillment document
+    documentFormat:
+      type: string
+      description: >-
+        physical format of the document provided via link or as binary content in Mime-Type format, e.g. application/pdf, image/jpeg etc.
+```
+
+#### Changes
+
+add documentContent and documentFormat attributes
+modify description of overall object
