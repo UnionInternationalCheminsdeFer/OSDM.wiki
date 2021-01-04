@@ -1,6 +1,6 @@
 # Improvements
 
-lorem ipsum
+- [I-1: Enable combination rules between offers](I-1-Enable-combination-rules-between-offers.md)
 
 # Meeting Minutes
 
