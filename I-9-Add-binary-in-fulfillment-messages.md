@@ -38,11 +38,11 @@ our solution *does something better — the ‘why’*.
 
 ### Context
 
-Assumption is that even with the use of the documentLink, this would point to a protected area that cannot be included into a website facing to the final customer
+Assumption is that even with the use of the `documentLink`, this would point to a protected area that cannot be included into a website facing to the final customer
 
 ### Idea
 
-Modify the FulfillmentDocument structure to add another attribute which can transport the fulfillment document in the same call and removes the need for an additional call via the document link, i.e.
+Modify the `FulfillmentDocument` structure to add another attribute which can transport the fulfillment document in the same call and removes the need for an additional call via the document link, i.e.
 
 ```yaml
 FulfillmentDocument:
