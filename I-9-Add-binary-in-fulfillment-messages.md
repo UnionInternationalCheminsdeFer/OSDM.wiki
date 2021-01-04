@@ -76,5 +76,5 @@ FulfillmentDocument:
 
 #### Changes
 
-add documentContent and documentFormat attributes
-modify description of overall object
+- add `documentContent` and `documentFormat` attributes
+- modify description of overall object
