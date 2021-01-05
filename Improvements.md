@@ -24,7 +24,7 @@
 
 - [I-3 Add support for partial refund / exchange](I-3-Support-for-partial-refund-exchange)
 
-- I-4 Align /locations and /trips to Transmodel (OJP)
+- [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP)
 
 - I-6 Add support for new mobility services based on pay-after-use
 
