@@ -22,7 +22,7 @@
 
 ## Improvements to be Scheduled
 
-- I-3 Add support for partial refund / exchange
+- [I-3 Add support for partial refund / exchange](I-3-Support-for-partial-refund-exchange)
 
 - I-4 Align /locations and /trips to Transmodel (OJP)
 

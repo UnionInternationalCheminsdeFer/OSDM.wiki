@@ -5,7 +5,7 @@
 
 - Confluence moved to Wiki
 
-### Descisions
+### Decisions
 
 none
 
