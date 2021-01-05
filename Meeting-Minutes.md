@@ -3,7 +3,7 @@
 
 ### Topics
 
-- Confluence moved to Wiki
+1. Confluence moved to GitHub Wiki.
 
 ### Decisions
 
