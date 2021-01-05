@@ -39,3 +39,8 @@
 - I-24 Add rules for minimum number of passengers (DB)
   
   For example, min. 1 Adult for Children or 1 accompanying person for a PRM child. (*Offline-only*).
+
+- I-25 Short station name for route descriptions needed (Offline-Only) (DB)
+
+  The standard station names result in route description that are too long to be converted back into the 108.1 specification. Therfore a shorte name is needed within the station names data of the offline delivery.
+
