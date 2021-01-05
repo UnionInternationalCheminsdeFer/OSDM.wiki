@@ -48,11 +48,11 @@ Modify the `FulfillmentDocument` structure to add another attribute which can tr
 FulfillmentDocument:
   type: object
   description: >-
-    document created for fulfillment. Providers should include either the documentLink OR the documentContent
+    document created for fulfillment. Providers should include either the link OR the content attributes
   properties:
     medium:
       $ref: '#/components/schemas/FulfillmentMediaType'
-    documentType:
+    type:
      type: string
      x-extensible-enum:
         - BOOKING_RECEIPT
@@ -60,15 +60,15 @@ FulfillmentDocument:
         - BOARDING_PASS
         - INFORMATION
         - VOUCHER
-    documentLink:
+    link:
       type: string
       format: uri
-    documentContent:
+    content:
       type: string
       format: base64
       description: >-
         base64 encoded binary of the actual fulfillment document
-    documentFormat:
+    format:
       type: string
       description: >-
         physical format of the document provided via link or as binary content in Mime-Type format, e.g. application/pdf, image/jpeg etc.
@@ -76,5 +76,6 @@ FulfillmentDocument:
 
 #### Changes
 
-- add `documentContent` and `documentFormat` attributes
+- change 'documentType' to 'type' and 'documentLink' to 'link'
+- add `content` and `format` attributes
 - modify description of overall object
