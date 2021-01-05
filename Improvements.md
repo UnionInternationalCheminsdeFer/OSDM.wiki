@@ -27,7 +27,7 @@
 - I-19 Add support for tracing
 - I 20 Include links to possible actions
 
-  Add on resources level a collection of links to the possible actions from this resources (in order to increase maturity and HATEOAS principles). It would allow browsing the whole model and validate / process with minimal logic implementation on the API consumer side. At least list and self would be there but also other operations, such as for example the link to book an offer in an offer, that would only be present in the structure when all the information is indeed there for successful booking (if the link is not returned, the offer cannot be booked yet cf required information ao).
+  Add on resources level a collection of links to the possible actions from this resources (in order to increase maturity and HATEOAS principles). It would allow browsing the whole model and validate/process with minimal logic implementation on the API consumer side. At least list and self would be there but also other operations, such as for example the link to book an offer in an offer, that would only be present in the structure when all the information is indeed there for successful booking (if the link is not returned, the offer cannot be booked yet cf required information ao).
 
 - I-21 Add support to support zone-based offer
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc)
@@ -37,4 +37,4 @@
 
 - I-24 Offline only
 
-  Add rules for minimum number of passengers (e.g. min. 1 Adult for Children or 1 accompanying person for a PRM child )
+  Add rules for minimum number of passengers (e.g. min. 1 Adult for Children or 1 accompanying person for a PRM child)
