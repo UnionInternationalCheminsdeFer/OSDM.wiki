@@ -1,7 +1,7 @@
 ## Released with Version 1.0
 
 - I-0 Reduce the complexity of the online model (ETT)
-- I-11 Add support for round trips (DB/Sqill)
+- I-11 Add support for round trips (DB/Sqills)
 - I-12 Add support for Universal Rail Ticket (UIC/CIT)
 - I-14 Let the customer choose offers per segments independently (Trenitalia)
 - I-15 Add support for stock control numbers (DB/SBB)
