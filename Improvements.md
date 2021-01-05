@@ -26,7 +26,7 @@
 - [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
 - I-18 Combinations of tickets by distributors (Amadeus)
 - I-19 Add support for tracing (SBB)
-- I 20 Include links to possible actions (BENE)
+- I-20 Include links to possible actions (BENE)
 
   Add on resources level a collection of links to the possible actions from this resources (in order to increase maturity and HATEOAS principles). It would allow browsing the whole model and validate/process with minimal logic implementation on the API consumer side. At least list and self would be there but also other operations, such as for example the link to book an offer in an offer, that would only be present in the structure when all the information is indeed there for successful booking (if the link is not returned, the offer cannot be booked yet cf required information ao).
 
