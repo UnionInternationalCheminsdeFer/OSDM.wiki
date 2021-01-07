@@ -36,7 +36,7 @@
 
   For example a railways card that includes a RAILPLUS card. Extend the reduction card definition data. (*Offline-only*).
 
-- [I 24 Add rules for minimum number of passengers (Offline Only)] (I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB)
+- [I-24 Add rules for minimum number of passengers (Offline Only)] (I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB)
 
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC)
 
