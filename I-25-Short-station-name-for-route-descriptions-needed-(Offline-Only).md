@@ -1,0 +1,1 @@
+The standard station names result in route description that are too long to be converted back into the 108.1 specification. Therfore a shorte name is needed within the station names data of the offline delivery.
