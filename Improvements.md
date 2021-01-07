@@ -40,8 +40,6 @@
   
   For example, min. 1 Adult for Children or 1 accompanying person for a PRM child. (*Offline-only*).
 
-- I-25 Short station name for route descriptions needed (Offline-Only) (DB)
-
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC)
 
 
