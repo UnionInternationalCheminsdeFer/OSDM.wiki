@@ -12,7 +12,9 @@
    - [I-5-Add-support-for-a-fee](I-5-Add-support-for-a-fee)
    - [I-9-Add-binary-in-fulfillment-messages](I-9-Add-binary-in-fulfillment-messages)
 
-3. Discuss [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
+3. Discuss and merge other pull requests
+
+4. Discuss adding [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
 
 ### Decisions
 
