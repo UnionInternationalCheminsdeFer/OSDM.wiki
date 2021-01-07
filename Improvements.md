@@ -39,4 +39,4 @@
 
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC)
 
-
+- I-26 fares should be clustered in the offline data delivery (Offline-Only) (DB)
