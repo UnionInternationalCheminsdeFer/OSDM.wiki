@@ -32,9 +32,8 @@
 
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc) (BENE)
-- I-23 Handle explicitly reduction cards that include other cards (DB)
 
-  For example a railways card that includes a RAILPLUS card. Extend the reduction card definition data. (*Offline-only*).
+- [I-23 Handle reduction cards that include other cards](I 23 Handle reduction cards that include other cards) (Offline-Only) (DB)
 
 - [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB)
 
