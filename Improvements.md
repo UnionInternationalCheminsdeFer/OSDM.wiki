@@ -42,6 +42,6 @@
 
 - I-25 Short station name for route descriptions needed (Offline-Only) (DB)
 
-- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25 Short station name for route descriptions needed (Offline-Only)) (DB, UIC)
+- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC)
 
 
