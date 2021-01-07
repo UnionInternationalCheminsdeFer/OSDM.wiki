@@ -42,5 +42,6 @@
 
 - I-25 Short station name for route descriptions needed (Offline-Only) (DB)
 
-  The standard station names result in route description that are too long to be converted back into the 108.1 specification. Therfore a shorte name is needed within the station names data of the offline delivery.
+- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25 Short station name for route descriptions needed (Offline-Only)) (DB, UIC)
+
 
