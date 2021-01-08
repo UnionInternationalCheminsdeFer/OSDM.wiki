@@ -18,6 +18,6 @@
 
 ### Decisions
 
-none
+- I-9 has been approved and merged
 
 ---
