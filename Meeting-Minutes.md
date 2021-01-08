@@ -21,3 +21,10 @@
 - I-9 has been approved and merged
 
 ---
+
+## 2021-01-15 Meeting Minutes
+
+### Topics
+
+
+### Decisions
