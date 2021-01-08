@@ -11,7 +11,7 @@
 - [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB)
 - [I-5 Add support for a fee](I-5-Add-support-for-a-fee) (DB)
-- [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) - **designed** 
+- [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) - **designed 2021-01-08** 
 
 ## Improvements to be Scheduled
 
