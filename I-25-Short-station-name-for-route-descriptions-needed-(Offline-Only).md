@@ -21,4 +21,4 @@ the definition stationNameDef should be extendedn by shortName and shortNameUtf8
 
 - see branch I25_short_station_names_offline
 
-
+*Merged:* https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/141
