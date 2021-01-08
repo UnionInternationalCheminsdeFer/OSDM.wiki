@@ -19,7 +19,9 @@
 ### Decisions
 
 - I-9 has been approved and merged
-- Adding Errors & Warnings is generally supported by members. 
+- Adding Errors & Warnings is generally supported by members.
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
+
 
 ---
 
