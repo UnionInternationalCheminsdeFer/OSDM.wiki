@@ -24,3 +24,5 @@ An allocator providing only generic reduction can find within the offline data w
 The ReductionCardDef will be extended by a list of included cards by card reference.
 
 see branch: I23_included_reduction_cards
+
+*Merged*: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/142
