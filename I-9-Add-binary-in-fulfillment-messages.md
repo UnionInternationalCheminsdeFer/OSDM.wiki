@@ -79,3 +79,5 @@ FulfillmentDocument:
 - change 'documentType' to 'type' and 'documentLink' to 'link'
 - add `content` and `format` attributes
 - modify description of overall object
+
+*Merged with small changes*
