@@ -90,7 +90,7 @@ Notes on exchange Selleslagh Nicolas (BENE) call from 11.12.2020:
 
 - The new products resulting of the exchange remain in the same booking
   - exchange operations trigger updates to balance amounts
-- The exchanged and refunded statuses on booking level actually make no sense and should be removed => TODO SPECS
+- The exchanged and refunded statuses on booking level actually make no sense and should be removed => TODO SPECS DOne
 - There should be an exchanged status on fulfillments => TODO SPECS
 - All exchangeOffers exist until provisional exchange step. When this happens only the selected offer remains
 - Selected exchangeOffer remains after provisional exchange until confirmation
@@ -114,11 +114,12 @@ Notes on exchange Selleslagh Nicolas (BENE) call from 11.12.2020:
 
 - Take exchange offers outside the booking (thus as an `exchangeTripOfferCollection`)  for the pure shopping part (so before anything has been selected), and make it look exactly like the the regular offer process (so with `ExchangeTripOfferCollection`, exchangeTripOffers, and exchangeOffers, . Differences (beyond name): => TODO SPECS
   - on `exchangeTripOfferCollection` level
-    - list of fulfillmentIds to be added => TODO SPECS
-    - overrule Code to be added => TODO SPECS
-  - on exchangeOffers level:
+    - list of fulfillmentIds to be added => TODO SPECS DONE
+
+    - overrule Code to be added => TODO SPECS DONE
+  - on exchangeOffers level: DONE
     - exchange fee is added
-    - exchangeBalance (better than refundableAmount because there might be a price increase) is added
+    - exchangeBalance (better than refundableAmount because there might be a price increase) is added TODO SPECS DONE
     - then there is the offer which is just a regular offer
 - provisional exchange occurs through a `PATCH bookings` (we pass the selected `exchangeOfferId`) => TODO SPECS
   - the provisional exchange leads to
