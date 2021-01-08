@@ -25,3 +25,4 @@ The PassengerConstraint in the Offline Json is extended by a minNumber alternati
 
 see branch I24_minimum_passenger_rule
 
+*Merged*: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/143
