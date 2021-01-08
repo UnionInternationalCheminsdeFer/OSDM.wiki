@@ -121,7 +121,7 @@ Notes on exchange Selleslagh Nicolas (BENE) call from 11.12.2020:
     - exchange fee is added
     - exchangeBalance (better than refundableAmount because there might be a price increase) is added TODO SPECS DONE
     - then there is the offer which is just a regular offer
-- provisional exchange occurs through a `PATCH bookings` (we pass the selected `exchangeOfferId`) => TODO SPECS
+- provisional exchange occurs through a `PATCH bookings` (we pass the selected `exchangeOfferId`) => TODO SPECS DONE
   - the provisional exchange leads to
     - creation of an exchange element in the booking, containing the offer out of the exchange offer itself, + all exchange related info (TTL, status, fulfillment ids, fees, etc) => TODO SPECS
     - update of the booking provisional balance
