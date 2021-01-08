@@ -1,3 +1,15 @@
+## 2021-01-15 Meeting Minutes
+
+### Topics
+
+1. Add [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
+2. Review updates on exchange
+
+### Decisions
+
+none
+
+***
 
 ## 2021-01-07 Meeting Minutes
 
@@ -22,12 +34,3 @@
 - Adding Errors & Warnings is generally supported by members.
   https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
 
-
----
-
-## 2021-01-15 Meeting Minutes
-
-### Topics
-
-
-### Decisions
