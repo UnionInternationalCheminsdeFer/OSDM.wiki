@@ -19,6 +19,7 @@
 ### Decisions
 
 - I-9 has been approved and merged
+- Adding Errors & Warnings is generally supported by members. 
 
 ---
 
