@@ -43,3 +43,5 @@ Support for fees: needed for reservations, where the fee applies once per direct
 - Fee links to a list of OfferParts, whose inclusion to the booking will apply the fee.
 - Fee is automatically added to the booking when at least one of the linked OfferParts is requested in the (Pre-)Booking request.
 - see branch i05_fee_support
+
+*Merged with:* https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/148
