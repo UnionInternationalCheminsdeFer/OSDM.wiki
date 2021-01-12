@@ -31,7 +31,7 @@ none
 
 ### Decisions
 
-- I-9 has been approved and merged
+- I-5, I-9, I-23, I-24 and I-25 have been approved and merged.
 - Adding Errors & Warnings is generally supported by members.
   https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
 
