@@ -80,4 +80,4 @@ FulfillmentDocument:
 - add `content` and `format` attributes
 - modify description of overall object
 
-*Merged with small changes*
+*Merged:* https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/147
