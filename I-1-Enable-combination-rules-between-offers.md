@@ -4,6 +4,7 @@
 
 ### Owner
 
+- Etzwiler Patrick (SBB)
 - Parmigiani Elisa (Amadeus)
 - Schlapbach Andreas (SBB)
 
