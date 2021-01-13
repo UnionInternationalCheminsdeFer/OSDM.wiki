@@ -4,7 +4,7 @@
 
 1. Add [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
 2. Review updates on exchange
-3. Define `requiredInformation` grammar
+3. Review`requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
 
 ### Decisions
 
