@@ -1,0 +1,45 @@
+### Description
+
+Enable to combine tickets of different distributors.
+
+### Owner
+
+- Etzwiler Patrick (SBB)
+- Parmigiani Elisa (Amadeus)
+- Schlapbach Andreas (SBB)
+
+### Business Value
+
+For *customers*
+
+who *do something*
+
+the *solution*
+
+is a *something – the ‘how’*
+
+that *provides this value*
+
+unlike *competitor, current solution or non-existing solution*
+
+our solution *does something better — the ‘why’*.
+
+### Business Outcomes
+
+To do
+
+### Leading Indicators
+
+*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+
+To do
+
+### Nonfunctional Requirements
+
+*Nonfunctional requirements (NFRs) associated with the epic.*
+
+To do
+
+### Context
+
+To do
