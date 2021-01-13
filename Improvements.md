@@ -28,7 +28,7 @@
 - I-10 Add support for offers only spanning part of a trip (SBB)
 - I-16 Add support to sell non-journey based products (e.g. passes) (SBB)
 - [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
-- [I-18 Combinations of tickets by distributors](I-18 Combinations of tickets by distributors) (SBB/Amadeus)
+- [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by distributors) (SBB/Amadeus)
 - [I-19 Add support for tracing](I-19-Add-support-for-tracing) (SBB)
 - I-20 Include links to possible actions (BENE)
 
