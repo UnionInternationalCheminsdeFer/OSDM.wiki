@@ -1,6 +1,6 @@
 ### Description
 
- Enable the API offer reply to provide in a structured manner the minimal information that is necessary for the allocator or distributor to combine offers received from different OSDM content providers into a global offer for the final traveler.
+Enable the API offer reply to provide in a structured manner the minimal information that is necessary for the allocator or distributor to combine offers received from different OSDM content providers into a global offer for the final traveler.
 
 ### Owner
 
