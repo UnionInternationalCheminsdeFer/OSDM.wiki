@@ -42,4 +42,6 @@ To do
 
 ### Context
 
+Needs [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers).
+
 To do
