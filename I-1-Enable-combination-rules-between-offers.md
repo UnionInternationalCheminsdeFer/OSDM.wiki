@@ -40,6 +40,10 @@ The early measures that will help predict the business outcome hypothesis. For m
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
+To do
+
 ### Context
+
+Needed by [I-18-Combinations-of-tickets-by-distributors](I-18-Combinations-of-tickets-by-distributors).
 
 To do
