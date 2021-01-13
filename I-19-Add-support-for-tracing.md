@@ -25,19 +25,19 @@ our solution *does something better — the ‘why’*.
 
 ### Business Outcomes
 
-Allow the allocator or distributor to implement a logic that is purely content driven, without requiring functional understanding, proprietary logic and product configuration from business experts.
-
-Railways would benefit by being able to properly configure such fares in their system and having them immediately and automatically taken into account by the distributing systems.
-
-This becomes more and more important with the development of the high-speed rail network, the liberalization of the market, the green attitude that is gaining momentum: the ability to combine offers from different providers will be more and more demanded.
+todo
 
 ### Leading Indicators
 
-The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.
+*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+
+The implementation and operation of distributor/allocator/fare provider systems is simpler as monitoring and troubleshooting is significantly decreased.
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
+
+To do
 
 ### Context
 
