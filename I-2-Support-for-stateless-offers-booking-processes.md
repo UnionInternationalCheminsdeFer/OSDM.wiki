@@ -28,14 +28,59 @@ our solution *does something better — the ‘why’*.
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
+To do
+
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+*The early measures that will help predict the business outcome hypothesis.*
+
+To do
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
+To do
+
 ### Ideas
 
-to do
+Concerning statelessness of the OSDM API, the following three functional / principal points arise with regards to the OSDM API specs as they are today:
+
+1. **ID's to refer to parts of trips / offers / etc. should not be UUID's, but should be a
+   free-format string that the Server can use to put in any (hashed) content**
+
+   This is a pretty basic point, but it's a must-have for us to avoid keeping state. The ID's can grow quite long with this concept and they will certainly not be default UUIDs anymore, but they would still have the precise same functional meaning in the schemas.
+
+   The server is responsible: where S3 Passenger or the DB system might put a very long string in there, others may still indeed put in a UUID. For client systems, it should not make a difference, as they should never interpret the actual value of the ID anyway (nor try to decipher it).
+
+2. **The current API is a bit too restful; we should cut down on the number of endpoints:
+   retrieving very small parts of a journey search result makes it unnecessary complex**
+
+   This topic is a bit more sensitive maybe, but in our discussion we concluded that we have too many REST pattern based endpoints, which do not really make sense to a client and in fact may only make the overall API appear more complex than it actually is.
+
+   Both DB and Sqills basically never "Split up" a total Journey Search, so while the OSDM spec may suggest you should be able to fetch the Reservation details of one segment within one Offer within one OfferCollection within one Trip of one TripCollection, our gut feeling is that clients don't really need that.
+
+   The whole stateless / ID problem topic becomes much bigger, if we have to make much more "smart hashes" to point out individual components.
+
+   Amadeus, for example, has confirmed that they would never fetch this small individual components of a total offer, there is no use case for that.
+
+   We also observed in our call with DB that even Javascript clients in e.g. React, would have some local datastore, so should be able to simply grab the entire result...
+
+3. **We should stop allowing patching of elements like passengers or seats / seat preference on
+   `offers`, while they actually belong to the `bookings` instead.**
+
+   In a stateless system, there are no offers to patch. It seems like the OSDM spec now only supports this as a sort of "remote data store", so that clients don't have to keep track of some passenger details or seat preferences locally.
+
+   During booking of an offer, the booking system would then need to fetch these values from the offer. In both the Sqills and DB system, in reality, these values are actually natively part of the booking request itself.
+
+   We also observed that for stateful clients that need to update their offer, an OSDM API spec where this input is part of the Booking, can still achieve that.
+
+   The other way around is much harder. For example, if the OSDM POST / Bookings API would include the seat prefer / passenger update input in the request, a carrier that internally needs to update the Offer could do so as a 1st internal step, where the booking is then the 2nd internal step.
+
+   If we go the other way around, that would force e.g. Sqills and DB to design state on these offer updates, which is one of the hardest things to implement OSDM in fact.
+
+   Here also, Amadeus has confirmed that from their perspective as a distributor, there is no real purpose on updating the offer, and they could also send along these things in the booking request.
+
+Attached, you can also find a slide deck (Google Slides) with some more background information on these topics:
+https://docs.google.com/presentation/d/1dnXCsIYFdTYBbo60Prpm8il7Q5g6J6rJfXyUaBXHZBE/edit?usp=sharing
+

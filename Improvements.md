@@ -10,12 +10,11 @@
 
 - [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB)
-- [I-5 Add support for a fee](I-5-Add-support-for-a-fee) (DB) **designed 2021-01-08** 
-- [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) **designed 2021-01-08** 
-- [I-23 Handle reduction cards that include other cards](I-23-Handle-reduction-cards-that-include-other-cards) (Offline-Only) (DB) **designed 2021-01-08** 
+- [I-5 Add support for a fee](I-5-Add-support-for-a-fee) (DB) **designed 2021-01-08**
+- [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) **designed 2021-01-08**
+- [I-23 Handle reduction cards that include other cards](I-23-Handle-reduction-cards-that-include-other-cards) (Offline-Only) (DB) **designed 2021-01-08**
 - [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB) **designed 2021-01-08**
-- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08** 
-
+- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
 
 ## Improvements to be Scheduled
 
@@ -37,5 +36,6 @@
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc) (BENE)
 
-
 - [I-26 fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
+
+- [I-27-Add-support-for-group-reservations](I-27-Add-support-for-group-reservations) (SBB)

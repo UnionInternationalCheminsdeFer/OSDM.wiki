@@ -1,10 +1,13 @@
+***
+
 ## 2021-01-15 Meeting Minutes
 
 ### Topics
 
 1. Add [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
-2. Review updates on exchange
-3. Review`requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
+2. Review updates on exchange documentation
+3. Start the discussion on improvement [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
+4. **Homework:** Review`requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
 
 ### Decisions
 
