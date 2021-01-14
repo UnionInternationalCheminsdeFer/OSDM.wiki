@@ -99,9 +99,10 @@ Reduction card, e.g.
   - The product catalogue can be accessed dynamically, i.e. once per day and imported into a distribution system.
   - This functionality most be exposed by each RSP which then can be exposed by OSSM.
 
-  Proposal for implementation: add a resource to OSDM:
-
-  `/products/?filter=<criteria>`
+  Proposal for implementation:
+  
+  - review the existing `/offers-collection/` resource for completeness.
+  - add a resource to OSDM for products:  `/products/?filter=<criteria>`
 
 - UC 4: Up-selling a non-journey based product to a journey-based offer.
 
@@ -110,4 +111,3 @@ Reduction card, e.g.
    3. If bought, the reduction is applied to the journey-based offers.
 
   Thus, this behavior can be understood as reduction card cross selling.
-
