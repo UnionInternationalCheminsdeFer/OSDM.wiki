@@ -4,8 +4,8 @@ Add support to sell non-journey based products such as day passes or reduction c
 
 ### Owner
 
-- Dorsch Jessica (DB)
-- Eder Sabine (ÖBB)
+- Meyer Sören / Dorsch Jessica (DB)
+- Mund Christian / Eder Sabine (ÖBB)
 - Schlapbach Andreas (SBB)
 
 ### Business Value
