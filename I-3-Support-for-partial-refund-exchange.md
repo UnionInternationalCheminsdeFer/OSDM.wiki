@@ -123,9 +123,9 @@ Notes on exchange Selleslagh Nicolas (BENE) call from 11.12.2020:
     - then there is the offer which is just a regular offer
 - provisional exchange occurs through a `PATCH bookings` (we pass the selected `exchangeOfferId`) => TODO SPECS DONE
   - the provisional exchange leads to
-    - creation of an exchange element in the booking, containing the offer out of the exchange offer itself, + all exchange related info (TTL, status, fulfillment ids, fees, etc) => TODO SPECS
+    - creation of an exchange element in the booking, containing the offer out of the exchange offer itself, + all exchange related info (TTL, status, fulfillment ids, fees, etc) => TODO SPECS DONE
     - update of the booking provisional balance
-- to confirm, we just use post fulfillments. This confirms whatever is provisional in the booking (in this case the exchange)
+- to confirm, we just use post fulfillments. This confirms whatever is provisional in the booking (in this case the exchange) DONE (no impact on swagger
   - the offer in the exchange element becomes a `bookedOffer`
   - the exchange element still has the link to the cancelled fulfillments
   - the exchange element has a link to the newly `bookedOffer` (suggestion: re-use the offer element but do not embed, rather than add a new property)
