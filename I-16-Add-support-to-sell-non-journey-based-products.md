@@ -103,10 +103,11 @@ Reduction card, e.g.
   
   - review the existing `/offers-collection/` resource for completeness.
   - add a resource to OSDM for products:  `/products/?filter=<criteria>`
+  - update `product`, for example with supported payment methods
 
 - UC 4: Up-selling a non-journey based product to a journey-based offer.
 
-   1. A customer wants to travel from A to B.
+   1. A customer wants to travel from *A* to *B*.
    2. Additionally to journey based offers the customer receives offers for non-journey based products of type ‘reduction card’ as well.
    3. If bought, the reduction is applied to the journey-based offers.
 
