@@ -34,7 +34,7 @@ our solution *focus on newest European guidelines*.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+*The early measures that will help predict the business outcome hypothesis.*
 
 - Easy and fast integration with journey planning software.
 
