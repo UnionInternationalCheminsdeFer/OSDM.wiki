@@ -4,7 +4,7 @@ Enable the API offer reply to provide in a structured manner the minimal informa
 
 ### Owner
 
-- Etzwiler Patrick (SBB)
+- Etzwiler Daniel (SBB)
 - Parmigiani Elisa (Amadeus)
 - Schlapbach Andreas (SBB)
 
