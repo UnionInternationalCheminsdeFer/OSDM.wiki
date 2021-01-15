@@ -44,6 +44,8 @@ To do
 
 ### Ideas
 
+### Input Sqills
+
 Concerning statelessness of the OSDM API, the following three functional / principal points arise with regards to the OSDM API specs as they are today:
 
 1. **ID's to refer to parts of trips / offers / etc. should not be UUID's, but should be a
@@ -83,4 +85,34 @@ Concerning statelessness of the OSDM API, the following three functional / princ
 
 Attached, you can also find a slide deck (Google Slides) with some more background information on these topics:
 https://docs.google.com/presentation/d/1dnXCsIYFdTYBbo60Prpm8il7Q5g6J6rJfXyUaBXHZBE/edit?usp=sharing
+
+### Input BENE
+
+Point 1 is fine. As you mentioned, clients should never look into it so it actually does not really impact the standard
+
+Point 2 is indeed more provocative (-; I am - as you noticed -  quite attached to leaving a door open for the highest possible REST maturity level. I understand that the consensus in the group today is different. However, in order to have a standard that 
+
+1. can both accommodate this collegial standpoint .and a more front-end/mobile oriented approach where much smaller bits of data are relevant at a time
+2. takes into account the evolutions of the technologies such as HTTP/2 (and its multiplexing  & resource push capabilities) 
+
+I believe the embed mechanism is the proper balance between this current demand and the points I just mentioned
+
+Point 3 is an interesting debate. While I would at first disagree with your proposal of pushing the passenger data capture in the post booking itself (or in the booking as it is now, since the point is precisely that some pax data may be needed to book), I do agree that patching the offer structure directly can be tricky (although there are potential solutions with secondary keys etc). However, an alternative would more for me go towards an intermediary structure, not in the booking yet. But this is indeed something to be discussed.
+
+### Input ASC: Distinction Capability API vs. Experience-Specific API
+
+From [PayPal API Style Guide](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
+
+Logically, we can segment the services and the APIs that they expose into two categories:
+
+1. **Capability APIs** are public APIs exposed by services implementing generic, reusable business capabilities.
+2. **Experience-specific APIs** are built on top of capability APIs and expose functionality which may be either specific to a channel, or optimized for a context-specific specialization of a generic capability. Contextual information could be related to time, location, device, channel, identity, user, role, privilege level among other things.
+
+**Capability-based Services and APIs**
+
+Capability APIs are public interfaces to reusable business capabilities. Public implies that these APIs are limited only to the interfaces meant for consumption by front-end experiences, external consumers, or internal consumers from a different domain.
+
+**Experience-based Services and APIs**
+
+Experience-specific services provide minimal additional business logic over core capabilities, and mainly provide transformation and lightweight orchestration to tailor an interaction to the needs of a specific experience, channel or device. Their input/output functionality is limited to service calls.
 
