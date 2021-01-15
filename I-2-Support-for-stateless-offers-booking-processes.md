@@ -99,7 +99,7 @@ I believe the embed mechanism is the proper balance between this current demand 
 
 Point 3 is an interesting debate. While I would at first disagree with your proposal of pushing the passenger data capture in the post booking itself (or in the booking as it is now, since the point is precisely that some pax data may be needed to book), I do agree that patching the offer structure directly can be tricky (although there are potential solutions with secondary keys etc). However, an alternative would more for me go towards an intermediary structure, not in the booking yet. But this is indeed something to be discussed.
 
-### Input ASC: Distinction Capability API vs. Experience-Specific API
+### Input SBB: Distinction Capability API vs. Experience-Specific API
 
 From [PayPal API Style Guide](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
 
