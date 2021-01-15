@@ -9,23 +9,11 @@ In order to monitor and troubleshoot microservices-based distributed systems sup
 
 ### Business Value
 
-For *customers*
-
-who *do something*
-
-the *solution*
-
-is a *something – the ‘how’*
-
-that *provides this value*
-
-unlike *competitor, current solution or non-existing solution*
-
-our solution *does something better — the ‘why’*.
+In distributed system it is always difficult to determine where any why something fails. This gets even more complicated when multiple providers are involved. Distributed tracing helps pinpoint where failures occur and what causes poor performance.
 
 ### Business Outcomes
 
-todo
+All OSDM services should support a "Trace Context" in HTTP headers as defined by W3C (https://www.w3.org/TR/trace-context/). In contrast to the popular vendor specific headers (like Zipkin's "B3-*", Jaeger's "uber-*" and OpenTracing's "ot-*") this allows different implementations for different services.
 
 ### Leading Indicators
 
@@ -41,4 +29,5 @@ To do
 
 ### Context
 
-To do
+- OpenTracing Project: https://opentracing.io/
+
