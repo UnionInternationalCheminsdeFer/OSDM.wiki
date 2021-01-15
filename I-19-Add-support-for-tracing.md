@@ -13,7 +13,7 @@ In distributed system it is always difficult to determine where any why somethin
 
 ### Business Outcomes
 
-All OSDM services should support a "Trace Context" in HTTP headers as defined by W3C (https://www.w3.org/TR/trace-context/). In contrast to the popular vendor specific headers (like Zipkin's "B3-*", Jaeger's "uber-*" and OpenTracing's "ot-*") this allows different implementations for different services.
+All OSDM services should support a "Trace Context" in HTTP headers as defined by W3C (https://www.w3.org/TR/trace-context/). In contrast to the popular vendor specific headers (like Zipkin's "B3-...", Jaeger's "uber-..." and OpenTracing's "ot-...") this allows different implementations for different services.
 
 ### Leading Indicators
 
