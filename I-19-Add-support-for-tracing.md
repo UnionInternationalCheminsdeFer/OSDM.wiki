@@ -29,5 +29,7 @@ To do
 
 ### Context
 
-- OpenTracing Project: https://opentracing.io/
+- OpenTracing Project (https://opentracing.io/)
+- Example: JAEGER_PROPAGATION=w3c (See https://medium.com/jaegertracing/jaeger-clients-and-w3c-trace-context-c2ce1b9dc390)
+
 
