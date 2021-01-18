@@ -38,6 +38,6 @@
 
 - [I-26 fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
 
-- [I-27-Add-support-for-group-reservations](I-27-Add-support-for-group-reservations) (SBB)
+- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-28 Add support the query availability and fares (SNCF/SBB)
 - I-29 Support promotions in price calculations (SBB)
