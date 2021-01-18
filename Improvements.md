@@ -36,7 +36,7 @@
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc) (BENE)
 
-- [I-26 fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
+- [I-26 Fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
 
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-28 Add support the query availability and fares (SNCF/SBB)
