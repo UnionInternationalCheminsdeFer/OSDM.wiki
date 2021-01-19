@@ -21,20 +21,21 @@
 - [I-3 Add support for partial refund/exchange](I-3-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP)
 (SBB)
-- I-6 Add support for new mobility services based on pay-after-use (UIC)
-- I-7 Add full support for PRMs (CIT)
-- I-8 Add real-time support (DB)
-- I-10 Add support for offers only spanning part of a trip (SBB)
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
-- [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
 - [I-19 Add support for tracing](I-19-Add-support-for-tracing) (SBB)
+- [I-26 Fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
+- [I-28 Add support to query availability and fares](I-28-Add-support-to-query-availabilites-and-fares) (SNCF/SBB)
+
+## Later
+
+- I-7 Add full support for PRMs (CIT)
+- I-6 Add support for new mobility services based on pay-after-use (UIC)
+- I-8 Add real-time support (DB)
+- I-10 Add support for offers only spanning part of a trip (SBB)
+- [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
 - I-20 Include links to possible actions (BENE)
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc) (BENE)
-
-- [I-26 Fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB)
-
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
-- [I-28 Add support to query availability and fares](I-28-Add-support-to-query-availabilites-and-fares) (SNCF/SBB)
 - I-29 Support promotions in price calculations (SBB)
