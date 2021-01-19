@@ -48,3 +48,11 @@ to position OSDM as the new distribution and carrier interface within public
 transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require to
 query availabilities and fares by the OSDM standard.
+
+### Initial Analysis with M. Quermais
+
+Easy;
+ - Return remaining `offerparts` in an offer. (needed by SNCF)
+
+Difficult:
+ - Lightweight way to get overview of (seat-)availabilities over a day/ a week. (needed by DACH trains)
