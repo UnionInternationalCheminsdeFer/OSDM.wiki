@@ -58,7 +58,7 @@ subsequent upgraded versions or any machine-readable format fully compatible by 
 agreed timeline. For what **concerns the exchange of dynamic public transport data**, if
 Member States choose to include dynamic data in the national access point the relevant
 parts of the CEN public transport data exchange standard SIRI CEN/TS
-15531 and subsequent upgraded versions or any machine-readable format fully
+15531 and subsequent upgraded versions or any machine-readable format fully.
 
 ### 18 EU EIP SPA Coordinated Metadata Catalogue
 
