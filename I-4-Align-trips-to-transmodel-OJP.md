@@ -46,4 +46,29 @@ our solution *focus on newest European guidelines*.
 
 ## Context
 
-To do
+- https://ec.europa.eu/transparency/regdoc/rep/3/2017/EN/C-2017-3574-F1-EN-MAIN-PART-1.PDF
+
+### COMMISSION DELEGATED REGULATION (EU)
+
+- (16) For what concerns the exchange of static scheduled data (such as public transport, long
+  distance coach and maritime including ferry), the **relevant data in the national access
+point should use the CEN data exchange standard NeTEx CEN/TS 16614 based on
+the underlying conceptual data reference model Transmodel EN 12896**: 2006 and
+subsequent upgraded versions or any machine-readable format fully compatible by the
+agreed timeline. For what **concerns the exchange of dynamic public transport data**, if
+Member States choose to include dynamic data in the national access point the relevant
+parts of the CEN public transport data exchange standard SIRI CEN/TS
+15531 and subsequent upgraded versions or any machine-readable format fully
+
+### 18 EU EIP SPA Coordinated Metadata Catalogue
+
+- EN 10 EN
+
+  compatible should be used. Member States may choose to continue using national
+public transport data standards at the Member State level for national operations but to
+**ensure EU-wide interoperability and the continuity of services, the specified EU
+standards must be used at the national access point level**. Member States may use
+translation and conversion methods to adhere to the European standardization
+requirements. The version of the prescribed standards that is available at the time of date
+of application should be used. Any relevant updates that widen the scope and include new
+types of data should be used.
