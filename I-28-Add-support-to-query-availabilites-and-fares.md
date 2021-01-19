@@ -13,7 +13,7 @@ For *agents*
 
 who *want to reserve and buy reservations for a customer*
 
-the *availability to query fares and availabilities*
+the *availability to query fares and availabilities over a given time range*
 
 is a *necessary service*
 
