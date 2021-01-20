@@ -29,8 +29,9 @@ our solution *focus on newest European guidelines*.
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
 - Compliancy with this CEN standard
-- Developers who are used to Transmodel implementations (like OJP, NeTex, ..) should feel
-  familiar what the trips and delivers and therefore easy navigate between such APIs.
+- Assure compliance with other OJP implementations
+- Developers who are used to Transmodel implementations (like OJP ) feel
+  familiar with the implementation and thus can deliver results fast.
 
 ### Leading Indicators
 
