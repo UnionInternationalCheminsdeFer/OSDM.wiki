@@ -4,9 +4,9 @@ Enable the API offer reply to provide in a structured manner the minimal informa
 
 ### Owner
 
-- Jonas Glatzmann (SBB)
+- Jonas Glatzmann / Schlapbach Andreas (SBB)
 - Parmigiani Elisa (Amadeus)
-- Schlapbach Andreas (SBB)
+- 
 
 ### Business Value
 
