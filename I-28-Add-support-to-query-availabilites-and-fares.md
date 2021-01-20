@@ -49,6 +49,10 @@ transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require to
 query availabilities and fares by the OSDM standard.
 
+### Reference to UIC 90918-1
+
+See `AvailabilityRequest` and `AvailablilityReply` in 90918-1.
+
 ### Initial Analysis with M. Quermais
 
 Easy;
