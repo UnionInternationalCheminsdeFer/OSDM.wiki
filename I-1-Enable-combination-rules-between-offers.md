@@ -6,7 +6,6 @@ Enable the API offer reply to provide in a structured manner the minimal informa
 
 - Jonas Glatzmann / Schlapbach Andreas (SBB)
 - Parmigiani Elisa (Amadeus)
-- 
 
 ### Business Value
 
