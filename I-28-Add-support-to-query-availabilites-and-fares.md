@@ -57,6 +57,8 @@ See `AvailabilityRequest` and `AvailabilityReply` in 90918-1.
 
 Easy;
  - Return remaining `offerparts` in an offer. (needed by SNCF)
+ - Availability request on a list given trains as with `AvailabilityRequest/AvailabilityReply` as in 90918-1.
 
 Difficult:
- - Lightweight way to get overview of (seat-)availabilities over a day/ a week. (needed by DACH trains)
+ - Lightweight way to get overview of (seat-)availabilities over a day/a week, especially if the products are yield management.
+ - needed by DACH trains
