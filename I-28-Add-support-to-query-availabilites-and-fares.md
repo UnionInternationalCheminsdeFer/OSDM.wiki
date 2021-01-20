@@ -51,7 +51,7 @@ query availabilities and fares by the OSDM standard.
 
 ### Reference to UIC 90918-1
 
-See `AvailabilityRequest` and `AvailablilityReply` in 90918-1.
+See `AvailabilityRequest` and `AvailabilityReply` in 90918-1.
 
 ### Initial Analysis with M. Quermais
 
