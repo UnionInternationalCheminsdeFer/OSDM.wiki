@@ -5,8 +5,7 @@ Align `/locations` and `/trips` modeling with the **Open Journey Protocol (OJP)*
 
 ### Owner
 
-- Hirzel Peter (SBB)
-- Schlapbach Andreas (SBB)
+- Hirzel Peter / Schlapbach Andreas (SBB)
 
 ### Business Value
 
@@ -37,7 +36,7 @@ our solution *focus on newest European guidelines*.
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-- Easy and fast integration with journey planning software.
+- Easy and fast integration with journey planning software in 2921.
 
 ### Nonfunctional Requirements
 
