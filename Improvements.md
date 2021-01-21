@@ -27,7 +27,7 @@ Needs to be prioritized finally by business representatives from PES and ETT!
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
 - [I-19 Add support for tracing](I-19-Add-support-for-tracing) (SBB)
-- [I-28 Add support to query availability and fares](I-28-Add-support-to-query-availabilites-and-fares) (SNCF/SBB)
+- [I-28 Add support to query availabilities of offerparts](I-28-Add-support-to-query-availabilities-of-offerparts) (SNCF/SBB)
 
 ## Later
 

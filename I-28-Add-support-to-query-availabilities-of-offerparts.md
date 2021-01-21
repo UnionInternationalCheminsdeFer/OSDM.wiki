@@ -4,8 +4,7 @@ Add support to query availabilities and fares.
 
 ### Owner
 
-- Manuel Quermais (SNCF)
-- Christine Dätwyler  / Schlapbach Andreas (SBB)
+- Christine Dätwyler / Schlapbach Andreas (SBB)
   
 ### Business Value
 
@@ -13,11 +12,11 @@ For *agents*
 
 who *want to reserve and buy reservations for a customer*
 
-the *availability to query fares and availabilities over a given time range*
+the *availability to query and availabilities over a given time range*
 
 is a *necessary service*
 
-that *allows to see fares and availabilites on a train*
+that *allows to see availabilities on a train*
 
 unlike *the current standard*
 
@@ -33,7 +32,7 @@ our solution *allows to build support service for our customers*.
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-- Seat and bike reservations within in Switzerland using OSDM with be implemented in Switzerland in 2021.
+- Seat, Bike or Champagne reservations within in Switzerland using OSDM with be implemented in Switzerland in 2021.
 
 ### Nonfunctional Requirements
 
@@ -49,16 +48,20 @@ transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require to
 query availabilities and fares by the OSDM standard.
 
-### Reference to UIC 90918-1
+### Initial Analysis
 
-See `AvailabilityRequest` and `AvailabilityReply` in 90918-1.
+- Return remaining `offerparts` in an offer. (needed by SNCF)
 
-### Initial Analysis with M. Quermais
+  Was part in initial discussions as `numericAvailability`, should be added.
 
-Easy;
- - Return remaining `offerparts` in an offer. (needed by SNCF)
- - Availability request on a list given trains as with `AvailabilityRequest/AvailabilityReply` as in 90918-1.
+- Availability request on a list given trains for certain type of offerparts:
 
-Difficult:
- - Lightweight way to get overview of (seat-)availabilities over a day/a week, especially if the products are yield management.
- - needed by DACH trains
+  Instead of `reservationOffersOnly`
+
+  `requestedOfferParts = [OfferPartType.RESERVATION | OfferPartType.ANCILLARY | OfferPartType.ALL]`
+
+### Out of Scope
+
+Lightweight way to get overview of (seat-)availabilities over a day/a week.
+
+While nice to have, especially for yielded products this would create a huge load.
