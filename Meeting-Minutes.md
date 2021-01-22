@@ -9,7 +9,7 @@
 
 1. Add `requiredInformation` grammar as part of the standard.
 2. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
-3. Change cardinality `OfferPart` to `Product` to `1..n` or even `1..2`. --> Document reason why 0..2 is necessary (included reservation do not have a product).
+3. Change cardinality `OfferPart` to `Product` to `1..n` or even `1..2`. --> Document reason why 0..2 is necessary (*included* reservation or ancillary do not have a product).
 4. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ### Discussion
