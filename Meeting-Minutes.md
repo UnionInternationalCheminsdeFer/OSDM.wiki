@@ -13,7 +13,7 @@
 4. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ### Discussion
-- (1): add `ANY` Keyword
+- (1): add `ANY` keyword to express "any customer"
 - (2): remove small grained resources 
 - (4): included reservations do not need a product
 
