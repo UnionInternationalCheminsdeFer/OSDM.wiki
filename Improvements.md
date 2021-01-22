@@ -38,6 +38,7 @@ Needs to be prioritized finally by business representatives from PES and ETT!
 - [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
 - I-20 Include links to possible actions (BENE)
 - I-21 Add support to support zone-based offer (SBB)
-- I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers etc) (BENE)
+- I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-29 Support promotions in price calculations (SBB)
+- I-30 Add the possibility to use direct booking ()
