@@ -41,4 +41,4 @@ Needs to be prioritized finally by business representatives from PES and ETT!
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-29 Support promotions in price calculations (SBB)
-- I-30 Add the possibility for direct booking (I-30-Add-the-possibility-for-direct-booking)
+- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (???)
