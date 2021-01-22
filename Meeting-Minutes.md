@@ -1,4 +1,4 @@
-***
+
 ## 2021-01-21 Meeting Minutes
 
 1. Add `requiredInformation` grammar as part of the standard.
@@ -16,7 +16,6 @@
 - (1) Grammar accepted for V1.1
 -
 
-***
 
 ## 2021-01-15 Meeting Minutes
 
@@ -29,7 +28,7 @@
 ### Decisions
 - Exchange patch will be reworked and discussed
 
-***
+
 
 ## 2021-01-07 Meeting Minutes
 
