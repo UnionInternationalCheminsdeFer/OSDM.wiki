@@ -10,7 +10,7 @@
 ### Discussion
 - (1): add `ANY` Keyword
 - (2): remove small grained resources 
-- (4) included reservations do not need a product
+- (4): included reservations do not need a product
 
 ### Decisions
 - (1) Grammar accepted for V1.1
