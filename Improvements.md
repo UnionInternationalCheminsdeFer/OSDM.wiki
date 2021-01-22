@@ -1,4 +1,4 @@
-## Released with Version 1.0
+## Scope Released with Version 1.0
 
 - I-0 Reduce the complexity of the online model (ETT)
 - I-11 Add support for round trips (DB/Sqills)
@@ -6,7 +6,7 @@
 - I-14 Let the customer choose offers per segments independently (Trenitalia)
 - I-15 Add support for stock control numbers (DB/SBB)
 
-## Scheduled for PI-1
+## Scope Scheduled for PI-1
 
 - [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB)
@@ -16,7 +16,7 @@
 - [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB) **designed 2021-01-08**
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
 
-## Short List for PI-2
+## Scope Short List for PI-2
 
 Needs to be prioritized finally by business representatives from PES and ETT!
 
