@@ -8,13 +8,13 @@
 5. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ### Discussion
-- (1) add `ANY` Keyword
-- (2) remove small grained resources
+- (1): add `ANY` Keyword
+- (2): remove small grained resources 
 - (4) included reservations do not need a product
 
 ### Decisions
 - (1) Grammar accepted for V1.1
--
+- (2) Add an improvement for direct booking
 
 
 ## 2021-01-15 Meeting Minutes
