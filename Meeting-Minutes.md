@@ -4,7 +4,7 @@
 1. Add `requiredInformation` grammar as part of the standard.
 2. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
 3. Review updates on exchange documentation
-4. **Homework:** Change cardinatlity `OfferPart` to `Product` to `1..n` or even `1..2`.
+4. **Homework:** Change cardinatlity `OfferPart` to `Product` to `1..n` or even `1..2`. --> Document reason why 0..2 is necessary (included reservation).
 5. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ***
