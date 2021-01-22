@@ -1,6 +1,6 @@
 ### Description
 
-Add support to query availabilities and fares.
+Add support to query availabilities.
 
 ### Owner
 
