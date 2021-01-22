@@ -2,7 +2,7 @@
 ## 2021-01-21 Meeting Minutes
 
 1. Add [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
-2. Add `requiredInformation` grammar
+2. Add `requiredInformation` grammar as part of the standard.
 3. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
 4. Review updates on exchange documentation
 5. **Homework:** Change cardinatlity `OfferPart` to `Product` to `1..n` or even `1..2`.
