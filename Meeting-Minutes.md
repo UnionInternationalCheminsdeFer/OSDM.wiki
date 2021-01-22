@@ -2,10 +2,11 @@
 ## 2021-01-21 Meeting Minutes
 
 1. Add [Errors and Warnings](https://unioninternationalcheminsdefer.github.io/OSDM/spec/errors-warnings/) as part of the standard.
-2. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
-3. Review updates on exchange documentation
-4. **Homework:** Change cardinatlity `OfferPart` to `Product` to `1..n` or even `1..2`.
-5. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
+2. Add `requiredInformation` grammar
+3. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
+4. Review updates on exchange documentation
+5. **Homework:** Change cardinatlity `OfferPart` to `Product` to `1..n` or even `1..2`.
+6. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ***
 
@@ -15,7 +16,7 @@
 
 1. Review updates on exchange documentation
 2. **Homework:** Review: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
-3. **Homework:** Review`requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
+3. **Homework:** Review `requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
 
 ### Decisions
 - Exchange patch will be reworked and discussed
