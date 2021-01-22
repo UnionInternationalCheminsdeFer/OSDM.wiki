@@ -4,7 +4,9 @@ Add support to book directly
 
 ### Owner
 
-- ??
+- Johan Nieuwerth (Sqills)
+- Eliza Parmigani (Amadeus)
+- Andreas Schlapbach (SBB)
   
 ### Business Value
 
