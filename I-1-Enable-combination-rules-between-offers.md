@@ -44,5 +44,3 @@ To do
 ### Context
 
 Needed by [I-18-Combinations-of-tickets-by-distributors](I-18-Combinations-of-tickets-by-distributors).
-
-To do
