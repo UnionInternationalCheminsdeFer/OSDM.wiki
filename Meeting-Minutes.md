@@ -1,6 +1,9 @@
 ## 2021-01-28 Meeting Minutes
 
 1. Finalize [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
+   - Patch by Nicolas merged
+   - Documentation updated
+
 2. Review updates on exchange documentation
 3. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard
 4. **Homework:** Which availability Information do different actors (customers/sales agents/travel agency) need.
