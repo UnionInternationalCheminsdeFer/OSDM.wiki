@@ -44,7 +44,7 @@ On international trips fares are always combined correctly.
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
 - The combination logic most be fast (<50ms) and thus not include complete logic or rule engines can be implemented.
-- The keys most but identical among all partners.
+- The keys most be unique among all partners.
 
 ### Context
 
