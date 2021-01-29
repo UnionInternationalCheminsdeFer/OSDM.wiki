@@ -5,7 +5,7 @@ Enable the API offer reply to provide in a structured manner the minimal informa
 ### Owner
 
 - Jonas Glanzmann / Schlapbach Andreas (SBB)
-- Patrick Heuget
+- Patrick Heuget / ELisa Parmigani (Amadeus)
 
 ### Business Value
 
