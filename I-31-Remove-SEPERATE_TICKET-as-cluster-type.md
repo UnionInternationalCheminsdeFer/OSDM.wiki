@@ -18,6 +18,10 @@ is an *..*
 
 that *..*
 
+## Context
+
+draft see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-31-Remove-SEPERATE_TICKET-as-cluster-type_(Offline-Only)
+
 unlike *..*
 
 our solution *..*.
