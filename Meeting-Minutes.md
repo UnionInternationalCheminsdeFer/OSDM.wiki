@@ -1,3 +1,7 @@
+## 2021-02-05 Meeting Minutes
+
+1. Fix seat reservation, so that Version 1.1 has the same functionality than Version 1.0.
+
 ## 2021-01-28 Meeting Minutes
 
 1. Finalize [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
@@ -7,6 +11,10 @@
 2. Review updates on exchange documentation
 3. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard
 4. **Homework:** Which availability Information do different actors (customers/sales agents/travel agency) need.
+
+### Discussions
+- (1): Merge landed
+- (1): Joint view on seat reservation for PI-3
 
 ## 2021-01-21 Meeting Minutes
 
