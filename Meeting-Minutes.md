@@ -1,6 +1,7 @@
 ## 2021-02-05 Meeting Minutes
 
 1. Fix seat reservation, so that Version 1.1 has the same functionality than Version 1.0.
+2. Review updates on exchange documentation
 
 ## 2021-01-28 Meeting Minutes
 
@@ -8,12 +9,13 @@
    - Patch by Nicolas merged
    - Documentation updated
 
-2. Review updates on exchange documentation
+2. Discuss [I-1-Enable-combination-rules-between-offers](I-1-Enable-combination-rules-between-offers)
 3. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard
 4. **Homework:** Which availability Information do different actors (customers/sales agents/travel agency) need.
 
 ### Discussions
-- (1): Merge landed
+
+- (1): Merge landed, however some seat reservation is broken
 - (1): Joint view on seat reservation for PI-3
 
 ## 2021-01-21 Meeting Minutes
