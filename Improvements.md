@@ -20,7 +20,7 @@
 
 Needs to be prioritized finally by business representatives from **PES** and **ETT**!
 
-- [I-26 Fares should be clustered in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB) [planned for end of February]
+- [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-clustered-in-the-offline-data-delivery-(Offline-Only)) (DB) [planned for end of February]
 - [I-3 Add support for partial refund/exchange](I-3-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP)
 (SBB)
