@@ -14,4 +14,4 @@ the handling of large packages of fares will become easier.
 
 ## Context
 
-- TODO see branch I25_fare_cluster
+- see branch https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-26_Fares_should_be_clustered_in_the_offline_data_delivery_(Offline-Only)
