@@ -15,7 +15,7 @@
 ### Discussions
 
 - (1): Merge landed, however some seat reservation is broken
-- (1): Joint view on seat reservation for PI-3
+- (1): Joint view on seat reservation to be planned PI-3 
 - (2): Tag concept is valuable and thus should be added
 - (2): Offers until the virtual border point between different allocators: possible to express on the API level.
 
