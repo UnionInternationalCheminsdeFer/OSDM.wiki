@@ -1,6 +1,6 @@
 ### Description
 
-Add support to ...
+The reqirement to have a separate fulfillment for a fare is modelled as combination model, but it should be a parameter in the fulfillment constraint so it can be applied to any combination model.
 
 ### Owner
 
