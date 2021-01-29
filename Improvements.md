@@ -19,7 +19,7 @@
 
 ## Scope Short List for PI-2
 
-Needs to be prioritized finally by business representatives from **PES** and **ETT**!
+Needs to be prioritized finally by business representatives from **SPG** and **ETT**!
 
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB) [planned for end of February]
 - [I-3 Add support for partial refund/exchange](I-3-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
