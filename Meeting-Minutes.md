@@ -11,7 +11,6 @@
    - Documentation updated
 
 2. Discuss [I-1-Enable-combination-rules-between-offers](I-1-Enable-combination-rules-between-offers)
-3. **Homework:** Which availability Information do different actors (customers/sales agents/travel agency) need.
 
 ### Discussions
 
