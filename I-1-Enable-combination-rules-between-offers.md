@@ -47,7 +47,7 @@ The combination logic most be fast (<50ms) and thus not include complete logic o
 
 ### Context
 
-- *Scenario 1*: In France: Combining Eurostar with some SNCF offers is only valid in combination.
+- *Scenario 1*: In France: Combining Eurostar with some DB offers is only valid in combination.
 - *Scenario 2*: On international trips there is no VAT from a border point to a destination if and only if it is
   part of an international trip. Otherwise from a trip from a border point to the destination, thus a national trip the VAT is required.
 
