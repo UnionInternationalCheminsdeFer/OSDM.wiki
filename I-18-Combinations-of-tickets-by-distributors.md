@@ -5,7 +5,7 @@ Enable to combine tickets of different distributors.
 ### Owner
 
 - Etzwiler Patrick (SBB)
-- Parmigiani Elisa (Amadeus)
+- Patrick Heuget (Amadeus)
 - Schlapbach Andreas (SBB)
 
 ### Business Value
