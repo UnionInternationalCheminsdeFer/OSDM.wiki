@@ -44,7 +44,7 @@ On international trips fares are always combined correctly.
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
 - The combination logic most be fast (<50ms) and thus not include complete logic or rule engines can be implemented.
-- The keys most be unique among all partners.
+- The tag most be unique among all partners.
 
 ### Context
 
@@ -56,8 +56,8 @@ On international trips fares are always combined correctly.
 
 ### Solution Idea
 
-The solution idea is based on the concept using a **key concepts**. Thus if no key exist, an offer can be combined with any other offer.
-Otherwise, if an offer has a set of key it can only be combined with offers having a some key.
+The solution idea is based on the concept using a **tag concepts**. Thus if no tag exists, an offer can be combined with any other offer.
+Otherwise, if an offer has a set of tag it can only be combined with offers having a some tag.
 
 By agreeing on tag, partners can bilateraly/multilateraly define combinations of offers.
 
