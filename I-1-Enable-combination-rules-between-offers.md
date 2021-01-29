@@ -43,7 +43,8 @@ On international trips fares are always combined correctly.
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-The combination logic most be fast (<50ms) and thus not include complete logic or rule engines can be implemented.
+- The combination logic most be fast (<50ms) and thus not include complete logic or rule engines can be implemented.
+- The keys most but identical among all partners.
 
 ### Context
 
@@ -55,10 +56,10 @@ The combination logic most be fast (<50ms) and thus not include complete logic o
 
 ### Solution Idea
 
-The solution idea is based on the concept using the **hashing concepts** introduced for the round trips and extending it to this problem domain. Thus if no hashes exist, an offer can be combined with any other offer.
-Otherwise, if an offer has a set of hashes it can only be combined with offers having a some hash.
+The solution idea is based on the concept using the **tag concepts** introduced for the round trips and extending it to this problem domain. Thus if no tag exist, an offer can be combined with any other offer.
+Otherwise, if an offer has a set of tag it can only be combined with offers having a some tag.
 
-By agreeing on hashes, partners can bilateraly/multilateraly define combinations of offers.
+By agreeing on tag, partners can bilateraly/multilateraly define combinations of offers.
 
 ### Out of Scope
 
