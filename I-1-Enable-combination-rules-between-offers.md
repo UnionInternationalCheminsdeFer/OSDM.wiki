@@ -56,8 +56,8 @@ On international trips fares are always combined correctly.
 
 ### Solution Idea
 
-The solution idea is based on the concept using the **tag concepts** introduced for the round trips and extending it to this problem domain. Thus if no tag exist, an offer can be combined with any other offer.
-Otherwise, if an offer has a set of tag it can only be combined with offers having a some tag.
+The solution idea is based on the concept using a **key concepts**. Thus if no key exist, an offer can be combined with any other offer.
+Otherwise, if an offer has a set of key it can only be combined with offers having a some key.
 
 By agreeing on tag, partners can bilateraly/multilateraly define combinations of offers.
 
