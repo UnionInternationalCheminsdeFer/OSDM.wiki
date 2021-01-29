@@ -60,6 +60,11 @@ Otherwise, if an offer has a set of hashes it can only be combined with offers h
 
 By agreeing on hashes, partners can bilateraly/multilateraly define combinations of offers.
 
+### Out of Scope
+
+- Combination of tickets to one ticket (see I-18)
+- Merging offers to one contract (aka. through fare)
+
 ### Dependencies
 
 Needed by [I-18-Combinations-of-tickets-by-distributors](I-18-Combinations-of-tickets-by-distributors).
