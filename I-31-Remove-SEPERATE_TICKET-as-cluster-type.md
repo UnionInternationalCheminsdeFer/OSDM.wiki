@@ -47,4 +47,5 @@ our solution *..*.
 
 ## Context
 
-draft see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-31-Remove-SEPERATE_TICKET-as-cluster-type_(Offline-Only)
+draft for offline see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-31-Remove-SEPERATE_TICKET-as-cluster-type_(Offline-Only)
+similar change needed online
