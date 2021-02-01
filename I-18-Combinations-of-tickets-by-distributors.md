@@ -4,9 +4,8 @@ Enable to combine tickets of different distributors.
 
 ### Owner
 
-- Etzwiler Patrick (SBB)
 - Patrick Heuget (Amadeus)
-- Schlapbach Andreas (SBB)
+- Jonas Glanzmann / Schlapbach Andreas (SBB)
 
 ### Business Value
 
@@ -25,6 +24,8 @@ unlike *competitor, current solution or non-existing solution*
 our solution *does something better — the ‘why’*.
 
 ### Business Outcomes
+
+*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
 To do
 
