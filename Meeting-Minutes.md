@@ -3,6 +3,7 @@
 1. Fix seat reservation, so that Version 1.1 has the same functionality than Version 1.0.
 2. Review updates on exchange documentation
 3. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard
+4. Add joint error codes
 
 ## 2021-01-28 Meeting Minutes
 
