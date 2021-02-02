@@ -43,3 +43,14 @@ Needs to be prioritized finally by business representatives from **SPG** and **E
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-29 Support promotions in price calculations (SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
+
+## Tasks to consider when committing an improvement
+
+- Update `requirements.md` and `business.capabilites.md`:
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/requirements.md
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/business-capabilities.md
+- Update figures in PUML
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/gh-pages/images
+- Update specification, online and offline:
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.1.0-rc/OSDM-online-api-v1.1.0-rc.yml
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.1.0-rc/OSDM-offline-model-v1.1.0-rc.json
