@@ -1,6 +1,6 @@
 ### Description
 
-Add full support for partial refund and exchange.
+The current specification for V1.1 supports basic exchange. The aim of this improvement is to fully support exchange including remise-à-disposition (RAD).
 
 ### Owner
 
