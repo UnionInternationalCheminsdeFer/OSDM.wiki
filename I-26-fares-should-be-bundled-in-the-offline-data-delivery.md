@@ -1,17 +1,35 @@
 ### Description
 
-RUs that import the OSDM-Offline fares should have the possibility to easily identify a subset of fares to be associated with a tariff (e.g. standard single fares, group fares, pass fares). Therefore the attributes combination constraint, personal data constraint, travel validity constraint, sales availability constraint and fulfillment constraint shall be defined within clusters, which are linked then to the fares.
+RUs that import the OSDM-Offline fares should have the possibility to easily identify a subset of fares to be associated with a tariff (e.g. standard single fares, group fares, pass fares). Therefore the attributes combination constraint, personal data constraint, travel validity constraint, sales availability constraint and fulfillment constraint shall be defined within bundles, which are linked then to the fares.
 
 ### Owner
 
-- Sören Meyer (DB)
+- Christiane Walking / Sören Meyer (DB)
 
 ### Business Value
 
-the handling of large packages of fares will become easier.
+The handling of large packages of fares becomes easier and thus **fare management costs decline**.
 
 ### Business Outcomes
 
-## Context
+*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-- see branch https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-26_Fares_should_be_clustered_in_the_offline_data_delivery_(Offline-Only)
+Reduced fare management cost.
+
+### Leading Indicators
+
+*The early measures that will help predict the business outcome hypothesis.*
+
+This feature is included the OSDM Offline Plattform release in April 2021.
+
+### Nonfuctionnal Requirements
+
+*Nonfunctional requirements (NFRs) associated with the epic.*
+
+Non identified.
+
+### Context
+
+See branch https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-26_Fares_should_be_clustered_in_the_offline_data_delivery_(Offline-Only)
+
+### Specification Effort: SMALL
