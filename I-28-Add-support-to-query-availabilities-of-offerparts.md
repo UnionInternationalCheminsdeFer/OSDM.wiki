@@ -1,6 +1,6 @@
 ### Description
 
-Add support to query availabilities.
+Add support to query availabilities of seats and/or fares on a given train.
 
 ### Owner
 
