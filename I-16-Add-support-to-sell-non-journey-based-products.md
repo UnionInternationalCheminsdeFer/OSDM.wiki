@@ -118,3 +118,5 @@ Reduction card, e.g.
    3. If bought, the reduction is applied to the journey-based offers.
 
   Thus, this behavior can be understood as reduction card cross selling.
+
+### Specification Effort: MEDIUM
