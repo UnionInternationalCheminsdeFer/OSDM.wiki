@@ -99,7 +99,7 @@ Reduction card, e.g.
   - The product catalogue can be accessed dynamically, i.e. once per day and imported into a distribution system.
   - This functionality most be exposed by each RSP which then can be exposed by OSSM.
 
-  Proposal for implementation:
+### Proposal for implementation:
   
   - review the existing `/offers-collection/` resource for completeness.
   - add a resource to OSDM for products:  `/products/?filter=<criteria>`
