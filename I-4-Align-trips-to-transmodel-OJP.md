@@ -44,31 +44,14 @@ our solution *focus on newest European guidelines*.
 
 - REST best practice.
 
-## Context
+### Context
 
-- https://ec.europa.eu/transparency/regdoc/rep/3/2017/EN/C-2017-3574-F1-EN-MAIN-PART-1.PDF
+The **OJP** initiative was born to answer the esigence to exchange accurate and timely information about public transport (PT) services and to implement systems able to provide Multi-modal information for longer-distance journeys.
 
-### COMMISSION DELEGATED REGULATION (EU)
+Several systems have been developed to answer to this requirement, based on different architecture, but he nature of the enquiries sent between the systems, and the content of the responses sent in return, were essentially the same. This suggested that it would be possible to define a single Open Journey Planning API to support all distributed journey planning systems.
 
-- (16) For what concerns the exchange of static scheduled data (such as public transport, long
-  distance coach and maritime including ferry), the **relevant data in the national access
-point should use the CEN data exchange standard NeTEx CEN/TS 16614 based on
-the underlying conceptual data reference model Transmodel EN 12896**: 2006 and
-subsequent upgraded versions or any machine-readable format fully compatible by the
-agreed timeline. For what **concerns the exchange of dynamic public transport data**, if
-Member States choose to include dynamic data in the national access point the relevant
-parts of the CEN public transport data exchange standard SIRI CEN/TS
-15531 and subsequent upgraded versions or any machine-readable format fully.
+OJP allows a system to engineer just one interface that it can make available rather than having to engineer separate APIs for each bipartite exchange arrangement that may be required with other systems.
 
-### 18 EU EIP SPA Coordinated Metadata Catalogue
+The establishment of Open APIs has been enabled by increasingly standardized in Public Transport by following the principles set out in the **“Public Transport Reference Data Model” (Transmodel) EN** standard, and its related implementation Standards and specifications.
 
-- EN 10 EN
-
-  compatible should be used. Member States may choose to continue using national
-public transport data standards at the Member State level for national operations but to
-**ensure EU-wide interoperability and the continuity of services, the specified EU
-standards must be used at the national access point level**. Member States may use
-translation and conversion methods to adhere to the European standardization
-requirements. The version of the prescribed standards that is available at the time of date
-of application should be used. Any relevant updates that widen the scope and include new
-types of data should be used.
+(*source*: http://www.transmodel-cen.eu/standards/ojp/)
