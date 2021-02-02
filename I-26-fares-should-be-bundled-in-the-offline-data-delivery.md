@@ -8,7 +8,7 @@ RUs that import the OSDM-Offline fares should have the possibility to easily ide
 
 ### Business Value
 
-The handling of large packages of fares becomes easier and thus **fare management costs decline**.
+For experts working on fare management the handling of large packages of fares becomes easier and more efficient and thus **fare management costs decline**.
 
 ### Business Outcomes
 
