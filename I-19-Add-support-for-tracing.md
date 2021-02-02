@@ -33,4 +33,4 @@ Should not increase request or response time.
 
 The tracing implementations are being standardized by WorldWideWeb Consortium (https://www.w3.org/TR/trace-context/). 
 
-### Specificaton Effert: *XS*
+### Specificaton Effort: EXTRA SMALL
