@@ -8,42 +8,12 @@ The reqirement to have a separate fulfillment for a fare is modelled as combinat
   
 ### Business Value
 
-For *customers*
-
-who *..*
-
-the *..*
-
-is an *..*
-
-that *..*
-
-
-unlike *..*
-
-our solution *..*.
+The solution provides more flexibility in defining fulfillment constraints by separatin g the fulfillment requirements from the clustering modell. Noth can then be combined freely.
 
 ### Business Outcomes
 
-*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
+Requirements on fulfillment and on combination are separated. The concepts can be used independently.
 
-..
-
-### Leading Indicators
-
-*The early measures that will help predict the business outcome hypothesis.*
-
-..
-
-### Nonfunctional Requirements
-
-*Nonfunctional requirements (NFRs) associated with the epic.*
-
-..
-
-## Need
-
-..
 
 ## Context
 
