@@ -23,7 +23,7 @@ that *enables full after sales operation*
 
 unlike *the current specification*
 
-our solution *standardizes the business process*.
+our solution *allow full self-service*.
 
 ### Business Outcomes
 
