@@ -6,7 +6,7 @@ Add support to sell non-journey based products such as day passes or reduction c
 
 - Meyer Sören / Dorsch Jessica (DB)
 - Mund Christian / Eder Sabine (ÖBB)
-- Schlapbach Andreas (SBB)
+- Alexander Gellner / Schlapbach Andreas (SBB)
 
 ### Business Value
 
