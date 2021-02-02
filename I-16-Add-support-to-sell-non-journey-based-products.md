@@ -42,9 +42,9 @@ our solution *allows to distribute a new segment of products*.
 
 - If the product catalog is large then pagination should be supported.
 
-## Need
+### Need
 
-### Products
+#### Products
 
 Day Pass, e.g.:
 
@@ -58,7 +58,7 @@ Reduction card, e.g.
 - **Austria**: ÖBB Vorteilscard,...
 - **Switzerland**: Swiss Travel Pass, Swiss Travel Pass Flex, Swiss Half Fare Card, Swiss Family Card
 
-### Use Cases Identified
+#### Use Cases Identified
 
 - UC 1: Reduction cards are included in the price calculation for a trip.
   
