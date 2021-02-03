@@ -22,14 +22,14 @@
 Needs to be prioritized finally by business representatives from **SPG** and **ETT**!
 
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB) [planned for end of February]
-- [I-3 Add support for partial refund/exchange](I-3-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
+- [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP)
 (SBB)
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (?)
 - [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
-- [I-19 Add support for tracing](I-19-Add-support-for-tracing) (SBB)
+- [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
 
 ## Scope for Later PIs

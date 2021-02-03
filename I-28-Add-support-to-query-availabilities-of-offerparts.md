@@ -1,6 +1,8 @@
+## I-28: Add support to query availabilities
+
 ### Description
 
-Add support to query availabilities of seats and/or fares on a given train.
+Add support to query availabilities of seats on a given train.
 
 ### Owner
 
@@ -40,7 +42,7 @@ our solution *allows to build support service for our customers*.
 
 - To do.
 
-## Need
+### Need
 
 We are currently revamping seat and group reservation in Switzerland. We want
 to position OSDM as the new distribution and carrier interface within public
@@ -69,3 +71,5 @@ query availabilities and fares by the OSDM standard.
 Lightweight way to get overview of (seat-)availabilities over a day/a week.
 
 While nice to have, especially for yielded products this would create a huge load.
+
+### Specification Effort: MEDIUM

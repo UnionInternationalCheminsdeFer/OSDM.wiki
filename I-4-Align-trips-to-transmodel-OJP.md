@@ -1,3 +1,5 @@
+## I-4: Align /locations and /trips to Transmodal (OJP)
+
 ### Description
 
 Align `/locations` and `/trips` modeling with the **Open Journey Protocol (OJP)** of
@@ -55,3 +57,5 @@ OJP allows a system to engineer just one interface that it can make available ra
 The establishment of Open APIs has been enabled by increasingly standardized in Public Transport by following the principles set out in the **“Public Transport Reference Data Model” (Transmodel) EN** standard, and its related implementation Standards and specifications.
 
 (*source*: http://www.transmodel-cen.eu/standards/ojp/)
+
+### Specification Effort: SMALL

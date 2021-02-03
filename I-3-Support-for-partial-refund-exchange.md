@@ -1,6 +1,8 @@
+## I-3: Complete support for partial refund/exchange 
+
 ### Description
 
-The current specification for V1.1 supports basic exchange. The aim of this improvement is to fully support exchange including remise-à-disposition (RAD).
+The current OSDM specification for V1.1 supports basic exchange. The aim of this improvement is to fully support exchange including remise-à-disposition (RAD).
 
 ### Owner
 

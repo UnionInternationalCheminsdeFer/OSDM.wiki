@@ -1,3 +1,5 @@
+## I-18: Combinations of Tickets by Distributors
+
 ### Description
 
 Enable to combine tickets of different distributors.
@@ -46,3 +48,7 @@ To do
 Needs [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers).
 
 To do
+
+### Specification Effort: TODO
+
+*To estimate by technical experts*

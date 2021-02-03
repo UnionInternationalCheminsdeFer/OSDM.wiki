@@ -40,10 +40,14 @@ our solution *allows to distribute a new segment of products*.
 
 - If the product catalog is large then pagination should be supported.
 
-## Need
+### Need
 
 We are currently revamping seat and group reservation in Switzerland. We want
 to position OSDM as the new distribution and carrier interface within public
 transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require the
 support of group reservation by the OSDM standard.
+
+### Specification Effort
+
+*To estimate by technical experts*

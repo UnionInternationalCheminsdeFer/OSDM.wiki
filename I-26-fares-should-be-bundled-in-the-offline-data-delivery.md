@@ -1,3 +1,5 @@
+## I-26: Bundle Share in Offline Data Delivery
+
 ### Description
 
 RUs that import the OSDM-Offline fares should have the possibility to easily identify a subset of fares to be associated with a tariff (e.g. standard single fares, group fares, pass fares). Therefore the attributes combination constraint, personal data constraint, travel validity constraint, sales availability constraint and fulfillment constraint shall be defined within bundles, which are linked then to the fares.
@@ -22,7 +24,7 @@ Reduced fare management cost.
 
 This feature is included the OSDM Offline Plattform release in April 2021.
 
-### Nonfuctionnal Requirements
+### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
