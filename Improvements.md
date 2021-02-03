@@ -30,7 +30,7 @@ Needs to be prioritized finally by business representatives from **SPG** and **E
 - [I-19 Add support for tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
 
-## Later
+## Scope for Later PIs
 
 - I-7 Add full support for PRMs (CIT)
 - I-6 Add support for new mobility services based on pay-after-use (UIC)
