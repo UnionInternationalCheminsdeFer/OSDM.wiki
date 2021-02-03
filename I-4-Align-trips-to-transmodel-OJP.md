@@ -38,7 +38,7 @@ our solution *focus on newest European guidelines*.
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-- Easy and fast integration with journey planning software in 2921.
+- Easy and fast integration with journey planning software in 2021.
 
 ### Nonfunctional Requirements
 
