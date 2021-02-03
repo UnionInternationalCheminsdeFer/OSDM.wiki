@@ -7,7 +7,7 @@ Align `/locations` and `/trips` modeling with the **Open Journey Protocol (OJP)*
 
 ### Owner
 
-- Hirzel Peter / Schlapbach Andreas (SBB)
+- Matthias Günter / Schlapbach Andreas (SBB)
 
 ### Business Value
 
@@ -31,7 +31,7 @@ our solution *focus on newest European guidelines*.
 
 - Compliancy with this CEN standard
 - Assure compliance with other OJP implementations
-- Developers who are used to Transmodel implementations (like OJP ) feel
+- Developers who are used to Transmodel implementations (like OJP) feel
   familiar with the implementation and thus can deliver results fast.
 
 ### Leading Indicators
