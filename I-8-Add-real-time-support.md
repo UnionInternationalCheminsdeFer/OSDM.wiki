@@ -42,6 +42,4 @@ our solution *..*.
 
 ..
 
-### Specification Effort: LARGE
-
-*To estimate by technical experts*
+### Specification Effort: EXTRA-LARGE

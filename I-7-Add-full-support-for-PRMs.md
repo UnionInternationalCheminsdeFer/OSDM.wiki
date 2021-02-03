@@ -42,5 +42,4 @@ our solution *..*.
 
 ..
 
-### Specification Effort: LARGE
-
+### Specification Effort: EXTRA-LARGE
