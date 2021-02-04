@@ -1,10 +1,10 @@
 # OSDM: Potential Improvements for PI-2
 
+*Andreas Schlapbach (SBB), 04.02.2021*
+
 ## Introduction
 
 As customer and business **needs change**, the specification needs to evolve continuously. To address the need for improvement the project has been setup in an agile manner. The specification is in in fixed-length time boxes similar to a [program increment](https://www.scaledagileframework.com/program-increment/) in the [SAFe framework](https://www.scaledagileframework.com/).
-
-The program increment PI-2 will last from *12.02.2021* to *24.06.2021*.
 
 During the development of version PI-1 of the working group has identified a set of improvements (their business value is outlined in the next sections):
 
@@ -19,6 +19,12 @@ During the development of version PI-1 of the working group has identified a set
 - I-28: Add support to query availabilities (Sqills/SBB/ÖBB/DB)
 
 In order for the next PI-2 to optimal support business needs, the **business experts of PES and ETT** are asked for their input on the proposed improvement as well as **additional improvements** needed. For the latter, the last page includes a template to formulate business needs.
+
+## Road Map
+
+The program increment PI-2 will last from *12.02.2021* to *24.06.2021*. The roadmap is as follows:
+
+![Roadmap PI-2](./images/roadmap-PI2.png)
 
 ## Our Improvement Process
 

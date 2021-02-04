@@ -14,19 +14,19 @@ of different fulfillments on to one.
 
 ### Business Value
 
-For *customers*
+For *distributors*
 
-who *do something*
+who *offer offers from different allocators*
 
-the *solution*
+the *rules to combine offers*
 
-is a *something – the ‘how’*
+is a *a light means of combining booking on one ticket*
 
-that *provides this value*
+that *that provides clear benefits to customer*
 
-unlike *competitor, current solution or non-existing solution*
+unlike *printing of multiple tickets*
 
-our solution *does something better — the ‘why’*.
+our solution *does reduce value paper usage and reduces time to wait for printing*.
 
 ### Business Outcomes
 
