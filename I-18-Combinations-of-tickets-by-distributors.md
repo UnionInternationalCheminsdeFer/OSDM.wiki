@@ -1,4 +1,4 @@
-## I-18: Combinations of Tickets by Distributors
+## I-18: Combinations of Offers on to one Fulfillment
 
 ### Description
 
