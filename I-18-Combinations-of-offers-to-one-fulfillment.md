@@ -2,7 +2,10 @@
 
 ### Description
 
-Enable to combine tickets of different distributors.
+Enable to combine offers of different distributors on to one fulfillment (i.e. ticket).
+
+This feature needs rules on how to combine e.g. conditions and group security elements
+of different fulfillments on to one.
 
 ### Owner
 
