@@ -10,8 +10,8 @@
 
 ### Discussions
 
-- (1): Turn `POST` operation into `GET` by splitting into three operations `/availabilites`, `/seatmap` and `/nearby`.
-- (1): 
+- (1): Turn `POST` operations into `GET` operations by splitting into three operations `/available-preferences`, `/seat-map` and `/nearby`.
+- (1): ==> Rework needed, but feature is in for V1.1. Thanks Clemens!
 - (2): Remove `offerClusters` as it is redundant to `coveredSegmentIndexes`.
 - (2): A `combinationTag` on offer does not provide additional value --> not added. Combination of offers is controlled on product level.
 - (2): Rework of `/trip-offer-collection`
@@ -19,7 +19,7 @@
 - (2): Collection of `segments` in trip search
 - (2): New Boolean flag `afterSaleByDistributorsOnly` on `BookingRequest.selectedOffers.selectedOfferIds` structure
 - (2): Combination criteria needs to be respected in after-sale processes (basically partial-refund on one part leads to exchange of the other part).
-- (2): ==> Rework needed, but feature is in for V1.1.
+- (2): ==> Rework needed, but feature is in for V1.1. Thanks Eliza!
 
 ## 2021-01-28 Meeting Minutes
 
