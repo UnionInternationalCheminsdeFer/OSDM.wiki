@@ -8,7 +8,7 @@
 
 ## Scope Scheduled for PI-1
 
-- [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)
+- [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)  **designed 2021-02-05**
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB) **designed 2021-01-29**
 - [I-5 Add support for a fee](I-5-Add-support-for-a-fee) (DB) **designed 2021-01-08**
 - [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) **designed 2021-01-08**
