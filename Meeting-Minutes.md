@@ -10,6 +10,8 @@
 
 ### Discussions
 
+- (1): Turn `POST` operation into `GET` by splitting into three operations `/availabilites`, `/seatmap` and `/nearby`.
+- (1): 
 - (2): Remove `offerClusters` as it is redundant to `coveredSegmentIndexes`.
 - (2): A `combinationTag` on offer does not provide additional value --> not added. Combination of offers is controlled on product level.
 - (2): Rework of `/trip-offer-collection`
