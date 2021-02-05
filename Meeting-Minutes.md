@@ -15,7 +15,7 @@
 - (2): Rework of `/trip-offer-collection`
 - (2): Remodel `tripId` to `tripHash` (remove `uuid` type)
 - (2): Collection of `segments` in trip search
-- (2): New Boolean flag `refundByDistributorsOnly` on `BookingRequest.selectedOffers.selectedOfferIds` structure
+- (2): New Boolean flag `afterSaleByDistributorsOnly` on `BookingRequest.selectedOffers.selectedOfferIds` structure
 - (2): Combination criteria needs to be respected in after-sale processes (basically partial-refund on one part leads to exchange of the other part).
 - (2): ==> Rework needed, but feature is in for V1.1.
 
