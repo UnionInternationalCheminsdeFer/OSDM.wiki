@@ -3,7 +3,7 @@
 
 ## 2021-02-05 Meeting Minutes
 
-1. Fix seat reservation, so that Version 1.1 has the same functionality than Version 1.0.
+1. Fix seat reservation, so that Version 1.1 has the same functionality than Version 1.0. Merge patch by Clemens
 2. Merge I-1 patch by Eliza.
 3. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard.
 4. **Homework:** Review updates on exchange documentation.
