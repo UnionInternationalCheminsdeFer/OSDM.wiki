@@ -6,6 +6,11 @@
 4. Add [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/) to the standard.
 5. Add joint error codes by Klaus.
 
+### Discussions
+
+- (2) Remove `offerClusters` as it is redundant to `coveredSegmentIndexes`.
+- (2) `combinationTag` on offer does not provide additional value --> not added. Combination of offers is controlled on product.
+
 ## 2021-01-28 Meeting Minutes
 
 1. Finalize [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
