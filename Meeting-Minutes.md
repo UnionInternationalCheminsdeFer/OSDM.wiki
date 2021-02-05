@@ -12,6 +12,7 @@
 - (2): A `combinationTag` on offer does not provide additional value --> not added. Combination of offers is controlled on product.
 - (2): Rework of `/trip-offer-collection`
 - (2): Remodel `tripId` to `tripHash` (remove `uuid` type)
+- (2): ==> Rework needed, but feature is in for V1.1.
 
 ## 2021-01-28 Meeting Minutes
 
