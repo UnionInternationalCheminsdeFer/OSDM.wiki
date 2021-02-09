@@ -10,19 +10,19 @@ Add real time support.
   
 ### Business Value
 
-For *customers*
+For distributors and their customers
 
-who *..*
+who have agreed with the allocator to receive real time data
 
-the *..*
+the ability to include actual depature and arrival times and other current information in the trip information 
 
-is an *..*
+is a standardized way 
 
-that *..*
+that allows distributors to provide real time data to their customers.
 
-unlike *..*
+Unlike propriatary point to point data flows from allocators to distributors
 
-our solution *..*.
+our solution is a cost effective way for distributors to receive and for allocators to provide real time data.
 
 ### Business Outcomes
 
@@ -38,8 +38,9 @@ our solution *..*.
 
 ### Nonfunctional Requirements
 
-*Nonfunctional requirements (NFRs) associated with the epic.*
+*The inclusion of real time data must be optional. 
+*Other nonfunctional requirements (NFRs) associated with the epic.*
 
 ..
 
-### Specification Effort: EXTRA-LARGE
+### Specification Effort: SMALL - MEDIUM
