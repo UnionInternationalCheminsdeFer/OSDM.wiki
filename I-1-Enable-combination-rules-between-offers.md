@@ -70,4 +70,4 @@ By agreeing on tag, partners can bilateraly/multilateraly define combinations of
 
 Needed by [I-18-Combinations-of-tickets-by-distributors](I-18-Combinations-of-tickets-by-distributors).
 
-*Merged:* 
+*Merged:* https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/166
