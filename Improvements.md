@@ -15,7 +15,7 @@
 - [I-23 Handle reduction cards that include other cards (Offline-Only)](I-23-Handle-reduction-cards-that-include-other-cards)  (DB) **designed 2021-01-08**
 - [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB) **designed 2021-01-08**
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
-- [I-31-Remove-SEPERATE_TICKET-as-cluster-type (Offline-Only)](I-31-Remove-SEPERATE_TICKET-as-cluster-type) (DB)
+- [I-31-Remove-SEPERATE_TICKET-as-cluster-type (Offline-Only)](I-31-Remove-SEPERATE_TICKET-as-cluster-type) (DB) **designed 2021-01-29**
 
 ## Scope Short List for PI-2
 
