@@ -14,6 +14,8 @@ The solution provides more flexibility in defining fulfillment constraints by se
 
 Requirements on fulfillment and on combination are separated. The concepts can be used independently.
 
+*Merged*: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/165
+
 
 ## Context
 
