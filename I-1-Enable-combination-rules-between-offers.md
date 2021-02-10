@@ -69,3 +69,5 @@ By agreeing on tag, partners can bilateraly/multilateraly define combinations of
 ### Dependencies
 
 Needed by [I-18-Combinations-of-tickets-by-distributors](I-18-Combinations-of-tickets-by-distributors).
+
+*Merged:* 
