@@ -1,5 +1,7 @@
 ## 2021-02-12 Meeting Minutes
-1. Add joint error codes by Klaus.
+
+1. Release V1.1, final review
+2. Add joint error codes by Klaus.
 
 ## 2021-02-05 Meeting Minutes
 
