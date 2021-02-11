@@ -26,7 +26,7 @@
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
-- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (?)
+- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (CIT-Rail)
 
 ## Scope for Later PIs
 
