@@ -6,7 +6,7 @@
 - I-14 Let the customer choose offers per segments independently (Trenitalia)
 - I-15 Add support for stock control numbers (DB/SBB)
 
-## Scope Scheduled for PI-1
+## Scope Released with Version 1.1
 
 - [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (Amadeus/Sqills/SBB)  **designed 2021-02-05**
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB) **designed 2021-01-29**
@@ -17,24 +17,21 @@
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
 - [I-31-Remove-SEPERATE_TICKET-as-cluster-type (Offline-Only)](I-31-Remove-SEPERATE_TICKET-as-cluster-type) (DB) **designed 2021-01-29**
 
-## Scope Short List for PI-2
-
-Needs to be prioritized finally by business representatives from **SPG** and **ETT**!
+## Scope of PI-2
 
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB) [planned for end of February]
 - [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
-- [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP)
-(SBB)
-- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (?)
-- [I-8 Add real time support](I-8-Add-real-time-support) (?)
+- [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
+- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (?)
 
 ## Scope for Later PIs
 
 - I-6 Add support for new mobility services based on pay-after-use (UIC)
+- [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - I-10 Add support for offers only spanning part of a trip (SBB)
 - [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
 - I-20 Include links to possible actions (BENE)
