@@ -1,0 +1,1 @@
+See: https://opensource.zalando.com/restful-api-guidelines/#229
