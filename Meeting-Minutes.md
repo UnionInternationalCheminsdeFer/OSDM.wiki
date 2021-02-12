@@ -5,9 +5,10 @@
 
 ### Feedback:
 (1): Needs some alignement
-     - nearby-Request
-         - "coach" and "place" shoud be mandatory?
-         - in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request
+* nearby-Request: "coach" and "place" shoud be mandatory?
+* in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request
+* do we also need a test booking request for particularPlaces?
+* in the swagger the text at the attribute preferences and preferencesBundle (place-map, nearby, available-preferences) should be changed from "Place preferences (see code list PLacePreferences) the customer wants to have" to "Place preferences (see code list ReservationPreferences) the customer wants to have"
 
 ## 2021-02-12 Meeting Minutes
 
