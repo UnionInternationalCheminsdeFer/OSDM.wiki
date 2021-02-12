@@ -1,8 +1,11 @@
-## 2021-02-12 Meeting Minutes
+## 2021-02-17 Meeting Minutes
 
 1. Release V1.1, final review
-2. Add joint error codes by Klaus.
-3. Introduction to the following PIs:
+
+## 2021-02-12 Meeting Minutes
+
+1. Add joint error codes by Klaus.
+2. Introduction to the following PIs:
    - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
    - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB) 
 
