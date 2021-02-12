@@ -40,7 +40,7 @@
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - I-29 Support promotions in price calculations (SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
-- I-31 Add idempotency to POST and PATCH information
+- [I-31 Add idempotency to POST and PATCH information](I-31 Add idempotency to POST and PATCH information)
 
 ## Tasks to consider when committing an improvement
 
