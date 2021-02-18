@@ -42,6 +42,7 @@
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
 - [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
+- [I-33 Support prices in different currencies](I-33-Support-prices-in-different-currencies)
 
 ## Tasks to consider when committing an improvement
 
