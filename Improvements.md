@@ -19,10 +19,10 @@
 
 ## Scope of PI-2
 
+- [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB) [planned for end of February]
 - [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
-- [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (CIT-Rail)
@@ -37,7 +37,6 @@
 - [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - I-10 Add support for offers only spanning part of a trip (SBB)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
-- I-20 Include links to possible actions (BENE)
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
@@ -46,6 +45,10 @@
 - [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
+
+### Enabler
+
+- I-20 Include links to possible actions (BENE)
 
 ## Tasks to consider when committing an improvement
 
