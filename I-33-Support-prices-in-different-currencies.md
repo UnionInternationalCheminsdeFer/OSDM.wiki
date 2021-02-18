@@ -1,0 +1,1 @@
+Support prices in different currencies
