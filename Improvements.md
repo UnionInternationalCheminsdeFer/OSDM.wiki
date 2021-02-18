@@ -33,7 +33,7 @@
 - I-6 Add support for new mobility services based on pay-after-use (UIC)
 - [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - I-10 Add support for offers only spanning part of a trip (SBB)
-- [I-17 Add support for stock management](I-17-Add-support-for-stock-management) (DB)
+- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-management) (DB)
 - I-20 Include links to possible actions (BENE)
 - I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
