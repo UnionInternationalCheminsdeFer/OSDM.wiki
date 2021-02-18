@@ -3,7 +3,7 @@
 1. Release V1.1, final review
    - Review by öBB
    - `OfferPart`
-
+   - `feeAmount`
 
 ### Feedback:
 (1): Needs some alignement
