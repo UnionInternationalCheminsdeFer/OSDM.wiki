@@ -1,6 +1,6 @@
 ### Description
 
-Add support to book directly
+Add idempotency to POST and PATCH information.
 
 ### Owner
 
