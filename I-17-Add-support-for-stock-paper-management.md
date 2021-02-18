@@ -1,6 +1,6 @@
 ### Description
 
-Add support for stock management
+Add support for stock paper management.
 
 ### Owner
 
