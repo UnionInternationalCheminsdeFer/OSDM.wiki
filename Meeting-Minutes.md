@@ -1,6 +1,8 @@
 ## 2021-02-17 Meeting Minutes
 
 1. Release V1.1, final review
+   - Review by öBB
+   - `OfferPart`
 
 
 ### Feedback:
