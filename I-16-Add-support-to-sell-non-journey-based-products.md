@@ -101,16 +101,15 @@ Reduction card, e.g.
   - The product catalogue can be accessed dynamically, i.e. once per day and imported into a distribution system.
   - This functionality most be exposed by each RSP which then can be exposed by OSSM.
 
-### Proposal for Implementation:
-  
-  - review the existing `/offers-collection/` resource for completeness.
-  - add a resource to OSDM for products:  `/products/?filter=<criteria>`
-  - update `product`, for example with supported payment methods
+### Proposal for Implementation
+
+- review the existing `/offers-collection/` resource for completeness.
+- add a resource to OSDM for products:  `/products/?filter=<criteria>`
+- update `product` with missing attributes
 
 ### Out-of-Scope
 
-  The following use case is related but needs to be addressed in a different 
-  improvement: 
+The following use case is related but needs to be addressed in a different improvement:
 
   - UC 4: Up-selling a non-journey based product to a journey-based offer.
 

@@ -16,8 +16,7 @@ Requirements on fulfillment and on combination are separated. The concepts can b
 
 *Merged*: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/165
 
-
 ## Context
 
 draft for offline see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-31-Remove-SEPERATE_TICKET-as-cluster-type_(Offline-Only)
-similar change needed online
+similar change needed online.
