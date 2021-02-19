@@ -16,11 +16,10 @@
 - [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB) **designed 2021-01-08**
 - [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
 - [I-31-Remove-SEPERATE_TICKET-as-cluster-type (Offline-Only)](I-31-Remove-SEPERATE_TICKET-as-cluster-type) (DB) **designed 2021-01-29**
+- [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB)
 
 ## Scope of PI-2
-
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
-- [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB) [planned for end of February]
 - [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
