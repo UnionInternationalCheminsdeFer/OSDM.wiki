@@ -6,7 +6,9 @@
    - `feeAmount`
    - `boolean`: `true`, `false` or undefined?
 
-2. Design:
+2. Design I-16:
+
+   - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB)
 
 ### Feedback:
 
