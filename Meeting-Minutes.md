@@ -4,8 +4,12 @@
    - Review by öBB
    - `OfferPart`
    - `feeAmount`
+   - `boolean`: `true`, `false` or undefined?
+
+2. Design:
 
 ### Feedback:
+
 (1): Needs some alignement
 * nearby-Request: "coach" and "place" shoud be mandatory?
 * in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request
