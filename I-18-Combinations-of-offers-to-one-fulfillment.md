@@ -14,25 +14,34 @@ of different fulfillments on to one.
 
 ### Business Value
 
-For *distributors*
+For *Railways (direct) or for 3rd party (indirect) distributors*
 
-who *offer offers from different allocators*
+who *are selling multiple Railways that provide combined offers whether or not under a single
+transport contract regime*
 
-the *rules to combine offers*
+the *combination of tickets (one for each offer combined into a global offer or for each fare
+juxtaposed)*
 
-is a *a light means of combining booking on one ticket*
+is a *functionality that allows to create a combined ticket for the customer (as defined in
+TAP/TSI annex 7) integrating in this unique “end user” ticket all tickets (one for each offer
+combined into a global offer or for each fare juxtaposed) information of the Railways involved
+in the journey.*
 
-that *that provides clear benefits to customer*
+that *provides the capability to issue only one combined  ticket  showing easily the evidence
+that the end user has or not a “through ticket” providing added value service in case of
+disruption along the journey(reference to the new PRR that will be soon coming in force)*
 
-unlike *printing of multiple tickets*
+unlike *today the customers will have to manipulate multiple tickets and he cannot identify
+easily which tickets can be seen as a through ticket,*
 
-our solution *does reduce value paper usage and reduces time to wait for printing*.
+our solution *is providing the capability to provide a simple and light way to generate
+through ticket when combined offer mechanism is used.*
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-To do
+Happy customers and less use of value paper and shorter printing times.
 
 ### Leading Indicators
 
@@ -44,14 +53,11 @@ To do
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-To do
+One important NFR is the ticketing response time from each Railways to avoid a too long ticketing
+process leading to a ticket time out with partial ticketing to be reverted.
 
 ### Context
 
 Needs [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers).
 
-To do
-
-### Specification Effort: TODO
-
-*To estimate by technical experts*
+### Specification Effort: MIDDLE
