@@ -57,5 +57,5 @@
 - Update figures in PUML
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/gh-pages/images
 - Update specification, online and offline:
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.1.0-rc/OSDM-online-api-v1.1.0-rc.yml
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.1.0-rc/OSDM-offline-model-v1.1.0-rc.json
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.2.0-rc/OSDM-online-api-v1.2.0-rc.yml
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.2.0-rc/OSDM-offline-model-v1.2.0-rc.json
