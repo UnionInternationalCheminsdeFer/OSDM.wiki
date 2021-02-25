@@ -6,40 +6,64 @@ Add full support for persons with reduced mobility (PRMs).
 
 ### Owner
 
-- ?
+- David Sarfatti (UIC)
   
 ### Business Value
 
-For *customers*
+For *customers with reduced mobility*
 
-who *..*
+who *want to travel from A to B (via C)*
 
-the *..*
+the *support to order assistance at any of the stops*
 
-is an *..*
+is an *an exchange of assistance requests with UIC's PRM Assistance Booking Tool (ABT).*
 
-that *..*
+that *provides a convenient booking experience for PRMs*
 
-unlike *..*
+unlike *the current situation where booking, reservation and assistance processes are decoupled*
 
-our solution *..*.
+our solution *fuses these processes in a sensible way.*
 
 ### Business Outcomes
 
-*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
+*The measurable benefits that the business can anticipate if the epic hypothesis is proven
+to be correct.*
 
-..
+- Support from the PRMs and their representatives for OSDM
+- Full compliance with current or upcoming PRM regulations
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-..
+In 2022, assistance requests will be sent by OSDM implementations to UIC's PRM ABT.
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-..
+Part of the data exchanged (sicknesses,...) are highly sensitive and most be treated
+accordingly.
 
-### Specification Effort: EXTRA-LARGE
+### Initial Analysis
+
+The UIC 90918-6 defines messages to request assistance allocations and to confirm assistance
+allocation or propose alternatives.
+
+OSDM already supports to request PRM assistance (`needsPRMAssistance`).
+
+The impacts on OSDM are:
+
+1. If we have a PRM travelling from to *A* to *B* (via *C*) a system implementing OSDM must inform
+   the UIC's PRM ABT tool about the assistance needs a these stops.
+2. If a request of PRM assistance can not be met, a refund/exchange process must be triggered
+   by UIC's PRM ABT tool via the OSDM protocol and the PRM most be informed accordingly.
+3. ...
+
+Open issues:
+
+- How to validate whether a person is a PRM?
+- How to manage financial/information flows to the PRM?
+- How to manage the highly sensitive data?
+
+### Specification Effort: MEDIUM
