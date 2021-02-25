@@ -49,7 +49,8 @@ accordingly.
 ### Initial Analysis
 
 The UIC 90918-6 defines messages to request assistance allocations and to confirm assistance
-allocation or propose alternatives. The process of allocating assistance is an asynchronous process that is allowed to take up to two days according to the current PRR.
+allocation or propose alternatives. This message exchange is implemented via a UIC tool PRM ABT which also provides access via screens. The process of allocating assistance is an asynchronous process that is allowed to take up to two days according to the current PRR. 
+
 
 OSDM already supports to inform about needed PRM assistance (`needsPRMAssistance`).
 
