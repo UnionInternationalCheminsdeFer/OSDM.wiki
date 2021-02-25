@@ -7,6 +7,7 @@ Add full support for persons with reduced mobility (PRMs).
 ### Owner
 
 - David Sarfatti (UIC)
+- Jan Vavra (CIT)
   
 ### Business Value
 
