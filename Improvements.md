@@ -24,7 +24,7 @@
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB)
 - [I-18 Combinations of tickets by distributors](I-18-Combinations-of-tickets-by-distributors) (SBB/Amadeus)
-- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (CIT-Rail)
+- [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (UIC/CIT)
 
 ### Enabler
 
