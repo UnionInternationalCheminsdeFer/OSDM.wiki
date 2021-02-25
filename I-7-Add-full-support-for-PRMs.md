@@ -58,13 +58,14 @@ The impacts on OSDM are:
 1. If we have a PRM travelling from to *A* to *B* (via *C*) a system implementing OSDM must inform
    the UIC's PRM ABT tool about the assistance needs a these stops.
 2. If a request of PRM assistance can not be met, a refund/exchange process must be triggered
-   by UIC's PRM ABT tool via the OSDM protocol and the PRM most be informed accordingly.
+   by UIC's PRM ABT tool via the OSDM protocol and the PRM must be informed accordingly.
 3. ...
 
 Open issues:
 
 - How to validate whether a person is a PRM?
-- How to manage financial/information flows to the PRM?
+- How to manage financial/information flows to the PRM (on ticket refund, as the PRM assistance has to be provided for free)?
 - How to manage the highly sensitive data?
+- How to link the booked assistance (in PRM ABT) to the OSDM booking and vice versa for refunds triggered by the customer?
 
 ### Specification Effort: MEDIUM
