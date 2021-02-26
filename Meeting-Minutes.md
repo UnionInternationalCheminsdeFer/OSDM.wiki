@@ -1,14 +1,13 @@
 ## 2020-02-26 Meeting Minutes
 
 1. Update:
-
    - V1.1 is tagged and released
    - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we 
      have clarified the requirements.
 
-2. Design: 
-   
-   - Continue design for I-16
+2. Finalize design of I-16
+3. Start design of I-28
+
 
 (2):
  - Define `NonTripOfferSearch` criteria:
@@ -19,7 +18,7 @@
  - Improve `NonTripoffer`
    - Add `PassChip` and `PassReference` to `availableFulfillmentTypes`
 
- - Transform "CardReference.type" to an array, x-extensible value and `CHIP-CARD`
+ - Transform `CardReference.type` to an array, x-extensible value and `CHIP-CARD`
 
  - Add optional `address` to `PassengerDetail`
  - Rename `street_nr` to `street`
@@ -29,6 +28,7 @@
 
  - **Decision**: No support exchange operations on passes
 
+(3) Split *availabilities of fare* and *availabilities of seats*
 
 ## 2021-02-17 Meeting Minutes
 
