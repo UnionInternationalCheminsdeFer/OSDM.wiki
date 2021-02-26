@@ -7,7 +7,7 @@
 
 2. Finalize design of I-16
 3. Start design of I-28
-
+4. **Homework**: Please review: https://unioninternationalcheminsdefer.github.io/OSDM/spec/compliance/
 
 (2):
  - Define `NonTripOfferSearch` criteria:
