@@ -65,8 +65,6 @@ query availabilities and fares by the OSDM standard.
 
   If a reservation is included (as in IRT), the reservations are not be returned for `OfferPartType.RESERVATION`.
 
-- Add `included` relationship type between `admission` and `ancillary`.
-
 ### Out of Scope
 
 Lightweight way to get overview of (seat-)availabilities over a day/a week.
