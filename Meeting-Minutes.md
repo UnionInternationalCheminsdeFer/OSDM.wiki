@@ -28,7 +28,10 @@
 
  - **Decision**: No support exchange operations on passes
 
-(3) Split *availabilities of fare* and *availabilities of seats*
+(3) Split *availabilities of fares* and *availabilities of places*
+  - Limit availabilities to one day.
+  - Improve `OfferSearchCriteria`:
+   
 
 ## 2021-02-17 Meeting Minutes
 
