@@ -3,11 +3,32 @@
 1. Update:
 
    - V1.1 is tagged and released
-   - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we have clarified the requirements.
+   - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we 
+     have clarified the requirements.
 
 2. Design: 
    
    - Continue design for I-16
+
+(2):
+ - Define `NonTripOfferSearch` criteria:
+   - Add `freetext`
+   - Identify students by generic student card, similarly a generic card for military personnel, ...
+   - remove `isReservation`, `serviceClassIds`
+
+ - Improve `NonTripoffer`
+   - Add `PassChip` and `PassReference` to `availableFulfillmentTypes`
+
+ - Transform "CardReference.type" to an array, x-extensible value and `CHIP-CARD`
+
+ - Add optional `address` to `PassengerDetail`
+ - Rename `street_nr` to `street`
+ 
+ - Improve `RefundOfferRequest`:
+   - add `refundDate` with default `now`. Date in the future is valid for partial refund of passes only.
+
+ - **Decision**: No support exchange operations on passes
+
 
 ## 2021-02-17 Meeting Minutes
 
