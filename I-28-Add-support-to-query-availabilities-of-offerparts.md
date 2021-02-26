@@ -6,6 +6,7 @@ Add support to query availabilities of seats on a given train.
 
 ### Owner
 
+- Johan Nieuwert (Sqills)
 - Christine Dätwyler / Schlapbach Andreas (SBB)
   
 ### Business Value
