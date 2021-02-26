@@ -1,10 +1,12 @@
 ## 2020-02-26 Meeting Minutes
 
-Update:
+1. Update:
+
 - V1.1 is tagged and released
 - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we have clarified the requirements.
 
-1. Continue design for I-16
+2. Design: 
+   a. Continue design for I-16
 
 ## 2021-02-17 Meeting Minutes
 
