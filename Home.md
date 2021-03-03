@@ -15,8 +15,8 @@ in the [SAFe](https://www.scaledagileframework.com/) framework.
 The following increments are planned:
 
 - `PI-0` (17.12.2020): delivered in V.1.0
-- `PI-1` (11.02.2021): work in progress
-- `PI-2` (24.06.2021)
+- `PI-1` (11.02.2021): delivered in V.1.1
+- `PI-2` (24.06.2021): work in progress
 - `PI-3` (28.10.2021)
 
   
