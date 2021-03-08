@@ -1,23 +1,24 @@
 ## 2020-03-05 Meeting Minutes
 
 1. I-16 Add support to sell non-journey based products (passes) => Review changes 
-Changes applied are exactly those discussed last week + a few naming changes for clarity
-* Still need to add the new fulfillment types in the appropriate codelists (if any)
-* Still need to update the card types list in the appropriate codelists (if any)
+Changes applied are exactly those discussed last week + a few naming changes for clarity 
+ - Still need to add the new fulfillment types in the appropriate code lists (if any)
+ - Still need to update the card types list in the appropriate code lists (if any)
 
 2. I-28 Add support to query availabilities
-* Maintain segregation between layout info and availability information
-* We discussed whether querying availalbitly information would be more relevant to do based on "inventory class", but in the end fall back tot he current model, where avialability calls are function s on offerparts within the offer
-* These calls are indirectly per segment ODs (via the offer and reservation id)
+ - Maintain segregation between layout info and availability information
+ - We discussed whether querying availalbitly information would be more relevant to do based on "inventory class", but in the end fall back to
+   the current model, where availability calls are functions on offerparts within the offer
+ - These calls are indirectly per segment ODs (via the offer and reservation id)
 
 3. I-7 Add full support for PRMs
-* Requrement introduced by David S.
-* We see 3 levels
-** Being able to file the request to ABT
-** Being able to handle unhappy flow
-** investigate possibilities for pro-active information on chances of success of the booking
-* Next session David & Clemens will make a more detailed presentation on the business flow 
-* Access to leaflet documentation to be checked for the work group members
+ - Requirements introduced by David S.
+ - We see three levels
+   - Being able to file the request to ABT
+   - Being able to handle unhappy flow
+   - Investigate possibilities for pro-active information on chances of success of the booking
+ - Next session David & Clemens will make a more detailed presentation on the business flow 
+ - Access to leaflet documentation to be checked for the work group members
 
 ## 2020-02-26 Meeting Minutes
 
