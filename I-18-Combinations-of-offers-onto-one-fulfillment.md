@@ -30,10 +30,10 @@ in the journey.*
 
 that *provides the capability to issue only one combined  ticket  showing easily the evidence
 that the end user has or not a “through ticket” providing added value service in case of
-disruption along the journey(reference to the new PRR that will be soon coming in force)*
+disruption along the journey (reference to the new PRR that will be soon coming in force)*
 
 unlike *today the customers will have to manipulate multiple tickets and he cannot identify
-easily which tickets can be seen as a through ticket,*
+easily which tickets can be a through ticket,*
 
 our solution *is providing the capability to provide a simple and light way to generate
 through ticket when combined offer mechanism is used.*
