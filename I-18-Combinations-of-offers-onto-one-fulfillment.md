@@ -102,4 +102,4 @@ Currently NRT tickets in most of the cases are representing through-tickets (pas
 
 Needs [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers).
 
-### Specification Effort: MIDDLE
+### Specification Effort: MEDIUM
