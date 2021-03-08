@@ -121,3 +121,5 @@ The following use case is related but needs to be addressed in a different impro
   Thus, this behavior can be understood as reduction card cross selling.
 
 ### Specification Effort: MEDIUM
+
+*Merged*: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/178/
