@@ -7,7 +7,7 @@ Changes applied are exactly those discussed last week + a few naming changes for
 
 2. I-28 Add support to query availabilities
  - Maintain segregation between layout info and availability information
- - We discussed whether querying availalbitly information would be more relevant to do based on "inventory class", but in the end fall back to
+ - We discussed whether querying availability information would be more relevant to do based on "inventory class", but in the end fall back to
    the current model, where availability calls are functions on offerparts within the offer
  - These calls are indirectly per segment ODs (via the offer and reservation id)
 
