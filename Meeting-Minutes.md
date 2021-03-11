@@ -1,3 +1,10 @@
+## 2020-03-12 Meeting Minutes
+
+1. Short update on OSDM meeting, especially the mocking topic
+2. Short review of compliance section  
+3. Finalize I-16
+4. Work on I-28
+
 ## 2020-03-05 Meeting Minutes
 
 1. I-16 Add support to sell non-journey based products (passes) => Review changes 
