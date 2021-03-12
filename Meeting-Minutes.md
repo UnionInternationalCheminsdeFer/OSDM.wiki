@@ -9,6 +9,7 @@
  - Nicolas: 
    - Shift to work on assets, that help to implement. For example, work on mocks.
    - Define and vary scenarios
+(2):
 
 (2) **Home Work**: Think on scenarios.
 
