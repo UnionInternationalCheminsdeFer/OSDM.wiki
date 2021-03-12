@@ -5,21 +5,17 @@
 3. Finalize I-16
 4. Work on I-28
 
-(1):
- - Nicolas: 
+(1): Nicolas: 
    - Shift to work on assets, that help to implement. For example, work on mocks.
    - Define and vary scenarios
 
-(2): *Decision*:
-  - `/trips` and `/products` are mandatory 
+(2): *Decision*: `/trips` and `/products` are mandatory 
 
-(3):
-  - Modelling is done, just needs some documentation
+(3): Modelling is done, just needs some documentation
 
-(4): 
-  - Needs `numericAvailability` to be added to the `offer` and documentation
+(4): Needs `numericAvailability` to be added to the `offer` and documentation
 
-- Improvement needed on Reservations and Fares.
+- Improvement needed on reservations and fares resources.
 - **Home Work**: Think on scenarios.
 
 ## 2020-03-05 Meeting Minutes
