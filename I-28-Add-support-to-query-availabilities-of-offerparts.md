@@ -51,19 +51,27 @@ transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require to
 query availabilities and fares by the OSDM standard.
 
-### Initial Analysis
+### Analysis
 
-- Return remaining `offerparts` in an offer. (needed by SNCF)
+Result of our work:
 
-  Was part in initial discussions as `numericAvailability`, should be added.
+- Separate physical seat maps from availability of seats and/or the fares.
+
+- Return remaining `offerparts` in an offer if supported by allocator. Thus add
+  `numericAvailability` as attribute.
 
 - Availability request on a list given trains for certain type of offerparts:
 
   Instead of `reservationOffersOnly`
 
-  `requestedOfferParts = [OfferPartType.RESERVATION | OfferPartType.ANCILLARY | OfferPartType.ALL]`
+  `requestedOfferParts = [OfferPartType.ADMISSION | OfferPartType.RESERVATION | OfferPartType.ANCILLARY | OfferPartType.ALL]`
 
   If a reservation is included (as in IRT), the reservations are not be returned for `OfferPartType.RESERVATION`.
+
+- Check whether seat availability for a given seat preference is fulfilled can 
+  be checked by the already existing resources
+  `/offers/{offerId}/reservations/{reservationId}/available-preferences`
+  or `/offers/{offerId}/fares/{fareId}/available-preferences` respectively.
 
 ### Out of Scope
 
