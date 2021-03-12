@@ -9,9 +9,15 @@
  - Nicolas: 
    - Shift to work on assets, that help to implement. For example, work on mocks.
    - Define and vary scenarios
-(2):
+(2): *Decision*:
+  - `/trips` and `/products` are mandatory 
+(3):
+  - Modelling is done, just needs some documentation
+(4): 
+  - Needs `numericAvailability` to be added to the `offer` and documentation
 
-(2) **Home Work**: Think on scenarios.
+- Improvement needed on Reservations and Fares.
+- **Home Work**: Think on scenarios.
 
 ## 2020-03-05 Meeting Minutes
 
