@@ -10,6 +10,8 @@
    - Shift to work on assets, that help to implement. For example, work on mocks.
    - Define and vary scenarios
 
+(2) **Home Work**: Think on scenarios.
+
 ## 2020-03-05 Meeting Minutes
 
 1. I-16 Add support to sell non-journey based products (passes) => Review changes 
