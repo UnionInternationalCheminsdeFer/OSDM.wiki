@@ -1,6 +1,6 @@
 ## 2020-03-16 Meeting Minutes
 
-- "Home Work": Review https://unioninternationalcheminsdefer.github.io/OSDM/spec/nonFunctionalRequirements/
+- **Home Work**: Review https://unioninternationalcheminsdefer.github.io/OSDM/spec/nonFunctionalRequirements/
 
 ## 2020-03-12 Meeting Minutes
 
