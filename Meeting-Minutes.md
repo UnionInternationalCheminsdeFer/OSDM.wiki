@@ -1,3 +1,7 @@
+## 2020-03-16 Meeting Minutes
+
+- "Home Work": Review https://unioninternationalcheminsdefer.github.io/OSDM/spec/nonFunctionalRequirements/
+
 ## 2020-03-12 Meeting Minutes
 
 1. Short update on OSDM meeting, especially the mocking topic
