@@ -58,15 +58,16 @@ The impacts on OSDM are:
 
 1. If we have a PRM travelling from to *A* to *B* (via *C*) a system implementing OSDM must inform
    the UIC's PRM ABT tool about the assistance needs a these stops.
+
+   *Impact on specification*: The PRMNeedType `NEED_PRM_SUPPORT` allows to indicate the need to ask 
+   for support at a station. In this case the allocator needs to inform the UIC ABT Tool to contact 
+   the passenger. The allocator thus needs to transfer the passenger's contact address and the 
+   booking id.
+
 2. If a request of PRM assistance can not be met, a refund/exchange process must be triggered
    by UIC's PRM ABT tool via the OSDM protocol and the PRM must be informed accordingly.
-3. ...
 
-Open issues:
+   *Impact on specification*: The over rule code "PRM_SUPPORT_UNAVAILABLE allows a booking to be
+   refunded or exchanged by the UIC PRM ABT tool even when the fare is non-refundable/exchangeable.
 
-- How to validate whether a person is a PRM?
-- How to manage financial/information flows to the PRM (on ticket refund, as the PRM assistance has to be provided for free)?
-- How to manage the highly sensitive data?
-- How to link the booked assistance (in PRM ABT) to the OSDM booking and vice versa for refunds triggered by the customer?
-
-### Specification Effort: MEDIUM
+### Specification Effort
