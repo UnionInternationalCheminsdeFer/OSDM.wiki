@@ -49,8 +49,15 @@ accordingly.
 ### Initial Analysis
 
 The UIC 90918-6 defines messages to request assistance allocations and to confirm assistance
-allocation or propose alternatives. This message exchange is implemented via a UIC tool PRM ABT which also provides access via screens. The process of allocating assistance is an asynchronous process that is allowed to take up to two days according to the current PRR. 
+allocation or propose alternatives. This message exchange is implemented via a UIC tool PRM
+ABT which also provides access via screens. The process of allocating assistance is an
+asynchronous process that is allowed to take up to two days according to the current PRR.
 
+From a legal point of view it is important to ensure, that by integrating the PRM ABT in the
+OSDM, the information of the PRM ABT would not be accessible to anyone and only for the
+relevant bodies. E. g. the TCO has no need to know for example that the passenger has
+some hips problems, those are only information necessary for the people providing
+assistance at the station.
 
 OSDM already supports to inform about needed PRM assistance (`needsPRMAssistance`).
 
@@ -59,10 +66,10 @@ The impacts on OSDM are:
 1. If we have a PRM travelling from to *A* to *B* (via *C*) a system implementing OSDM must inform
    the UIC's PRM ABT tool about the assistance needs a these stops.
 
-   *Impact on specification*: The PRMNeedType `NEED_PRM_SUPPORT` allows to indicate the need to ask 
-   for support at a station. In this case the allocator needs to inform the UIC ABT Tool to contact 
-   the passenger. The allocator thus needs to transfer the passenger's contact address and the 
-   booking id.
+   *Impact on specification*: The PRMNeedType `NEED_PRM_SUPPORT` allows to indicate the need to ask
+   for support at a station. In this case the allocator needs to inform the UIC ABT Tool to contact
+   the passenger. The allocator thus needs to transfer the passenger's contact address (mail or phone)
+   and the booking id.
 
 2. If a request of PRM assistance can not be met, a refund/exchange process must be triggered
    by UIC's PRM ABT tool via the OSDM protocol and the PRM must be informed accordingly.
