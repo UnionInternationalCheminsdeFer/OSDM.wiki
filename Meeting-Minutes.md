@@ -1,6 +1,8 @@
 ## 2020-03-19 Meeting Minutes
 
 1. Finalize I-7
+2. Start work on I-18
+3. Feedback on mock scenarios
 
 - **Home Work**: Review https://unioninternationalcheminsdefer.github.io/OSDM/spec/nonFunctionalRequirements/
 
