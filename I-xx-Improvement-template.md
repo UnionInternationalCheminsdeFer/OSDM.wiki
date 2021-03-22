@@ -6,8 +6,8 @@ One sentence that expresses the improvement.
 
 ### Owner
 
-- Business Owner 
-- ..
+- Business Owner 1
+- ...
 
 ### Business Value
 
