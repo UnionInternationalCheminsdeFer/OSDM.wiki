@@ -2,12 +2,12 @@
 
 ### Description
 
-Enable to combine tickets of different distributors.
+One sentence that expresses the improvement.
 
 ### Owner
 
-- Patrick Heuget (Amadeus)
-- Jonas Glanzmann / Schlapbach Andreas (SBB)
+- Business Owner 
+- ..
 
 ### Business Value
 
