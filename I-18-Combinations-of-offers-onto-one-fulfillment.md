@@ -98,8 +98,9 @@ Currently there are ongoing works within the UIC Ticket Lay-out Group (UIC TLG) 
 
 Currently NRT tickets in most of the cases are representing through-tickets (passenger can use a NRT ticket for several legs/train connections), while IRT tickets normally are covering only one leg/train.
 
-#### Discussion status and impact on API model
-![](https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/Contracts%20in%20OSDM.svg)
+### Discussion status and impact on API model
+
+![Modelling of Contracts](I-18.png)
 
 ### Dependency
 
