@@ -1,5 +1,12 @@
 ## 2020-03-19 Meeting Minutes
 
+1. Short update of OSDM Executive Meeting
+2. Review home work
+3. Finalize I-18
+4. Initial discussion on mocks with a short presentation of MockLab.
+
+## 2020-03-19 Meeting Minutes
+
 1. Finalize I-7
 2. Start work on I-18
 3. Feedback on mock scenarios
