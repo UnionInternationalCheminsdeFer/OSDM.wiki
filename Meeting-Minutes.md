@@ -1,12 +1,16 @@
+## 2020-04-09 Meeting Minutes
+
+1. Continue to discuss on Mocks
+   - Conceptual ideas (by Nicolas)
+   - Short presentation of MockLab
+
 ## 2020-03-26 Meeting Minutes
 
 1. Short update of OSDM Executive Meeting
 2. Review home work
 3. Finalize I-18
 4. Initial discussion on mocks with a
-   - Conceptual ideas (by Nicolas)
    - Presentation of live mock (by Roland)
-   - Short presentation of MockLab
 
 ### Feedback
 
