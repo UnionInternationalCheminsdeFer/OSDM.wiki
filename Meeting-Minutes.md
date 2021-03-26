@@ -6,7 +6,7 @@
 4. Initial discussion on mocks with a
    - Conceptual ideas (by Nicolas)
    - Presentation of live mock (by Roland)
-   - Short presentation of MockLab.
+   - Short presentation of MockLab
 
 ## 2020-03-19 Meeting Minutes
 
