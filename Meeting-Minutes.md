@@ -24,7 +24,7 @@
 
 (3): New encoding needed to tag to express reimboursement of offers.
 
-(4): Highly interesting, big respect to the Sqill's team.
+(4): Highly interesting, big respect to the Sqill's team!
 
 ## 2020-03-19 Meeting Minutes
 
