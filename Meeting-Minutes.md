@@ -13,9 +13,10 @@
 (1): We need some tooling support to automatically test all the scenarios
 
 (2): Discussion 
-     - We have to define what the number means (max time, 95% of time)
-     - Find a balance between what is challenging and what is achievable
-     - Will be part of version 1.2
+   - We have to define what the number means (max time, 95% of time)
+   - Find a balance between what is challenging and what is achievable
+   - Add non-functional requirements for distributors
+   - Will be part of version 1.2
 
 ## 2020-03-19 Meeting Minutes
 
