@@ -44,6 +44,7 @@
 - [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
+- [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model))
 
 ### Enabler
 
