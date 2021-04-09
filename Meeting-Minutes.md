@@ -9,8 +9,11 @@
 ### Feedback
 
 (1): Patch has landed
+
 (2a):
+
 (2b): Access to all members of the group, Sqills will add a new service for authentication. Breaking changes are still possible. Best-effort at most for up-time. Information on trips, trains et al. will be presented to the group.
+
 (2c):
 
 ## 2020-03-26 Meeting Minutes
