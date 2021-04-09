@@ -1,7 +1,9 @@
 ## 2020-04-09 Meeting Minutes
 
-1. Continue to discuss on Mocks
+1. Finally finalize I-18
+2. Continue to discuss on Mocks
    - Conceptual ideas (by Nicolas)
+   - Presentation of Sqill's approach
    - Short presentation of MockLab
 
 ## 2020-03-26 Meeting Minutes
