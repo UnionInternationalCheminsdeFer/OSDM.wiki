@@ -45,7 +45,7 @@
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model))
-- [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
+- [I-35 travel validity depending on boarding time only](I-35:-travel-validity-depending-on-boarding-time-only)
 
 ### Enabler
 
