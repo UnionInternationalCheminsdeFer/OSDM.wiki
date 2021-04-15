@@ -29,7 +29,7 @@
 ### Enabler
 
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
-- [I-36-Update-specification-to-OpenAPI-3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB) *new*
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB) *new*
 
 ## Scope for Later PIs
 
