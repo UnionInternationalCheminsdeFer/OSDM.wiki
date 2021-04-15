@@ -1,8 +1,20 @@
 ## 2020-04-09 Meeting Minutes
 
-1. Continue to discuss on Mocks
-   - Conceptual ideas (by Nicolas)
-   - Short presentation of MockLab
+1. Finally finalize I-18
+2. Continue to discuss on Mocks
+   a. Conceptual ideas (by Nicolas)
+   b. Presentation of Sqill's approach
+   c. Short presentation of MockLab
+
+### Feedback
+
+(1): Patch has landed
+
+(2a):
+
+(2b): Access to all members of the group, Sqills will add a new service for authentication. Breaking changes are still possible. Best-effort at most for up-time. Information on trips, trains et al. will be presented to the group.
+
+(2c):
 
 ## 2020-03-26 Meeting Minutes
 
@@ -21,6 +33,10 @@
    - Find a balance between what is challenging and what is achievable
    - Add non-functional requirements for distributors
    - Will be part of version 1.2
+
+(3): New encoding needed to tag to express reimboursement of offers.
+
+(4): Highly interesting, big respect to the Sqill's team!
 
 ## 2020-03-19 Meeting Minutes
 
