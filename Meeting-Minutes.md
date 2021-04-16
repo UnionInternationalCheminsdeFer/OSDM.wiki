@@ -24,7 +24,10 @@
 > Prev Next standard links
 > urn for enumarated values
 > Nicolas to write proper improvements or it so it can be assessed and prioritized
-
+6. I-18 review
+> EP: we may need more than one tag in the booking request in case a provider proposes several segments with different through-ticket agreements
+> <Nicolas to add schema>
+> This logic/situation needs to be toroughly documented
 
 Question from Quentin: should we make post tikcet idempotent ? 
 Nicolas: do we want to have idempotent POST ? At first sight No... but to be discussed further
