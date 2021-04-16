@@ -1,4 +1,10 @@
-## 2020-04-16 Meeting minutes
+## 2021-04-23 Meeting minutes
+
+1. Non functional requirements
+2. Mock-up grid: review first input
+3. Design token factory endpoint
+
+## 2021-04-16 Meeting minutes
 
 1. Fix needed in the offline schema. There is no impact on the online schema
 
