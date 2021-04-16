@@ -1,3 +1,28 @@
+## 2020-04-16 Meeting minutes
+
+1. Fix needed in the offline schema. There is no impact on the online schema
+
+2. Mock-up grid.  
+> Homework: everyone to look at the grid and place an X in own column to indicate willingness to represen t the variation in the scenario.
+3. Mock-up infrastructure
+> Assumption is we can all address the already existing mocklab OSDM endpoint. If so, how can we collaborate in the same mocklab project ?
+4. Access to sqills endpoint ?
+> Should be ready in about 3 weeks. At this point the endpoint will be shared.
+> One point to address is how to set the authorization/ authentication part.
+> for the rest, we do not go further than mentioning we follow OAuth2
+> proposal from Sqills: offer a fixed endpoint for the "token factory", part of the OSDM standard. This could act as a proxy that redirects to the provider's actual token factory. 
+> Standardize the way to get the token, not its content (such as validity period)
+> Point for an upcoming agenda: design of the standardized enpoint.
+5. Yaml improvement
+> Try to follow more RFC-standards
+> Prev Next standard links
+> urn for enumarated values
+> Nicolas to write proper improvements or it so it can be assessed and prioritized
+
+
+Question from Quentin: should we make post tikcet idempotent ? 
+Nicolas: do we want to have idempotent POST ? At first sight No... but to be discussed further
+
 ## 2020-04-09 Meeting Minutes
 
 1. Finally finalize I-18
