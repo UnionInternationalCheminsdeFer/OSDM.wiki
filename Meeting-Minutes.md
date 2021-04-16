@@ -36,9 +36,9 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 
 1. Finally finalize I-18
 2. Continue to discuss on Mocks
-   a. Conceptual ideas (by Nicolas)
-   b. Presentation of Sqill's approach
-   c. Short presentation of MockLab
+    2a. Conceptual ideas (by Nicolas)
+    2b. Presentation of Sqill's approach
+    2c. Short presentation of MockLab
 
 ### Feedback
 
