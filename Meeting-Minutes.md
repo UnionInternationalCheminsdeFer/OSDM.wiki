@@ -1,8 +1,13 @@
+## 2021-04-30 Meeting minutes
+
+1. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
+
 ## 2021-04-23 Meeting minutes
 
 1. Non functional requirements
 2. Mock-up grid: review first input
-3. Design token factory endpoint
+3. Semantic of `fareResourceLocation`
+4. Design token factory endpoint
 
 ## 2021-04-16 Meeting minutes
 
