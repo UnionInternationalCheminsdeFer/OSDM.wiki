@@ -35,9 +35,7 @@ The early measures that will help predict the business outcome hypothesis. For m
 
 ### Nonfunctional Requirements
 
-none
-
-### Nonfunctional requirements (NFRs) associated with the epic.
+Change needs to be added in the next version for 2022 of the OSDM platform.
 
 Discussion in UIC TLG (Ticket Layout Group) where and how to place the info on the ticket.
 
