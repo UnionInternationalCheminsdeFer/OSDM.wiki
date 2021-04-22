@@ -1,5 +1,3 @@
-## I-37: Fulfillment-text for service constraint
-
 ### Description
 
 Service constrains shall have a text ("Service Constraint Detail Description"), which is mandatory to be printed on the ticket, to make the restrictions on service brands visible in a customer-readable form.
@@ -9,7 +7,7 @@ Service constrains shall have a text ("Service Constraint Detail Description"), 
 Sören Meyer (DB)
 
 
-## Business Value
+### Business Value
 
 For customers
 
@@ -35,14 +33,14 @@ Leading Indicators
 
 The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.
 
-## Nonfunctional Requirements
+### Nonfunctional Requirements
 
 none
 
-## Nonfunctional requirements (NFRs) associated with the epic.
+### Nonfunctional requirements (NFRs) associated with the epic.
 
 Discussion in UIC TLG (Ticket Layout Group) where and how to place the info on the ticket.
 
-## Specification Effort
+### Specification Effort
 
 very small
