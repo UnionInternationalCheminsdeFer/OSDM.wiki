@@ -48,6 +48,8 @@
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model))
 - [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
 
+- [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction)
+
 ### Enabler
 
 - I-20 Include links to possible actions (BENE)
