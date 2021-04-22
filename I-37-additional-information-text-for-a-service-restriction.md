@@ -1,10 +1,10 @@
-##I-37: Fulfillment-text for service constraint
+## I-37: Fulfillment-text for service constraint
 
-###Description
+### Description
 
 Service constrains shall have a text ("Service Constraint Detail Description"), which is mandatory to be printed on the ticket, to make the restrictions on service brands visible in a customer-readable form.
 
-###Owner
+### Owner
 	
 Sören Meyer (DB)
 
