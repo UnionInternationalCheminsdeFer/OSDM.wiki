@@ -24,34 +24,35 @@
   **Fare Level**
 
   Lookup Allocator to Fare Provider
+  
+  ```
+  carrierLocations:
+    - carrier: Eurostar
+    - serviceBrandCode: Eurostar
 
-   - Carrier Locations:
-      - carrier: Eurostar
-      - serviceBrandCode: Eurostar
+  train Locations
+    - carrier: Eurostar
+    - traindId:
 
-   - Train Locations
-      - carrier: Eurostar
-      - traindId:
+  station Locations:
+    - Paris: Sqills
+    - London: Sqills
 
-   - Station Locations:
-     - Paris: Sqills
-     - London: Sqills
+  onlineResource:
+    - offerType: TripOffer | NonTripOffer
+    - interfaceType: OSDM
+    - version: V1.2
+    - system: Sqills
 
-   - OnlineResource:
-      - offerType: TripOffer | NonTripOffer
-      - interfaceType: OSDM
-      - version: V1.2
-      - system: Sqills
+  - Allocator to other allocator
+    - *Open question*
+  ```
 
-    Allocator to other allocator
+  **Offer Level**
 
-    - *Open 
+  - Distributor to allocator
 
-   **Offer Level**
-
-     Distributor to allocator
-
-     - *Open question*
+    - *Open question*
 
 4. Design token factory endpoint
 
