@@ -2,12 +2,65 @@
 
 1. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
 
+**Home**
+
 ## 2021-04-23 Meeting minutes
 
 1. Non functional requirements
-2. Mock-up grid: review first input
+
+> Looping scenario is not responded.
+> Rename "average" to "95% threshold". 
+> Find responsible numbers.
+> Open: Whether these requirements are optional or mandatory
+
+2. Mock
+
+> öBB: creates an offer prototype, add EVA to codelist as "x-etensible-enum"
+
 3. Semantic of `fareResourceLocation`
+
+> Scenario: Pairs - London by Eurostar and API at api.sqills.com.
+
+  **Fare Level**
+
+  Lookup Allocator to Fare Provider
+
+   - Carrier Locations:
+      - carrier: Eurostar
+      - serviceBrandCode: Eurostar
+
+   - Train Locations
+      - carrier: Eurostar
+      - traindId:
+
+   - Station Locations:
+     - Paris: Sqills
+     - London: Sqills
+
+   - OnlineResource:
+      - offerType: TripOffer | NonTripOffer
+      - interfaceType: OSDM
+      - version: V1.2
+      - system: Sqills
+
+    Allocator to other allocator
+
+    - *Open 
+
+   **Offer Level**
+
+     Distributor to allocator
+
+     - *Open question*
+
 4. Design token factory endpoint
+
+**Home Work**: Fill out Nicolas' mock Excel ("Scenario Variations").
+
+> Update: 
+> - Authentication is setup, review of service endpoint is next
+> - Sandbox is ready
+> - Document is ready and will be available soon
 
 ## 2021-04-16 Meeting minutes
 
