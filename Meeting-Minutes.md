@@ -30,11 +30,11 @@
     - carrier: Eurostar
     - serviceBrandCode: Eurostar
 
-  train Locations
+  trainLocations:
     - carrier: Eurostar
     - traindId:
 
-  station Locations:
+  stationLocations:
     - Paris: Sqills
     - London: Sqills
 
@@ -43,15 +43,14 @@
     - interfaceType: OSDM
     - version: V1.2
     - system: Sqills
-
-  - Allocator to other allocator
-    - *Open question*
   ```
+
+  Allocator to other allocator
+    - *Open question*
 
   **Offer Level**
 
-  - Distributor to allocator
-
+  Distributor to allocator
     - *Open question*
 
 4. Design token factory endpoint
