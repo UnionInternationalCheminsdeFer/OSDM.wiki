@@ -17,10 +17,6 @@ the text for the service constraint
 
 is a readable form of the restrictions on service brands
 
-### Context 
-
-see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-37-additional-information-text-for-a-service-restriction/specification/v1.2.0-rc
-
 that provides him the information, what train-type he is allowed to choose
 
 unlike the only technically readable restriction on service brands
@@ -42,6 +38,10 @@ The early measures that will help predict the business outcome hypothesis. For m
 Change needs to be added in the next version for 2022 of the OSDM platform.
 
 Discussion in UIC TLG (Ticket Layout Group) where and how to place the info on the ticket.
+
+### Context 
+
+see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-37-additional-information-text-for-a-service-restriction/specification/v1.2.0-rc
 
 ### Specification Effort
 
