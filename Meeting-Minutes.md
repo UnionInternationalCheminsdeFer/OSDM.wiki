@@ -1,7 +1,12 @@
 ## 2021-04-30 Meeting minutes
 
-1.
-2. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
+1. Recap meeting with OJP
+   - What is our strategy?
+   - Impact on current modelling?
+   - How could an 'OSDM profile' look like?
+2. Review Squills token access point
+3. Review home work
+4. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
 
 **Home**
 
