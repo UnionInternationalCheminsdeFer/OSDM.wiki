@@ -1,16 +1,16 @@
-## 2021-04-30 Meeting minutes
+## 2021-04-30 Meeting Minutes
 
 1. Recap meeting with OJP
    - What is our strategy?
    - Impact on current modelling?
-   - How could an 'OSDM profile' look like?
+   - How could an OSDM profile for OJP look like?
 2. Review Squills token access point
 3. Review home work
 4. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
 
 **Home**
 
-## 2021-04-23 Meeting minutes
+## 2021-04-23 Meeting Minutes
 
 1. Non functional requirements
 
@@ -68,7 +68,7 @@
 > - Sandbox is ready
 > - Document is ready and will be available soon
 
-## 2021-04-16 Meeting minutes
+## 2021-04-16 Meeting Minutes
 
 1. Fix needed in the offline schema. There is no impact on the online schema
 
