@@ -1,6 +1,7 @@
 ## 2021-04-30 Meeting minutes
 
-1. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
+1.
+2. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
 
 **Home**
 
