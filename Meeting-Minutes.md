@@ -57,7 +57,7 @@
 
 3. Semantic of `fareResourceLocation`
 
-> Scenario: Pairs - London by Eurostar and API at api.sqills.com.
+> Scenario: Paris - London by Eurostar and API at api.sqills.com.
 
   **Fare Level**
 
@@ -70,7 +70,7 @@
 
   trainLocations:
     - carrier: Eurostar
-    - traindId:
+    - traindId: 293
 
   stationLocations:
     - Paris: Sqills
