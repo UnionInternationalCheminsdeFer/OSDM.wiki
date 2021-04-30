@@ -25,8 +25,8 @@
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-18 Combinations of offers onto one fulfillment](I-18-Combinations-of-offers-onto-one-fulfillment) (SBB/Amadeus) **designed 2021-04-09**
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (UIC/CIT) **designed 2021-03-19**
-- [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
-- [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction)
+- [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
+- [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
 
 ### Enabler
 
@@ -47,7 +47,7 @@
 - [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
-- [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model))
+- [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
 
 ### Enabler
 
