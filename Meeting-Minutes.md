@@ -38,6 +38,9 @@
 
 > -  Do home work
 
+4. Providing information where to shop to distributors
+
+> Quentin and Elisa reason about requirements
 
 ## 2021-04-23 Meeting Minutes
 
