@@ -3,8 +3,18 @@
 1. Recap meeting with OJP
    - What is our strategy?
    - Impact on current modelling?
-   - How could an OSDM profile for OJP look like?
+   - How could an *OSDM profile* for OJP look like?
+
+> OJP light is a way forward, using its semantics makes sense.
+> OJP needs to be converted to JSON, work is ongoing at SBB.
+> In case of conflict we go with Transmodal (!)
+> Real time information as well as free floating legs can be gained for
+> *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
+> Hafas JSON and OJP
+> ACS will provide a patch and look into the *OSDM profile*
+ 
 2. Review Squills token access point service
+
 3. State of mocking
    - State of work by öBB
    - Review home work
