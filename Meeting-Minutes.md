@@ -5,7 +5,7 @@
    - Impact on current modelling?
    - How could an OSDM profile for OJP look like?
 2. Review Squills token access point service
-3. State o mocking
+3. State of mocking
    - State of work by öBB
    - Review home work
 5. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
