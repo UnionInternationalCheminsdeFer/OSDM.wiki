@@ -4,9 +4,11 @@
    - What is our strategy?
    - Impact on current modelling?
    - How could an OSDM profile for OJP look like?
-2. Review Squills token access point
-3. Review home work
-4. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
+2. Review Squills token access point service
+3. State o mocking
+   - State of work by öBB
+   - Review home work
+5. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
 
 **Home**
 
