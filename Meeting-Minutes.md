@@ -1,26 +1,43 @@
 ## 2021-04-30 Meeting Minutes
 
+1. I-3
+
+## 2021-04-30 Meeting Minutes
+
 1. Recap meeting with OJP
    - What is our strategy?
    - Impact on current modelling?
    - How could an *OSDM profile* for OJP look like?
 
-> OJP light is a way forward, using its semantics makes sense.
-> OJP needs to be converted to JSON, work is ongoing at SBB.
-> In case of conflict we go with Transmodal (!)
-> Real time information as well as free floating legs can be gained for
-> *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
-> Hafas JSON and OJP
-> ACS will provide a patch and look into the *OSDM profile*
+> - OJP light is a way forward, using its semantics makes sense.
+> - OJP needs to be converted to JSON, work is ongoing at SBB.
+> - In case of conflict we go with Transmodal (!)
+> - Real time information as well as free floating legs can be gained for
+> - *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
+> - Clarify relationship between Hafas JSON and OJP
+> - ASC will provide a patch and look into the *OSDM profile* thing
  
-2. Review Squills token access point service
+2. Review Sqills token access point service
+
+> - Service is ready, will be added to GitHub including a refresh endpoint asap
+> - Sqills token will expire after 30 minutes
 
 3. State of mocking
    - State of work by öBB
-   - Review home work
-5. Discuss [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange)
+   
+> - Sets up a prototype to provide offer request.
+> - 1. Number of trip collections to be returned: add attribute "number of response" to `TripSearchCriteria` and default it to 5.
+> - 2. Parallel trains are already modeled as a list of numbers.
+> - 3. Add segment of type walk using OJP style (Ralf, Klaus, Andreas and Peter).
+> - 4. Clarify semantics of REAL_BOARDING_ALIGHTING --> OJP ("non commercial stops").
+> - 5. Merits code list: Clemens add the Merits numbers.
+> - 6. Add "bikeTransportNeeded" to `TripSearchCriteria` --> OJP
+> - 7. Add additional information on vehicle ("facility code" of Merits) as options.
 
-**Home**
+   - Review home work
+
+> -  Do home work
+
 
 ## 2021-04-23 Meeting Minutes
 
