@@ -1,6 +1,7 @@
 ## 2021-04-30 Meeting Minutes
 
-1. I-3
+1. *Reservation System Code* in MERITS to find reservation system
+2. I-3
 
 ## 2021-04-30 Meeting Minutes
 
