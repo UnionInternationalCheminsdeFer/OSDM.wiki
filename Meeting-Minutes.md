@@ -1,7 +1,8 @@
 ## 2021-04-30 Meeting Minutes
 
 1. *Reservation System Code* in MERITS to find reservation system
-2. I-3
+2. Complete support for partial refund/exchange (I-3)
+3. Presentation by 
 
 ## 2021-04-30 Meeting Minutes
 
