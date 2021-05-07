@@ -1,7 +1,17 @@
 ## 2021-05-07 Meeting Minutes
 
 1. *Reservation System Code* in MERITS to find reservation system
+
+> - Information on where to book the seat information can be part of the MERITs exchange format. More precise, it's the carrier.
+> - Unfortunately it's not used by all providers of time table information.
+> - *Conclusion*: Interesting information, should be made consistently available --> Talk to Merits expert (Fabrice)
+
 2. Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
+
+> - Definition: *Upselling* is an operation at booking time, *exchanging* which can include *upgrading/downgrading* is an operation at after sale date.
+> - Re-Accommodation is interesting, however not in scope for the upcoming OSDM version 1.2. The idea is that the allocating system informs the distributor systems about events, e.g. disruption. Technically this could be done using webhooks for example (webhooks are part of OpenAPI 3.1) --> Add improvement for error and re-accommodation management.
+> - Next Step: EU Traveltech enhances the discussion with the current discussion.
+
 3. Presentation of the OSDM Offline Plattform by Hitrail
 4. Alternative proposal on authentication
 
