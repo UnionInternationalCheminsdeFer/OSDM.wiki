@@ -3,6 +3,7 @@
 1. *Reservation System Code* in MERITS to find reservation system
 2. Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
 3. Presentation of the OSDM Offline Plattform by Hitrail
+4. Alternative proposal on authentication
 
 ## 2021-04-30 Meeting Minutes
 
