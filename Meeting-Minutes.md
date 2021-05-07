@@ -1,3 +1,5 @@
+## 2021-05-12 Meeting Minutes
+
 ## 2021-05-07 Meeting Minutes
 
 1. *Reservation System Code* in MERITS to find reservation system
@@ -13,7 +15,7 @@
 > - Partial aftersale is the modification (refund or exchange) of a subset of the passengers and/or a subset of the segments of the booking. We discussed what should be the atomic entry point for exchange or refund: fulfillment (that has a 1:1 relation with TCN) vs pax/segment/item (item could even be an ancillary). We have not yet concluded whether it's acceptable to propose that: a) when all passengers and segments covered by a fulfillment have to be cancelled a refund can be triggered on the fulfillment b) when a reduction of the number in party or a change of the itinerary, then an exchange can be triggered on the fulfillment. If the proposal is acceptable, then the fulfillment can be the atomic entity for aftersale and it would be aligned with current grammar definition. If not, then the grammar would need update in order to define the type of aftersale allowed on a fullfillment.
 
 3. Presentation of the OSDM Offline Plattform by Hitrail
-4. Alternative proposal on authentication
+
 
 ## 2021-04-30 Meeting Minutes
 
