@@ -1,8 +1,8 @@
-## 2021-04-30 Meeting Minutes
+## 2021-05-07 Meeting Minutes
 
 1. *Reservation System Code* in MERITS to find reservation system
-2. Complete support for partial refund/exchange (I-3)
-3. Presentation by 
+2. Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
+3. Presentation of the OSDM Offline Plattform by Hitrail
 
 ## 2021-04-30 Meeting Minutes
 
