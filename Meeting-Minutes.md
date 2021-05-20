@@ -32,7 +32,7 @@
 > - OJP light is a way forward, using its semantics makes sense.
 > - OJP needs to be converted to JSON, work is ongoing at SBB.
 > - In case of conflict we go with Transmodal (!)
-> - Real time information as well as free floating legs can be gained for
+> - Real time information as well as free floating legs are added value
 > - *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
 > - Clarify relationship between Hafas JSON and OJP
 > - ASC will provide a patch and look into the *OSDM profile* thing
