@@ -1,4 +1,4 @@
-## 2021-05-12 Meeting Minutes
+## 2021-05-20 Meeting Minutes
 
 1. Proposal to improve authentication (Nicolas)
 2. Finalize support for partial refund/echange (I-3)
