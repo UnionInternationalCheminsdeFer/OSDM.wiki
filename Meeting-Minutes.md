@@ -1,7 +1,8 @@
 ## 2021-05-12 Meeting Minutes
 
-1. Authentication Issus.
-2. Further steps OJP - OSDM profile? 
+1. Proposal to improve authentication (Nicolas)
+2. Finalize support for partial refund/echange?
+3. Review home work
 
 ## 2021-05-07 Meeting Minutes
 
@@ -19,6 +20,7 @@
 
 3. Presentation of the OSDM Offline Plattform by Hitrail
 
+> The platform will be ready for testing end of May. 
 
 ## 2021-04-30 Meeting Minutes
 
