@@ -19,6 +19,7 @@
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB)
 
 ## Scope of PI-2
+
 - [I-16 Add support to sell non-journey based products (passes)](I-16-Add-support-to-sell-non-journey-based-products) (DB/öBB/SBB) **designed 2021-03-08**
 - [I-28 Add support to query availabilities](I-28-Add-support-to-query-availabilities-of-offerparts) (Sqills/SBB/ÖBB/DB) **designed 2021-03-19**
 - [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe)
@@ -37,14 +38,13 @@
 
 - I-6 Add support for new mobility services based on pay-after-use (UIC)
 - [I-8 Add real time support](I-8-Add-real-time-support) (?)
-- I-10 Add support for offers only spanning part of a trip (SBB)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
-- [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
+- [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
 
 ### Enabler
 
@@ -55,7 +55,7 @@
 
 - I-29 Support promotions in price calculations (SBB)
 - I-21 Add support to support zone-based offer (SBB)
-
+- I-10 Add support for offers only spanning part of a trip (SBB)
 
 ## Tasks to consider when committing an improvement
 
