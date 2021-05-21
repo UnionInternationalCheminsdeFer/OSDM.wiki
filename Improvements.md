@@ -39,12 +39,9 @@
 - [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - I-10 Add support for offers only spanning part of a trip (SBB)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
-- I-21 Add support to support zone-based offer (SBB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
-- I-29 Support promotions in price calculations (SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
-- [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
 - [I-35 travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
@@ -52,6 +49,13 @@
 ### Enabler
 
 - I-20 Include links to possible actions (BENE)
+- [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
+
+## Withdrawn Epics
+
+- I-29 Support promotions in price calculations (SBB)
+- I-21 Add support to support zone-based offer (SBB)
+
 
 ## Tasks to consider when committing an improvement
 
