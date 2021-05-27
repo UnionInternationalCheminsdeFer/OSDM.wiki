@@ -8,7 +8,10 @@
 
 2. Vehicle (continued)
 Shouldn't vehicles have alwyas either a number or a line ? proposal is to have a comment indicating one should always be specified
-comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
+comment Clemens: maybe we should wait for the transmodal alignment as this may be impacted.
+
+3. Update on OJP4OSDM
+4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
 
 
 ## 2021-05-21 Meeting Minutes
