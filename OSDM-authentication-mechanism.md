@@ -15,12 +15,13 @@ This section covers the various authentication options that have been discussed.
 
 ## Basic authentication
 The most basic way of applying authentication is by simply requesting a user & password in the header of each incoming message
+![](https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/lpauth.png)
  
 This mechanism is obviously now obsolete and not secure enough for a modern standard. It was actually from the start excluded de facto by the decision to use OAuth2
 
 ## Authentication via token factory on provider side
 The next proposal was to have the OSDM provider propose a „token factory“ endpoint, that would be part of the standard, and generate a JWT token upon request. The request here should contain identifier for the consumer requesting the token (in the proposal: loing and password).That JWT token would then be used for some time by the conumer in each request to the OSDM provider. When the JWT expires, a new one is requested.
- 
+ ![](https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/tokfactauth.png)
 Unfortunately, this approach still presents several weaknesses:
 * It is somewhat constraining for the provider, who is now forced to expose a token factory
 * The fact that the initial token is still requested based on login/password defeats the purpose of having a token, and makes this mechanism almost as vulnerable as the plain login/password approach. An attacker could capture these and then even request is own JWTs
@@ -28,6 +29,7 @@ Unfortunately, this approach still presents several weaknesses:
 While indeed using the OAuth technology, this model actually fails at implementing a key aspect present in all OpenID connect authentication mechanisms: digital signature 
 ## BeNe proposal : digitally signed self-issued tokens
 Since the OSDM will mostly address server to server connections, the proposal is to rely on digitally signed self-issued JWT token as  exposed in the schema hereunder.
+![](https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/digsignauth.png)
  
 The key element here is that the token is digitally with the private key of the consumer. This is what really authenticates the message fort he provider (decrypting with the public key of the claimed consumer results in a valid, non-expired JWT).
 Since the JWT is extremely short lived, even in case an attacker managed to get his hands on a JWT, there is virtually no chance it is still usable.
