@@ -2,16 +2,32 @@
 
 1. Authentication process feedback
 
+2. Move to OpenAPI 3.1
+
+3. Update on OJP4OSDM
+
+4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
+
+
+
 ## 2021-05-28 Meeting Minutes
 
 1. How to add reduction cards to the codelist - OSDM Offline codelist format (C.Gantert)
+CLemens presented the structure used in the offline model
+For generic cards, there is no need to specify an issuer
+* For specific cards, their specificities would be exposed using the Offline format. The code to use in the API is the id of the offline reduction card format, and starts with the issuer's RICS code
+* We decide to not consider the case where a specific card number is required to get a price, as it would complexify the grammar too much.
+* An additional warning message could be foreseen to indicate a given card was not taken into account. => code change !
+* The international disabled reduction cards needs to be added in the UIC list, and when it is done we add it in our list.
+** Clemens will add it.
+* File a new improvement for centralized source for codelists. for ex: predefined format in a csv file on gitHub or other (offline platform is an option as well, of sFTP, or ...) => Nicolas
 
 2. Vehicle (continued)
-Shouldn't vehicles have alwyas either a number or a line ? proposal is to have a comment indicating one should always be specified
+Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified
 comment Clemens: maybe we should wait for the transmodal alignment as this may be impacted.
 
-3. Update on OJP4OSDM
-4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
+Our discussion is whether we should support line numbers
+=> We should support both at least in the responses,at least one must always be provided.
 
 
 ## 2021-05-21 Meeting Minutes
