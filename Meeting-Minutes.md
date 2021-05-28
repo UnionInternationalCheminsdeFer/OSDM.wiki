@@ -1,6 +1,7 @@
 ## 2021-06-04 Meeting Minutes
 
 1. Authentication process feedback
+see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
 
 2. Move to OpenAPI 3.1
 
