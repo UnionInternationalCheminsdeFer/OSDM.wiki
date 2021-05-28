@@ -34,8 +34,9 @@ While indeed using the OAuth technology, this model actually fails at implementi
 Since the OSDM will mostly address server to server connections, the proposal is to rely on digitally signed self-issued JWT token as  exposed in the schema hereunder.
 
 ![](https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/digsignauth.png)
- 
+ (note that the secure location needs to be secure in terms of modification, reading is not an issue: Even in possession of the public key, an attacker could only authenticate messages from the consumer, not produce new ones)
 The key element here is that the token is digitally with the private key of the consumer. This is what really authenticates the message fort he provider (decrypting with the public key of the claimed consumer results in a valid, non-expired JWT).
+
 Since the JWT is extremely short lived, even in case an attacker managed to get his hands on a JWT, there is virtually no chance it is still usable.
 ### Variations
 * There are several mechanisms described on the OpenID connect website on how to publish public keys, from the simple email transmission to publishing on an agreed location to providing the key location in the message itself, via a certifiate authority. 
