@@ -9,6 +9,7 @@ see [OSDM authentication mechanism](https://github.com/UnionInternationalChemins
 
 4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
 
+5. Add train number as a trip search criteria.
 
 
 ## 2021-05-28 Meeting Minutes
