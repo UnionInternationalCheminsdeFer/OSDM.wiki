@@ -3,6 +3,7 @@
 1. Add Enablers 
 
 ## 2021-06-04 Meeting Minutes
+Hi all, Nicolas & Roland here : for different reasons, we cannot find the link to the meeting. If anyone could share ? thx !
 
 1. Authentication process feedback
 see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
