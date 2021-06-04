@@ -29,7 +29,7 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 comment Clemens: maybe we should wait for the transmodal alignment as this may be impacted.
 
 Our discussion is whether we should support line numbers
-=> We should support both at least in the responses,at least one must always be provided.
+=> We should support both at least in the responses, at least one must always be provided.
 
 
 ## 2021-05-21 Meeting Minutes
