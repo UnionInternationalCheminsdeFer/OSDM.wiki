@@ -1,15 +1,31 @@
+## 2021-06-11 Meeting Minutes
+
+1. Add Enablers 
+
 ## 2021-06-04 Meeting Minutes
 
 1. Authentication process feedback
 see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
 
-2. Move to OpenAPI 3.1
+> 
+> Discussion postponed as Nicolas was locked out
+>
 
-3. Update on OJP4OSDM
+2. Update on OJP4OSDM
+   - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
-4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
+3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This modelling was done as a prerequisite
+   for the OSDM alignement with Transmodel.
 
-5. Add train number as a trip search criteria.
+>
+> lorem
+>
+
+4. Add train number as a trip search criteria.
+
+> Several solutions have been discussed.
+> 
+>
 
 
 ## 2021-05-28 Meeting Minutes
@@ -29,7 +45,7 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 comment Clemens: maybe we should wait for the transmodal alignment as this may be impacted.
 
 Our discussion is whether we should support line numbers
-=> We should support both at least in the responses,at least one must always be provided.
+=> We should support both at least in the responses, at least one must always be provided.
 
 
 ## 2021-05-21 Meeting Minutes
