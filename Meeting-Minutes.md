@@ -10,7 +10,8 @@ see [OSDM authentication mechanism](https://github.com/UnionInternationalChemins
 2. Update on OJP4OSDM
    - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
-3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This was
+3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This modelling was done as a prerequisite
+   for the OSDM alignement with Transmodel.
 
 4. Add train number as a trip search criteria.
 
