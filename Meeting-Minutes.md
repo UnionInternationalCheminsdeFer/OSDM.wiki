@@ -1,125 +1,160 @@
 ## 2021-06-11 Meeting Minutes
 
-1. Add Enablers 
+1. Add Enablers
 
 ## 2021-06-04 Meeting Minutes
 
 1. Authentication process feedback
-see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
 
-> 
-> Discussion postponed as Nicolas was locked out
->
+See [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
+
+> Discussion postponed as Nicolas and Roland were locked out.
 
 2. Update on OJP4OSDM
-   - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
-3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This modelling was done as a prerequisite
-   for the OSDM alignement with Transmodel.
+See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
+> Major difference: A `Segment` is called `TripLeg` which is abstract. Concrete implementations then are:
+> - `TimedLeg`: passenger TRIP LEG with timetabled schedule
+> - `TransferLeg`: A leg which links other leg of a trip where a transfers between different locations is required
+> - `ContinousLeg`: A leg of a journey that is not bound to a timetable
 >
-> lorem
+> Andreas provides a patch.
+
+3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This modelling was done as a prerequisite for the OSDM alignment with Transmodel.
+
+> As part of the modelling a small inconsistency was discovered (`NonTripOffer` vs `Offer`).
 >
+> Thus `Offer` will be replaced with `TripBasedOffer` and `NonTripOffer` with `NonTripBasedOffer`.
+>
+> Andreas provides a patch.
 
 4. Add train number as a trip search criteria.
 
-> Several solutions have been discussed.
-> 
+> The need comes from the H2O converter. In H/H, a `BookingRequest` consists of `date`, `time` and `trainNumber`.
 >
+> The semantic for are single leg is clear: Only return trips where a vehicle with the given `trainNumber`
+> (better `vehicleNumber`) is present.
+> For a multi leg (segment) trip, the semantic is less obvious. Possible interpretation: only return trips where one of
+> the legs is run by a vehicle with the `vehicleNumber`.
 
+**Home Work**: Check whether your trip planning software supports such a semantic.
+
+5. Multiple Train Numbers per Segment
+
+> Several solutions have been discussed, see below.
+
+![Multiple Train Numbers](MultipleTrainNumbers.png)
+
+**Home Work**: Check whether you have a preference for *Solution 1* or *Solution 2*.
+
+6. Scope of PI-3
+
+  Proposal:
+  - For PI-3 concentrate supporting implementations with mocks/documentations/reviews and only add new features with high
+    business need.
+
+**Home Work**: Check with your teams what features are really needed.
 
 ## 2021-05-28 Meeting Minutes
 
-1. How to add reduction cards to the codelist - OSDM Offline codelist format (C.Gantert)
-CLemens presented the structure used in the offline model
-For generic cards, there is no need to specify an issuer
-* For specific cards, their specificities would be exposed using the Offline format. The code to use in the API is the id of the offline reduction card format, and starts with the issuer's RICS code
-* We decide to not consider the case where a specific card number is required to get a price, as it would complexify the grammar too much.
-* An additional warning message could be foreseen to indicate a given card was not taken into account. => code change !
-* The international disabled reduction cards needs to be added in the UIC list, and when it is done we add it in our list.
-** Clemens will add it.
-* File a new improvement for centralized source for codelists. for ex: predefined format in a csv file on gitHub or other (offline platform is an option as well, of sFTP, or ...) => Nicolas
+1. How to add reduction cards to the code list - OSDM Offline code list format (C.Gantert)
+
+> Clemens presented the structure used in the offline model
+> For generic cards, there is no need to specify an issuer
+> - For specific cards, their specificities would be exposed using the Offline format. The code to use in the API > is the id of the offline reduction card format, and starts with the issuer's RICS code
+> - We decide to not consider the case where a specific card number is required to get a price, as it would > complexify the grammar too much.
+> - An additional warning message could be foreseen to indicate a given card was not taken into account. => code change !
+> - The international disabled reduction cards needs to be added in the UIC list, and when it is done we add it in our list.
+> ** Clemens will add it.
+> * File a new improvement for centralized source for codelists. for ex: predefined format in a csv file on gitHub or other (offline platform is an option as well, of sFTP, or ...) => Nicolas
 
 2. Vehicle (continued)
-Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified
-comment Clemens: maybe we should wait for the transmodal alignment as this may be impacted.
-
-Our discussion is whether we should support line numbers
+> Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified
+>
+> Comment Clemens: maybe we should wait for the transmodel alignment as this may be impacted.
+>
+> Our discussion is whether we should support line numbers
 => We should support both at least in the responses, at least one must always be provided.
-
 
 ## 2021-05-21 Meeting Minutes
 
-1. Proposal to improve authentication (Nicolas)
-* Nicolas to share schemas and documentation reference with the group
-* All parties check the provided matierla with repsective security experts and come back to the group with conclusions
-* agreement is that whichever way it goes, it does not impact the API specifications of the transactional messages. 
-Specific questions are
-* can we live with JWT that are not digitally signed by the client (and survive a security audit)
-* do we need the token factory on bob side as part of the standard, or can it be left to implementer / assigned to consumer (self-issued token mechanism cf open id connect)
-=> homework to be checked by 04/06/2021
+1.Proposal to improve authentication (Nicolas)
 
-2. Finalize support for partial refund/echange (I-3)
-* From an API operations standpoint, the most atomic element we can aftersale on is a ticket/TCN.
-Rationale
-* going lower makes the logic really complex
-* this is what is currently supported by web-oriented systesm (some expert systems support manual processes to cover more granular operations)
-Consequences: refunding 1 pax on a multipax collective ticket is considered an exchange
-=> the current API specs are covering this case (to be confirmed)
-some edge cases may cause an issue
-* if the train is sold out it will not be possible to refund one pax out a multipax ticket
-* the seats or price ranges of the original booking may not be available anymore
+> Nicolas to share schemas and documentation reference with the group
+> All parties check the provided material with respective security experts and come back to the group with conclusions
+>
+> The agreement is that whichever way it goes, it does not impact the API specifications of the transactional messages.
+>Specific questions are
+> - Can we live with JWT that are not digitally signed by the client (and survive a security audit)?
+> - Do we need the token factory on bob side as part of the standard, or can it be left to implementer / assigned to consumer (self-issued token mechanism cf open id connect)
+>
+> => homework to be checked by 2021-06-04
 
-Note that supporting individual ticketing only certainly simplifies the case, but would seriously impact adoption of OSDM
-Proposal : when just changing passengers set, only provide the passengers element in the exchangeTripOfferRequest. (still supported by the syntax). Note this may still imply complex logic for the provider (ex: check if tariff conditions are still valid, whether seating options are still ok  ex: wheelchair). Or the provider can implicitly refetch the original requests if they do not wish to support the party size change explicitly.
-=> to be added in documentation
-=> I-3 is hence closed.
+2.Finalize support for partial refund/echange (I-3)
 
-3. Review home work
-No additional feedback
+> - From an API operations standpoint, the most atomic element we can aftersale on is a ticket/TCN.
+> *Rationale*
+> - going lower makes the logic really complex
+> - this is what is currently supported by web-oriented systesm (some expert systems support manual processes to cover more granular operations)
+> *Consequences*
+> Refunding 1 pax on a multipax collective ticket is considered an exchange => the current API specs are covering this case (to be confirmed)
+> some edge cases may cause an issue
+> - if the train is sold out it will not be possible to refund one pax out a multipax ticket
+> - the seats or price ranges of the original booking may not be available anymore
+>
+> Note that supporting individual ticketing only certainly simplifies the case, but would seriously impact adoption of OSDM.
+> Proposal : when just changing passengers set, only provide the passengers element in the `ExchangeTripOfferRequest`. (still supported by the syntax). Note this may still imply complex logic for the provider (ex: check if tariff conditions are still valid, whether seating options are still ok  ex: wheelchair). Or the provider can implicitly refetch the original requests if they do not wish to support the party size change explicitly.
+> => to be added in documentation
+> => I-3 is hence closed.
 
-4. How to add reduction cards to the codelist 
-Proposal: have a specific format in which the UIC and each provider's own list of codes would be specififed. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider)
+3.Review home work
+
+> No additional feedback
+
+4.How to add reduction cards to the codelist
+
+> Proposal: have a specific format in which the UIC and each provider's own list of codes would be specififed. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider)
 The format could be taken over from the OSDM offline format.
 
-5. Passenger structure
-* Why do we have abstract & links as mandatory ? since we use it in requests as well, it does not make much sens (links in passengers for offer requests  => ??)
-* we should add a list of passengers in the offer (and add it in the embed list). From an implementation standpoint. passengers in commonOfferPart then in reality are populated only with ids and links
-=> todo (Nicolas)
+5.Passenger structure
 
-6. Trips
+> - Why do we have abstract & links as mandatory ? since we use it in requests as well, it does not make much sense (links in passengers for offer requests  => ??)
+> - we should add a list of passengers in the offer (and add it in the embed list). From an implementation standpoint. passengers in commonOfferPart then in reality are populated only with ids and links
+> => todo (Nicolas)
+
+6.Trips
 a lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set
 => todo (Nicolas)
 
-7. code generation
-Proposal is to encapsulate all inlined responses into response objects as otherwise code generation produces unnamed objects.
-=> todo (Nicolas)
+7.Code generation
 
-8. Vehicle
-Shouldn't vehicles have alwyas either a number or a line ? proposal is to have a comment indicating one should always be specified
-comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
+> Proposal is to encapsulate all inlined responses into response objects as otherwise code generation produces unnamed objects.
+> => todo (Nicolas)
 
+8.Vehicle
 
-
-
+> Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should
+> always be specified
+> comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
 
 ## 2021-05-07 Meeting Minutes
 
-1. *Reservation System Code* in MERITS to find reservation system
+1.*Reservation System Code* in MERITS to find reservation system
 
 > - Information on where to book the seat information can be part of the MERITs exchange format. More precise, it's the carrier.
 > - Unfortunately it's not used by all providers of time table information.
 > - *Conclusion*: Interesting information, should be made consistently available --> Talk to Merits expert (Fabrice)
 
-2. Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
+2.Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
 
 > - Definition: *Upselling* is an operation at booking time, *exchanging* which can include *upgrading/downgrading* is an operation at after sale date.
 > - Re-Accommodation is interesting, however not in scope for the upcoming OSDM version 1.2. The idea is that the allocating system informs the distributor systems about events, e.g. disruption. Technically this could be done using webhooks for example (webhooks are part of OpenAPI 3.1) --> Add improvement for error and re-accommodation management.
 > - Partial aftersale is the modification (refund or exchange) of a subset of the passengers and/or a subset of the segments of the booking. We discussed what should be the atomic entry point for exchange or refund: fulfillment (that has a 1:1 relation with TCN) vs pax/segment/item (item could even be an ancillary). We have not yet concluded whether it's acceptable to propose that: a) when all passengers and segments covered by a fulfillment have to be cancelled a refund can be triggered on the fulfillment b) when a reduction of the number in party or a change of the itinerary, then an exchange can be triggered on the fulfillment. If the proposal is acceptable, then the fulfillment can be the atomic entity for aftersale and it would be aligned with current grammar definition. If not, then the grammar would need update in order to define the type of aftersale allowed on a fullfillment.
 
-3. Presentation of the OSDM Offline Plattform by Hitrail
+3.Presentation of the OSDM Offline Platform by Hitrail
 
-> The platform will be ready for testing end of May. 
+> The platform will be ready for testing end of May.
 
 ## 2021-04-30 Meeting Minutes
 
@@ -130,12 +165,12 @@ comment Clemens: maybe we should wait for the transmodal alignement as this may 
 
 > - OJP light is a way forward, using its semantics makes sense.
 > - OJP needs to be converted to JSON, work is ongoing at SBB.
-> - In case of conflict we go with Transmodal (!)
+> - In case of conflict we go with Transmodel (!)
 > - Real time information as well as free floating legs are added value
 > - *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
 > - Clarify relationship between Hafas JSON and OJP
 > - ASC will provide a patch and look into the *OSDM profile* thing
- 
+
 2. Review Sqills token access point service
 
 > - Service is ready, will be added to GitHub including a refresh endpoint asap
@@ -143,7 +178,7 @@ comment Clemens: maybe we should wait for the transmodal alignement as this may 
 
 3. State of mocking
    - State of work by öBB
-   
+
 > - Sets up a prototype to provide offer request.
 > - 1. Number of trip collections to be returned: add attribute "number of response" to `TripSearchCriteria` and default it to 5.
 > - 2. Parallel trains are already modeled as a list of numbers.
