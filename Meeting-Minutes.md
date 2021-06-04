@@ -6,6 +6,7 @@ see [OSDM authentication mechanism](https://github.com/UnionInternationalChemins
 2. Move to OpenAPI 3.1
 
 3. Update on OJP4OSDM
+   - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
 4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
 
