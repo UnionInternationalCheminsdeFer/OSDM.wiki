@@ -1,16 +1,18 @@
+## 2021-06-11 Meeting Minutes
+
+1. Add Enablers 
+
 ## 2021-06-04 Meeting Minutes
 
 1. Authentication process feedback
 see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
 
-2. Move to OpenAPI 3.1
-
-3. Update on OJP4OSDM
+2. Update on OJP4OSDM
    - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
-4. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/).
+3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This was
 
-5. Add train number as a trip search criteria.
+4. Add train number as a trip search criteria.
 
 
 ## 2021-05-28 Meeting Minutes
