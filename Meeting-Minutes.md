@@ -3,10 +3,13 @@
 1. Add Enablers 
 
 ## 2021-06-04 Meeting Minutes
-Hi all, Nicolas & Roland here : for different reasons, we cannot find the link to the meeting. If anyone could share ? thx !
 
 1. Authentication process feedback
 see [OSDM authentication mechanism](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/OSDM-authentication-mechanism)
+
+> 
+> Discussion postponed as Nicolas was locked out
+>
 
 2. Update on OJP4OSDM
    - [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
@@ -14,7 +17,15 @@ see [OSDM authentication mechanism](https://github.com/UnionInternationalChemins
 3. Short presentation on OSDM in [EA-Sparx](https://www.sparxsystems.de/uml/neweditions/). This modelling was done as a prerequisite
    for the OSDM alignement with Transmodel.
 
+>
+> lorem
+>
+
 4. Add train number as a trip search criteria.
+
+> Several solutions have been discussed.
+> 
+>
 
 
 ## 2021-05-28 Meeting Minutes
