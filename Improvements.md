@@ -32,28 +32,40 @@
 ### Enabler
 
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB) *new*
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
+
+## Scope of PI-3 (candidates, to be confirmed)
+
+- [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
+- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP)
+
+### Enablers (candidates, to be confirmed)
+
+Technical tasks that improve the quality of the specification:
+
+- [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions.md) (BENE)
+- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (Sqills, BENE)
+
+### Stretch (to be confirmed)
+
+Uncommitted objective to identify work that can be variable within the scope of a PI:
+
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services.md) (UIC)
 
 ## Scope for Later PIs
 
 - I-6 Add support for new mobility services based on pay-after-use (UIC)
-- [I-8 Add real time support](I-8-Add-real-time-support) (?)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
-- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus/SBB)
+
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
-
-### Enabler
-
-- I-20 Include links to possible actions (BENE)
-- [I-31 Add idempotency to POST and PATCH information](I-31-Add-idempotency-to-POST-and-PATCH-information)
 
 ## Withdrawn Epics
 
-- I-29 Support promotions in price calculations (SBB)
+- I-29 Add support for promotions (SBB)
 - I-21 Add support to support zone-based offer (SBB)
 - I-10 Add support for offers only spanning part of a trip (SBB)
 
