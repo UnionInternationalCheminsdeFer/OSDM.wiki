@@ -31,7 +31,7 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 
 4. Add train number as a trip search criteria.
 
-> The need comes from the H2O converter. In H/H, a `BookingRequest` consists of `date`, `time` and `trainNumber`.
+> The need comes from the H2O converter. In H/H, a `BookingRequest` consists of `date`, and `trainNumber`.
 >
 > The semantic for are single leg is clear: Only return trips where a vehicle with the given `trainNumber`
 > (better `vehicleNumber`) is present.
