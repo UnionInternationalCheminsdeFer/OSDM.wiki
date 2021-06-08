@@ -2,40 +2,39 @@
 
 ### Description
 
-One sentence that expresses the improvement.
+Adding hypermedia control for better navigability of the OSDM API.
 
 ### Owner
 
-- Business Owner 1
-- ...
+- Nicolas Selleslaugh (BENE)
 
 ### Business Value
 
-For *customers*
+For *implementors*
 
-who *do something*
+who *do build clients connecting to OSDM*
 
-the *solution*
+the *adding of hypermedia controls in the API*
 
-is a *something – the ‘how’*
+is a *implementation pattern*
 
-that *provides this value*
+that *provides better comprehensibility*
 
-unlike *competitor, current solution or non-existing solution*
+unlike *the current version of the API*
 
-our solution *does something better — the ‘why’*.
+our solution *enables faster client implementations*.
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-To do
+Faster client implementation by better comprehensibility.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+*The early measures that will help predict the business outcome hypothesis.*
 
-To do
+Cleint implementors ask for hypermedia control in the API.
 
 ### Nonfunctional Requirements
 
@@ -43,7 +42,7 @@ To do
 
 To do
 
-### Specification Effort
+### Specification Effort: MEDIUM
 
-*To estimate by technical experts*
-
+Various standards for navigability exist (HAL, Collection+JSON, Siren). Before specification the standard
+needs to be defined.

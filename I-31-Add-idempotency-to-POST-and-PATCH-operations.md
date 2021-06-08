@@ -2,7 +2,7 @@
 
 ### Description
 
-Add idempotency to POST and PATCH information.
+Add idempotency to POST and PATCH information to prevent resource duplicate or lost updates.
 
 ### Owner
 
@@ -12,38 +12,36 @@ Add idempotency to POST and PATCH information.
   
 ### Business Value
 
-For *customers*
+For *implementors*
 
-who *..*
+who *design a OSDM integration*
 
-the *..*
+the *idempotency property*
 
-is an *..*
+is a *quality of an API*
 
-that *..*
+that *enforces consistency*
 
-unlike *..*
+unlike *existing APIs*
 
-our solution *..*.
+our solution *reduces inconsistencies (duplicate or loss of updates).*
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-..
+Less support effort due to inconsistency (no sync requests as in H/H).
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-..
+Allocator implementations support idempotency from the start.
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-..
+The `Idempotency-Key` header approach shall be implemented.
 
-### Need
-
-..
+### Spefication Effort: EXTRA-SMALL

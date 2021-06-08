@@ -2,13 +2,11 @@
 
 ### Description
 
-Add support to book directly
+Add support to book directly based on the offer search criteria.
 
 ### Owner
 
 - Johan Nieuwerth (Sqills)
-- Eliza Parmigani (Amadeus)
-- Andreas Schlapbach (SBB)
   
 ### Business Value
 
@@ -44,6 +42,4 @@ our solution *..*.
 
 ..
 
-### Need
-
-..
+### Specification Effort: SMALL (TBC)

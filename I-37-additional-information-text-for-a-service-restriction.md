@@ -3,9 +3,8 @@
 Service constrains shall have a text ("Service Constraint Detail Description"), which is mandatory to be printed on the ticket, to make the restrictions on service brands visible in a customer-readable form.
 
 ### Owner
-	
-Sören Meyer (DB)
 
+- Sören Meyer (DB)
 
 ### Business Value
 
@@ -19,7 +18,7 @@ Differentiation between service brands is possible.
 
 ### Leading Indicators
 
-The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.
+*The early measures that will help predict the business outcome hypothesis.*
 
 ### Nonfunctional Requirements
 
@@ -27,10 +26,8 @@ Change needs to be added in the next version for 2022 of the OSDM platform.
 
 Discussion in UIC TLG (Ticket Layout Group) where and how to place the info on the ticket.
 
-### Context 
+### Context
 
 see branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-37-additional-information-text-for-a-service-restriction/specification/v1.2.0-rc
 
-### Specification Effort
-
-very small
+### Specification Effort: EXTRA SMALL

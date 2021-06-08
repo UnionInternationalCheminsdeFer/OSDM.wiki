@@ -8,29 +8,28 @@ As customer and business **needs change**, the specification needs to evolve con
 
 ## Focus for PI-3
 
-The OSDM Online API has not only reached a big functional scope but has also been proven to be mature enough
+The OSDM Online API has not only reached a wide functional scope but has also been proven to be mature enough
 to be implemented as *Sqills* implementation has shown.
 
 Thus, the technical group proposes to **focus on supporting implementations** by providing **documentation, reviews, mocks** for the next phase.
 
-Nevertheless, during the development of version of the last PIs of the working group has identified a set of improvements (their business value is outlined in the next sections):
+Nevertheless, while the development, we have identified a set of improvements (their business value is outlined
+in the next sections) that potentially could be addressed in PI-3:
+
+### Epics
 
 - I-8: Add Real Time Support
 - I-30: Add the Possibility for Direct Booking
 - I-33: Support Pricing in Different Currencies
+- I-6: Add Support for New Mobility Services (in stretch, thus uncommitted)
 
 ### Enablers
 
 Technical tasks that improve the quality of the specification:
 
-- I-20 Include links to possible actions
-- I-31 Add idempotency to POST and PATCH operations
-
-### Stretch
-
-Uncommitted objective to identify work that can be variable within the scope of a PI:
-
-- I-6: Add Support for New Mobility Services
+- I-31 Add Idempotency to POST and PATCH Operations
+- I-38 Standardize Scrolling Syntax
+- I-20 Include Links to Possible Actions (in stretch, thus uncommitted)
 
 In order for the next PI-3 to optimal support business needs, the **business experts of PES and ETT** are asked for their input on the proposed improvement as well as **additional improvements** needed. For the latter, the last page includes a template to formulate business needs.
 

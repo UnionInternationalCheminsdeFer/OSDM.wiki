@@ -10,19 +10,19 @@ Add real time support.
   
 ### Business Value
 
-For distributors and their customers
+For *distributors and their customers*
 
-who have agreed with the allocator to receive real time data
+who *have agreed with the allocator to receive real time data*
 
-the ability to include actual depature and arrival times and other current information in the trip information 
+the *ability to include actual departure and arrival times and other current information in the trip information*
 
-is a standardized way 
+is a *standardized way*
 
-that allows distributors to provide real time data to their customers.
+that *allows distributors to provide real time data to their customers*
 
-Unlike propriatary point to point data flows from allocators to distributors
+unlike *propriatary point to point data flows from allocators to distributors*
 
-our solution is a cost effective way for distributors to receive and for allocators to provide real time data.
+our solution *is a cost effective way for distributors to receive and for allocators to provide real time data.*
 
 ### Business Outcomes
 

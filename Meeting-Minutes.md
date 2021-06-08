@@ -46,7 +46,7 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 
 ![Multiple Train Numbers](MultipleTrainNumbers.png)
 
-**Home Work**: Check whether you have a preference for *Solution 1* or *Solution 2*.
+**Home Work**: Check whether you have a preference for any of the solutions.
 
 6. Scope of PI-3
 
@@ -91,12 +91,12 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 >
 > => homework to be checked by 2021-06-04
 
-2.Finalize support for partial refund/echange (I-3)
+2.Finalize support for partial refund/exchange (I-3)
 
 > - From an API operations standpoint, the most atomic element we can aftersale on is a ticket/TCN.
 > *Rationale*
 > - going lower makes the logic really complex
-> - this is what is currently supported by web-oriented systesm (some expert systems support manual processes to cover more granular operations)
+> - this is what is currently supported by web-oriented systems (some expert systems support manual processes to cover more granular operations)
 > *Consequences*
 > Refunding 1 pax on a multipax collective ticket is considered an exchange => the current API specs are covering this case (to be confirmed)
 > some edge cases may cause an issue
@@ -112,7 +112,7 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 
 > No additional feedback
 
-4.How to add reduction cards to the codelist
+4.How to add reduction cards to the code list
 
 > Proposal: have a specific format in which the UIC and each provider's own list of codes would be specififed. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider)
 The format could be taken over from the OSDM offline format.

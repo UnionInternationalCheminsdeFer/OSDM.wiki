@@ -43,7 +43,4 @@ To do
 
 To do
 
-### Specification Effort
-
-*To estimate by technical experts*
-
+### Specification Effort: LARGE

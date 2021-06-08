@@ -3,46 +3,48 @@
 
 ### Description
 
-Support pricing in different currencies
+Support pricing in currencies other than Euro.
 
 ### Owner
 
-- ???
+- Martin Wolfram (SBB)
+- Marek Andrzejewsk (PL) (to be confirmed)
 
 ### Business Value
 
-For *customers*
+For *allocators*
 
-who *do something*
+who *want to us OSDM within a country with a currency other than €*
 
-the *solution*
+the *support for pricing in currencies other than €*
 
-is a *something – the ‘how’*
+is a *necessary feature*
 
-that *provides this value*
+that *allows to price in a country's main currency.*
 
-unlike *competitor, current solution or non-existing solution*
+unlike *a mono currency approach*
 
-our solution *does something better — the ‘why’*.
+our solution *allow the adoption of OSDM in non Euro countries*.
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-To do
+Adoption of OSDM in countries with non Euro currencies, e.g. by Poland, Switzerland or USA.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+*The early measures that will help predict the business outcome hypothesis.*
 
-To do
+An API's implementation supports non Euro prices.
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-To do
+No specific requirements.
 
-### Specification Effort
+### Specification Effort: MEDIUM
 
-*To estimate by technical experts*
+The support of non Euros needs clarification about the management of foreign exchange risks as well as
+reconciliation and billing processes.

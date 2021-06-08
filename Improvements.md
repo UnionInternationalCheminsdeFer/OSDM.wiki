@@ -44,24 +44,24 @@
 
 Technical tasks that improve the quality of the specification:
 
-- [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions.md) (BENE)
 - [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (Sqills, BENE)
+- [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
+- [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE)
 
 ### Stretch (to be confirmed)
 
-Uncommitted objective to identify work that can be variable within the scope of a PI:
 
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services.md) (UIC)
 
 ## Scope for Later PIs
 
-- I-6 Add support for new mobility services based on pay-after-use (UIC)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
-
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
+- [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
+- [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 
 ## Withdrawn Epics
 
