@@ -1,9 +1,9 @@
 ## 2021-06-11 Meeting Minutes
 
-1. Review patches
-2. Presentation of Bileto 
+1. Presentation of Bileto 
+2. Inconsistency in `POST trip-offers-collection` and `POST non-trip-offers-collection`
 3. Q&A with OJP expert (Stefan de Konik).
-4. Add Enablers
+4. Add Enabler 
 
 ## 2021-06-04 Meeting Minutes
 
