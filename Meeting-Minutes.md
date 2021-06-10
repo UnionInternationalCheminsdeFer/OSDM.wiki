@@ -1,7 +1,9 @@
 ## 2021-06-11 Meeting Minutes
 
-1. Q&A with OJP expert (Stefan de Konik).
-2. Add Enablers
+1. Review patches
+2. Presentation of Bileto 
+3. Q&A with OJP expert (Stefan de Konik).
+4. Add Enablers
 
 ## 2021-06-04 Meeting Minutes
 
