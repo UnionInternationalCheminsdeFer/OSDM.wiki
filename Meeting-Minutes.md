@@ -1,10 +1,27 @@
 ## 2021-06-11 Meeting Minutes
 
 1. Presentation of Bileto 
+
+> Todo ASC:
+
 2. Inconsistency in `POST trip-offers-collection` and `POST non-trip-offers-collection`
+
+> Fix inconsistency
+
 3. Q&A with OJP expert (Stefan de Konik).
-4. Authentication Process
-5. Add Enabler 
+
+4. Multiple Segments
+
+> Describe two possibilities
+> 1. Merging legs of trips but offer two offers.
+> 2. Returning two trips
+
+5. Authentication Process
+
+> Conclusion: JWT token short lived and digitally signed (in production: <10 min)
+> *Don't* reinvent in the wheel (OAuth2 compliance). 
+> Link to WASP API standard
+
 
 ## 2021-06-04 Meeting Minutes
 
