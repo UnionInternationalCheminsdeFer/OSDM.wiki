@@ -45,8 +45,8 @@ Since the JWT is extremely short lived, even in case an attacker managed to get 
 * In order to serve the case where a consumer would not be in state, or not willing  to generate a selissued JWT, token factory could be proposed by the provider. The important part here being the the JWT remains short-lived (maybe 2x timeout would not be sufficient anymore) digitally signed by the consumer.
 # Minimal common denominator to include in the OSDM standard
 Based on the above, the following conclusions come out as the minimal common denominator of what needs to be part of the OSDM standard definition :
-* The JWTs in use for the authentication should be short-lived (think of timeout duration single-digit multiples)
-* The JWTs sent by the consumer, regardless of where they are generated, must be digitally signed using a private key for which the provider is able to find the matching public key
+* The JWTs in use for the authentication should be *short-lived* (think of timeout duration single-digit multiples)
+* The JWTs sent by the consumer, regardless of where they are generated, must be *digitally signed* using a *private key* for which the provider is able to find the matching public key
 The following aspects should not be part of the standard to allow organisation finding the best fit for their own infrastructure and security policies :
 * The authorization mechanism to be used internally by the provider logic
 * The publication mechanism of the public key (as long as it is secure)
