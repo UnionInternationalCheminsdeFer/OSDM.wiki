@@ -44,3 +44,6 @@ To do
 To do
 
 ### Specification Effort: LARGE
+
+Many unknowns including non-technical questions and unclear scope (TOMP integrating a MAAS standard versus a
+MAAS standard integrating TOMP / products / services).

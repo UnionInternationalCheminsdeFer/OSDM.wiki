@@ -37,21 +37,17 @@
 ## Scope of PI-3 (candidates, to be confirmed)
 
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
-- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (Sqills/Amadeus)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP)
+- [I-29 Add support for promotions](I-29-Adds-support-for-promotions) (DB, SBB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
+- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (?) - Fundamental design decision, to be discussed
 
 ### Enablers (candidates, to be confirmed)
 
 Technical tasks that improve the quality of the specification:
 
-- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (Sqills, BENE)
+- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB,Sqills, BENE)
 - [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
-- [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE)
-
-### Stretch (to be confirmed)
-
-
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services.md) (UIC)
+- [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
 
 ## Scope for Later PIs
 
@@ -65,7 +61,6 @@ Technical tasks that improve the quality of the specification:
 
 ## Withdrawn Epics
 
-- I-29 Add support for promotions (SBB)
 - I-21 Add support to support zone-based offer (SBB)
 - I-10 Add support for offers only spanning part of a trip (SBB)
 

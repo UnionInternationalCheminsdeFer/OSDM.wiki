@@ -6,7 +6,8 @@ Add real time support.
 
 ### Owner
 
-- ???
+- Ralf Bayer (DB)
+- Andreas Schlapbach (SBB)
   
 ### Business Value
 
@@ -20,7 +21,7 @@ is a *standardized way*
 
 that *allows distributors to provide real time data to their customers*
 
-unlike *propriatary point to point data flows from allocators to distributors*
+unlike *proprietary point to point data flows from allocators to distributors*
 
 our solution *is a cost effective way for distributors to receive and for allocators to provide real time data.*
 
@@ -28,19 +29,19 @@ our solution *is a cost effective way for distributors to receive and for alloca
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-..
+Trip planning and distribution are aligned. E.g. it is possible to sell tickets based on actual 
+departure date and time instead of planned time.
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-..
+Real time information is part of first implementations of OSDM.
 
 ### Nonfunctional Requirements
 
-*The inclusion of real time data must be optional. 
 *Other nonfunctional requirements (NFRs) associated with the epic.*
 
-..
+The inclusion of real time data must be optional.
 
 ### Specification Effort: SMALL - MEDIUM

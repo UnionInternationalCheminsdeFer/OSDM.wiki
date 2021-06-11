@@ -2,44 +2,47 @@
 
 ### Description
 
-Add support to book directly based on the offer search criteria.
+Add support to book directly based on the detailed offer search criteria.
+
+*Comment ASC*: Fundamental design decision whether we want to add that to the API natively or whether this
+can be implemented as a sort of filtering on offers requested via the existing API flow.
 
 ### Owner
 
-- Johan Nieuwerth (Sqills)
-  
+- ?
+
 ### Business Value
 
-For *customers*
+For *expert users such as rail agents*
 
-who *..*
+who *have deep knowledge of the tariff systems and time tables*
 
-the *..*
+the *possibility to specific the offer request directly*
 
-is an *..*
+is an *expert feature*
 
-that *..*
+that *enables an efficient booking flow*
 
-unlike *..*
+unlike *the current API specification*
 
-our solution *..*.
+our solution *reduces the call chain.*
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-..
+More efficient booking flows for expert users.
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-..
+Feature is requested by expert user groups.
 
 ### Nonfunctional Requirements
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-..
+Define behavior in case the offer request doesn't fully match.
 
-### Specification Effort: SMALL (TBC)
+### Specification Effort: MEDIUM

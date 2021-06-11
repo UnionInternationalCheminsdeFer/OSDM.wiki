@@ -6,6 +6,8 @@ Add idempotency to POST and PATCH information to prevent resource duplicate or l
 
 ### Owner
 
+- Ralf Bayer / Clemens Gantert (DB)
+- Klaus Kovar / Sabine Eder (öBB)
 - Johan Nieuwerth (Sqills)
 - Eliza Parmigani (Amadeus)
 - Andreas Schlapbach (SBB)

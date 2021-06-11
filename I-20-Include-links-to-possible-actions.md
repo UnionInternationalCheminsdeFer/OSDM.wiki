@@ -34,7 +34,7 @@ Faster client implementation by better comprehensibility.
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-Cleint implementors ask for hypermedia control in the API.
+Client implementors ask for hypermedia control in the API.
 
 ### Nonfunctional Requirements
 
@@ -44,5 +44,5 @@ To do
 
 ### Specification Effort: MEDIUM
 
-Various standards for navigability exist (HAL, Collection+JSON, Siren). Before specification the standard
-needs to be defined.
+Various standards for navigability exist (HAL, Collection+JSON, Siren). Before specification the
+standard to be supported needs to be defined.

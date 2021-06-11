@@ -3,7 +3,7 @@
 ### Description
 
 Replace the current proprietary syntax of scrolling tokens to scroll over time in trips and offer
-collections with the standard next and prev links out of the IEEE rfc on weblinks: https://tools.ietf.org/html/rfc5988
+collections with the standard next and prev links out of the IEEE RFC-5988.
 
 ### Owner
 
@@ -12,11 +12,36 @@ collections with the standard next and prev links out of the IEEE rfc on weblink
 
 ### Business Value
 
-- Functioning of the API is clearer to REST-savvy developers
-- Possibly easier integration in existing frameworks
-- increased credibility in the tech community
+For *developers*
+
+who *implement the OSDM API*
+
+the *standardized scrolling behavior*
+
+is a *small refactoring*
+
+that *increases adoption and standard compliance*
+
+unlike *our current scrolling implementation*
+
+our solution *is standardized best practice*.
 
 ### Business Outcomes
 
-- Increased adoption
-- higher credibility as a standard
+*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
+
+Increased adoption and higher credibility as a standard.
+
+### Leading Indicators
+
+*The early measures that will help predict the business outcome hypothesis.*
+
+No questions by developers about how to implement scrolling.
+
+### Non-functional Requirements
+
+*Nonfunctional requirements (NFRs) associated with the epic.*
+
+Implementation adheres to RFC 5988 (https://tools.ietf.org/html/rfc5988)
+
+### Specification Effort: EXTRA-SMALL
