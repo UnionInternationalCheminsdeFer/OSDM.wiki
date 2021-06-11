@@ -20,7 +20,7 @@ outlined in the next sections) that potentially could be addressed in PI-3:
 
 - I-8: Add Real Time Support (DB, SBB)
 - I-29: Add Support for Promotions (SBB, DB)
-- I-33: Support Pricing in Different Currencies (SBB, PKP)
+- I-33: Support Pricing in Different Currencies (SBB, PKP, Arriva)
 - I-30: Add the Possibility for Direct Booking (?) - Fundamental design decision, to be discussed
 
 ### Enablers

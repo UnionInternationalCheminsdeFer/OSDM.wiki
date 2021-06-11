@@ -1,8 +1,10 @@
 ## 2021-06-11 Meeting Minutes
 
-1. Presentation of Bileto 
+1. Presentation of Bileto
 
-> Todo ASC:
+![Bileto's Presentation](BiletoPresentation-2021-06-11-OSDM-TechCall.pdf)
+
+> Welcome on board and congratulations for the soon to be live implementation.
 
 2. Inconsistency in `POST trip-offers-collection` and `POST non-trip-offers-collection`
 
@@ -19,7 +21,7 @@
 5. Authentication Process
 
 > Conclusion: JWT token short lived and digitally signed (in production: <10 min)
-> *Don't* reinvent in the wheel (OAuth2 compliance). 
+> *Don't* reinvent in the wheel (OAuth2 compliance).
 > Link to WASP API standard
 
 

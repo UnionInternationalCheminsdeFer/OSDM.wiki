@@ -9,6 +9,7 @@ Support pricing in currencies other than Euro.
 
 - Martin Wolfram (SBB)
 - Marek Andrzejewsk (PL) (to be confirmed)
+- Arriva (to be confirmed)
 
 ### Business Value
 
