@@ -1,4 +1,4 @@
-## I-39: Add Support for Complaint Management
+## I-39: Add Support for Paperless Complaint Management
 
 ### Description
 
