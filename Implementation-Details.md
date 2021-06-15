@@ -5,5 +5,6 @@ Do better understand which languages and generators are used here's an overview 
 | Party    | Language           | Code Generator  | Library | Application |
 | -------- | ------------------ | --------------- | ------- | ----------- |
 | ..       | ..                 | ..              | | |
+| Bileto (AVL, KPT) | PHP 8+ | | Nette, Apitte, Doctrine | |
 | SBB      | Java (Spring Boot) | swagger-codegen | | |
 | UIC      | Java               | jsonschema2pojo | fasterxml | OSDM Offline Converter |
