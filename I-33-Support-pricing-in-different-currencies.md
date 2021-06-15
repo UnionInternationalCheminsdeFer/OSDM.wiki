@@ -8,7 +8,8 @@ Support pricing in currencies other than Euro.
 ### Owner
 
 - Martin Wolfram (SBB)
-- Marek Andrzejewsk (PL) (to be confirmed)
+- Marek Andrzejewsk (PL)
+- XYZ (SJ)
 - Arriva (to be confirmed)
 
 ### Business Value
