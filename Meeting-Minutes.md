@@ -1,9 +1,11 @@
 ## 2021-06-18 Meeting Minutes
 
-1. Paragraph on authentication, please review:
+1. Presentation of Amadeus' Work
+
+2. Paragraph on authentication, please review:
 https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
 
-2. Overview: [Language used by implementing parties](Implementation-Details).
+3. Overview: [Language used by implementing parties](Implementation-Details).
 
 ## 2021-06-11 Meeting Minutes
 
