@@ -5,7 +5,11 @@
 2. Paragraph on authentication, please review:
 https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
 
-3. Overview: [Language used by implementing parties](Implementation-Details).
+3. Landing work on /place-informations and /trips
+
+4. Scoping PI-3
+
+5. Overview: [Language used by implementing parties](Implementation-Details).
 
 ## 2021-06-11 Meeting Minutes
 
