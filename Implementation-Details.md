@@ -8,4 +8,4 @@ Do better understand which languages and generators are used here's an overview 
 | Bileto (AVL, KPT) | PHP 8+ | | Nette, Apitte, Doctrine | |
 | SBB      | Java (Spring Boot) | swagger-codegen | | |
 | UIC      | Java               | jsonschema2pojo | fasterxml | OSDM Offline Converter |
-| Entur    | Java               | protoc (NeTEx)  | Spring Boot| AccountBased Ticketing|
+| Entur    | Java               | protoc (NeTEx xsd as protobuf definition)  | Spring Boot| Account Based Ticketing|
