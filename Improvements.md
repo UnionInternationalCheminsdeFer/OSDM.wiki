@@ -29,11 +29,6 @@
 - [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
 
-### Enabler
-
-- [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
-
 ## Scope of PI-3 (candidates, to be confirmed)
 
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
@@ -47,6 +42,7 @@ Technical tasks that improve the quality of the specification:
 
 - [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB,Sqills, BENE)
 - [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
+- [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
 
 ## Scope for Later PIs
@@ -56,6 +52,7 @@ Technical tasks that improve the quality of the specification:
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 
