@@ -2,12 +2,12 @@
 
 1. Presentation of Amadeus' Work
 
-2. Paragraph on authentication, please review:
+2. Landing work on /place-informations and /trips
+
+3. Scoping PI-3
+
+4. Paragraph on authentication, please review:
 https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
-
-3. Landing work on /place-informations and /trips
-
-4. Scoping PI-3
 
 5. Overview: [Language used by implementing parties](Implementation-Details).
 
