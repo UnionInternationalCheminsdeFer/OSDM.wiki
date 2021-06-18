@@ -9,3 +9,4 @@ Do better understand which languages and generators are used here's an overview 
 | SBB      | Java (Spring Boot) | swagger-codegen | | |
 | UIC      | Java               | jsonschema2pojo | fasterxml | OSDM Offline Converter |
 | Entur    | Java               | protoc (NeTEx xsd as protobuf definition)  | Spring Boot| Account Based Ticketing|
+| OEBB Ticketshop    | Java               | swagger-codegen | Spring Boot | OSDM API |
