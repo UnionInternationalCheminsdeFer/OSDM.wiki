@@ -42,6 +42,7 @@ to which extent an offer can be returned as isRefundable=yes isExchangeable=yes?
 
 ## globalFlexibility, globalComfortClass, GlobalTravelClass
 The semantic deserves some explanation.
+globalFlexibility is mandatory, the only one, but at booking time overall attributes are not meaningful (offerSummary in its entirety is not meaningful).
 
 ## Reliability of hand-generated mocks
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
