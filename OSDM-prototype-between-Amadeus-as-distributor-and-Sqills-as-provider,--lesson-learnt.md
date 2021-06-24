@@ -25,6 +25,9 @@ Two options:
 1. clearly document obligation to return passenger id despite its optionality in the grammar.
 2. replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
 
+## carrierName in offer.offerSummary.overallServiceClass
+Attribute name is a bit misleading and induces to return in this field the name of the carrier, while it's expected to convey the service class name given by the carrier.
+
 ## Reliability of hand-generated mocks
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
 - differences in interpretations
