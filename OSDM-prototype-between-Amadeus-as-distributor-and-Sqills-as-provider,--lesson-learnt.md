@@ -22,8 +22,8 @@ Mandatory in the grammar, however not meaningful as input attribute.
 The whole passenger structure is part of commonOfferPartAttributes (with mandatory links and abstract), however in a shopping reply the only necessary information at this level is the passenger resource ID. Passengers with full details (in particular external references) are already in the tripOffer resource, the only verb that would not self-contain passenger information is GET /offers/{offerId}. 
 At booking time, passengers are at the booking root level and there are no granular verbs to retrieve single offers.
 Two options:
-1/ clearly document obligation to return passenger id despite its optionality in the grammar.
-2/ replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
+1. clearly document obligation to return passenger id despite its optionality in the grammar.
+2. replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
 
 ## Reliability of hand-generated mocks
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
