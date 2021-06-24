@@ -8,6 +8,23 @@ The standard as of today lacks guidance on the expected offer structure (coheren
 
 It could be worth to also document that it is expected that offers with optional reservations will keep the same structure between offer and booking.
 
+## passenger information
+### external references
+This field is expected to be used only at shopping time, for the API client to be able to reconcile the passengers from the request with those in the reply without complex logic. However the grammar supports it in every step. It's a good point for the API user, but only if all railways implement it in the same way. Can we say that support is mandatory if received at shopping time? At least for the shopping step?
+
+### abstract
+Mandatory in the grammar, however not meaningful as input attribute.
+
+### links
+Mandatory in the grammar, however not meaningful as input attribute.
+
+### passengers in commonOfferPartAttributes
+The whole passenger structure is part of commonOfferPartAttributes (with mandatory links and abstract), however in a shopping reply the only necessary information at this level is the passenger resource ID. Passengers with full details (in particular external references) are already in the tripOffer resource, the only verb that would not self-contain passenger information is GET /offers/{offerId}. 
+At booking time, passengers are at the booking root level and there are no granular verbs to retrieve single offers.
+Two options:
+1/ clearly document obligation to return passenger id despite its optionality in the grammar.
+2/ replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
+
 ## Reliability of hand-generated mocks
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
 - differences in interpretations
