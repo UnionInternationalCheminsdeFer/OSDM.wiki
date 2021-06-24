@@ -26,7 +26,7 @@ Two options:
 2. replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
 
 ## segment.vehicle 
-### number of line: one of the two mandatory?
+### number or line: one of the two mandatory?
 Can we say in the description that either vehicle number of line number must be mandatory?
 
 ### can serviceBrand be mandatory?
