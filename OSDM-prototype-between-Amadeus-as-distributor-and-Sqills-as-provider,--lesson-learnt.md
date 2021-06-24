@@ -1,5 +1,5 @@
 # Work in progress
-During the integration in the Amadeus platform of the content exposed by Sqills via their OSDM implementation, both Sqills and Amadeus realized that there were some areas subject to interpretation, that would deserve improvements either in the OSDM grammar or in its documentation.
+During the integration in the Amadeus platform of the content exposed by Sqills via their OSDM implementation, both Sqills and Amadeus realized that there were some areas subject to interpretation and that would deserve improvements either in the OSDM grammar or in its documentation.
 
 ## Representation of ancillaries in the booking resources
 
