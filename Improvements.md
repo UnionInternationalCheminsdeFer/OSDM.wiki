@@ -29,18 +29,18 @@
 - [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
 
-## Scope of PI-3 (candidates, to be confirmed)
+## Scope of PI-3
+
+### Epics
 
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
 - [I-29 Add support for promotions](I-29-Adds-support-for-promotions) (DB, SBB)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (?) - Fundamental design decision, to be discussed
+- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB)
+- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)
 
-### Enablers (candidates, to be confirmed)
+### Enablers
 
-Technical tasks that improve the quality of the specification:
-
-- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB,Sqills, BENE)
+- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB, Sqills, BENE)
 - [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
@@ -49,7 +49,7 @@ Technical tasks that improve the quality of the specification:
 
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
-- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (SBB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
