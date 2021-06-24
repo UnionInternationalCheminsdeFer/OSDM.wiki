@@ -12,4 +12,5 @@ It could be worth to also document that it is expected that offers with optional
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
 - differences in interpretations
 - human errors
+
 A documentation with inconsistent examples may be more an hindrance that an help. How to ensure validation of the provided examples?
