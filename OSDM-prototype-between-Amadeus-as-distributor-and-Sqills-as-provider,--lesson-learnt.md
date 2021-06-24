@@ -25,8 +25,23 @@ Two options:
 1. clearly document obligation to return passenger id despite its optionality in the grammar.
 2. replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
 
+## segment.vehicle 
+### number of line: one of the two mandatory?
+Can we say in the description that either vehicle number of line number must be mandatory?
+
+### can serviceBrand be mandatory?
+
 ## carrierName in offer.offerSummary.overallServiceClass
 Attribute name is a bit misleading and induces to return in this field the name of the carrier, while it's expected to convey the service class name given by the carrier.
+
+## Admission.isReservationRequired
+Is this attribute necessary? In an offer there is already the possibility to specify a mandatory reservation.
+
+## isRefundable isExchangeable
+to which extent an offer can be returned as isRefundable=yes isExchangeable=yes? Shall we give recommendation?
+
+## globalFlexibility, globalComfortClass, GlobalTravelClass
+The semantic deserves some explanation.
 
 ## Reliability of hand-generated mocks
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
