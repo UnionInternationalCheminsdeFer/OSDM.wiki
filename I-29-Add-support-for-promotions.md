@@ -41,7 +41,7 @@ Requested features by parties adopting OSDM.
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-If the promocode is unknown to the receiving system it is ignored.
+If the promocode is unknown/invalid to the receiving system it is ignored. Additionally a warning can be returned, but no error.
 
 ### Initial Analysis
 
