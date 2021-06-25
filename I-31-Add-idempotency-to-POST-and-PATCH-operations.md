@@ -46,4 +46,10 @@ Allocator implementations support idempotency from the start.
 
 The `Idempotency-Key` header approach shall be implemented.
 
-### Spefication Effort: EXTRA-SMALL
+### Next Step
+
+*HOME WORK* Become a idempotency experts:
+
+- https://opensource.zalando.com/restful-api-guidelines/#229
+
+### Specification Effort: SMALL
