@@ -1,4 +1,5 @@
-# Work in progress
+# OSDM prototype between Amadeus as distributor and Sqills as provider
+
 During the integration in the Amadeus platform of the content exposed by Sqills via their OSDM implementation, both Sqills and Amadeus realized that there were some areas subject to interpretation and that would deserve improvements either in the OSDM grammar or in its documentation.
 
 ## Representation of ancillaries in the booking resources
