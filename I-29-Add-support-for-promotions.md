@@ -41,7 +41,13 @@ Requested features by parties adopting OSDM.
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-To do
+If the promocode is unknown to the receiving system it is ignored.
+
+### Analysis
+
+- Two or more parties agree on promocodes with a positive impact on the price (discount).
+- The promocode can then be passed it to the customers.
+- If the customer adds the promo code to an offer request and its valid, it must be taken into account for price calculation.
 
 ### Out of scope
 
