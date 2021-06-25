@@ -9,7 +9,7 @@ can be implemented as a sort of filtering on offers requested via the existing A
 
 ### Owner
 
-- ?
+- Patrick Heuget (ETT)
 
 ### Business Value
 
