@@ -3,7 +3,7 @@
 1. Review of final Scope of PI-3
 
 2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
-  - 
+   - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
 
 ## 2021-06-18 Meeting Minutes
 
