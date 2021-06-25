@@ -29,7 +29,7 @@ our solution *does take promotions into account while pricing*.
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-Support for marketing activities.
+Support for marketing activities by issuing promo code (promotion token).
 
 ### Leading Indicators
 
