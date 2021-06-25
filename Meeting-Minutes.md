@@ -1,6 +1,6 @@
 ## 2021-06-25 Meeting Minutes
 
-1. Review of final Scope of PI-3
+1. Review of final Scope of PI-3 + planning
 
 2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
    - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
