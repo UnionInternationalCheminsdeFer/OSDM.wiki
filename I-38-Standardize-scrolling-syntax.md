@@ -44,4 +44,8 @@ No questions by developers about how to implement scrolling.
 
 Implementation adheres to RFC 5988 (https://tools.ietf.org/html/rfc5988)
 
-### Specification Effort: EXTRA-SMALL
+### Next Step
+
+*HOME WORK*: Become a scrolling expert
+
+### Specification Effort: SMALL
