@@ -4,6 +4,7 @@ Add support to sell group reservations.
 
 ### Owner
 
+- Sören Meyer (DB)
 - Elisabeth Gilgen / Schlapbach Andreas (SBB)
   
 ### Business Value
