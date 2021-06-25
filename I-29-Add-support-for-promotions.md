@@ -43,7 +43,7 @@ Requested features by parties adopting OSDM.
 
 If the promocode is unknown to the receiving system it is ignored.
 
-### Analysis
+### Initial Analysis
 
 - Two or more parties agree on promocodes with a positive impact on the price (discount).
 - The promocode can then be passed it to the customers.
