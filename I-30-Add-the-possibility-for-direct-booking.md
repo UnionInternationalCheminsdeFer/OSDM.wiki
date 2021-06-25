@@ -53,4 +53,9 @@ Making a booking based on a set of parameters by-passing the offer step. So
 Other approach would be to calculate an offer based on these parameters, and 
 if it's unique directly book it.
 
+Would need some filters on the current API.
+
+*Next Step*: Understand the relevant parameters and sufficient criteria for 
+the booking.
+
 ### Specification Effort: MEDIUM
