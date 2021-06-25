@@ -44,4 +44,14 @@ Real time information is part of first implementations of OSDM.
 
 The inclusion of real time data must be optional.
 
-### Specification Effort: SMALL - MEDIUM
+### Scope
+
+- For each stop actual arrival and departure time as well as actual track.
+- For a vehicle indication planned *and actual* arrival time.
+- If supported buy tickets of delayed train tickets with departure time in the past..
+
+### Out of Scope
+
+- Informing customers about delayed trips.
+
+### Specification Effort: SMALL (documentation, adapting mocks)
