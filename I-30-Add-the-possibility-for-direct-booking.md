@@ -45,4 +45,12 @@ Feature is requested by expert user groups.
 
 Define behavior in case the offer request doesn't fully match.
 
+### Initial Analysis
+
+Making a booking based on a set of parameters by-passing the offer step. So
+`POST /bookings` either takes an offer id *or* a set of parameters.
+
+Other approach would be to calculate an offer based on these parameters, and 
+- if unique - book it.
+
 ### Specification Effort: MEDIUM
