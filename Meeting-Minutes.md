@@ -1,3 +1,10 @@
+## 2021-06-25 Meeting Minutes
+
+1. Review of final Scope of PI-3
+
+2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
+  - 
+
 ## 2021-06-18 Meeting Minutes
 
 1. Presentation of Amadeus' Work
