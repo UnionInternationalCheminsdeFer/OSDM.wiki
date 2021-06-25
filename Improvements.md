@@ -55,7 +55,7 @@
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
-- [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS memnbers)
+- [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members)
 
 
 ## Withdrawn Epics
