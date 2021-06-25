@@ -1,9 +1,13 @@
+## 2021-07-02 Meeting Minutes
+
+1. Resolve points emerging from the Hackathon of Amadeus & Sqills:
+   - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
+
 ## 2021-06-25 Meeting Minutes
 
 1. Review of final Scope of PI-3 + planning
 
-2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
-   - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
+> All the improvements have scoped for PI-3 have been discussed and initially analyzed.
 
 ## 2021-06-18 Meeting Minutes
 
