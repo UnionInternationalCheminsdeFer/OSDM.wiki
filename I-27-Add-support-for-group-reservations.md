@@ -52,6 +52,7 @@ support of group reservation by the OSDM standard.
 ### Initial Analysis
 
 - Open point: Named groups
-
+- Swiss Flow: If capacity is not available a process is started to organize more capacity and then compact to the customer
+  - ASC: Organize a small demo.
 
 ### Specification Effort: MIDDLE
