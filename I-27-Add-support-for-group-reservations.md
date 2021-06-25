@@ -27,7 +27,7 @@ our solution *allows to distribute a new segment of products*.
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-- Group reservartion are an important product for e.g. Swiss tourism.
+- Group reservation are an important product for e.g. Swiss tourism.
 
 ### Leading Indicators
 
@@ -49,6 +49,9 @@ transport in Switzerland. We have multiple partners interested in implementing
 OSDM in Q2/2021. In order for them to adopt OSDM they however require the
 support of group reservation by the OSDM standard.
 
-### Specification Effort
+### Initial Analysis
 
-*To estimate by technical experts*
+- Open point: Named groups
+
+
+### Specification Effort: MIDDLE
