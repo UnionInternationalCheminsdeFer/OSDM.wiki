@@ -34,7 +34,7 @@
 
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
-- [I-29 Add support for promotions](I-29-Adds-support-for-promotions) (DB, SBB)
+- [I-29 Add support for promotions](I-29-Add-support-for-promotions) (DB, SBB)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)
 
