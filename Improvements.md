@@ -47,16 +47,19 @@
 
 ## Scope for Later PIs
 
+### Epics
+
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
-- I-22 Better isolate non-passenger related functionalities & schemas (cars, trailers, etc.) (BENE)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 - [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members)
 
+### Enablers
+
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 
 ## Withdrawn Epics
 
