@@ -25,5 +25,6 @@ N/A
 
 N/A
 
-### Specification Effort: EXTRA-SMALLBranch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-40-Indicate-test-data-in-offline-data-exchange
+### Specification Effort: EXTRA-SMALL
+Branch: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/I-40-Indicate-test-data-in-offline-data-exchange
 
