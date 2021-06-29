@@ -51,3 +51,39 @@ Given the complexity of the structures and the time it took to manually validate
 - human errors
 
 A documentation with inconsistent examples may be more an hindrance that an help. How to ensure validation of the provided examples?
+
+# Seat Reservation distribution between Bileto (AVL) as provider and Cendis (OneTicket) as distributor
+
+**(Work in progress)** Sub-set of OSDM specification was provided by Bileto and implemented into OneTicket backend in order to distribute seat reservations to combine them with admissions issued by internal OneTicket system.
+
+## BLT-1: Inconsistent design of API to accept a Refund Offer
+
+Documented in [#204](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/204).
+
+## BLT-2 Offer vs Booking vs Fulfillment roles in model, allocation, expiration, status transition
+
+In order to match internal workflow to OSDM, we had to match resources and their statuses to perform the booking process. We were partially successful with [OSDM Models document](https://unioninternationalcheminsdefer.github.io/OSDM/spec/models/).
+
+BLT-2.1: First, we were unsure if, when Offer is provided, no query to actual capacity is performed into the inventory and no allocation from inventory is performed.
+
+BLT-2.2: Second, we were wondering if Offer and Booking share the same TTL validity and if Offer is the entity to bare the expiration timestamp.
+
+BLT-2.3: We also did not clearly understand from the specification in what step, the distributor confirms that the payment was successful. Out internal workflow requires explicit confirmation from the distributor about the payment. If that is any post-paid method such as invoice, we use “Remote Payment Method” for such case.
+
+BLT-2.4: We expected Offers to be short-lived object that can be discarded after the Booking confirmation and/or Fulfillment and Booking to contain all snapshot data. Having to retain and reference the Offer is not clear for us.
+
+## BLT-3: Fulfillment
+
+When producing paperless or A4 PDF representation of a Fulfillment, we were missing clear link between Fulfillment and snapshot data to render it on Fulfillment Document.
+
+There is `Fulfillment.offerParts` collection, however OfferPartReference is not usable as-is. It contains an `OfferPart.id` but API does not define a consolidated GET endpoint for OfferParts regardless of sub-class. To use GET endpoints for Admissions, Reservations, Ancillaries, Fees separately, OfferPartReference shoud have property such as resource type.
+
+Workaround was join all underlying data while querying from DB and do not walk through the API.
+
+## BLT-4: Ticket inspection
+
+We were uncertain which code/control number should be presented for ticket inspection and/or for customer enquiries/refunds.
+
+Initially we advised OneTicket to print `Booking.reference` onto their fulfillment documents (PDF or paper) but we later noticed the `Fulfillment.controlNumber` field.
+
+Should we also change `Fulfillment.status` to CHECKEDIN when the first inspection is performed, and data send to backend system? Are there any OSDM requirements how to handle multiple check-ins, or is it provider-specific?
