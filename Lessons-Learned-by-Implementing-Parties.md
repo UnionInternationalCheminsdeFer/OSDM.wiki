@@ -68,9 +68,14 @@ BLT-2.1: First, we were unsure if, when Offer is provided, no query to actual ca
 
 BLT-2.2: Second, we were wondering if Offer and Booking share the same TTL validity and if Offer is the entity to bare the expiration timestamp.
 
-BLT-2.3: We also did not clearly understand from the specification in what step, the distributor confirms that the payment was successful. Out internal workflow requires explicit confirmation from the distributor about the payment. If that is any post-paid method such as invoice, we use “Remote Payment Method” for such case.
+BLT-2.3: Offer vs Reservation validity. We expected Offer to carry sale validity (TTL of the Offer) and Reservation to carry the validity during the travel. However, it is opposite. This results in situation when we put Reservation into Booking, Reservation validity is in the past, however its Offer carries its correct validity presented during ticket inspection. Excerpt from Swagger:
 
-BLT-2.4: We expected Offers to be short-lived object that can be discarded after the Booking confirmation and/or Fulfillment and Booking to contain all snapshot data. Having to retain and reference the Offer is not clear for us.
+* `Offer.validFrom`/`validTo`: _Defines the minimum validity period of the trip booked, meaning the period during which it will be possible to travel with the fulfillments for this offer._
+* `Reservation.CommonOfferPartAttributes.validFrom`/`validTo`: _Validity of offer towards passenger_
+
+BLT-2.4: We also did not clearly understand from the specification in what step, the distributor confirms that the payment was successful. Out internal workflow requires explicit confirmation from the distributor about the payment. If that is any post-paid method such as invoice, we use “Remote Payment Method” for such case.
+
+BLT-2.5: We expected Offers to be short-lived object that can be discarded after the Booking confirmation and/or Fulfillment and Booking to contain all snapshot data. Having to retain and reference the Offer is not clear for us.
 
 ## BLT-3: Fulfillment
 
