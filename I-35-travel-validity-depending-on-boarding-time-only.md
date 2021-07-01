@@ -8,6 +8,8 @@ E.g. Eurail tickets on specific night trains where the Eurail ticket must be val
 
 The current travel validity constraint of a fare can not express this rule.
 
+This improvement is needed for the *Offline OSDM only*.
+
 ### Owner
 
 - Clemens Gantert / Eurail
