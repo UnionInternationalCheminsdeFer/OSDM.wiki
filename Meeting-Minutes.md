@@ -6,6 +6,9 @@
 2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
    - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
 
+3. Work on I-4 and I-8
+   - See Excel for comparison.
+
 ## 2021-06-25 Meeting Minutes
 
 1. Review of final Scope of PI-3 + planning
