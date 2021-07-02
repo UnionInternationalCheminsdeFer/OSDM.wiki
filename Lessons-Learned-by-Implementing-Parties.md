@@ -38,16 +38,27 @@ Two options:
 ### number or line: one of the two mandatory?
 Can we say in the description that either vehicle number of line number must be mandatory?
 
+> Clarify this in description to be tested in certification
+
 ### can serviceBrand be mandatory?
 
+> Yes.
+
 ## carrierName in offer.offerSummary.overallServiceClass
+
 Attribute name is a bit misleading and induces to return in this field the name of the carrier, while it's expected to convey the service class name given by the carrier.
+
+> Rename `carrierName` to `name`
 
 ## Admission.isReservationRequired
 Is this attribute necessary? In an offer there is already the possibility to specify a mandatory reservation.
 
+> Remove to `isReservationRequired`
+
 ## isRefundable isExchangeable
 to which extent an offer can be returned as isRefundable=yes isExchangeable=yes? Shall we give recommendation?
+
+
 
 ## globalFlexibility, globalComfortClass, GlobalTravelClass
 The semantic deserves some explanation.
