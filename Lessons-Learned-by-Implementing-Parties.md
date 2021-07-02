@@ -32,6 +32,8 @@ Two options:
 1. clearly document obligation to return passenger id despite its optionality in the grammar.
 2. replace passenger structure by mandatory passenger ID. Not HATEOAS, but highly effective.
 
+> Passenger is replaced by its PassengerId
+
 ## segment.vehicle 
 ### number or line: one of the two mandatory?
 Can we say in the description that either vehicle number of line number must be mandatory?
