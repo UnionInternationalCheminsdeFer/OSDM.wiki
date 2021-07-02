@@ -37,6 +37,7 @@
 - [I-29 Add support for promotions](I-29-Add-support-for-promotions) (DB, SBB)
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB)
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)
+- [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members) **designed and implemented 2021-07-01**
 
 ### Enablers
 
@@ -55,7 +56,7 @@
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
-- [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members)
+
 
 ### Enablers
 
