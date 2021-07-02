@@ -18,8 +18,12 @@ This field is expected to be used only at shopping time, for the API client to b
 ### abstract
 Mandatory in the grammar, however not meaningful as input attribute.
 
+> Optional
+
 ### links
 Mandatory in the grammar, however not meaningful as input attribute.
+
+> Optional
 
 ### passengers in commonOfferPartAttributes
 The whole passenger structure is part of commonOfferPartAttributes (with mandatory links and abstract), however in a shopping reply the only necessary information at this level is the passenger resource ID. Passengers with full details (in particular external references) are already in the tripOffer resource, the only verb that would not self-contain passenger information is GET /offers/{offerId}. 
