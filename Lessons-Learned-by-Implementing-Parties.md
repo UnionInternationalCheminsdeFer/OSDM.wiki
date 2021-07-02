@@ -11,7 +11,9 @@ It could be worth to also document that it is expected that offers with optional
 
 ## passenger information
 ### external references
-This field is expected to be used only at shopping time, for the API client to be able to reconcile the passengers from the request with those in the reply without complex logic. However the grammar supports it in every step. It's a good point for the API user, but only if all railways implement it in the same way. Can we say that support is mandatory if received at shopping time? At least for the shopping step?
+This field is expected to be used only at shopping time, for the API client to be able to reconcile the passengers from the request with those in the reply without complex logic. However the grammar supports it in every step. It's a good point for the API user, but only if all railways implement it in the same way. Can we say that support is mandatory if received at offer time? At least for the shopping step?
+
+> Clarify in documentation that mandatory at offer time and test in verification process.
 
 ### abstract
 Mandatory in the grammar, however not meaningful as input attribute.
