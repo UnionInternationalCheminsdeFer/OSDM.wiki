@@ -53,23 +53,33 @@ Attribute name is a bit misleading and induces to return in this field the name 
 ## Admission.isReservationRequired
 Is this attribute necessary? In an offer there is already the possibility to specify a mandatory reservation.
 
-> Remove to `isReservationRequired`
+> Remove `isReservationRequired`
 
-## isRefundable isExchangeable
-to which extent an offer can be returned as isRefundable=yes isExchangeable=yes? Shall we give recommendation?
+## `refundable` `exchangeable`
+to which extent an offer can be returned as `refundable=yes` `exchangeable=yes`? Shall we give recommendation?
 
+> Define `refundable=YES`: "Refundable without a fee before the day of departure"
+> define `refundable=NO`: "Not refundable or with a 100% fee"
 
+> Define `exchangable=YES` : "Exchangable without a fee before departure"
 
-## globalFlexibility, globalComfortClass, GlobalTravelClass
+## `overallFlexibility`, `overallComfortClass`, `overallServiceClass`
+
 The semantic deserves some explanation.
-globalFlexibility is mandatory, the only one, but at booking time overall attributes are not meaningful (offerSummary in its entirety is not meaningful).
+
+`overallFlexibility` is mandatory, the only one, but at booking time overall attributes are not meaningful (offerSummary in its entirety is not meaningful).
+
+> Document semantics of `overall`: It expresses the intended service 
 
 ## Reliability of hand-generated mocks
+
 Given the complexity of the structures and the time it took to manually validate in Amadeus the responses received from the Sqills prototype, I (Elisa - this is a personal opinion not discussed with Sqills) am a bit doubtful about the idea of splitting the work of manually generating mocks. In particular I fear:
 - differences in interpretations
 - human errors
 
 A documentation with inconsistent examples may be more an hindrance that an help. How to ensure validation of the provided examples?
+
+> Sqills kindly provides more data for others to generate the mocked data.
 
 # Seat Reservation distribution between Bileto (AVL) as provider and Cendis (OneTicket) as distributor
 
