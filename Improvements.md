@@ -27,6 +27,7 @@
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (UIC/CIT) **designed 2021-03-19**
 - [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
+- [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction) **designed**
 
 ## Scope of PI-3
 
@@ -54,7 +55,6 @@
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only)
-- [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction)
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 
 
