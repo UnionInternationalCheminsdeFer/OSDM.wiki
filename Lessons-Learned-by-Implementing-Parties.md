@@ -89,6 +89,8 @@ A documentation with inconsistent examples may be more an hindrance that an help
 
 Documented in [#204](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/204).
 
+> `confirmedRefundOfferId` is strange indeed
+
 ## BLT-2 Offer vs Booking vs Fulfillment roles in model, allocation, expiration, status transition
 
 In order to match internal workflow to OSDM, we had to match resources and their statuses to perform the booking process. We were partially successful with [OSDM Models document](https://unioninternationalcheminsdefer.github.io/OSDM/spec/models/).
