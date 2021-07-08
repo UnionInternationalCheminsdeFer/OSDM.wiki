@@ -123,3 +123,11 @@ We were uncertain which code/control number should be presented for ticket inspe
 Initially we advised OneTicket to print `Booking.reference` onto their fulfillment documents (PDF or paper) but we later noticed the `Fulfillment.controlNumber` field.
 
 Should we also change `Fulfillment.status` to CHECKEDIN when the first inspection is performed, and data send to backend system? Are there any OSDM requirements how to handle multiple check-ins, or is it provider-specific?
+
+## BLT-5: HTTP response on DELETE operation
+
+Was `HTTP 410 Gone` considered as success response on delete operations, e.g. `DELETE /booking/{{bookingId}}`? This could also help differ response on first and consecutive deletion request when confirmed Booking is being deleted by distributor for a reason.
+
+## BLT-6: Cascade on deletion
+
+Does deletion of a Booking cascades the delete operation onto Offers? There is not a separate deletion API endpoint to delete offers if the distributor wishes to clean-up unfinished transactions.
