@@ -1,3 +1,9 @@
+## 2021-07-09 Meeting Minutes
+
+1. Short update on UIC's PES meeting
+2. Initial landing of OJP patch
+3. Resolve open remaining open points 
+
 ## 2021-07-02 Meeting Minutes
 
 1. Start using Kanban to address open issues
