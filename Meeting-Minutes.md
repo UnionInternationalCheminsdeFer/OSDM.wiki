@@ -1,8 +1,17 @@
+## 2021-07-16 Meeting Minutes
+1. Resolve open remaining open points 
+
 ## 2021-07-09 Meeting Minutes
 
 1. Short update on UIC's PES meeting
+
+> Scope was formally endorsed by PES
+
 2. Initial landing of OJP patch
-3. Resolve open remaining open points 
+
+> See: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ojp-merge
+
+> Please report issue on Github.
 
 ## 2021-07-02 Meeting Minutes
 
