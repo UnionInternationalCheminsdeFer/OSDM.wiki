@@ -131,3 +131,7 @@ Was `HTTP 410 Gone` considered as success response on delete operations, e.g. `D
 ## BLT-6: Cascade on deletion
 
 Does deletion of a Booking cascades the delete operation onto Offers? There is not a separate deletion API endpoint to delete offers if the distributor wishes to clean-up unfinished transactions.
+
+## BLT-7: Ambiguous examples and documentation of Vehicle.serviceBrand
+
+Documented in [#211](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/211).
