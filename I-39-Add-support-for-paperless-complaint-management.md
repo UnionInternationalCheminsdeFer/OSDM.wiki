@@ -6,7 +6,10 @@ Submission of complaint according to (EU) 2021/782.
 
 It must be possible to submit a claim for a booking or parts of it (e.g. in case of a return trip) where the service has not been provided as promissed. This includes:
 
-* Delays of trains (Note: In case the train was not restricted to specific trains this includes also trains which were not mentioned in the trip of the booking)
+* Delays of trains
+ * Note: In case the train was not restricted to specific trains this includes also trains which were not mentioned in the trip of the booking
+ * Cancelled trains
+ * abandoned travel in case of a return trip
 * Service derogation (e.g. first class not available, ...)
 
 It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via UIC 90918-4)
