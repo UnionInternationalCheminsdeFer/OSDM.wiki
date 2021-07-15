@@ -8,7 +8,7 @@ It must be possible to submit a claim for a booking or parts of it (e.g. in case
 
 * Delays of trains
 >  * In case the train was not restricted to specific trains this includes also trains which were not mentioned in the trip of the booking
->  * Cancelled trains
+>  * A description of the cause is needed delayed trains inkl. the delay, missed connections, Cancelled trains,...
 >  * abandoned travel in case of a return trip
 * Service derogation (e.g. first class not available, ...)
 
