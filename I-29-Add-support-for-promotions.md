@@ -49,6 +49,27 @@ If the promocode is unknown/invalid to the receiving system it is ignored. Addit
 - The promocode can then be passed it to the customers.
 - If the customer adds the promo code to an offer request and its valid, it must be taken into account for price calculation.
 
+### Detailed Analysis
+
+```
+PromoCode:
+  type: object
+  properties:
+    code:
+      type: string
+      example: "VALATINE30%"
+    issuer:
+      type: string
+      example: ""
+```
+
+In request:
+- Add `OfferSearchCriteria.promoCodes` as an array  
+
+In response:
+- Rename `CommonOfferPartAttributes.reductionsApplied` to `CommonOfferPartAttributes.reductionCardsApplied`
+- Add `CommonOfferPartAttributes.promoCodesApplied` as an array
+
 ### Out of scope
 
 Issuing of promotions, promotion management.
