@@ -18,6 +18,3 @@ The following increments are planned:
 - `PI-1` (11.02.2021): delivered in V.1.1
 - `PI-2` (24.06.2021): work in progress for V.1.2
 - `PI-3` (28.10.2021)
-
-  
-

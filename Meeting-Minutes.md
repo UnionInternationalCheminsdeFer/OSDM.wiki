@@ -1,8 +1,12 @@
 ## 2021-07-16 Meeting Minutes
 
-1. Resolve remaining open points
-2. Discuss OJP review results
-3. Add support for promotions (I-29)
+1. Feedback
+
+![OJP-Workings](images/Feedback-OJP-WorkingGroup.gif)
+
+2. Resolve remaining open points
+3. Discuss OJP review results
+4. Add support for promotions (I-29)
 
 ## 2021-07-09 Meeting Minutes
 
