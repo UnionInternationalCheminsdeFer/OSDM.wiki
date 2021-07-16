@@ -4,8 +4,15 @@
 
 ![OJP-Workings](images/Feedback-OJP-WorkingGroup.gif)
 
-2. Resolve remaining open points
-3. Discuss OJP review results
+2. Discuss OJP review results
+
+> Roland & Nicolas:
+> - Make it less ambiguous
+> - Remove oneOf/allOf/anyOf - preferably by using 
+> - Code list for station codes
+
+3. Resolve remaining open points
+
 4. Add support for promotions (I-29)
 
 ## 2021-07-09 Meeting Minutes
