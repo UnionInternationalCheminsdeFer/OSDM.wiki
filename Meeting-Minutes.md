@@ -1,5 +1,6 @@
 ## 2021-07-16 Meeting Minutes
-1. Resolve open remaining open points 
+1. Resolve remaining open points
+2. Add support for promotions (I-29)
 
 ## 2021-07-09 Meeting Minutes
 
