@@ -91,6 +91,8 @@ Documented in [#204](https://github.com/UnionInternationalCheminsdeFer/OSDM/issu
 
 > `confirmedRefundOfferId` is strange indeed
 
+> Fix: pass in state to be changed in body.
+
 ## BLT-2 Offer vs Booking vs Fulfillment roles in model, allocation, expiration, status transition
 
 In order to match internal workflow to OSDM, we had to match resources and their statuses to perform the booking process. We were partially successful with [OSDM Models document](https://unioninternationalcheminsdefer.github.io/OSDM/spec/models/).
@@ -104,17 +106,22 @@ BLT-2.3: Offer vs Reservation validity. We expected Offer to carry sale validity
 * `Offer.validFrom`/`validTo`: _Defines the minimum validity period of the trip booked, meaning the period during which it will be possible to travel with the fulfillments for this offer._
 * `Reservation.CommonOfferPartAttributes.validFrom`/`validTo`: _Validity of offer towards passenger_
 
+> Add an optional attribute to indicate how long an offer's price is guaranteed to be available (if the underlying system supports it) 
+
 BLT-2.4: We also did not clearly understand from the specification in what step, the distributor confirms that the payment was successful. Out internal workflow requires explicit confirmation from the distributor about the payment. If that is any post-paid method such as invoice, we use “Remote Payment Method” for such case.
 
 BLT-2.5: We expected Offers to be short-lived object that can be discarded after the Booking confirmation and/or Fulfillment and Booking to contain all snapshot data. Having to retain and reference the Offer is not clear for us.
 
+
 ## BLT-3: Fulfillment
 
-When producing paperless or A4 PDF representation of a Fulfillment, we were missing clear link between Fulfillment and snapshot data to render it on Fulfillment Document.
+When producing paperless or A4 PDF representation of a `Fulfillment`, we were missing clear link between `Fulfillment` and snapshot data to render it on Fulfillment Document.
 
 There is `Fulfillment.offerParts` collection, however OfferPartReference is not usable as-is. It contains an `OfferPart.id` but API does not define a consolidated GET endpoint for OfferParts regardless of sub-class. To use GET endpoints for Admissions, Reservations, Ancillaries, Fees separately, OfferPartReference shoud have property such as resource type.
 
 Workaround was join all underlying data while querying from DB and do not walk through the API.
+
+> Needs fixing, Nicolas does the patch.
 
 ## BLT-4: Ticket inspection
 
