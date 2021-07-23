@@ -1,3 +1,9 @@
+## 2021-07-23 Meeting Minutes
+
+1. Small demo by SBB
+2. Work on patches & questions
+3. Finalizing support for promotions (I-29)
+
 ## 2021-07-16 Meeting Minutes
 
 1. Feedback
