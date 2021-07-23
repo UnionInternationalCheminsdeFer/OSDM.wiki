@@ -4,6 +4,15 @@
 2. Work on patches & questions
 3. Finalizing support for promotions (I-29)
 
+ 
+*PromotionCode*: 
+  - Token that reduces the price at pre-booking time OR
+  - Token that reduces the price at shopping time OR
+  - Token to receivce offers that are not available without it.
+
+*Voucher*: Token that reduces the price at payment time
+
+
 ## 2021-07-16 Meeting Minutes
 
 1. Feedback
