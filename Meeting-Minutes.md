@@ -1,8 +1,8 @@
 ## 2021-07-30 Meeting Minutes
 
 Topics needed to clarify
-- Eliza
-- How to 
+- do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
+- How to process a request for reaccommodations in case of missed connection and through ticket?
 
 
 ## 2021-07-23 Meeting Minutes
