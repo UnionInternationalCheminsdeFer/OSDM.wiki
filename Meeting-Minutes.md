@@ -1,3 +1,10 @@
+## 2021-07-30 Meeting Minutes
+
+Topics needed to clarify
+- Eliza
+- How to 
+
+
 ## 2021-07-23 Meeting Minutes
 
 1. Small demo by SBB
