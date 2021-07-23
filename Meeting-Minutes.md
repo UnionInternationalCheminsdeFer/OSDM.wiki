@@ -4,7 +4,7 @@ Topics needed to clarify
 - do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
 - How to process a request for reaccommodations in case of missed connection and through ticket?
 
-h1. Summer August 27th 2021
+# Summer Holiday until August 27th 2021
 
 ## 2021-07-23 Meeting Minutes
 
