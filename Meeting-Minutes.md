@@ -1,10 +1,10 @@
 ## 2021-08-27 Meeting Minutes
 
-Topics needed to clarify
-- do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
-- How to process a request for reaccommodations in case of missed connection and through ticket?
+- A Gentle Introduction to OSDM
+- Organize merge of OSDM patch
+- Work on I-30 
 
-# Summer Holiday until August 27th 2021
+## Summer Holiday
 
 ## 2021-07-23 Meeting Minutes
 
