@@ -1,6 +1,6 @@
 ## 2021-08-27 Meeting Minutes
 
-- Demo of Biletto
+- Demo of Biletto by Josef
 - A Gentle Introduction to OSDM
 - Organize merge of OSDM patch
 - Work on I-30 
