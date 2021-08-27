@@ -1,7 +1,17 @@
 ## 2021-08-27 Meeting Minutes
 
 - Demo of Biletto by Josef
+
+> First system to be live! 
+
+- Koffi-Frederic Konan
+
+> Welcome on board!
+
 - A Gentle Introduction to OSDM
+
+>
+
 - Organize merge of OJP OSDM patch
 - Work on I-30 
 - Open Topics
