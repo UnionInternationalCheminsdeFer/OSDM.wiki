@@ -18,6 +18,15 @@
 
 - Work on I-30 
 
+> Two aspects need to be taken into accoout:
+>  1. Speedup for experts
+>  2. Reduced look to book ratio
+>
+> If offers are "reusable" a distributor needs to search for offers once, but then can cache these offers. T
+> Thus for the next bookings of the offers can be directly booked.
+>
+> Special offers (e.g. "Bundeswehr", "L'égion étrangere", "Vote in Italia") are modelled as promoCodes. 
+> *Important*: A allocator needs to check whether the requesting party is allowed to offer such special offers.
 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
