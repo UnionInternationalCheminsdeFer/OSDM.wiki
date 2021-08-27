@@ -9,7 +9,7 @@
 
 > First system to be live! 
 
-- Koffi-Frederic Konan
+- Introduction of Koffi-Frederic Konan
 
 > Welcome on board!
 
