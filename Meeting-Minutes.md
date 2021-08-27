@@ -27,10 +27,14 @@
 >  1. Speedup for experts
 >  2. Reduced look to book ratio
 >
-> If offers are "reusable" a distributor needs to search for offers once, but then can cache these offers.
-> Thus for the next bookings of the offers can be directly booked.
+> If offers are *reusable* a distributor needs to search for offers once, but then can cache these offers (equivalent passenger type 
+> (age category and reductions), same itinenary (same trains, same date), same product). The price can possibly change at booking time.
 >
-> Special offers (e.g. "Bundeswehr", "L'égion étrangere", "Vote in Italia") are modelled as promoCodes. 
+> Especially if offers are not train bound / trip bound offers are reusable.
+>
+> Todo: @Eliza adds a documentation and sequence diagram.
+>
+> Special offers (e.g. "Bundeswehr", "Légion étrangère", "Vote in Italia") are modelled as promoCodes. 
 > *Important*: A allocator needs to check whether the requesting party is *authorized* to offer such special offers.
 
 - Open Topics
