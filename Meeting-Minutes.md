@@ -2,7 +2,7 @@
 
 - Demo of Biletto by Josef
 - A Gentle Introduction to OSDM
-- Organize merge of OSDM patch
+- Organize merge of OJP OSDM patch
 - Work on I-30 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
