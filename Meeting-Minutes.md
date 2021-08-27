@@ -10,10 +10,15 @@
 
 - A Gentle Introduction to OSDM
 
->
+> Please review [Gentle Introduction to OSDM](https://unioninternationalcheminsdefer.github.io/OSDM/getting-started/)
 
 - Organize merge of OJP OSDM patch
+
+> Workshop next week.
+
 - Work on I-30 
+
+
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
   - Do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
