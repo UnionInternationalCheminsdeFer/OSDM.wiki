@@ -22,7 +22,7 @@
 >  1. Speedup for experts
 >  2. Reduced look to book ratio
 >
-> If offers are "reusable" a distributor needs to search for offers once, but then can cache these offers. T
+> If offers are "reusable" a distributor needs to search for offers once, but then can cache these offers.
 > Thus for the next bookings of the offers can be directly booked.
 >
 > Special offers (e.g. "Bundeswehr", "L'égion étrangere", "Vote in Italia") are modelled as promoCodes. 
