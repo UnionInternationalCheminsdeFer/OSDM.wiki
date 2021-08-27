@@ -26,7 +26,7 @@
 > Thus for the next bookings of the offers can be directly booked.
 >
 > Special offers (e.g. "Bundeswehr", "L'égion étrangere", "Vote in Italia") are modelled as promoCodes. 
-> *Important*: A allocator needs to check whether the requesting party is allowed to offer such special offers.
+> *Important*: A allocator needs to check whether the requesting party is *authorizaed* to offer such special offers.
 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
