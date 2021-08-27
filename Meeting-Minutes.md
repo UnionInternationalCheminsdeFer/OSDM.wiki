@@ -1,13 +1,12 @@
 ## 2021-08-27 Meeting Minutes
 
+- Demo of Biletto
 - A Gentle Introduction to OSDM
 - Organize merge of OSDM patch
 - Work on I-30 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
   - Do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
-
-
 
 ## Summer Holiday
 
