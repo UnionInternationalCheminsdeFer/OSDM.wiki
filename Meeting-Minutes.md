@@ -1,7 +1,11 @@
+## 2021-09-10 Meeting Minutes
+
+ - Finally finalize OJP
+ - Holiday ASC 
 
 ## 2021-09-03 Meeting Minutes
 
--  Address Authorization
+-  Work om OJP patch
 
 ## 2021-08-27 Meeting Minutes
 
