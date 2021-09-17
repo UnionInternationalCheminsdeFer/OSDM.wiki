@@ -1,3 +1,39 @@
+## 2021-09-17 Meeting Minutes
+
+* Review Enablers changes
+** cf https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/224
+** What's next
+*** remove version in links
+*** add title in links
+*** service arrival in timed leg intermediate stops cannot be mandatory (not specified when you cannot step out of the train
+
+*** URNs code, codelist => domain:codelist:code => URN:STTN:UIC:880001 => go for it
+**** update swagger
+**** update codelist page & documentation
+**** can we allow default for both domain and codelist so that only a code is actually needed and still call this a urn ? Would make it compatible with current data structure of the offline OSDM, which can be desirable at first. We could make this possible without "advertising" for it in the standard documentation
+
+*** idempotent post, patch and put
+**** We do not want it on offers 
+**** We may want it on post /booking (to be discussed cf re-usable offers etc)
+**** We probably want that on most "change" operations (post subresource, puts and patches) => is mostly documentation
+**** raises up the concurrency and last resource version discusions (cf etags and use of if-match if-none-exists etc) => todo nicolas
+
+*** Make embeds a parameter in POST as well
+**** No we decide to keep it where they are (at the momoent there are never query parameters to our posts)
+
+*** Add train number as a trip search criteria. ?
+**** agreement to add it, to be understood as "returns connections that contain that train number" (as opposed to connections that *only* contains that train number.
+**** check what OJP does about this 
+**** could later evolve to a list of trains but this implies further discussions on interpretatino (is it and, or, x-or ?)
+ 
+4.How to add reduction cards to the code list
+Proposal: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
+
+6.Trips a lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
+
+8.Vehicle
+Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
+
 ## 2021-09-10 Meeting Minutes
 
  - Finally finalize OJP
