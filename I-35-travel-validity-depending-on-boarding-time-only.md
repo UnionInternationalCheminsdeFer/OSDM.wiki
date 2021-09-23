@@ -13,7 +13,7 @@ This improvement is needed for the *Offline OSDM only*.
 ### Owner
 
 - Clemens Gantert / Eurail
-- The change was discussed and requested for ticket control IRS90918-4
+- The change was discussed and accepted for ticket control IRS90918-4 and barcode IRS90918-9
   
 ### Business Value
 
