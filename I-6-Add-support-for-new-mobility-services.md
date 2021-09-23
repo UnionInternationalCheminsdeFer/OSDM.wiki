@@ -2,28 +2,17 @@
 
 ### Description
 
-One sentence that expresses the improvement.
+- Support booking of on demand services or linking with MAAS APIs
+- Support of acccount based travel
 
 ### Owner
 
-- Business Owner 1
-- ...
+- UIC D2D project
 
 ### Business Value
 
-For *customers*
+- Sales including the last mile via on demand servcies.
 
-who *do something*
-
-the *solution*
-
-is a *something – the ‘how’*
-
-that *provides this value*
-
-unlike *competitor, current solution or non-existing solution*
-
-our solution *does something better — the ‘why’*.
 
 ### Business Outcomes
 
