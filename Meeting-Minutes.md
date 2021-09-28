@@ -30,9 +30,9 @@
 
 Proposal: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
 
-** OK as a principle, the question is how to spread the codes
-*** since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
-*** a publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
+* OK as a principle, the question is how to spread the codes
+* Since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
+* A publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
 
 6. Trips
 A lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
