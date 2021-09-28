@@ -2,7 +2,9 @@
 
 * Review Enablers changes
 ** cf https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/224
+
 ** What's next
+
 *** remove version in links
 *** add title in links
 *** service arrival in timed leg intermediate stops cannot be mandatory (not specified when you cannot step out of the train
