@@ -27,16 +27,22 @@
 **** could later evolve to a list of trains but this implies further discussions on interpretatino (is it and, or, x-or ?)
  
 4.How to add reduction cards to the code list
+
 Proposal: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
+
 ** OK as a principle, the question is how to spread the codes
 *** since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
-*** a publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => shoould be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
+*** a publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
 
-6.Trips a lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
+6.Trips
+A lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
+
 => with the evolution via other changes, this issue is now resolved
 
 8.Vehicle
+
 Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
+
 => the publishedservice name can be used for line information
 => still need to change trainnumber into number (might be something else than a train)
 
