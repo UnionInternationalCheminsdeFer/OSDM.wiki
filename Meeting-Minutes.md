@@ -1,3 +1,15 @@
+## 2021-10-01 Meeting Minutes
+
+- State of PI 3
+  - Todo update documentation
+- Functional question: How to find coach layouts for a given vehicle in a trip
+- Small Improvement: Add a trip as a search criteria (feedback from SBB)
+  - Todo: Define when two trips match.
+
+## 2021-09-24 Meeting Minutes
+
+??
+
 ## 2021-09-17 Meeting Minutes
 
 * Review Enablers changes
