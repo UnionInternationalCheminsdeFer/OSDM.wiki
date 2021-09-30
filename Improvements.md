@@ -31,7 +31,7 @@
 
 ## Scope of PI-3
 
-### Epics
+### Epics PI-3
 
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB)
@@ -40,44 +40,42 @@
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)  **designed**
 - [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members) **designed and implemented 2021-07-01**
 
-### Enablers
+### Enablers PI-3
 
 - [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB, Sqills, BENE)
 - [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
 
+## Scope of PI-4 (proposed)
+
+### Epics PI-4
+
+- [I-39 Add support for paperless complaint management (Offline only)](I-39-Add-support-for-paperless-complaint-management)
+- [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)
+- [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare (Offline only)](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SB, DB)
+- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)
+- [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB)
+
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC D2D Project **to be discussed**)
+
+### Enablers PI-4
+
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
+
 ## Scope for Later PIs
 
 ### Epics
 
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC D2D Project)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
-- [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)
-- [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
-- [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SB, DB)
-- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)
-- [I-43 free included passengers should defined for a passenger constraint, not only a traveller type](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB)
-
 
 ### Enablers
 
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 
-## Withdrawn Epics
+## Epics Withdrawn
 
 - I-21 Add support to support zone-based offer (SBB)
 - I-10 Add support for offers only spanning part of a trip (SBB)
-
-## Tasks to consider when committing an improvement
-
-- Update `requirements.md` and `business.capabilites.md`:
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/requirements.md
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/business-capabilities.md
-- Update figures in PUML
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/gh-pages/images
-- Update specification, online and offline:
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.2.0-rc/OSDM-online-api-v1.2.0-rc.yml
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/master/specification/v1.2.0-rc/OSDM-offline-model-v1.2.0-rc.json

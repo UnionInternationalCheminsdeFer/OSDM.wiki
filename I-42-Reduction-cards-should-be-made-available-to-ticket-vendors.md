@@ -9,15 +9,15 @@ The OSDM platform might make the reduction cards available.
 ### Owner
 
 - Clemens Gantert (UIC)
-- Patrick Heuget (Amadeus)
+- Patrick Heuget / Koffi-Frédéric Konan (Amadeus)
 
 ### Business Value
 
-Customer cards are available to ticket vendoes to be used for selecting the crads for requests and in customer profiles.
+Customer cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
 
 ### Business Outcomes
 
-Customer cards are available to ticket vendoes to be used for selecting the crads for requests and in customer profiles.
+Customer cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
 
 ### Leading Indicators
 
@@ -27,4 +27,4 @@ N/A
 
 N/A
 
-Specification Effort: 
+Specification Effort:
