@@ -51,7 +51,7 @@
 
 ### Epics PI-4
 
-- [I-39 Add support for paperless complaint management (Offline only)](I-39-Add-support-for-paperless-complaint-management)
+- [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)
 - [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare (Offline only)](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SB, DB)
 - [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)
