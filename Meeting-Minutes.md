@@ -3,9 +3,11 @@
 - Merge #226
 - State of PI 3
   - Todo update documentation
-- Functional question: How to find coach layouts for a given vehicle in a trip
-- Small Improvement: Add a trip as a search criteria (feedback from SBB)
-  - Todo: Define when two trips match.
+  - Add vehicle filter (done)
+  - Add idempotency headers (@Nicolas)
+  - Fix coachLayout semantics (@Clemens)
+  - Define when two trips are identically from the point of view of offer search-
+
 
 ## 2021-09-24 Meeting Minutes
 
