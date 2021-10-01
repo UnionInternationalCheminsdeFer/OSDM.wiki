@@ -1,3 +1,8 @@
+## 2021-10-08 Meeting Minutes
+
+- Clarify when two trips are identical.
+- Finalize groups
+
 ## 2021-10-01 Meeting Minutes
 
 - Merge #226
@@ -6,8 +11,8 @@
   - Add vehicle filter (done)
   - Add idempotency headers (@Nicolas)
   - Fix coachLayout semantics (@Clemens)
-  - Define when two trips are identically from the point of view of offer search-
-
+  - Define when two trips are identically from the point of view of offer search
+- Info PES: 26.-27.11.
 
 ## 2021-09-24 Meeting Minutes
 
