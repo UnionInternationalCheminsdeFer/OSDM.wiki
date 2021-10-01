@@ -43,8 +43,8 @@
 ### Enablers PI-3
 
 - [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB, Sqills, BENE)
-- [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB)
-- [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
+- [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB) **designed**
+- [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB) **designed**
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
 
 ## Scope of PI-4 (proposed)
