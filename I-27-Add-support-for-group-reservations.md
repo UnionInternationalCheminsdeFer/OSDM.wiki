@@ -55,4 +55,29 @@ support of group reservation by the OSDM standard.
 - Swiss Flow: If capacity is not available a process is started to organize more capacity and then compact to the customer
   - ASC: Organize a small demo.
 
+- Billeto
+  - Group pricing per default, one fulfillement for the whole group
+
+- Sqills
+ - Customer: group leader (could but must not be a passenger).
+ - Number of passengers steers whether group tarifs
+
+- DB:
+ - Offer request can be sent even if train is not yet scheduled
+ - Distinction between who picks up the tickets and the one who bought it
+
+- SBB
+ - Offer request can be sent even if train is not prepared yet
+ - Touristic scenario: Train's can be booked 1 year in advance, group leader get's informed a month in advance when the
+
+- Amadeus:
+ - In air the booking horizon is one year. Extending the horizon to rail would be of great benefit.
+ - Amadeus' booker is Sqills' customer
+
+### Impact on OSDM
+- Add roles to passenger or define a customer/booker (which is not part of passenger as he/she doesn't travel)
+- Add new state to booking ("booking to be confirmed")
+- Implies confirmation mechanism, which confirms booking and sends fulfillement to customer/booker
+
+
 ### Specification Effort: MIDDLE
