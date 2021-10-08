@@ -56,8 +56,7 @@
 - [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare (Offline only)](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SBB, DB)
 - [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB)
-
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC D2D Project **to be discussed**)
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project **to be discussed**)
 
 ### Enablers PI-4
 
