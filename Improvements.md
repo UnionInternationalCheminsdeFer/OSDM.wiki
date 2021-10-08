@@ -65,6 +65,7 @@
 - Validation test set
 - Documentation update
 - Security review
+- Model hardening with edge cases (non-happy flows) 
 
 ## Scope for Later PIs
 
