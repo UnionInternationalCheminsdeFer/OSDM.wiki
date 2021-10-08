@@ -61,6 +61,10 @@
 ### Enablers PI-4
 
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
+- Establish Certification Process (PATRIC group)
+- Validation test set
+- Documentation update
+- Security review
 
 ## Scope for Later PIs
 
