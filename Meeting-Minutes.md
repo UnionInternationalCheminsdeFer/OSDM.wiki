@@ -7,7 +7,8 @@
 
 ## 2021-10-01 Meeting Minutes
 
-- Merge #226
+- Discuss #227
+> Decision: you can search an offer either by OfferSerchCriteria, a list of trips or a list of tripIds. In all cases you have to indicate which part of the trip should be priced. Both need to be passed in as a pair, e.g (trip, sub trip to price).
 - State of PI 3
   - Todo update documentation
   - Add vehicle filter (done)
