@@ -33,7 +33,7 @@ our solution *allows to distribute a new segment of products*.
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-- A group reservation to [Top of Europe](https://www.jungfrau.ch/de-ch/jungfraujoch-top-of-europe/) is sold in 2021.
+- A group reservation to [Top of Europe](https://www.jungfrau.ch/de-ch/jungfraujoch-top-of-europe/) is sold in 2022.
 
 ### Nonfunctional Requirements
 
