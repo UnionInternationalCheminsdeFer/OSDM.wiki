@@ -8,6 +8,7 @@ The OSDM platform might make the reduction cards available.
 
 ### Owner
 
+- Klaus Kovar (öBB)
 - Clemens Gantert (UIC)
 - Patrick Heuget / Koffi-Frédéric Konan (Amadeus)
 
@@ -27,4 +28,4 @@ N/A
 
 N/A
 
-Specification Effort:
+### Specification Effort: SMALL
