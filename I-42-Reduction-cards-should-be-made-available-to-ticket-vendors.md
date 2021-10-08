@@ -1,4 +1,4 @@
-## I-41: Reduction cards should be made available to ticket vendors
+## I-42: Reduction cards should be made available to ticket vendors
 
 ### Description
 
