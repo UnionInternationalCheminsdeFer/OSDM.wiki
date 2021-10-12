@@ -1,89 +1,103 @@
+## 2021-10-15 Meeting Minutes
+
+Feedback of PSS on Scope
+
+- Scope accepted(?)
+
+Patch merged on `coachLayout`
+
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/228
+
 ## 2021-10-08 Meeting Minutes
 
-
 - Add idempotency headers (@Nicolas)
-- Fix coachLayout semantics (@Clemens)
+- Fix coachLayout semantics (@Clemens) 
 - Finalize groups
 
 ## 2021-10-01 Meeting Minutes
 
-- Discuss #227
-> Decision: you can search an offer either by OfferSerchCriteria, a list of trips or a list of tripIds. In all cases you have to indicate which part of the trip should be priced. Both need to be passed in as a pair, e.g (trip, sub trip to price).
-- State of PI 3
-  - Todo update documentation
-  - Add vehicle filter (done)
-  - Define when two trips are identically from the point of view of offer search
-- Discuss scope for PES: 26.-27.11. 
+Discuss #227
+
+- *Decision*: you can search an offer either by `OfferSearchCriteria`, a list of trips or a list of tripIds. In all cases you have to indicate which part of the trip should be priced. Both need to be passed in as a pair, e.g (trip, sub trip to price).
+
+State of PI 3
+
+- Todo update documentation
+- Add vehicle filter (done)
+- Define when two trips are identically from the point of view of offer search
+
+Discuss scope of PI-4 to be presented at PSS and PES (26.-27.11.)
 
 ## 2021-09-24 Meeting Minutes
 
-??
+What's next
+
+- remove version in links
+- add title in links
+- service arrival in timed leg intermediate stops cannot be mandatory (not specified when you cannot step out of the train
 
 ## 2021-09-17 Meeting Minutes
 
-* Review Enablers changes
-** cf https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/224
+Review Enablers changes
 
-** What's next
+- cf https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/224
 
-*** remove version in links
-*** add title in links
-*** service arrival in timed leg intermediate stops cannot be mandatory (not specified when you cannot step out of the train
+ URNs code, code list => domain:codelist:code => URN:STTN:UIC:880001 => go for it
 
-*** URNs code, codelist => domain:codelist:code => URN:STTN:UIC:880001 => go for it
-**** update swagger
-**** update codelist page & documentation
-**** can we allow default for both domain and codelist so that only a code is actually needed and still call this a urn ? Would make it compatible with current data structure of the offline OSDM, which can be desirable at first. We could make this possible without "advertising" for it in the standard documentation
+- update swagger
+- update code list page & documentation
+- can we allow default for both domain and code list so that only a code is actually needed and still call this a urn ? Would make it compatible with current data structure of the offline OSDM, which can be desirable at first. We could make this possible without "advertising" for it in the standard documentation
 
-*** idempotent post, patch and put
-**** We do not want it on offers 
-**** We may want it on post /booking (to be discussed cf re-usable offers etc)
-**** We probably want that on most "change" operations (post subresource, puts and patches) => is mostly documentation
-**** raises up the concurrency and last resource version discusions (cf etags and use of if-match if-none-exists etc) => todo nicolas
+Idempotent post, patch and put
 
-*** Make embeds a parameter in POST as well
-**** No we decide to keep it where they are (at the momoent there are never query parameters to our posts)
+- We do not want it on offers.
+- We may want it on post /booking (to be discussed cf re-usable offers etc).
+- We probably want that on most "change" operations (post subresource, puts and patches) => is mostly documentation
+**** raises up the concurrency and last resource version discussions (cf etags and use of if-match if-none-exists etc) => todo nicolas
 
-*** Add train number as a trip search criteria. ?
-**** agreement to add it, to be understood as "returns connections that contain that train number" (as opposed to connections that *only* contains that train number.
-**** check what OJP does about this 
-**** could later evolve to a list of trains but this implies further discussions on interpretatino (is it and, or, x-or ?)
- 
-4. How to add reduction cards to the code list
+Make embeds a parameter in POST as well?
 
-Proposal: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
+- No we decide to keep it where they are (at the moment there are never query parameters to our posts)
 
-* OK as a principle, the question is how to spread the codes
-* Since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
-* A publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
+Add train number as a trip search criteria?
 
-6. Trips
+- agreement to add it, to be understood as "returns connections that contain that train number" (as opposed to connections that *only* contains that train number.
+- check what OJP does about this
+- could later evolve to a list of trains but this implies further discussions on interpretation (is it and, or, x-or ?)
+
+How to add reduction cards to the code list
+
+- *Proposal*: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
+
+- OK as a principle, the question is how to spread the codes
+- Since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
+- A publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
+
 A lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
 
 => with the evolution via other changes, this issue is now resolved
 
-8. Vehicle
+Identifying vehicles
 
 Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified comment Clemens: maybe we should wait for the transmodal alignement as this may be impacted.
 
-=> the publishedservice name can be used for line information
-=> still need to change trainnumber into number (might be something else than a train)
-
+- the publishedService name can be used for line information
+- still need to change `trainNumber` into `vehicleNumber` (might be something else than a train)
 
 ## 2021-09-10 Meeting Minutes
 
- - Finally finalize OJP
- - Holiday ASC 
+- Finally finalize OJP
+- Holiday ASC -> Nicolas leads the next two meetings.
 
 ## 2021-09-03 Meeting Minutes
 
--  Work om OJP patch
+- Work on OJP patch
 
 ## 2021-08-27 Meeting Minutes
 
 - Demo of Biletto by Josef
 
-> First system to be live! 
+> First system to be live!
 
 - Introduction of Koffi-Frederic Konan
 
@@ -97,20 +111,20 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 
 > Workshop next week.
 
-- Work on I-30 
+- Work on I-30 Add the possibility for direct booking
 
 > Two aspects need to be taken into account:
 >  1. Speedup for experts
 >  2. Reduced look to book ratio
 >
-> If offers are *reusable* a distributor needs to search for offers once, but then can cache these offers (equivalent passenger type 
+> If offers are *reusable* a distributor needs to search for offers once, but then can cache these offers (equivalent passenger type
 > (age category and reductions), same itinenary (same trains, same date), same product). The price can possibly change at booking time.
 >
 > Especially if offers are not train bound / trip bound offers are reusable.
 >
 > Todo: @Eliza adds a documentation and sequence diagram.
 >
-> Special offers (e.g. "Bundeswehr", "Légion étrangère", "Vote in Italia") are modelled as promoCodes. 
+> Special offers (e.g. "Bundeswehr", "Légion étrangère", "Vote in Italia") are modelled as promoCodes.
 > *Important*: A allocator needs to check whether the requesting party is *authorized* to offer such special offers.
 
 - Open Topics
