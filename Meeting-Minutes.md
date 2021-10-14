@@ -1,12 +1,15 @@
 ## 2021-10-15 Meeting Minutes
 
-Feedback of PSS on Scope
+- Feedback of PSS on Scope
 
-- Scope accepted(?)
+  - Scope accepted(?)
 
-Patch merged on `coachLayout`
+- Presentation of Billeto's test set.
+- Patch merged on `coachLayout`
 
-- https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/228
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/228
+
+- Finalize groups
 
 ## 2021-10-08 Meeting Minutes
 
