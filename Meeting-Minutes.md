@@ -9,6 +9,7 @@
 
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/228
 
+- Getting reductions by a service.
 - Finalize groups
 
 ## 2021-10-08 Meeting Minutes
