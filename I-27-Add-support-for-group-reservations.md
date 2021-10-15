@@ -71,9 +71,15 @@ support of group reservation by the OSDM standard.
   - Amadeus' booker is Sqills' customer
 
 ### Impact on OSDM
-- Add roles to passenger or define a customer/booker (which is not part of passenger as he/she doesn't travel)
-- Add new state to booking ("booking to be confirmed")
-- Implies confirmation mechanism, which confirms booking and sends fulfillement to customer/booker
+
+- Scope 1.3:
+  - *Decision*: Name of the booking entity: **booker**. 
+  - Add roles to passenger or define a customer/booker (which is not part of passenger as he/she doesn't travel)
+  
+
+- Scope 1.4:
+  - Add new state to booking ("booking to be confirmed")
+  - Implies confirmation mechanism, which confirms booking and sends fulfillement to customer/booker
 
 
 ### Specification Effort: MIDDLE
