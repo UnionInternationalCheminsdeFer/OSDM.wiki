@@ -2,7 +2,7 @@
 
 - Feedback of PSS on Scope
 
-  - Scope accepted(?)
+  - Scope accepted
 
 - Presentation of Billeto's test set.
 - Patch merged on `coachLayout`
