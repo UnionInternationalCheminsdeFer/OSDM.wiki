@@ -2,7 +2,7 @@
 
 ### Description
 
-The objective is to provide an interface that allows the Distributors to keep the bookings in their systems up to date when changes occur on the Carrier side. Possible changes include re-accommodation of a passenger by the Carriers because of a disruption. In case the passenger bought a through ticket, the Distributors can trigger a re-accommodation of the remain part of the journey. The interface can also be used by the ticket vendor to update the booking after a schedule is confirmed or when changes occurs in a group booking for instance.
+The objective is to provide an interface that allows the Distributors and Allocators to keep the bookings and compensation claims in their systems up to date when changes occur on the Carrier or Allocator side. Possible changes include re-accommodation of a passenger by the Carriers because of a disruption. In case the passenger bought a through ticket, the Distributors can trigger a re-accommodation of the remain part of the journey. The interface can also be used by the ticket vendor to update the booking after a schedule is confirmed or when changes occurs in a group booking for instance. Distributors and Allocators need to be updated on decisions for compensation claims made y the alloctors and carriers. 
 
 ### Owner
 
@@ -43,5 +43,7 @@ To do
 ### Context
 
 The request is in the context of the European passenger right regulation which provide the legal framework on handling passengers in case of disruption. We also considered scenario in which it was critical to keep the booking in Distributor System up to date.
+
+Required for I-39 electronic compensation claim
 
 ### Specification Effort: MIDDLE
