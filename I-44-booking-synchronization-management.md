@@ -2,7 +2,7 @@
 
 ### Description
 
-The objective is to provide an interface that allows the Ticket Vendors to keep the bookings in their systems up to date when changes occur on the Railways Undertaking side. Possible changes include re-accommodation of a passenger by the Carriers because of a disruption.  In case the passenger bought a through ticket, the Distributors can trigger a re-accommodation of the remain part of the journey. The interface can also be used by the ticket vendor to update the booking after a schedule is confirmed or when changes occurs in a group booking for instance.
+The objective is to provide an interface that allows the Distributors to keep the bookings in their systems up to date when changes occur on the Carrier side. Possible changes include re-accommodation of a passenger by the Carriers because of a disruption. In case the passenger bought a through ticket, the Distributors can trigger a re-accommodation of the remain part of the journey. The interface can also be used by the ticket vendor to update the booking after a schedule is confirmed or when changes occurs in a group booking for instance.
 
 ### Owner
 
@@ -26,7 +26,7 @@ our solution *permits to support the customer in case of disruptions.*
 
 ### Business Outcomes
 
-This solution improves the customer satisfaction by reducing the risk of having stranded passengers. If the passenger is reaccommodated, the railways undertaking reduces its financial loss as it may not need to give a financial compensation to the traveller.  The solution can be used to keep the booking in the Ticket Vendor system up to date when changes occur to the booking in the Carriers system via channel that is different from that of the Ticket Vendor.
+This solution improves the customer satisfaction by reducing the risk of having stranded passengers. If the passenger is reaccommodated, the railways undertaking reduces its financial loss as it may not need to give a financial compensation to the traveller.  The solution can be used to keep the booking in the Distributor system up to date when changes occur to the booking in the Carriers system via channel that is different from that of the Distributor.
 
 ### Leading Indicators
 
@@ -42,6 +42,6 @@ To do
 
 ### Context
 
-The request is in the context of the European passenger right regulation which provide the legal framework on handling passengers in case of disruption. We also considered scenario in which it was critical to keep the booking in Ticket Vendor System up to date.
+The request is in the context of the European passenger right regulation which provide the legal framework on handling passengers in case of disruption. We also considered scenario in which it was critical to keep the booking in Distributor System up to date.
 
 ### Specification Effort: MIDDLE
