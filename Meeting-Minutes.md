@@ -1,15 +1,26 @@
+## 2021-10-22 Meeting Minutes
+
+- Presentation of I-44 by ETT
+- Finalize part 1 of groups
+
 ## 2021-10-15 Meeting Minutes
 
 - Feedback of PSS on Scope
 
-  - Scope accepted
+> Scope accepted
 
 - Presentation of Billeto's test set.
+
+> Test set available on Github under `/mocks`
+
 - Patch merged on `coachLayout`
 
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/228
 
 - Getting reductions by a service.
+
+> Added as I-42
+
 - Finalize groups
 
 ## 2021-10-08 Meeting Minutes
