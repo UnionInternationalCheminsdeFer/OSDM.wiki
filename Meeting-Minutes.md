@@ -1,6 +1,7 @@
 ## 2021-10-22 Meeting Minutes
 
 - Presentation of I-44 by ETT
+- Clarification *AccommodationSubType* and *PlaceProperty*
 - Finalize part 1 of groups
 
 ## 2021-10-15 Meeting Minutes
