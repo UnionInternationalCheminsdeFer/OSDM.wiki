@@ -36,13 +36,13 @@
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB) **designed 2021-10-01**
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB) **designed 2021-10-01**
 - [I-29 Add support for promotions](I-29-Add-support-for-promotions) (DB, SBB) **designed**
-- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB) ** part 1 designed**
+- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB) **part 1 designed**
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)  **designed**
 - [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members) **designed and implemented 2021-07-01**
 
 ### Enablers PI-3
 
-- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB, Sqills, BENE)
+- [I-31 Add idempotency to POST and PATCH operations](I-31-Add-idempotency-to-POST-and-PATCH-operations) (DB, öBB, Sqills, BENE) **designed**
 - [I-38 Standardize Scrolling Syntax](I-38-Standardize-scrolling-syntax) (BENE, SBB) **designed**
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB) **designed**
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
