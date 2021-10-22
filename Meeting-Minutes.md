@@ -1,8 +1,22 @@
 ## 2021-10-22 Meeting Minutes
 
 - Presentation of I-44 by ETT
+
+> PI should by part of PI 1.4
+
 - Clarification *AccommodationSubType* and *PlaceProperty*
+
+> Overlapping semantics -> Clemens does an overview of the concepts map
+
 - Finalize part 1 of groups
+
+> Booker added to the OSDM specification
+
+- Adding idempotency headers
+
+> Idempoteny headers to OSDM
+>
+> Removed `/bookings/search`
 
 ## 2021-10-15 Meeting Minutes
 
@@ -145,7 +159,7 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
-  - Do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys? 
+  - Do we want to provide the ability to have in a same bookings non-related offers, i.e. offers for different set of passengers and/or independent journeys?
 
 ## Summer Holiday
 
@@ -155,14 +169,12 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 2. Work on patches & questions
 3. Finalizing support for promotions (I-29)
 
- 
 *PromotionCode*: 
   - Token that reduces the price at pre-booking time OR
   - Token that reduces the price at shopping time OR
   - Token to receivce offers that are not available without it.
 
 *Voucher*: Token that reduces the price at payment time
-
 
 ## 2021-07-16 Meeting Minutes
 
@@ -558,11 +570,12 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 
 (1): We need some tooling support to automatically test all the scenarios
 
-(2): Discussion 
-   - We have to define what the number means (max time, 95% of time)
-   - Find a balance between what is challenging and what is achievable
-   - Add non-functional requirements for distributors
-   - Will be part of version 1.2
+(2): Discussion
+
+  - We have to define what the number means (max time, 95% of time)
+  - Find a balance between what is challenging and what is achievable
+  - Add non-functional requirements for distributors
+  - Will be part of version 1.2
 
 (3): New encoding needed to tag to express reimboursement of offers.
 
@@ -583,9 +596,10 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 3. Finalize I-16
 4. Work on I-28
 
-(1): Nicolas: 
-   - Shift to work on assets, that help to implement. For example, work on mocks.
-   - Define and vary scenarios
+(1): Nicolas:
+
+  - Shift to work on assets, that help to implement. For example, work on mocks.
+  - Define and vary scenarios
 
 (2): *Decision*: `/trips` and `/products` are mandatory 
 
@@ -598,7 +612,7 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 
 ## 2020-03-05 Meeting Minutes
 
-1. I-16 Add support to sell non-journey based products (passes) => Review changes 
+1. I-16 Add support to sell non-journey based products (passes) => Review changes
 Changes applied are exactly those discussed last week + a few naming changes for clarity 
   - Still need to add the new fulfillment types in the appropriate code lists (if any)
   - Still need to update the card types list in the appropriate code lists (if any)
@@ -668,6 +682,7 @@ Changes applied are exactly those discussed last week + a few naming changes for
 ### Feedback:
 
 (1): Needs some alignement
+
 * nearby-Request: "coach" and "place" shoud be mandatory? (ok)
 * in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request (ok)
 * do we also need a test booking request for particularPlaces?
@@ -679,11 +694,11 @@ Changes applied are exactly those discussed last week + a few naming changes for
 2. Add joint error codes by Klaus.
 3. Introduction to the following PIs:
    - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB)
-   - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB) 
+   - [I-4 Align /locations and /trips to transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB)
 
 ### Descision:
 
-(2): Add `409`on all `POST/PUT/PATCH` operations
+(2): Add `409` on all `POST/PUT/PATCH` operations
 
 ## 2021-02-05 Meeting Minutes
 
@@ -728,14 +743,15 @@ Changes applied are exactly those discussed last week + a few naming changes for
 4. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ### Discussion
+
 - (1): add `ANY` keyword to express "any customer"
 - (2): remove small grained resources 
 - (4): included reservations do not need a product
 
 ### Decisions
+
 - (1): Grammar accepted for V1.1
 - (2): Add an improvement for direct booking
-
 
 ## 2021-01-15 Meeting Minutes
 
@@ -746,9 +762,8 @@ Changes applied are exactly those discussed last week + a few naming changes for
 3. **Homework:** Review `requiredInformation` grammar: https://unioninternationalcheminsdefer.github.io/OSDM/spec/requested-information-grammar.rrd.html
 
 ### Decisions
+
 - Exchange patch will be reworked and discussed
-
-
 
 ## 2021-01-07 Meeting Minutes
 
@@ -772,6 +787,3 @@ Changes applied are exactly those discussed last week + a few naming changes for
 - I-5, I-9, I-23, I-24 and I-25 have been approved and merged.
 - Adding Errors & Warnings is generally supported by members.
   https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
-
-
-
