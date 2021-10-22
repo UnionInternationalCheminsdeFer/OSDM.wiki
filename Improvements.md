@@ -36,7 +36,7 @@
 - [I-4 Align /locations and /trips to Transmodel (OJP)](I-4-Align-trips-to-transmodel-OJP) (SBB) **designed 2021-10-01**
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB) **designed 2021-10-01**
 - [I-29 Add support for promotions](I-29-Add-support-for-promotions) (DB, SBB) **designed**
-- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB)
+- [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB) ** part 1 designed**
 - [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)  **designed**
 - [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members) **designed and implemented 2021-07-01**
 
