@@ -58,6 +58,7 @@
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB)
 - [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)
 - [I-6 Add support for new mobility services (Offline-only)](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data-provided-by-a-fare-provider) SNCB
 
 ### Enablers PI-4
 
@@ -73,7 +74,6 @@
 
 ### Epics
 
-- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data-provided-by-a-fare-provider) SNCB
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
