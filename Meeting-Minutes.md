@@ -1,3 +1,10 @@
+## 2021-10-29 Meeting Minutes
+
+- Added tracing headers (optional)
+- Overlapping
+- Release of V 1.3
+- Grooming of PI 1.4
+
 ## 2021-10-22 Meeting Minutes
 
 - Presentation of I-44 by ETT
