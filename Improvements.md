@@ -58,15 +58,18 @@
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB)
 - [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
-- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data-provided-by-a-fare-provider) SNCB
+- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data) (SNCB)
 
 ### Enablers PI-4
 
 - Add resource to properly search for bookings (including pagination)
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
 - Establish Certification Process (PATRIC group)
+  - Engineer requirements for the automatization of the certifcation process
 - Validation test set
+  - Review each others POSTMAN collections
 - Documentation update
+  - Clarify dealing with passengers without need for a ticket.
 - Security review
 - Model hardening with edge cases (non-happy flows)
 
