@@ -2,7 +2,7 @@
 
 ### Description
 
-Submission of complaint according to (EU) 2021/782.
+Submission of complaint according to (EU) **2021/782**.
 
 It must be possible to submit a claim for a booking or parts of it (e.g. in case of a return trip) where the service has not been provided as promised. This includes:
 
@@ -12,7 +12,7 @@ It must be possible to submit a claim for a booking or parts of it (e.g. in case
   * Abandoned travel (e.g. in case of a return, subsequent trains,..)
 * Service derogation (e.g. first class not available, ...)
 
-It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via UIC 90918-4).
+It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via **UIC 90918-4**).
 
 It must be possible to lookup the status of the claim made.
 
@@ -22,7 +22,7 @@ It must be possible to inform the Allocator / fare provider that the payment way
 
 It must be possible for an allocator to inform the fare provider that the claim was accepted because the fare provider missed a legal time line to handling the claim.
 
-Note that *UIC 90918-7* specifies an interface to handle claims between railways
+Note that **UIC 90918-7** specifies an interface to handle claims between railways
 
 ### Owner
 
