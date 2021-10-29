@@ -3,7 +3,7 @@
 - Added tracing headers (optional)
 - Overlapping codes cleaned
 - Release of V 1.3
-- Grooming of PI 1.4
+- Grooming of V 1.4
 - Discussion on Master Data
 
 > Possibilities
