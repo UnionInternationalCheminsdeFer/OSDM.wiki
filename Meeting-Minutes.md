@@ -19,15 +19,15 @@
 > Interesting master data
 > - OSDM offline package
 > - reductions (code + description, Online: CardReference, Offline:)
-> - stations (list of alternate names, coordinates, i18n, type,  Online Place)
+> - stations (uic code, list of alternate names, coordinates, i18n, type,  Online Place)
 > (- products)
 > - code lists
 >
 > Master: provider
 >
-> /masterdata/reductions
-> /masterdata/places
-> (/masterdata/products)
+> - /masterdata/reductions
+> - /masterdata/places
+> - (/masterdata/products)
 >
 > Master: UIC (excel list)
 >
