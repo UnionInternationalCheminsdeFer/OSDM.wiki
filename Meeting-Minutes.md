@@ -7,11 +7,13 @@
 - Discussion on Master Data
 
 > Possibilities
-> - Synchronous Download
+> - Synchronous Download (opt. with paging)
 >   -  GET /masterdata/
 > - Asynchronous 
 >   - Queue
+>
 > Versioning is needed
+>
 > Handling of delta is difficult -> complete data set preferred
 
 
