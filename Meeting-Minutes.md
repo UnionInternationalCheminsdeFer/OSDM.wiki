@@ -25,13 +25,13 @@
 >
 > Master: provider
 >
-> - /masterdata/reductions
-> - /masterdata/places
-> - (/masterdata/products)
+> - */masterdata/reductions*
+> - */masterdata/places*
+> - (*/masterdata/products*)
 >
 > Master: UIC (excel list)
 >
-> /masterdata/codes/cardType
+> - */masterdata/codes/cardType*
 >
 
 ## 2021-10-22 Meeting Minutes
