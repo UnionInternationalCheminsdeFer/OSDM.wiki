@@ -16,6 +16,8 @@
 >
 > Handling of delta is difficult -> complete data set preferred
 >
+> **Decision**: Add masterdata to the existing YAML file.
+>
 > Interesting master data
 > - OSDM offline package
 > - reductions (code + description, Online: CardReference, Offline:)
