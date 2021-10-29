@@ -12,10 +12,27 @@
 > - Asynchronous 
 >   - Queue
 >
-> Versioning is needed
+> Versioning is needed, time to life indicates frequency needed to update
 >
 > Handling of delta is difficult -> complete data set preferred
-
+>
+> Interesting master data
+> - OSDM offline package
+> - reductions (code + description, Online: CardReference, Offline:)
+> - stations (list of alternate names, coordinates, i18n, type,  Online Place)
+> (- products)
+> - code lists
+>
+> Master: provider
+>
+> /masterdata/reductions
+> /masterdata/places
+> (/masterdata/products)
+>
+> Master: UIC (excel list)
+>
+> /masterdata/codes/cardType
+>
 
 ## 2021-10-22 Meeting Minutes
 
