@@ -1,9 +1,19 @@
 ## 2021-10-29 Meeting Minutes
 
 - Added tracing headers (optional)
-- Overlapping
+- Overlapping codes cleaned
 - Release of V 1.3
 - Grooming of PI 1.4
+- Discussion on Master Data
+
+> Possibilities
+> - Synchronous Download
+>   -  GET /masterdata/
+> - Asynchronous 
+>   - Queue
+> Versioning is needed
+> Handling of delta is difficult -> complete data set preferred
+
 
 ## 2021-10-22 Meeting Minutes
 
