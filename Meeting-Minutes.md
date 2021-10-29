@@ -22,7 +22,7 @@
 > - OSDM offline package
 > - reductions (code + description, Online: CardReference, Offline:)
 > - stations (uic code, list of alternate names, coordinates, i18n, type,  Online Place)
-> (- products)
+> - (products)
 > - code lists
 >
 > Master: provider
