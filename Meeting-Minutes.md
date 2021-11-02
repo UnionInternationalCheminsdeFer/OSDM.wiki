@@ -1,7 +1,12 @@
 ## 2021-11-05 Meeting Minutes
 
-- I-43 is designed
+- Modelling and its impact on code generation
+  - Review and fix issues
 
+- Backward compatibility / Semantic versioning
+
+- Review Clemens' work
+ 
 
 ## 2021-10-29 Meeting Minutes
 
