@@ -39,4 +39,4 @@ MAAS standard integrating TOMP / products / services).
 
 ### Requirement Analysis:
 
-- [Editing Requirements for New Mobility Services (I 6)](Editing-Requirements-for-New-Mobility-Services-(I-6))
+- [Requirements for New Mobility Services (I 6)](Requirements-for-New-Mobility-Services-(I-6))
