@@ -47,7 +47,7 @@
 - [I-19 Add support for distributed tracing](I-19-Add-support-for-tracing) (SBB) **designed**
 - [I-20 Include links to possible actions](I-20-Include-links-to-possible-actions) (BENE) - in stretch
 
-## Scope of PI-4 (proposed)
+## Scope of PI-4
 
 ### Epics PI-4
 
@@ -73,13 +73,17 @@
 - Security review
 - Model hardening with edge cases (non-happy flows)
 
+## Scope of PI-5 (Proposed)
+
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
+- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
+- [I-6 Add support for new mobility services part 1,2,3,..](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+
 ## Scope for Later PIs
 
 ### Epics
 
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 
 ### Enablers
 
