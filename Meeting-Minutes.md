@@ -15,14 +15,17 @@
   - Search for Booking
   - Direct Booking 
   - Master data resource 
-  - Claim Management
+  - Claim Managemenhttps://unioninternationalcheminsdefer.github.io/OSDM/spec/t
   - Asynchronous communication
   - Use of headers
   - Pagination
 
   - General review of documentation
+    - Requierements, Business Capabilites, Models and Processes
 
-- Add search for bookings including pagination
+- Update the getting started ()
+
+- Add search for bookings including pagination (Nicolas)
 
 ## 2021-10-29 Meeting Minutes
 
