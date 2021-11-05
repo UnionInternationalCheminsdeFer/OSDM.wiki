@@ -3,10 +3,26 @@
 - Modelling and its impact on code generation
   - Review and fix issues
 
+> Fix Inlines and remove warnings from GET resources
+
 - Backward compatibility / Semantic versioning
 
 - Review Clemens' work
- 
+
+> I-35, I-41, I-42 and I-43 are designed
+
+- Documentation to improve:
+  - Search for Booking
+  - Direct Booking 
+  - Master data resource 
+  - Claim Management
+  - Asynchronous communication
+  - Use of headers
+  - Pagination
+
+  - General review of documentation
+
+- Add search for bookings including pagination
 
 ## 2021-10-29 Meeting Minutes
 
