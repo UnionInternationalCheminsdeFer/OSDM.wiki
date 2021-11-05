@@ -28,6 +28,9 @@
 
 - Add search for bookings including pagination (Nicolas)
 
+URN
+- Adding stations, service brands/products, companies as name spaces
+
 ## 2021-10-29 Meeting Minutes
 
 - Added tracing headers (optional)
