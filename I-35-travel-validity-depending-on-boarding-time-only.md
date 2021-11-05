@@ -40,3 +40,5 @@ The validity rule for boarding might apply to specific carriers and service bran
 trains of a specific company)
 
 ### Specification Effort: SMALL
+
+Merged: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/234
