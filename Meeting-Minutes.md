@@ -15,7 +15,8 @@
   - Search for Booking
   - Direct Booking 
   - Master data resource 
-  - Claim Managemenhttps://unioninternationalcheminsdefer.github.io/OSDM/spec/t
+  - Claim Management
+  - Non-Homogenous offers (Trenitalia case)
   - Asynchronous communication
   - Use of headers
   - Pagination
