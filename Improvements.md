@@ -54,7 +54,7 @@
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management) (ERA)
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)  **designed**
 - [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare (Offline only)](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SBB, DB)
-- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)
+- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)  **designed**
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB) **designed**
 - [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
