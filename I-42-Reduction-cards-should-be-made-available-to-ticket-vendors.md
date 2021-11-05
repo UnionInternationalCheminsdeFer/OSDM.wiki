@@ -29,3 +29,5 @@ N/A
 N/A
 
 ### Specification Effort: SMALL
+
+Merged: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/239
