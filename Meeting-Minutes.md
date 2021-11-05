@@ -22,9 +22,9 @@
   - Pagination
 
   - General review of documentation
-    - Requierements, Business Capabilites, Models and Processes
+    - Requirements, Business Capabilities, Models and Processes (Koffi, Nicolas, Andreas)
 
-- Update the getting started ()
+- Update the getting started (Andreas)
 
 - Add search for bookings including pagination (Nicolas)
 
