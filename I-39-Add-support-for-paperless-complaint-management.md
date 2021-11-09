@@ -66,3 +66,5 @@ To do
 ### Specification Effort: MIDDLE
 
 Type and forms of complaints need to be defined (delay or cancellation of trains) as well as processes linked to managing the complaint among the parties.
+
+Merged: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/238
