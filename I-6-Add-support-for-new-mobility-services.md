@@ -3,7 +3,7 @@
 ### Description
 
 - Support booking of on demand services or linking with MAAS APIs
-- Support of acccount based travel
+- Support of account based travel
 
 ### Owner
 
@@ -11,8 +11,7 @@
 
 ### Business Value
 
-- Sales including the last mile via on demand servcies.
-
+- Sales including the last mile via on demand services.
 
 ### Business Outcomes
 
@@ -54,5 +53,4 @@ The traveler wants an offer and a booking for an On-Demand Service provided in t
 #### Support for Integration into a MaaS API (TOMP)
 
 Can OSDM be used to retrieve Offers and bookings that can fed into a MaaS API (e.g. TOMP)?
-
 
