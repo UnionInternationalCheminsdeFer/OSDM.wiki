@@ -1,3 +1,9 @@
+## 2021-11-12 Meeting Minutes
+
+- FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
+- Add documentation reviews.
+
+
 ## 2021-11-05 Meeting Minutes
 
 - Modelling and its impact on code generation
