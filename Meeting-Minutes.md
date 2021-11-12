@@ -1,3 +1,7 @@
+## 2011-11-19 Meeting Minutes
+
+- Finalize exchange states.
+
 ## 2021-11-12 Meeting Minutes
 
 - FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
