@@ -2,7 +2,8 @@
 
 - FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
 - Add documentation reviews.
-
+- Discuss improvement by Amadeus 
+- Organize lead for next Friday
 
 ## 2021-11-05 Meeting Minutes
 
