@@ -54,7 +54,7 @@ S3's implementation:
 - Event types:
   - `TRIP_CONFIRMED` (use case: group booking)
   - `TRIP_CHANGED`
-  - `TRIP_CANCELLED`
+  - `TRIP_CANCELLED` (use case: disruption, strike,..)
 
   - `BOOKING_CANCELED` - DELETE /bookings/{id}
   - `BOOKING_CONFIRMED` - POST /bookings/{id}/fulfillments
