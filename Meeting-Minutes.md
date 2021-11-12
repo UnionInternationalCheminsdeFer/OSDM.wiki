@@ -3,7 +3,12 @@
 - FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
 - Add documentation reviews.
 - Discuss improvement by Amadeus 
+
+> Approved by work group, should be scheduled for v1.5.
+
 - Organize lead for next Friday --> Ralf in charge.
+
+> Work on I-44, brain storming on event types.
 
 ## 2021-11-05 Meeting Minutes
 
