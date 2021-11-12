@@ -1,0 +1,40 @@
+## I-46: Change of Seat after Booking
+
+### Description
+
+The purpose of this change request is to add the support of seat change after booking is confirmed. Currently in OSDM, it is possible to specify seat preferences at provisional booking time. This change request will the extent the API to include the possible to request a change of seat after the booking is confirmed and fulfilled. As some providers will charge the customer for a seat change, the API will provide the possibility to request the price to be paid for a seat change.
+We can have the following scenario.
+
+1. **Specific seat and coach requested**. Optionally, a seat map can be requested, so that the user knows which seat is available. The user can then select a specific coach and seat number.
+2. **Near to a given seat**. The user provides in the request a seat number he wishes to be seated next to.
+3. **Seat preferences**. The user provides seat arrangement such as window, aisle etc…
+
+### Owner
+
+- Roland Klapwijk (Sqills)
+- Koffi Frederic Konan (ETT/Amadeus)
+
+### Business Value
+
+The provider can get additional revenue by taking a fee when the customer requests a seat change. 
+The traveler gets more flexibility as he can change his/her seat to be next to a travelling companion or to have a better seating arrangement.
+
+### Business Outcomes
+
+Increased revenue for the provider and increase customer satisfaction and retention.
+
+### Leading Indicators
+
+N/A
+
+### Nonfunctional Requirements
+
+*Nonfunctional requirements (NFRs) associated with the epic.*
+
+N/A
+
+### Context
+
+During the OSDM working group discussion it was brought to the attention of the group that some providers do support seat change after provisional booking. So, the decision was made to submit a change request to have the functionality added to OSDM functionality backlog.
+
+### Specification Effort: MIDDLE

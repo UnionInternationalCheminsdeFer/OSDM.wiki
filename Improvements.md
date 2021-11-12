@@ -53,7 +53,7 @@
 
 - [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management) (ERA)  **designed**
 - [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)  **designed**
-- [I-41 Option to indicate CarrierConstraints at the level of RegionalValidity and ViaStation in the fare (Offline only)](I-41-Option-to-indicate-CarrierConstraints-at-the-level-of-RegionalValidity-and-ViaStation-in-the-fare) (SBB, DB) **designed**
+- [I-41 Option to indicate CarrierConstraints (Offline only)](I-41-Option-to-indicate-CarrierConstraints) (SBB, DB) **designed**
 - [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)  **designed**
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB) **designed**
 - [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)
@@ -75,14 +75,15 @@
 
 ## Scope of PI-5 (Proposed)
 
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-6 Add support for new mobility services part 1,2,3,..](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+- [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
 
 ## Scope for Later PIs
 
 ### Epics
 
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
+- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 
 ### Enablers
