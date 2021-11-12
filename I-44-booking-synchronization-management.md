@@ -46,4 +46,30 @@ The request is in the context of the European passenger right regulation which p
 
 Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperless-complaint-management)
 
+### Initial Analysis
+
+S3's implementation:
+- Event driven, push messages
+- Flow: Inform authorized listener of the fact that changes has occurred. Then the listener has to call the carrier about the what has changed.
+- Event types:
+  - `TRIP_CONFIRMED` (use case: group booking)
+  - `TRIP_CHANGED`
+  - `TRIP_CANCELLED`
+
+  - `BOOKING_CANCELED` - DELETE /bookings/{id}
+  - `BOOKING_CONFIRMED` - POST /bookings/{id}/fulfillments
+  - `BOOKING_REFUNDED` - PATCH /bookings/{id}/refunds
+  - `BOOKING_EXCHANGED`- PATCH /bookings/{id}/exchangeOperations
+
+  - `FULFILLNEMT_REFUNDED` - PATCH /bookings/{id}/refunds
+  - `FULFILLMENT_FULIFILLED` - PATCH /bookings/{id}/fulfillments 
+  - (`FULFIILLMENT_CONTROLLED`)
+
+  - `PLACE_RELEASED`
+
+  - `BOOKER_CHANGED` - PATCH /bookings/{id}/booker
+  - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passaenger
+
+  - `COMPLAINT_DECIDED` - PATCH /complaints/{complaintId}
+
 ### Specification Effort: MIDDLE
