@@ -48,7 +48,6 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
 
 ### Initial Analysis
 
-S3's implementation:
 - Event driven, push messages
 - Flow: Inform authorized listener of the fact that changes has occurred. Then the listener has to call the carrier about the what has changed.
 - Event types:
