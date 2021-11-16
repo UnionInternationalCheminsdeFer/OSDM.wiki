@@ -11,22 +11,21 @@
 
 ### Business Value
 
-- Ticket control data (UIC 90918-4) can be directed directly to the responsible TCO
+- Ticket control data (UIC 90918-4) can be directed directly to the responsible TCO(s)
+- As an allocator, I want to receive the information as to which TCO should receive the ticket data for the fares received from a given fare provider together with the booking confirmation from that fare provider, so I do not have to build logic to identify the appropriate TCO myself, which is complex and error-prone, or leads to unneeded data transfers 
 
 ### Business Outcomes
 
-* Additional logic in the allocator to provide Access to the TCO can be avoided.
+* No additional logic needed anymore in the allocator system to identify the TCO ticket control data should be sent to: it is explicitly included in the messages.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
-
-To do
+The identified TCO is part of the specifications of the messages a fare provider will send to an allocator for a confirmed booking
 
 ### Nonfunctional Requirements
-
-*Nonfunctional requirements (NFRs) associated with the epic.*
 
 None
 
 ### Specification Effort
+
+Small
