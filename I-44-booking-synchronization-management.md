@@ -57,8 +57,8 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
 
   - `BOOKING_CANCELED` - DELETE /bookings/{id}: pre-booking has either been cancelled by distributor or pre-booking has timed out
   - `BOOKING_CONFIRMED` - POST /bookings/{id}/fulfillments: booking has been confirmed
-  - ~~ `BOOKING_REFUNDED` - PATCH /bookings/{id}/refunds ~~
-  - ~~ `BOOKING_EXCHANGED`- PATCH /bookings/{id}/exchangeOperations ~~
+  - ~~`BOOKING_REFUNDED` - PATCH /bookings/{id}/refunds~~
+  - ~~`BOOKING_EXCHANGED`- PATCH /bookings/{id}/exchangeOperations~~
 
   - `FULFILLMENT_REFUNDED` - PATCH /bookings/{id}/refunds: either refunded by original distributor or (depending on agreements) other party
   - `FULFILLMENT_EXCHANGED` - PATCH /bookings/{id}/exchangeOperations: either exchanged by original distributor or (depending on agreements) other party
