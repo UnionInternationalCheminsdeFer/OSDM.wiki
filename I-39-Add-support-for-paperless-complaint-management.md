@@ -68,3 +68,5 @@ To do
 Type and forms of complaints need to be defined (delay or cancellation of trains) as well as processes linked to managing the complaint among the parties.
 
 Merged: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/238
+
+Should have callback similar to I-44 to inform distributor about changes to the complaint, with event type "COMPLAINT_DECIDED".
