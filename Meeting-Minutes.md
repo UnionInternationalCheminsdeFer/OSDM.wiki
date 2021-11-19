@@ -1,6 +1,9 @@
 ## 2011-11-19 Meeting Minutes
 
 - Finalize exchange states.
+  - for the (old) fulfilment there is no difference whether it has been refunded or exchanged: in both cases it is no longer valid
+  - therefore, adding a state "exchanged" to the fulfilment adds no value but complexity
+  - need to mention in the documentation that "refunded" also applies to the exchange process.
 
 ## 2021-11-12 Meeting Minutes
 
