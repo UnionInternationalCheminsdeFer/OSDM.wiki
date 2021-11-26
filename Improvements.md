@@ -62,15 +62,15 @@
 
 ### Enablers PI-4
 
-- Add resource to properly search for bookings (including pagination)
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
+- Add resource to properly search for bookings (including pagination) --> Nicolas
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)  --> Andreas
 - Establish Certification Process (PATRIC group)
   - Engineer requirements for the automatization of the certifcation process
 - Validation test set
   - Review each others POSTMAN collections
 - Documentation update
   - Clarify dealing with passengers without need for a ticket.
-- Security review
+- Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
 - Model hardening with edge cases (non-happy flows)
 
 ## Scope of PI-5 (Proposed)
