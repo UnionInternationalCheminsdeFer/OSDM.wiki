@@ -1,50 +1,53 @@
 ## 2011-11-19 Meeting Minutes
 
-> Finalize exchange states.
-  - for the (old) fulfilment there is no difference whether it has been refunded or exchanged: in both cases it is no longer valid
-  - therefore, adding a state "exchanged" to the fulfilment adds no value but complexity
-  - need to mention in the documentation that "refunded" also applies to the exchange process.
+Finalize exchange states.
 
-> I-44 Booking Synchronisation Management
-  - Message to distributor should contain
-    - booking id
-    - version of the booking (e.g. ETAG)
-    - list of event types
-  - need to define message format in JSON
-  - With the ETAG and the booking id the distributor can filter out changes they caused themselves
-  - for other changes, the distributor should retrieve the booking (or part thereof, depending on the event type)
-  - notification on complaints - separate stream, put into I-39
-    - Message structure would be similar:
-      - complaint id
-      - version of the complaint (e.g. ETAG)
-      - list of event types (currently only one: COMPLAINT_DECIDED
+> - for the (old) fulfillment there is no difference whether it has been refunded or exchanged: in both cases it is no longer valid
+> - therefore, adding a state "exchanged" to the fulfillment adds no value but complexity
+> - need to mention in the documentation that "refunded" also applies to the exchange process.
 
-  - technical message flow
-    - could use message queues or http/REST calls
-      - http/REST has the advantage of not introducing new technology into OSDM: we will use a http/REST call 
-    - recepient has to confirm the receipt, once they confirmed the responsibilty to process is on the recepient
-      - on 5xx-Error, sender will retry, on 4xx-Error or 20x-Success, not retries by sender
-      - on retries, sender should use exponential back-off (increasing timeout values) 
-    - callback URL should be configured into the technical configuration of the setup between provider and distributor
-  - semantic effect of events discussed - for details see I-44 and I-39
-  - Side issue: is the "booker" identical to the/a passenger? How do we know that?
+I-44 Booking Synchronisation Management
 
-> I-45 Add responsible TCOs in the data from fare providers
- - Allocators need to know the list of possible TCOs for a particular fulfillment so they can mark the Tickets sent to eTCD accordingly
- - Information needs to come from fare providers (typically, TCO = carrier, but may be different in exceptional cases)
- - Information needs to be handled by allocator in their backend, but does not need to be forwarded to distributors
- - Model: Fare provider - allocator - any number of distributors
- - Should the model be: Fare provider - allocator - another allocator - distributor --> the second allocator acts as a distributor. First allocator has the responsibility to interface with eTCD, so only they need the information about the TCOs
- - has been modeled by Clemens, but is still in a separate branch
+> Message to distributor should contain
+>
+> - booking id
+> - version of the booking (e.g. ETAG)
+> - list of event types
+> - need to define message format in JSON
+> - With the ETAG and the booking id the distributor can filter out changes they caused themselves
+> - for other changes, the distributor should retrieve the booking (or part thereof, depending on the event type)
+> - notification on complaints - separate stream, put into I-39
+>   - Message structure would be similar:
+>     - complaint id
+>     - version of the complaint (e.g. ETAG)
+>     - list of event types (currently only one: COMPLAINT_DECIDED
+>
+> Technical message flow
+>
+> - could use message queues or http/REST calls
+>   - http/REST has the advantage of not introducing new technology into OSDM: we will use a http/REST call
+> - recipient has to confirm the receipt, once they confirmed the responsibility to process is on the recipient
+>   - on 5xx-Error, sender will retry, on 4xx-Error or 20x-Success, not retries by sender
+>   - on retries, sender should use exponential back-off (increasing timeout values)
+> - callback URL should be configured into the technical configuration of the setup between provider and distributor
+> - semantic effect of events discussed - for details see I-44 and I-39
+> - Side issue: is the "booker" identical to the/a passenger? How do we know that?
 
+I-45 Add responsible TCOs in the data from fare providers
 
+> - Allocators need to know the list of possible TCOs for a particular fulfillment so they can mark the Tickets sent to eTCD accordingly
+> - Information needs to come from fare providers (typically, TCO = carrier, but may be different in exceptional cases)
+> - Information needs to be handled by allocator in their backend, but does not need to be forwarded to distributors
+> - Model: Fare provider - allocator - any number of distributors
+> - Should the model be: Fare provider - allocator - another allocator - distributor --> the second allocator acts as a distributor. First allocator has the responsibility to interface with eTCD, so only they need the information about the TCOs
+> - has been modeled by Clemens, but is still in a separate branch
 
 ## 2021-11-12 Meeting Minutes
 
 - FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
 - Add documentation reviews.
 - Discuss improvement by Amadeus 
-- 
+
 > Approved by work group, should be scheduled for v1.5.
 
 - Organize lead for next Friday --> Ralf in charge.

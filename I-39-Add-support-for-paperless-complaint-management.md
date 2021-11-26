@@ -26,8 +26,8 @@ Note that **UIC 90918-7** specifies an interface to handle claims between railwa
 
 ### Owner
 
-- Stefan Jugelt (ERA)
-- Jan Vavra (CIT)
+* Stefan Jugelt (ERA)
+* Jan Vavra (CIT)
 
 ### Business Value
 

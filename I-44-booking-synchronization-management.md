@@ -68,7 +68,7 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
   - `PLACE_RELEASED`: refund initiated at provider level, e.g. at the station office. Needs to happen before travel.
 
   - `BOOKER_CHANGED` - PATCH /bookings/{id}/booker: name or contact data changed
-  - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passaenger: name or contact data changed
+  - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passenger: name or contact data changed
 
   - ~~`COMPLAINT_DECIDED` - PATCH /complaints/{complaintId}~~
 

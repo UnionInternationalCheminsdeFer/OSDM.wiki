@@ -4,7 +4,6 @@
 
 - Support cases where the TCO to control tickets is different from the fare provider
 
-
 ### Owner
 
 - SNCB Peter Maleux
@@ -16,7 +15,7 @@
 
 ### Business Outcomes
 
-* No additional logic needed anymore in the allocator system to identify the TCO ticket control data should be sent to: it is explicitly included in the messages.
+No additional logic needed anymore in the allocator system to identify the TCO ticket control data should be sent to: it is explicitly included in the messages.
 
 ### Leading Indicators
 
