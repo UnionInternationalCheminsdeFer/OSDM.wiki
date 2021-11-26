@@ -1,6 +1,6 @@
-## 2011-12-02 Meeting Minutes
+## 2011-12-03 Meeting Minutes
 
-Discuss & address
+Discuss & address the encoding of names:
 - [ICAO] (https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf)
 
 Split group
@@ -13,9 +13,11 @@ Split group
 
 > Lessons learned:
 > - Address security
-> - Add subscirpition mechanism
+> - Add subscription mechanism
 >
-> **Decision**: Update specification to OpenApi 3.1 to benefit from web hooks
+> **Decision**: 
+>  - Update specification to OpenApi 3.1 to benefit from web hooks
+>  - Model eventing (webhooks) in a different version
 
 2. Synchronization
 
