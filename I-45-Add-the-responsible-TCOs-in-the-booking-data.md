@@ -28,3 +28,7 @@ None
 ### Specification Effort
 
 Small
+
+### Modelled
+
+See: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/235
