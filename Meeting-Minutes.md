@@ -1,6 +1,9 @@
 ## 2011-11-26 Meeting Minutes
 
-
+1. Small demo on events in S3
+2. Synchronization
+3. Finalize TCO change
+4. Quality of current API
 
 ## 2011-11-19 Meeting Minutes
 
