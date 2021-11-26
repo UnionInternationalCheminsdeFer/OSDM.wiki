@@ -1,3 +1,12 @@
+## 2011-12-02 Meeting Minutes
+
+Discuss & address
+- [ICAO] (https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf)
+
+Split group
+ - Group 1: Documentation
+ - Group 2: Event Modelling  
+
 ## 2011-11-26 Meeting Minutes
 
 1. Small demo on events in S3
@@ -14,8 +23,11 @@
 
 3. Finalize TCO change
 
+> PR merged
 
 4. Quality of current API
+
+> Crunch42 API Security Audit shows issues to address
 
 ## 2011-11-19 Meeting Minutes
 
