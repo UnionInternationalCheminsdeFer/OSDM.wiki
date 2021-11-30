@@ -14,6 +14,8 @@ It must be possible to submit a claim for a booking or parts of it (e.g. in case
 
 It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via **UIC 90918-4**).
 
+It must be possible to demand the that the claimed amount be transferred to a bank account.
+
 It must be possible to lookup the status of the claim made.
 
 In case a claim is accepted or rejected the system that made the request must be informed. The accepted or rejected claim must provide an explanation for the decision especially if the amount covers the ticket price only partially.
