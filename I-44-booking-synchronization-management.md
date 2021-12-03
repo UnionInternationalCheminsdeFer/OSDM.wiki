@@ -65,11 +65,13 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
   - `FULFILLMENT_FULIFILLED` - PATCH /bookings/{id}/fulfillments: fulfillment has been fulfilled. Happens (for most providers) when BOOKING_CONFIRMED
   - `FULFIILLMENT_CONTROLLED` - only to be used when subsequent booking (e.g. train as "feeder flight") depends on use of the booking. Not to be used for "no refund after travel", as this decision stays with the provider/allocator
 
-  - `PLACE_RELEASED`: refund initiated at provider level, e.g. at the station office. Needs to happen before travel.
+  - `REFUND_INITIATED`: refund initiated at provider level, e.g. at the station office. Needs to happen before travel. This implies releasing potentiall booked places or ancillaries (e.g. meal).
 
   - `BOOKER_CHANGED` - PATCH /bookings/{id}/booker: name or contact data changed
   - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passenger: name or contact data changed
 
   - ~~`COMPLAINT_DECIDED` - PATCH /complaints/{complaintId}~~
+
+- To verify whether a booking has changed on the distributor's side, a **revision number** (or **timestamp**) on the booking is required.
 
 ### Specification Effort: MIDDLE
