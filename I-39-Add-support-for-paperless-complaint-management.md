@@ -20,7 +20,7 @@ It must be possible to lookup the status of the claim made.
 
 In case a claim is accepted or rejected the system that made the request must be informed. The accepted or rejected claim must provide an explanation for the decision especially if the amount covers the ticket price only partially.
 
-It must be possible to inform the Allocator / fare provider that the payment way made and the claim is settled.
+It must be possible to inform the allocator / fare provider that the payment way made and the claim is settled.
 
 It must be possible for an allocator to inform the fare provider that the claim was accepted because the fare provider missed a legal time line to handling the claim.
 
