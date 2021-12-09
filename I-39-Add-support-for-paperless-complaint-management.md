@@ -14,7 +14,7 @@ It must be possible to submit a claim for a booking or parts of it (e.g. in case
 
 It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via **UIC 90918-4**).
 
-It must be possible to demand the that the claimed amount be transferred to a bank account.
+It must be possible to demand the that the claimed amount issued as a voucher  or  transferred to a bank account.
 
 It must be possible to lookup the status of the claim made.
 
