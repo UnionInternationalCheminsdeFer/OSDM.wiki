@@ -14,7 +14,7 @@ It must be possible to submit a claim for a booking or parts of it (e.g. in case
 
 It must be possible to provide documentation to support the claim (e.g. scanned manual remark of train staff) (Alternatively require exchange via **UIC 90918-4**).
 
-It must be possible to demand the that the claimed amount issued as a voucher  or  transferred to a bank account.
+It must be possible to demand the that the claimed amount is issued as a voucher or transferred to a bank account.
 
 It must be possible to lookup the status of the claim made.
 
@@ -58,6 +58,12 @@ The handling cost for the complaints will be significantly reduced due to the el
 *The early measures that will help predict the business outcome hypothesis.*
 
 The service is being used by parties so the users can send in their complaints.
+
+### Business Rules
+
+The following apply UIC/CIT members:
+
+Todo Jan/Nina
 
 ### Nonfunctional Requirements
 
