@@ -72,12 +72,10 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
     - `BOOKER_CHANGED` - PATCH /bookings/{id}/booker: name or contact data changed
     - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passenger: name or contact data changed
 
-    - ~~`COMPLAINT_DECIDED` - PATCH /complaints/{complaintId}~~
-
   - Complaints
-    - `DECIDED` - A decision on the complaint has been made
-    - `SETTLED` - The complaint has been settled, i.e. a voucher has been issued or a bank transfer has been made
-    - `INFORMATION_MISSING` - To make a decision additional information is needed.
+    - `DECIDED` - PATCH /complaints/{complaintId}: A decision on the complaint has been made
+    - `SETTLED` - PATCH /complaints/{complaintId}: The complaint has been settled, i.e. a voucher has been issued or a bank transfer has been made
+    - `INFORMATION_MISSING` - PATCH /complaints/{complaintId}: To make a decision additional information is needed.
 
 - To verify whether a booking has changed on the distributor's side, a **revision number** (or **timestamp**) on the booking is required.
 
