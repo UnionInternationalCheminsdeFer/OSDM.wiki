@@ -59,8 +59,6 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
   - Booking
     - `BOOKING_CANCELED` - DELETE /bookings/{id}: pre-booking has either been cancelled by distributor or pre-booking has timed out
     - `BOOKING_CONFIRMED` - POST /bookings/{id}/fulfillments: booking has been confirmed
-    - ~~`BOOKING_REFUNDED` - PATCH /bookings/{id}/refunds~~
-    - ~~`BOOKING_EXCHANGED`- PATCH /bookings/{id}/exchangeOperations~~
 
     - `FULFILLMENT_REFUNDED` - PATCH /bookings/{id}/refunds: either refunded by original distributor or (depending on agreements) other party
     - `FULFILLMENT_EXCHANGED` - PATCH /bookings/{id}/exchangeOperations: either exchanged by original distributor or (depending on agreements) other party
@@ -85,5 +83,6 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
   - Sign message to guarantee that the sender is in fact who it claims to be. E.g. `HMAC`
   - IP whitelist
  
+- The solution shall not be complex. :-)
 
 ### Specification Effort: MIDDLE
