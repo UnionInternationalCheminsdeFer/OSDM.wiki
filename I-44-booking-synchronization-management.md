@@ -80,8 +80,10 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
 - To verify whether a booking has changed on the distributor's side, a **revision number** (or **timestamp**) on the booking is required.
 
 - Subscribing to event. A receiver has to provide
-  - OSDM endpoint
-  - Which events you as a receiver yourare interested  in
-  -  fhichch
+  - The events it is interested in. E.g. `BOOKING`, `TRIP` 
+  - The end point the events need to be sent to. E.g. `https://trainline.com/api/webhooks/db`
+  - Sign message to guarantee that the sender is in fact who it claims to be. E.g. `HMAC`
+  - IP whitelist
+ 
 
 ### Specification Effort: MIDDLE
