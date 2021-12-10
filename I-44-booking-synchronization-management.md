@@ -52,9 +52,9 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
 - Flow: Inform authorized listener of the fact that changes has occurred. Then the listener has to call the carrier about the what has changed.
 - Event types and their semantics:
   - Trip
-    - `TRIP_CONFIRMED` (use case: group booking)
-    - `TRIP_CHANGED`: booking is still valid, but trip has changed, e.g. re-routing due to construction etc., even a simple delay
-    - `TRIP_CANCELLED` (use case: disruption, strike,..): trip no longer rideable, no alternative available
+    - `TRIP_CONFIRMED` - (use case: group booking)
+    - `TRIP_CHANGED` - booking is still valid, but trip has changed, e.g. re-routing due to construction etc., even a simple delay
+    - `TRIP_CANCELLED` - (use case: disruption, strike,..): trip no longer rideable, no alternative available
 
   - Booking
     - `BOOKING_CANCELED` - DELETE /bookings/{id}: pre-booking has either been cancelled by distributor or pre-booking has timed out
@@ -67,7 +67,7 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
     - `FULFILLMENT_FULIFILLED` - PATCH /bookings/{id}/fulfillments: fulfillment has been fulfilled. Happens (for most providers) when BOOKING_CONFIRMED
     - `FULFIILLMENT_CONTROLLED` - only to be used when subsequent booking (e.g. train as "feeder flight") depends on use of the booking. Not to be used for "no refund after travel", as this decision stays with the provider/allocator
 
-    - `REFUND_INITIATED`: refund initiated at provider level, e.g. at the station office. Needs to happen before travel. This implies releasing potentially booked places or ancillaries (e.g. meal).
+    - `REFUND_INITIATED` - refund initiated at provider level, e.g. at the station office. Needs to happen before travel. This implies releasing potentially booked places or ancillaries (e.g. meal).
 
     - `BOOKER_CHANGED` - PATCH /bookings/{id}/booker: name or contact data changed
     - `PASSENGER_CHANGED` - PATCH /bookings/{id}/passenger: name or contact data changed
@@ -75,9 +75,10 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
     - ~~`COMPLAINT_DECIDED` - PATCH /complaints/{complaintId}~~
 
   - Complaints
-    - `DECIDED`
-    - `SETTLED`
-    - `INFORMATION_MISSING` 
+    - `DECIDED` - A decision on the complaint has been made
+    - `SETTLED` - The complaint has been settled, i.e. a voucher has been issued or a bank transfer has been made
+    - `INFORMATION_MISSING` - To make a decision additional information is needed.
+
 - To verify whether a booking has changed on the distributor's side, a **revision number** (or **timestamp**) on the booking is required.
 
 ### Specification Effort: MIDDLE
