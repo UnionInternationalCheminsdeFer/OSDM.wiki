@@ -79,4 +79,9 @@ Required for: [I-39 paperless complaint management](I-39-Add-support-for-paperle
 
 - To verify whether a booking has changed on the distributor's side, a **revision number** (or **timestamp**) on the booking is required.
 
+- Subscribing to event. A receiver has to provide
+  - OSDM endpoint
+  - Which events you as a receiver yourare interested  in
+  -  fhichch
+
 ### Specification Effort: MIDDLE
