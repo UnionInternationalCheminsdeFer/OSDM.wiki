@@ -1,11 +1,38 @@
 ## 2021-12-17 Meeting Minutes
 
-- Sandbox V1.3 reletaed including updates to the POSTMAN selection
+- Sandbox V1.3 released including updates to the POSTMAN selection
+
+- Requirements on an automated certification process
+
+  - Certification can be done by two persons in one day.
+
+  - Form to upload relevant information
+    - information about credentials and URL
+    - set of tests, including documentation
+    - information on trains, products, fares, reduction cards, (seat map if needed)
+
+  - Levels of certification
+    - Mandatory, i.e. basic set
+    - Functional extensions to the the basic set
+ 
+  - The party wanting be certified should be able to run the process py its own prior to the submitting it to the offical certification process.
+
+  - Test driver on the API level. AIM: functional correctness
+  - Simple shop implementation interface that allows to validate replies of a given reply. AIM: semantically correctness
+
+  - Provide a website showing the results of the test run.
+
+  - *Optional*: Measure of response time.
+
+  - Provided by OSDM tech group
+    - OSDM API
+    - Test variations needed 
+ 
 
 ## 2021-12-10 Metting Minutes
 
 - Working on PI-41
-- Working on 
+- Working on documentation
 
 ## 2021-12-03 Meeting Minutes
 
