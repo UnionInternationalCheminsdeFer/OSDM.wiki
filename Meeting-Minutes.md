@@ -1,8 +1,8 @@
 ## 2021-12-17 Meeting Minutes
 
-- Sandbox V1.3 released including updates to the POSTMAN selection
+Sandbox V1.3 released including updates to the POSTMAN selection
 
-- Requirements on an automated certification process
+Requirements on an automated certification process
 
   - Certification can be done by two persons in one day.
 
