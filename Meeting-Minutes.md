@@ -1,8 +1,8 @@
 ## 2021-12-17 Meeting Minutes
 
-Sandbox V1.3 released including updates to the POSTMAN selection
+- Sandbox V1.3 released including updates to the POSTMAN selection
 
-Requirements on an automated certification process
+- Requirements on an automated certification process
 
   - Certification can be done by two persons in one day.
 
@@ -12,7 +12,7 @@ Requirements on an automated certification process
     - information on trains, products, fares, reduction cards, (seat map if needed)
 
   - Levels of certification
-    - Mandatory, i.e. basic set
+    - Mandatory, i.e. **basic** certifaction
     - Functional extensions to the the basic set
  
   - The party wanting be certified should be able to run the process py its own prior to the submitting it to the offical certification process.
