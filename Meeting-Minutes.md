@@ -6,32 +6,35 @@
 
   - Certification can be done by two persons in one day.
 
-  - Form to upload relevant information
+  - Means to upload relevant information to ceritifcation group
     - information about credentials and URL
     - set of tests, including documentation
     - information on trains, products, fares, reduction cards, (seat map if needed)
 
-  - Levels of certification
+  - Support different levels of certification
     - Mandatory, i.e. **basic** certifaction
     - Functional extensions to the the basic set
  
   - The party wanting be certified should be able to run the process py its own prior to the submitting it to the offical certification process.
 
-  - Test driver on the API level. AIM: functional correctness
-  - Simple shop implementation interface that allows to validate replies of a given reply. AIM: semantically correctness
+  - Provide a means to show the results of the test run.
 
-  - Provide a website showing the results of the test run.
+  - Tooling support
+    - Test driver on the API level. AIM: functional correctness
+    - Simple shop implementation interface that allows to validate replies of a given reply. AIM: semantically correctness
+
 
   - *Optional*: Measure of response time.
 
-  - Provided by OSDM tech group
+  - Provided by OSDM tech group to solution provider
     - OSDM API
     - Test variations needed 
+    - Supoort
  
 
 ## 2021-12-10 Metting Minutes
 
-- Working on PI-41
+- Finalizing PI-41
 - Working on documentation
 
 ## 2021-12-03 Meeting Minutes
