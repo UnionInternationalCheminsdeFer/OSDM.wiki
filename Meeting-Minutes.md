@@ -1,8 +1,9 @@
 ## 2022-01-07 Meeting Minutes
 
+- Fix `tripSearchCriteria
+  - `tripSearchCriteria.TripRequest` for round trip with one leg
 - Address issues found in v.1.3.0:
   - `Access-Token` --> `Authorization` 
-  - `tripSearchCriteria.TripRequest` for round trip with one leg
   - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg
   - Def. MOUNTAIN_TRAIN
   - `publishedServiceName` optional
