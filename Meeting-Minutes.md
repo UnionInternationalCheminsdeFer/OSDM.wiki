@@ -1,13 +1,22 @@
 ## 2022-01-07 Meeting Minutes
 
-- Address issues found in v. 1.3.0:
+- Address issues found in v.1.3.0:
   - `Access-Token` --> `Authorization` 
   - `tripSearchCriteria.TripRequest` for round trip with one leg
   - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg
   - Def. MOUNTAIN_TRAIN
   - `publishedServiceName` optional
-  - `tripLegIndices`--> `tripLegIds`
+  - `tripLegIndices` --> `tripLegIds`
+  - `tripKey`:  What is semantic?
+  - `passengerIds`: add array
+  - `product.code`: make mandatory
+  - `accommodationSubType`: make mandatory
+  - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
+  - add `FEE` as enum to `requestedOfferParts`
+ 
 
+- Operator change on a trip leg - how to deal with it?
+  - Example: Chur to Brig
 
 ## 2021-12-17 Meeting Minutes
 
