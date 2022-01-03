@@ -1,3 +1,14 @@
+## 2022-01-07 Meeting Minutes
+
+- Address issues found in v. 1.3.0:
+  - `Access-Token` --> `Authorization` 
+  - `tripSearchCriteria.TripRequest` for round trip with one leg
+  - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg
+  - Def. MOUNTAIN_TRAIN
+  - `publishedServiceName` optional
+  - `tripLegIndices`--> `tripLegIds`
+
+
 ## 2021-12-17 Meeting Minutes
 
 - Sandbox V1.3 released including updates to the POSTMAN selection
