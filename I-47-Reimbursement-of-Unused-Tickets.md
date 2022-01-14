@@ -1,8 +1,8 @@
-## I-48 Reimbursement of Unused Tickets
+## I-47 Reimbursement of Unused Tickets
 
 ### Description
 
-Add the reimbursement process to OSDM. In a nutshell, if a passenger can prove, that he/shbe hasn't used the ticket, it must be possible to refund even after validity end of the ticket.
+Add the reimbursement process to OSDM. In a nutshell, if a passenger can prove, that he/she hasn't used the ticket, it must be possible to refund even after validity end of the ticket.
 
 ### Owner
 
