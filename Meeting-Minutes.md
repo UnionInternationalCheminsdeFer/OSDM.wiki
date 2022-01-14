@@ -1,23 +1,22 @@
-## 2022-01-07 Meeting Minutes
-
+## 2022-01-14 Meeting Minutes
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
-- Address issues found in v.1.3.0:
-  - `Access-Token` --> `Authorization` 
-  - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg
-  - Def. MOUNTAIN_TRAIN
-  - `publishedServiceName` optional
-  - `tripLegIndices` --> `tripLegIds`
-  - `tripKey`:  What is semantic?
-  - `passengerIds`: add array
-  - `product.code`: make mandatory
-  - `accommodationSubType`: make mandatory
-  - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
-  - add `FEE` as enum to `requestedOfferParts`
- 
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
 
+## 2022-01-07 Meeting Minutes
+- Address issues found in v.1.3.0:
+  - `Access-Token` --> `Authorization` - accepted
+  - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg - rejected
+  - Def. MOUNTAIN_TRAIN
+  - `publishedServiceName` optional - rejected its Service Brand Code of Merits
+  - `tripLegIndices` --> `tripLegIds`
+  - `tripKey`:  What is semantic? --> "externalRef" - accepted
+  - `passengerIds`: add array - accepted
+  - `product.code`: make mandatory - accepted
+  - `accommodationSubType`: make mandatory 
+  - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
+  - add `FEE` as enum to `requestedOfferParts` - rejected, clarification in documentation that fees are returned as part of admissions or reservations if exsiting
 - Reimboursement of unused tickets (i-48)
 
 ## 2021-12-17 Meeting Minutes
