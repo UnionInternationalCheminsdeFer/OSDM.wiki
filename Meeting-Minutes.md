@@ -18,7 +18,7 @@
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
 
-- Refund of unused tickets
+- Reimboursement of unused tickets (i-48)
 
 ## 2021-12-17 Meeting Minutes
 
