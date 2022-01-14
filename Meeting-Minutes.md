@@ -1,6 +1,6 @@
 ## 2022-01-07 Meeting Minutes
 
-- Fix `tripSearchCriteria
+- Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
 - Address issues found in v.1.3.0:
   - `Access-Token` --> `Authorization` 
@@ -15,9 +15,10 @@
   - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
   - add `FEE` as enum to `requestedOfferParts`
  
-
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
+
+- Refund of unused tickets
 
 ## 2021-12-17 Meeting Minutes
 
