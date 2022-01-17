@@ -22,7 +22,7 @@ The reimbourcement can be initiated by a ticket vendor and it can be processed e
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis.*
+Reimbourcement was included in UIC 90918-7 alongside with the handling of compensation claims.
 
 ..
 
@@ -40,7 +40,7 @@ In some countries the reimbourcement is legally required for full fare tariffs.
 
 ### Solutions
 
-## Request for reimbursement - asynchronous priocess similar to compensation claim (following UIC 90918-7)
+## Request for reimbursement - asynchronous process similar to process of the compensation claim 
 
 https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
 
