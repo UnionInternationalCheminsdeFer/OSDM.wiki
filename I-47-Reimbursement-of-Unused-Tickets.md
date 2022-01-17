@@ -16,7 +16,7 @@ The customer must be able to make his claim via a ticket vendor to the allocator
 
 ### Business Outcomes
 
-THe reimbourcement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
+The reimbourcement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
 
 ..
 
@@ -34,7 +34,9 @@ THe reimbourcement can be initiated by a ticket vendor and it can be processed e
 
 ### Need
 
-The functionality is reqested by ERA to be provided in TAP-TSI revision 2022.
+The functionality is requested by ERA to be provided in TAP-TSI revision 2022.
+
+In some countries the reimbourcement is legally required for full fare tariffs.
 
 ### Solutions
 
