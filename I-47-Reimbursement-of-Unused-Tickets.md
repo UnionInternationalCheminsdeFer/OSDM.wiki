@@ -34,11 +34,11 @@ THe reimbourcement can be initiated by a ticket vendor and it can be processed e
 
 ### Need
 
-..
+The functionality is reqested by ERA to be provided in TAP-TSI revision 2022.
 
 ### Solutions
 
-## Request for reimbursement - asynchronous priocess similar to compensation claim
+## Request for reimbursement - asynchronous priocess similar to compensation claim (following UIC 90918-7)
 
 https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
 
