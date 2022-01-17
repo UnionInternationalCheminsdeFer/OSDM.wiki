@@ -40,11 +40,11 @@ In some countries the reimbourcement is legally required for full fare tariffs.
 
 ### Solutions
 
-## Request for reimbursement - asynchronous process similar to process of the compensation claim 
+## Option 1: asynchronous process similar to process of the compensation claim 
 
 https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
 
-## alternative integration in after sales 
+## Option 2: integration in after sales offer and booking
 
 ...
 
