@@ -10,23 +10,13 @@ Add the reimbursement process to OSDM. In a nutshell, if a passenger can prove, 
   
 ### Business Value
 
-For *customers*
+Customers who have bought a ticket which allows reimbourcement and which have not travelled or travelled partially only can claim to be reimbourced. The customer must proove that he has not or only partially used the ticket. A partial use might be a only a part of the trip was travelled or only some of the travellers were travelling or a combination of both. The non use of a ticket might be proven by documents that were provided to the customer/traveller on a train or at a station. This proove can also be provided in electronic form by a carrier or TCO (UIC IRS 909181-4).
 
-who *..*
-
-the *..*
-
-is an *..*
-
-that *..*
-
-unlike *..*
-
-our solution *..*.
+The customer must be able to make his claim via a ticket vendor to the allocator which needs to request the reimbourcement from the involved carriers.
 
 ### Business Outcomes
 
-*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
+THe reimbourcement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
 
 ..
 
@@ -45,3 +35,14 @@ our solution *..*.
 ### Need
 
 ..
+
+### Solutions
+
+## Request for reimbursement - asynchronous priocess similar to compensation claim
+
+https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
+
+## alternative integration in after sales 
+
+...
+
