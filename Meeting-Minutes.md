@@ -10,7 +10,7 @@
   - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg - rejected
   - Def. MOUNTAIN_TRAIN
   - `publishedServiceName` optional - rejected its Service Brand Code of Merits
-  - `tripLegIndices` --> `tripLegIds`
+  - `tripLegIndices` --> `tripLegIds` - alternative approch, use a tripRef, to be defined
   - `tripKey`:  What is semantic? --> "externalRef" - accepted
   - `passengerIds`: add array - accepted
   - `product.code`: make mandatory - accepted
