@@ -27,13 +27,13 @@
 
   - Certification can be done by two persons in one day.
 
-  - Means to upload relevant information to ceritifcation group
+  - Means to upload relevant information to ceritification group
     - information about credentials and URL
     - set of tests, including documentation
     - information on trains, products, fares, reduction cards, (seat map if needed)
 
   - Support different levels of certification
-    - Mandatory, i.e. **basic** certifaction
+    - Mandatory, i.e. **basic** certification
     - Functional extensions to the the basic set
  
   - The party wanting be certified should be able to run the process py its own prior to the submitting it to the offical certification process.
