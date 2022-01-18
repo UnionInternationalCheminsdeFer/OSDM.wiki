@@ -1,10 +1,12 @@
-## 2022-01-14 Meeting Minutes
+## 2022-01-21 Meeting Minutes
+- Concerning the length of `vehicleNumber` the soze of H/H the field is restricted to 5,
+  -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumberShort`.
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
 
-## 2022-01-07 Meeting Minutes
+## 2022-01-14 Meeting Minutes
 - Address issues found in v.1.3.0:
   - `Access-Token` --> `Authorization` - accepted
   - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg - rejected
