@@ -17,7 +17,7 @@
   - `accommodationSubType`: make mandatory 
   - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
   - add `FEE` as enum to `requestedOfferParts` - rejected, clarification in documentation that fees are returned as part of admissions or reservations if exsiting
-- Reimboursement of unused tickets (i-48)
+- Reimboursement of unused tickets (I-48)
 
 ## 2021-12-17 Meeting Minutes
 
@@ -55,7 +55,7 @@
 
 ## 2021-12-10 Metting Minutes
 
-- Finalizing PI-41
+- Finalizing I-41
 - Working on documentation
 
 ## 2021-12-03 Meeting Minutes
