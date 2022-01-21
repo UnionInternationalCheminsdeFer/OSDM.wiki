@@ -35,7 +35,7 @@
      - on `TripLeg` level:
        - `legId`
        - on `TimedLeg`
-         - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serivceDeparture`
+         - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serviceDeparture`
          - `legBoard.plannedQuay`
          - `service.productionCategory.shortName` and `.name`
          - `vehicleNumber`s or `lineNumber`s
@@ -43,6 +43,17 @@
        - on `ContinuousLeg`: no changes
     
      Add to version to v.1.4
+
+- How to use vouchers which we give out in complaint management
+  - Def. voucher: form of payment
+  - Next Step: define improvements to properly plan and scope:
+    1. Indicate form of payment of a booking as it has impact on after sale (real currency / virtual currency)
+       - Koffi-Frédéric formulates improvement for v1.5
+    2. Use "payment vouchers"  <== ERA / TAP- TSI relevant
+       - Clemens and Ralf formulates improvement for v1,5
+    3. Redeem loyalty points
+       - Address laters
+- 
 
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
