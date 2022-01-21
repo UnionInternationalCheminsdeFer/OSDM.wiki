@@ -37,7 +37,7 @@
      - `tripId`
      - `duration`
      - `origin`and `destination`
-     - origin (`origin.stopPlace.stopPlaceRef``and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`) 
+     - origin (`origin.stopPlace.stopPlaceRef` and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`) 
      - `transfers`
      - `startTime`
      - `endTime`  
