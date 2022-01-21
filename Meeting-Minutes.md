@@ -52,8 +52,8 @@
     2. Use "payment vouchers"  <== ERA / TAP- TSI relevant
        - Clemens and Ralf formulates improvement for v1,5
     3. Redeem loyalty points
-       - Address laters
-- 
+       - Address later
+- Reimboursement
 
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
