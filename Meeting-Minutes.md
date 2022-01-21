@@ -1,8 +1,8 @@
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
   -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
-  - **Decision**: 
-    - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
+  **Decision**: 
+  - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
     - In Merits there's a field of 35 characters.
 
 - On trip: We see two scenarios
@@ -14,11 +14,11 @@
      - vehicle number (`legBoard.service.vehicleNumber`)
      - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
 
-     **Review:**
-     - Naming: `TripSpecifcation`and `TripLegSpecification`
-     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
-     - Add array of `vehicleNumber` and `lineNumber`
-     - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
+   **Review:**
+   - Naming: `TripSpecifcation`and `TripLegSpecification`
+   - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
+   - Add array of `vehicleNumber` and `lineNumber`
+   - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
 
   2. The trip is created by the receiver, i.e. the allocator
 
