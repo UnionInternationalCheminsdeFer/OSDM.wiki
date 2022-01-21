@@ -25,7 +25,7 @@
      To communicate the trip to the caller and the passenger, to following attributes need to be set:
     
      On Trip level:
-     - `tripId
+     - `tripId`
      - `duration`
      - `origin`and `destination`
      - origin (`origin.stopPlace.stopPlaceRef``and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`) 
@@ -50,7 +50,7 @@
     1. Indicate form of payment of a booking as it has impact on after sale (real currency / virtual currency)
        - Koffi-Frédéric formulates improvement for v1.5
     2. Use "payment vouchers"  <== ERA / TAP- TSI relevant
-       - Clemens and Ralf formulates improvement for v1,5
+       - Clemens and Ralf formulates improvement for v1.5
     3. Redeem loyalty points
        - Address later
 - Reimboursement
