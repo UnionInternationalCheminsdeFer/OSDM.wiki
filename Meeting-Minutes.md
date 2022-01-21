@@ -1,6 +1,13 @@
+## 2022-01-28 Meeting Minutes
+
+- OSDM for Buses
+  Josef prepares a deep dive
+
+
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
   -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
+
   **Decision**: 
   - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
     - In Merits there's a field of 35 characters.
@@ -14,11 +21,11 @@
      - vehicle number (`legBoard.service.vehicleNumber`)
      - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
 
-   **Review:**
-   - Naming: `TripSpecifcation`and `TripLegSpecification`
-   - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
-   - Add array of `vehicleNumber` and `lineNumber`
-   - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
+     **Review:**
+     - Naming: `TripSpecifcation`and `TripLegSpecification`
+     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
+     - Add array of `vehicleNumber` and `lineNumber`
+     - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
 
   2. The trip is created by the receiver, i.e. the allocator
 
@@ -53,10 +60,18 @@
        - Clemens and Ralf formulates improvement for v1.5
     3. Redeem loyalty points
        - Address later
+
 - Reimboursement
+  - Clemens has defined a version and will define a pull request
+
+- Claim Managements
+  - a claim needs an id
+  - train number --> vehicle number
+  - remove iban --> accout number
 
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
+
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
 
