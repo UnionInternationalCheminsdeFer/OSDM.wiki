@@ -1,9 +1,9 @@
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
   -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
-  - *Descision*: 
+  - **Decision**: 
     - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
-    - In Merits there's a field of 35 charactiers.
+    - In Merits there's a field of 35 characters.
 
 - On trip: We see two scenarios
 
@@ -11,28 +11,38 @@
      
      To identify the requested trip, the relevant attributes are (tbd)
      - origin and destination per scheduled legs (`legBoard.stopPlace.stopPlaceRef`)
-     - vehicle number (`legBoard.service.vehicleNumber` and `.serviceName`)
-     - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of +/- 5 Minutes
+     - vehicle number (`legBoard.service.vehicleNumber`)
+     - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
 
-    - Review:
-     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic)
-     - 
+     **Review:**
+     - Naming: `TripSpecifcation`and `TripLegSpecification`
+     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
+     - Add array of `vehicleNumber` and `lineNumber`
+     - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
 
   2. The trip is created by the receiver, i.e. the allocator
 
      To communicate the trip to the caller and the passenger, to following attributes need to be set:
     
      On Trip level:
-     - origin (`origin.stopPlace.stopPlaceRef`) and destination (`destination.origin.stopPlace.stopPlaceRef`) 
+     - `tripId
      - `duration`
+     - `origin`and `destination`
+     - origin (`origin.stopPlace.stopPlaceRef``and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`) 
      - `transfers`
      - `startTime`
      - `endTime`  
-     - on TripLeg level:
+     - on `TripLeg` level:
        - `legId`
-       - on Timed Leg
+       - on `TimedLeg`
          - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serivceDeparture`
          - `legBoard.plannedQuay`
+         - `service.productionCategory.shortName` and `.name`
+         - `vehicleNumber`s or `lineNumber`s
+       - on `TransferLeg`: no changes
+       - on `ContinuousLeg`: no changes
+    
+     Add to version to v.1.4
 
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
@@ -62,7 +72,7 @@
 
   - Certification can be done by two persons in one day.
 
-  - Means to upload relevant information to ceritification group
+  - Means to upload relevant information to certification group
     - information about credentials and URL
     - set of tests, including documentation
     - information on trains, products, fares, reduction cards, (seat map if needed)
