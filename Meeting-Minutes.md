@@ -2,7 +2,8 @@
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
   -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
   - *Descision*: 
-    - Leave `vehicleNumber` and add a comment concerning the limitation of H/H.
+    - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
+    - In Merits there's a field of 35 charactiers.
 
 - On trip: We see two scenarios
 
