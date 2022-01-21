@@ -14,6 +14,10 @@
      - vehicle number (`legBoard.service.vehicleNumber` and `.serviceName`)
      - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of +/- 5 Minutes
 
+    - Review:
+     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic)
+     - 
+
   2. The trip is created by the receiver, i.e. the allocator
 
      To communicate the trip to the caller and the passenger, to following attributes need to be set:
