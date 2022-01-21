@@ -3,6 +3,8 @@
 - OSDM for Buses
   Josef prepares a deep dive
 
+- Finalize web hook specification.
+
 
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
