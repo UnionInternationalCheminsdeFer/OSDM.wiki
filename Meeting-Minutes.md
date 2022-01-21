@@ -1,6 +1,8 @@
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
-  -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumberShort`.
+  -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
+  - *Descision*: 
+    - Leave `vehicleNumber` and add a comment concerning the limitation of H/H.
 
 - On trip: We see two scenarios
 
