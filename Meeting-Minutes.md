@@ -1,6 +1,32 @@
 ## 2022-01-21 Meeting Minutes
-- Concerning the length of `vehicleNumber` the soze of H/H the field is restricted to 5,
+- Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
   -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumberShort`.
+
+- On trip: We see two scenarios
+
+  1. The trip is created by the caller, i.e. the distributor
+     
+     To identify the requested trip, the relevant attributes are (tbd)
+     - origin and destination per scheduled legs (`legBoard.stopPlace.stopPlaceRef`)
+     - vehicle number (`legBoard.service.vehicleNumber` and `.serviceName`)
+     - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of +/- 5 Minutes
+
+  2. The trip is created by the receiver, i.e. the allocator
+
+     To communicate the trip to the caller and the passenger, to following attributes need to be set:
+    
+     On Trip level:
+     - origin (`origin.stopPlace.stopPlaceRef`) and destination (`destination.origin.stopPlace.stopPlaceRef`) 
+     - `duration`
+     - `transfers`
+     - `startTime`
+     - `endTime`  
+     - on TripLeg level:
+       - `legId`
+       - on Timed Leg
+         - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serivceDeparture`
+         - `legBoard.plannedQuay`
+
 - Fix `tripSearchCriteria`
   - `tripSearchCriteria.TripRequest` for round trip with one leg
 - Operator change on a trip leg - how to deal with it?
