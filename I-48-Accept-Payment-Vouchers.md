@@ -2,9 +2,9 @@
 
 ### Description
 
-Support for the use of vouchers when bying new tickets.
+Support for the use of vouchers when buying new tickets.
 
-Voucjhers might be issued in case of accepted compensation claims or reimboursements. The customer should be able to use these vouchers when bying new products.
+Vouchers might be issued in case of accepted compensation claims or reimboursements. The customer should be able to use these vouchers when buying new products.
 
 ### Owner
 
@@ -13,19 +13,19 @@ Voucjhers might be issued in case of accepted compensation claims or reimboursem
 
 ### Business Value
 
-For 
+For allocators
 
-who 
+who issue vouchers when reimbursing certain tickets or in compensation claims
 
-the 
+the ability to redeem such vouchers in new bookings
 
 is a *necessary feature*
 
-that 
+that completes the life cycle of these vouchers.
 
 ### Business Outcomes
 
-
+Happy customers who can use their vouchers for further business.
 
 ### Leading Indicators
 
@@ -41,3 +41,48 @@ No specific requirements.
 
 ### Specification Effort: MEDIUM
 
+### Context
+
+## Legal requirements
+
+When issuing vouchers, the allocator also needs to allow these vouchers to be redeemed.
+
+Regarding VAT, these vouchers are treated like other means of payment, i.e. they do not affect the ticket price or the VAT to be paid on the purchase.
+
+## Scope
+
+Issuing and reedeeming of vouchers is only relevant for the allocator-ticket vendor API. It is not relevant in the allocator-carrier API.
+
+### Implementation ideas
+
+## Issuing of vouchers
+
+Vouchers are issued as fulfillments both in compensation claims and in after sales (i.e. refund of certain tariffs, e.g. DB Sparpreis) transactions.
+
+TODO: extend fulfillment, so that vouchers can be easily identified
+
+## Redeeming of vouchers
+
+Vouchers can be added to a pre-booking (API todo), so that the validity of the voucher can be assessed by the allocator. When the booking is confirmed, the voucher is invalidated in the allocator's system.
+
+Note that overpayment (i.e. voucher value is greater than the value of the products) can be handled in two ways without affecting the API:
+
+- the value of the voucher is reduced 
+- the voucher is invalidated and a new voucher for the remaining value is issued
+
+Both alternatives can be handled without affecting the API.
+
+## Offer Parts
+
+Vouchers will be a new type of Offer Part. Structure tbd.
+
+## After sales of bookings involving vouchers
+
+When a booking which was partially or fully paid with a voucher, there are again two options:
+
+- the original vouchers can be re-instated, any vouchers issued due to overpayment are cancelled
+- a new voucher is generated to cover the amount paid by voucher, any vouchers issued in the booking process remain valid
+
+## Security
+
+Note that the voucher codes are basically the equivalent of cash, so they need to be communicated carefully.
