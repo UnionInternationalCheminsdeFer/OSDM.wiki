@@ -48,6 +48,7 @@
          - ~~`legBoard.plannedQuay`~~ - SNCF only publishes this information shortly before 
          - `service.productionCategory.shortName` and `.name`
          - `vehicleNumber`s xor `lineNumber`s
+         - `operatorRef`
        - on `TransferLeg`: no changes
        - on `ContinuousLeg`: no changes
     
