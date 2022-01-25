@@ -45,9 +45,9 @@
        - `legId`
        - on `TimedLeg`
          - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serviceDeparture`
-         - `legBoard.plannedQuay`
+         - ~~`legBoard.plannedQuay`~~ - SNCF only publishes this information shortly before 
          - `service.productionCategory.shortName` and `.name`
-         - `vehicleNumber`s or `lineNumber`s
+         - `vehicleNumber`s xor `lineNumber`s
        - on `TransferLeg`: no changes
        - on `ContinuousLeg`: no changes
     
