@@ -5,6 +5,9 @@
 
 - Finalize web hook specification.
 
+- Fix OAuth2 credential flows
+  - Authorization headers should not be part the API
+  - see: https://swagger.io/docs/specification/authentication/oauth2/
 
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
