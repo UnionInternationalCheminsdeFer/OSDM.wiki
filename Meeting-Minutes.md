@@ -21,7 +21,8 @@
 - Review the `TripSpecification`
 
 > Patch looks good
-> Add fare connection points
+>
+> But readd fare connection points
 
 - Fix OAuth2 credential flows
   - Authorization headers should not be part the API
