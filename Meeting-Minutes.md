@@ -1,6 +1,7 @@
 ## 2022-02-04 Meeting Minutes
 
 - Finalize web hook specification.
+- Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244
  
 
 ## 2022-01-28 Meeting Minutes
