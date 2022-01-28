@@ -17,7 +17,7 @@ The proposal ensures compatibility with existing provider system requiring a met
 
 ### Business Outcomes
 
-Prevent money laundry using refund or exchange operations.
+Prevent money laundring using refund or exchange operations.
 
 ### Leading Indicators
 
