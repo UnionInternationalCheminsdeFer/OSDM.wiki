@@ -42,7 +42,7 @@
 
   1. The trip is created by the caller, i.e. the distributor
      
-     To identify the requested trip, the relevant attributes are per leg
+     To identify the requested trip, the relevant attributes per leg are:
      - origin and destination per scheduled legs (`legBoard.stopPlace.stopPlaceRef`)
      - vehicle number (`legBoard.service.vehicleNumber`)
      - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
