@@ -79,6 +79,7 @@
 - [I-6 Add support for new mobility services part 1,2,3,..](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
+- [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 
 ## Scope for Later PIs
 
