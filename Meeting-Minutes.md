@@ -44,7 +44,7 @@
      
      To identify the requested trip, the relevant attributes per leg are:
      - origin and destination per scheduled legs (`legBoard.stopPlace.stopPlaceRef`)
-     - vehicle number (`legBoard.service.vehicleNumber`)
+     - vehicle number (`legBoard.service.vehicleNumber` or `logBoard.service.lineNumeber` respectively)
      - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
 
      **Review:**
