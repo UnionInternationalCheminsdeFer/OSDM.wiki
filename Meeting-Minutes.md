@@ -6,6 +6,8 @@
 - Debriefing meeting with DG Move / Shift2Rail
 
 > Shift2Rail bases there work on OSDM modelling of distribution
+>
+> Follow up: Define an Improvement to address functional gap in fare offline
 
 - OSDM for Buses, Josef prepares a deep dive
 
