@@ -1,9 +1,19 @@
 ## 2022-01-28 Meeting Minutes
+- Superflous entry/exit points in fate
+ 
+> Not needed, Clemens will do a patch
 
-- OSDM for Buses
-  Josef prepares a deep dive
+- Debriefing meeting with DG Move / Shift2Rail
+
+> Shift2Rail bases there work on OSDM modelling of distribution
+
+- OSDM for Buses, Josef prepares a deep dive
+
+
 
 - Finalize web hook specification.
+
+- Review the `TripSpecification`
 
 - Fix OAuth2 credential flows
   - Authorization headers should not be part the API
