@@ -1,5 +1,10 @@
+## 2022-02-07 Meeting Minutes
+
+- Finalize web hook specification.
+ 
+
 ## 2022-01-28 Meeting Minutes
-- Superflous entry/exit points in fate
+- Superfluos entry/exit points in fare
  
 > Not needed, Clemens will do a patch
 
@@ -11,15 +16,18 @@
 
 - OSDM for Buses, Josef prepares a deep dive
 
-
-
-- Finalize web hook specification.
+> Todo: add slide
 
 - Review the `TripSpecification`
+
+> Patch looks good
+> Add fare connection points
 
 - Fix OAuth2 credential flows
   - Authorization headers should not be part the API
   - see: https://swagger.io/docs/specification/authentication/oauth2/
+
+> ASC prepares patch for client credential flow.
 
 ## 2022-01-21 Meeting Minutes
 - Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
