@@ -10,12 +10,14 @@ The current OSDM online API doesn’t manage payment information. OSDM interface
 
 ### Business Value
 
-For Railways (direct), for 3rd party (indirect) distributors and travellers
+For Railways (direct), for 3rd party (indirect) distributors and travelers
 Business Outcomes
 
-The proposal ensures compatibility with existing provider system requiring a method of payment to be provided at fulfillment time. With this proposal it will be possible for an agent performing a refund to check that the refund is done on the same form of payment used at fulfillment time. This is especially true when the traveller is requesting a refund from the channel different from the channel he used to perform his initial payment. Additionally, for some fulfillment type the allocator must specify the method of payment on the fulfillment document. So the allocator cannot fulfil that required if information about the payment is not provided.
+The proposal ensures compatibility with existing provider system requiring a method of payment to be provided at fulfillment time. With this proposal it will be possible for an agent performing a refund to check that the refund is done on the same form of payment used at fulfillment time. This is especially true when the traveler is requesting a refund from the channel different from the channel he used to perform his initial payment. Additionally, for some fulfillment type the allocator must specify the method of payment on the fulfillment document. So the allocator cannot fulfil that required if information about the payment is not provided.
 
 ### Business Outcomes
+
+Prevent money laundry using refund or exchange operations.
 
 ### Leading Indicators
 
@@ -25,7 +27,7 @@ The proposal ensures compatibility with existing provider system requiring a met
 
 - Tbd
 
-### Specifcation Effort
+### Specification Effort
 
 - To be estimated
 
