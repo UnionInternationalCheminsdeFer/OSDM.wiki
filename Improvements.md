@@ -56,9 +56,9 @@
 - [I-41 Option to indicate CarrierConstraints (Offline only)](I-41-Option-to-indicate-CarrierConstraints) (SBB, DB) **designed**
 - [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)  **designed**
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB) **designed**
-- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)  **finalising**
 - [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data) (SNCB)  **designed**
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project) in stretch
 - [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) - in stretch
 
 ### Enablers PI-4
@@ -80,6 +80,7 @@
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
+- [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
 
 ## Scope for Later PIs
 
