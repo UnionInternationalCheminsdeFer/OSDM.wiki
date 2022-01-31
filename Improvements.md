@@ -25,7 +25,7 @@
 - [I-3 Complete support for partial refund/exchange](I-3-Complete-Support-for-partial-refund-exchange) (Trenitalia/SNCF/Amadeus/BeNe) **designed 2021-05-20**
 - [I-18 Combinations of offers onto one fulfillment](I-18-Combinations-of-offers-onto-one-fulfillment) (SBB/Amadeus) **designed 2021-04-09**
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (UIC/CIT) **designed 2021-03-19**
-- [I 37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
+- [I-37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
 - [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction) **designed**
 
