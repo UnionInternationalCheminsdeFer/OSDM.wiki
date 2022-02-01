@@ -2,48 +2,33 @@
 
 ### Description
 
-One sentence that expresses the improvement.
+Check whether domestic fares can be described fully by the fare data model (offline or online) where needed. Identify features of domestic fares that are not jet covered. 
 
 ### Owner
 
-- Business Owner 1
-- ...
+- UIC  Clemens Gantert
+- CER  Frauke Quik
 
 ### Business Value
 
-For *customers*
-
-who *do something*
-
-the *solution*
-
-is a *something – the ‘how’*
-
-that *provides this value*
-
-unlike *competitor, current solution or non-existing solution*
-
-our solution *does something better — the ‘why’*.
+Showing that the fare data model is covering the whole range of domestic fares provides the option to be used as an accepted solution for multimodal traffic.
 
 ### Business Outcomes
 
-*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
+Report on the coveridge of domestic fares incl. a description on where to use fare and where not and when to prefere online exchange.
 
-To do
+Report on the gaps found if any.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
-
-To do
+TRhe ERA report on the cobverage of domestic fares by NeTex provides all fare conditions to be looked at.
 
 ### Nonfunctional Requirements
 
-*Nonfunctional requirements (NFRs) associated with the epic.*
+*None*
 
-To do
 
 ### Specification Effort
 
-*To estimate by technical experts*
+*MEDIUM*
 
