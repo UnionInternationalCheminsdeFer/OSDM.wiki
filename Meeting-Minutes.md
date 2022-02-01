@@ -1,10 +1,12 @@
 ## 2022-02-04 Meeting Minutes
 
 - Finalize web hook specification.
-* Specifications
-** recommended receiver action
-** documentation: how it works, how to use it
+* > Specifications
+* >> recommended receiver action
+* >> documentation: how it works, how to use it
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244
+
+- Passengers without ticket: is it something we really want ? If so what are the exact requirements
  
 
 ## 2022-01-28 Meeting Minutes
