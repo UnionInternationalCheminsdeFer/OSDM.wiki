@@ -1,15 +1,29 @@
+## 2022-02-11 Meeting Minutes
+- Feedback on executive commitee 31/01/022 (Andreas)
+
+
 ## 2022-02-04 Meeting Minutes
 
 - Finalize web hook specification.
 >> * recommended receiver action
 >> * documentation: how it works, how to use it
+>> * Misalignment discovered between use case on trip events and expected logic . Leads to needed update in the booking design so it is possible to retrieve both saved trip and real-time version of 
+>> * Trip event seem irrelevant in the context of OSDM. Only booking event which may consist in an updated on a related trip is relevant. Means that booking updates will be sent by RUs when a trip is modified even in case of open tickets.
+>> * BOOKING_CANCELLED EVENT is put in question:cancellation event should not be relevant: each party should proactively clean up when a cancellation occurs.
+
+the trip (with a clear distinction) => Subject to a future fix
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244
 
 - Passengers without ticket: is it something we really want ? If so what are the exact requirements
+
+- Assess whether we are ready with next version
+
+- Review the `TripSpecification`: <Klaus Kovar> Is asking whether the latest updates on tripSpecifications have been committed & merged on the 1.4 branch.
+
  
 
 ## 2022-01-28 Meeting Minutes
-- Superfluos entry/exit points in fare
+- Superfluous entry/exit points in fare
  
 > Not needed, Clemens will do a patch
 
