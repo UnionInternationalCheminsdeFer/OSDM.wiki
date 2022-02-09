@@ -80,12 +80,12 @@
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project) in stretch
 
 ## Scope for Later PIs
 
 ### Epics
 
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
