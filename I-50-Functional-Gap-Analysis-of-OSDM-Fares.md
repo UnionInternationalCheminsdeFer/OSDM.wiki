@@ -2,7 +2,7 @@
 
 ### Description
 
-Check whether domestic fares can be described fully by the fare data model (offline or online) where needed. Identify features of domestic fares that are not jet covered. 
+The current OSDM Offline fare definition covers a wide range of international fares. Concerning national fares there are uncovered fare types such a mulit-journey fares. The aim is to research how whether domestic fares can be described fully by the fare data model (offline or online) where needed and identify features of domestic fares that are not jet covered. 
 
 ### Owner
 
