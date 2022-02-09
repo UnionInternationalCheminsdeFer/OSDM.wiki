@@ -14,11 +14,11 @@ The OSDM platform might make the reduction cards available.
 
 ### Business Value
 
-Customer cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
+Reduction cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
 
 ### Business Outcomes
 
-Customer cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
+Reduction cards are available to ticket vendors to be used for selecting the cards for requests and in customer profiles.
 
 ### Leading Indicators
 
