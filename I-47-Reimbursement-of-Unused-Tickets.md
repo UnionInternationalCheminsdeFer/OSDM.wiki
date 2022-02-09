@@ -10,19 +10,19 @@ Add the reimbursement process to OSDM. In a nutshell, if a passenger can prove, 
   
 ### Business Value
 
-Customers who have bought a ticket which allows reimbourcement and which have not travelled or travelled partially only can claim to be reimbourced. The customer must proove that he has not or only partially used the ticket. A partial use might be a only a part of the trip was travelled or only some of the travellers were travelling or a combination of both. The non use of a ticket might be proven by documents that were provided to the customer/traveller on a train or at a station. This proove can also be provided in electronic form by a carrier or TCO (UIC IRS 909181-4).
+Customers who have bought a ticket which allows reimboursement and which have not travelled or travelled partially only can claim to be reimboursed. The customer must prove that he has not or only partially used the ticket. A partial use might be a only a part of the trip was travelled or only some of the travelers were travelling or a combination of both. The non use of a ticket might be proven by documents that were provided to the customer/traveler on a train or at a station. This prove can also be provided in electronic form by a carrier or TCO (UIC IRS 909181-4).
 
-The customer must be able to make his claim via a ticket vendor to the allocator which needs to request the reimbourcement from the involved carriers.
+The customer must be able to make his claim via a ticket vendor to the allocator which needs to request the reimboursement from the involved carriers.
 
 ### Business Outcomes
 
-The reimbourcement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
+The reimboursement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
 
 ..
 
 ### Leading Indicators
 
-Reimbourcement was included in UIC 90918-7 alongside with the handling of compensation claims.
+Reimboursement was included in UIC 90918-7 alongside with the handling of compensation claims.
 
 ..
 
@@ -36,7 +36,7 @@ Reimbourcement was included in UIC 90918-7 alongside with the handling of compen
 
 The functionality is requested by ERA to be provided in TAP-TSI revision 2022.
 
-In some countries the reimbourcement is legally required for full fare tariffs.
+In some countries the reimboursement is legally required for full fare tariffs.
 
 ### Solutions
 
