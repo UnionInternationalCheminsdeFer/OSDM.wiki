@@ -21,7 +21,7 @@ Report on the gaps found if any.
 
 ### Leading Indicators
 
-The ERA report on the coverage of domestic fares by NeTex provides all fare conditions to be looked at.
+The [ERA report](https://www.era.europa.eu/sites/default/files/library/docs/studies/tariff_data_exchange_for_domestic_rail_tariffs_en.pdf) on the coverage of domestic fares by NeTex provides all fare conditions to be looked at. 
 
 ### Nonfunctional Requirements
 
