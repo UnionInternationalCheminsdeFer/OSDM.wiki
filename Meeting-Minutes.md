@@ -1,5 +1,7 @@
 ## 2022-02-11 Meeting Minutes
 - Feedback on executive commitee 31/01/022 (Andreas)
+- API versioning & production upgrade planning (Josef)
+- Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244 (Josef; did not discuss on 2022-02-04)
 
 
 ## 2022-02-04 Meeting Minutes
