@@ -6,9 +6,9 @@
 > *Best Practices*
 >
 > - Add no **major** version to the path
-> - Respect *semantic versioning*
+> - Respect *semantic versioning* in OSDM spec versions
 > - Optionally: support content negotiation
-> - Support of lastest and latest-1 verison add least
+> - Support of the lastest and latest-1 versron at least
 > - A version should be supported for at least to OSDM PIs, where a PI is ~4 months
 
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244 (Josef; did not discuss on 2022-02-04)
