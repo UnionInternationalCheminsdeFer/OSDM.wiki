@@ -1,7 +1,16 @@
 ## 2022-02-11 Meeting Minutes
 
-- Feedback on executive commitee 31/01/022 (Andreas)
+- Feedback on executive commitee 31/01/2022 (Andreas)
 - API versioning & production upgrade planning (Josef)
+
+> *Best Practices*
+>
+> - Add no **major** version to the path
+> - Respect *semantic versioning*
+> - Optionally: support content negotiation
+> - Support of lastest and latest-1 verison add least
+> - A version should be supported for at least to OSDM PIs, where a PI is ~4 months
+
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244 (Josef; did not discuss on 2022-02-04)
 - Remove reimbursement for v1.4.
 - Dealing with allocators that cannot return a complete trip.
