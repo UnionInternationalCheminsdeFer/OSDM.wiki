@@ -7,11 +7,11 @@
 ## 2022-02-04 Meeting Minutes
 
 - Finalize web hook specification.
->> * recommended receiver action
->> * documentation: how it works, how to use it
->> * Misalignment discovered between use case on trip events and expected logic . Leads to needed update in the booking design so it is possible to retrieve both saved trip and real-time version of 
->> * Trip event seem irrelevant in the context of OSDM. Only booking event which may consist in an updated on a related trip is relevant. Means that booking updates will be sent by RUs when a trip is modified even in case of open tickets.
->> * BOOKING_CANCELLED EVENT is put in question:cancellation event should not be relevant: each party should proactively clean up when a cancellation occurs.
+> * recommended receiver action
+> * documentation: how it works, how to use it
+> * Misalignment discovered between use case on trip events and expected logic . Leads to needed update in the booking design so it is possible to retrieve both saved trip and real-time version of 
+> * Trip event seem irrelevant in the context of OSDM. Only booking event which may consist in an updated on a related trip is relevant. Means that booking updates will be sent by RUs when a trip is modified even in case of open tickets.
+> * BOOKING_CANCELLED EVENT is put in question:cancellation event should not be relevant: each party should proactively clean up when a cancellation occurs.
 
 the trip (with a clear distinction) => Subject to a future fix
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244
