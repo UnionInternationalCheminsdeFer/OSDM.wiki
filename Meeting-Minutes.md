@@ -13,6 +13,11 @@
 
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244 (Josef; did not discuss on 2022-02-04)
 - Remove reimbursement for v1.4.
+- Issues reported by öBB
+
+> `operatorRef` --> `operatorRefs`
+> `legStop` --> `legBoard`, `legAlight`...
+
 - Dealing with allocators that cannot return a complete trip.
 - Fix Bug: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/249
 
