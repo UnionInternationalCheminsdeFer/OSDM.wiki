@@ -16,6 +16,7 @@
 - Issues reported by öBB
 
 > `operatorRef` --> `operatorRefs`
+>
 > `legStop` --> `legBoard`, `legAlight`...
 
 - Dealing with allocators that cannot return a complete trip.
