@@ -80,6 +80,7 @@
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
 
+
 ### Enablers PI-5
 
 - Add resource to properly search for bookings (including pagination) --> Nicolas
@@ -105,6 +106,7 @@
 - [I 52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
 - [I 53 Closing Gaps for domestic fares: using carnets](I-53-Closing-Gaps-for-domestic-fares---carnets) (UIC/CER)
 - [I 54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
+- [I-55 Closing Gaps for domestic fares: indication of payment on board](I-55:-Closing-Gaps-for-domestic-fares---indication-of-payment-on-board)(UIC/CER)
 
 ### Enablers
 
