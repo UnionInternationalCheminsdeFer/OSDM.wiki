@@ -1,10 +1,10 @@
-## I-51: Closing Gaps for domestic fares - exceed luggage
+## I-51: Closing Gaps for domestic fares - excess luggage
 
 ### Description
 
 - OSDM needs to close gaps for domestic fares in order to proof towards ERA / EU that is a valid solution for all domestic fares
 
-- The Gap Analysis has discovered a gap on the handling of exceed luggage 
+- The Gap Analysis has discovered a gap on the handling of excess luggage 
 
 ### Owner
 
@@ -13,15 +13,15 @@
 ### Business Value
 
 - OSDM is applicable to all domestic tariffs.
-- Handling of exceed luggage is possible
+- Handling of excess luggage is possible
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-- Sale of tickets for exceed lugage
+- Sale of tickets for excess lugage
 - Conditions on luggage exchanged in fares
-- Registering exceed luggage (?) 
+- Registering excess luggage (?) 
 
 ### Leading Indicators
 
