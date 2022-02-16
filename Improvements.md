@@ -104,7 +104,7 @@
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER)
 - [I 52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
 - [I 53 Closing Gaps for domestic fares: using carnets](I-53-Closing-Gaps-for-domestic-fares---carnets) (UIC/CER)
-- [I 54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54:-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
+- [I 54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
 
 ### Enablers
 
