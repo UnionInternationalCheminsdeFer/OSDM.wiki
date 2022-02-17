@@ -14,8 +14,8 @@
 
 - OSDM is applicable to all domestic tariffs.
 - Handling of carnets:
-      - activation of ticket parts when needed
-      - fulfillment of ticket parts when needed 
+  - activation of ticket parts when needed
+  - fulfillment of ticket parts when needed 
 
 
 ### Business Outcomes
