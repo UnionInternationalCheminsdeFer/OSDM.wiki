@@ -1,3 +1,9 @@
+## 2022-02-18 Meeting Minutes
+
+- Information on Gap Analysis
+- Finalize Webhooks
+- Add feedback from öBB
+
 ## 2022-02-11 Meeting Minutes
 
 - Feedback on executive commitee 31/01/2022 (Andreas)
