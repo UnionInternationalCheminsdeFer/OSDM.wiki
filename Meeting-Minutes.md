@@ -1,3 +1,8 @@
+## 2022-02-25 Meeting Minutes
+
+- Walkthrough of changes
+- Define necessary attributes of `booker
+
 ## 2022-02-18 Meeting Minutes
 
 - Information on Gap Analysis
