@@ -107,6 +107,7 @@
 - [I 54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
 - [I-55 Closing Gaps for domestic fares: indication of payment on board](I-55-Closing-Gaps-for-domestic-fares---indication-of-payment-on-board)(UIC/CER)
 - [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER)
+- [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
 
 ### Enablers
 
