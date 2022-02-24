@@ -1,6 +1,6 @@
 ## 2022-02-25 Meeting Minutes
 
-- Walkthrough of changes
+- Walkthrough of recent changes to Version 1.4.
 - Define necessary attributes of `booker
 
 ## 2022-02-18 Meeting Minutes
