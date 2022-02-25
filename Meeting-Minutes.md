@@ -1,6 +1,8 @@
 ## 2022-02-25 Meeting Minutes
 
 - Walkthrough of recent changes to Version 1.4.
+  - simplification on trip structure
+  - `tariff`in product
 - Define necessary attributes of `booker
 
 ## 2022-02-18 Meeting Minutes
