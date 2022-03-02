@@ -14,7 +14,7 @@
 
 > Approved
 
-- Define necessary attributes of `booker
+- Define necessary attributes of `booker`
 
 > Some systems do not support bookers. If set, only `firstName` and `lastName` needs to set.
 
