@@ -1,5 +1,6 @@
 ## 2022-03-02 Meeting Minutes
 
+- Announcement by SJ
 - Walkthrough of latest changes to Version 1.4.
   - added booked offers
 - Address open issues:
