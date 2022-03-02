@@ -1,9 +1,22 @@
+## 2022-03-02 Meeting Minutes
+
+- Walkthrough of latest changes to Version 1.4.
+  - added booked offers
+- Address open issues:
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/219
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
+
 ## 2022-02-25 Meeting Minutes
 
 - Walkthrough of recent changes to Version 1.4.
   - simplification on trip structure
-  - `tariff`in product
+  - `tariff` in product
+
+> Approved
+
 - Define necessary attributes of `booker
+
+> Some systems do not support bookers. If set, only `firstName` and `lastName` needs to set.
 
 ## 2022-02-18 Meeting Minutes
 
