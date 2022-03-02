@@ -16,7 +16,7 @@
 
 - Define necessary attributes of `booker`
 
-> Some systems do not support bookers. If set, only `firstName` and `lastName` needs to set.
+> Some systems do not support bookers. If set, only `firstName` and `lastName` needs to be set.
 
 ## 2022-02-18 Meeting Minutes
 
