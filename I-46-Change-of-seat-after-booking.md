@@ -13,6 +13,7 @@ We can have the following scenario.
 
 - Roland Klapwijk (Sqills)
 - Koffi Frederic Konan (ETT/Amadeus)
+- Stina Carlstedt (SJ)
 
 ### Business Value
 
