@@ -10,6 +10,8 @@
 
 > Accepted
 
+> Idenified an issue with scrolling that needs to be addressed.
+
 - Add "Verwaltungscode" optionally to denote with company is really running the vehicle within a country.
   - E.g.: `urn:uic:rics:1185:000044`
 
@@ -22,7 +24,9 @@
   - `quay` vs `platform` ?
 
 > `from/to` for temporal 
+
 > `start/end` for spatial
+
 > quay open for discussion
 
 ## 2022-02-25 Meeting Minutes
