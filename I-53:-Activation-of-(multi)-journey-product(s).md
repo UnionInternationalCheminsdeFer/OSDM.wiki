@@ -7,6 +7,7 @@ A gap analysis has discovered a activation of (multi)-journey product(s).
 ### Owner
 
 - Stina Carlstedt
+- XYZ
 - Ralf Bayer 
 - Andreas Schlapbach
 - CER/UIC Frauke Quik
