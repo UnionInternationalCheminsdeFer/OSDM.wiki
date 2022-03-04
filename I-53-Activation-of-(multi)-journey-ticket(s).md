@@ -1,38 +1,38 @@
-## I-53: Closing Gaps for domestic fares - carnets
+## I-53: Closing Gaps for multi-journey products
 
 ### Description
 
-- OSDM needs to close gaps for domestic fares in order to proof towards ERA / EU that is a valid solution for all domestic fares
-
-- The Gap Analysis has discovered a gap on the handling of carnets
+- The Gap Analysis has discovered a activation of (multi)-jouney ticekt(s)
 
 ### Owner
 
+- Stina Carlstedt
+- Ralf Bayer 
+- Andreas Schlapbach
 - CER/UIC Frauke Quik
 
 ### Business Value
 
-- OSDM is applicable to all domestic tariffs.
+- OSDM is applicable to activation of tickets
 - Handling of carnets:
   - activation of ticket parts when needed
   - fulfillment of ticket parts when needed 
-
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-- Tickets containing multiple sub tickets which need to be activated can be handled
-- Activation of days from a sold quota
-- Activation of trips from a sold quota
-- Activation of time units from a sold quota
-
+- Tickets containing (multiple) tickets which need to be activated can be handled
+  - Activation of days from a sold quota (Eurail/Interail)
+  - Activation of trips from a sold quota (DB, SJ)
+  - Activation of zones from a sold quota (SBB)
+  - (Activation of time units from a sold quota)
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
 
-- "Carnets" can be handledvia Ticket Vendors 
+- Tickets can be activated
 
 ### Nonfunctional Requirements
 
