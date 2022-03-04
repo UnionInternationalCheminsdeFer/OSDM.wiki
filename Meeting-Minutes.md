@@ -6,7 +6,6 @@
 - Add "Verwaltungscode" optionally to denote with company is really running the country within a country
   - E.g.: `urn:uic:rics:1185:000044`
 - Address open issues:
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/219
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
   - `from/to`, `start/end` or `from/until` ?
   - `from/to`, `entry/terminal` or `start/end` ?
