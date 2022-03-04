@@ -7,8 +7,8 @@
   - E.g.: `urn:uic:rics:1185:000044`
 - Address open issues:
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
-  - `from/to`, `start/end` or `from/until` ?
-  - `from/to`, `entry/terminal` or `start/end` ?
+  - `from/to`, `start/end` or `from/until`(temporal) ?
+  - `from/to`, `entry/terminal` or `start/end` (spacial) ?
   - `quay` vs `platform` ?
 
 ## 2022-02-25 Meeting Minutes
