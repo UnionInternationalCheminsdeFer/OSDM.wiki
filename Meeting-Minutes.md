@@ -1,15 +1,29 @@
 ## 2022-03-02 Meeting Minutes
 
-- Announcement by SJ
+- Announcement by SJ and 
+
+> Great news for the adoption of OSDM!
+
 - Walkthrough of latest changes to Version 1.4.
+  - better support for real-time message
   - added booked offers
+
+> Accepted
+
 - Add "Verwaltungscode" optionally to denote with company is really running the country within a country
   - E.g.: `urn:uic:rics:1185:000044`
+
+> Accepted
+
 - Address open issues:
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
   - `from/to`, `start/end` or `from/until`(temporal) ?
-  - `from/to`, `entry/terminal` or `start/end` (spacial) ?
+  - `from/to`, `entry/terminal` or `start/end` (spatial) ?
   - `quay` vs `platform` ?
+
+> `from/to` for temporal 
+> `start/end` for spatial
+> quay open for discussion
 
 ## 2022-02-25 Meeting Minutes
 
