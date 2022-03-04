@@ -4,13 +4,13 @@
 - Walkthrough of latest changes to Version 1.4.
   - added booked offers
 - Add "Verwaltungscode" optionally to denote with company is really running the country within a country
-  - urn:uic:rics:1185:000044
+  - E.g.: `urn:uic:rics:1185:000044`
 - Address open issues:
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/219
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
   - `from/to`, `start/end` or `from/until` ?
-  - "from/to", "entry/terminal" or "start/end" ?
-  - quay vs platform ?
+  - `from/to`, `entry/terminal` or `start/end ?
+  - `quay` vs `platform` ?
 
 ## 2022-02-25 Meeting Minutes
 
