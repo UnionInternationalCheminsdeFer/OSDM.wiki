@@ -1,8 +1,8 @@
-## I-53: Activation multi-journey products
+## I-53: Activation (multi)-journey product(s)
 
 ### Description
 
-- The Gap Analysis has discovered a activation of (multi)-journey ticket(s)
+A gap analysis has discovered a activation of (multi)-journey product(s).
 
 ### Owner
 
@@ -14,7 +14,7 @@
 ### Business Value
 
 - OSDM is applicable to activation of tickets
-- Handling of carnets:
+- Handling of (multi)-journey:
   - activation of ticket parts when needed
   - fulfillment of ticket parts when needed
 
@@ -22,7 +22,7 @@
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-- Tickets containing (multiple) tickets which need to be activated can be handled
+- Products containing (multiple) tickets which need to be activated can be handled
   - Activation of days from a sold quota (Eurail/Interail)
   - Activation of trips from a sold quota (DB, SJ)
   - Activation of zones from a sold quota (SBB)
@@ -32,7 +32,7 @@
 
 *The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
 
-- Tickets can be activated
+- Products can be activated
 
 ### Nonfunctional Requirements
 
