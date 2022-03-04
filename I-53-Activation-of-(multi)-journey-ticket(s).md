@@ -1,8 +1,8 @@
-## I-53: Closing Gaps for multi-journey products
+## I-53: Activation multi-journey products
 
 ### Description
 
-- The Gap Analysis has discovered a activation of (multi)-jouney ticekt(s)
+- The Gap Analysis has discovered a activation of (multi)-journey ticket(s)
 
 ### Owner
 
@@ -16,7 +16,7 @@
 - OSDM is applicable to activation of tickets
 - Handling of carnets:
   - activation of ticket parts when needed
-  - fulfillment of ticket parts when needed 
+  - fulfillment of ticket parts when needed
 
 ### Business Outcomes
 
