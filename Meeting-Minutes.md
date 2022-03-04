@@ -10,7 +10,7 @@
 
 > Accepted
 
-- Add "Verwaltungscode" optionally to denote with company is really running the country within a country
+- Add "Verwaltungscode" optionally to denote with company is really running the vehicle within a country.
   - E.g.: `urn:uic:rics:1185:000044`
 
 > Accepted
