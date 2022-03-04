@@ -24,7 +24,7 @@ A gap analysis has discovered a activation of (multi)-journey product(s).
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
 - Products containing (multiple) tickets which need to be activated can be handled
-  - Activation of days from a sold quota (Eurail/Interail)
+  - Activation of days from a sold quota (Eurail/Interrail)
   - Activation of trips from a sold quota (DB, SJ)
   - Activation of zones from a sold quota (SBB)
   - (Activation of time units from a sold quota)
@@ -40,5 +40,9 @@ A gap analysis has discovered a activation of (multi)-journey product(s).
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
 None
+
+## Initial analysis
+
+Add support to activate on booking level, leading to a new fullfilement, i.e. ticket.
 
 ### Specification Effort: MEDIUM
