@@ -1,4 +1,4 @@
-## I-53: Activation (multi)-journey product(s)
+## I-53: Activation of (multi)-journey product(s)
 
 ### Description
 
