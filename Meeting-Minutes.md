@@ -9,7 +9,7 @@
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/219
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/220
   - `from/to`, `start/end` or `from/until` ?
-  - `from/to`, `entry/terminal` or `start/end ?
+  - `from/to`, `entry/terminal` or `start/end` ?
   - `quay` vs `platform` ?
 
 ## 2022-02-25 Meeting Minutes
