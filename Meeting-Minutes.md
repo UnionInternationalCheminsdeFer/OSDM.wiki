@@ -27,7 +27,7 @@
 
 > `start/end` for spatial
 
-> `bay` vs `quay` vs ` --> `stopPointName`
+> `bay` vs `quay` vs `terminal` --> `stopPointName`
 
 ## 2022-02-25 Meeting Minutes
 
