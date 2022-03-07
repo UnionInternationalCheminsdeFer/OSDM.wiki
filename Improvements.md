@@ -79,7 +79,7 @@
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
-- [I 53 Add Support to activate a journey of a multi-joureny products](I-53-Closing-Gaps-for-domestic-fares---carnets) (UIC/CER)
+- [I 53 Add Support to activate a journey of a multi-joureny products](I-53-Closing-Gaps-for-domestic-fares---carnets) (SJ/Samtrafiken/DB/SBB/Sqills)
 
 ### Enablers PI-5
 
