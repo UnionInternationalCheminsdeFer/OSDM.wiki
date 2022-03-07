@@ -23,7 +23,7 @@
   - `from/to`, `entry/terminal` or `start/end` (spatial) ?
   - `quay` vs `platform` ?
 
-> `from/to` for temporal 
+> `from/until` for temporal 
 
 > `start/end` for spatial
 
