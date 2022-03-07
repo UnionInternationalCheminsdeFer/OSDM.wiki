@@ -27,7 +27,7 @@
 
 > `start/end` for spatial
 
-> quay open for discussion
+> `bay` vs `quay` vs ` --> `stopPointName`
 
 ## 2022-02-25 Meeting Minutes
 
