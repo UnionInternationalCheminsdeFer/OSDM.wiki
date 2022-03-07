@@ -2,15 +2,14 @@
 
 ### Description
 
-A gap analysis has discovered a activation of (multi)-journey product(s).
+Activation of (multi)-journey product(s).
 
 ### Owner
 
-- Stina Carlstedt
-- XYZ
-- Ralf Bayer 
-- Andreas Schlapbach
-- CER/UIC Frauke Quik
+- Stina Carlstedt (SJ)
+- Sverker Ostman (Samtrafiken)
+- Ralf Bayer (DB)
+- Andreas Schlapbach (SBB)
 
 ### Business Value
 
