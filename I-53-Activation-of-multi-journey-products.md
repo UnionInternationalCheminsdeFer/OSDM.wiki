@@ -2,7 +2,7 @@
 
 ### Description
 
-Activation of (multi)-journey product(s).
+Distributon and activation of (multi)-journey product(s).
 
 ### Owner
 
@@ -42,6 +42,6 @@ None
 
 ## Initial analysis
 
-Add support to activate on booking level, leading to a new fullfilement, i.e. ticket.
+Add support to activate on booking level, leading to a new fulfillment, i.e. ticket.
 
 ### Specification Effort: MEDIUM
