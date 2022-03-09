@@ -1,6 +1,14 @@
-## 2022-03-02 Meeting Minutes
+## 2022-03-11 Meeting Minutes
 
-- Announcement by SJ and 
+- Walkthrough of lastest changes to OSDM
+  - Added cursor based paginatione
+  - Added proper HAL-JSON support
+  - Renamed `booker` to `purchaser`
+- Work on PI-53 and PI-46
+
+## 2022-03-04 Meeting Minutes
+
+- Announcement by [SJ](https://www.sj.se/) and [Samtrafiken](https://samtrafiken.se/) to us OSDM for their new platforms.
 
 > Great news for the adoption of OSDM!
 
