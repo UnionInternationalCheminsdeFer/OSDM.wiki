@@ -4,6 +4,7 @@
   - Added cursor based paginatione
   - Added proper HAL-JSON support
   - Renamed `booker` to `purchaser`
+- Address findings of Elisa for v.1.4.
 - Work on PI-53 and PI-46
 
 ## 2022-03-04 Meeting Minutes
