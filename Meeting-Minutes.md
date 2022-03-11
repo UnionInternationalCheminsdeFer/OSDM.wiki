@@ -1,7 +1,7 @@
 ## 2022-03-11 Meeting Minutes
 
 - Walkthrough of lastest changes to OSDM
-  - Added cursor based paginatione
+  - Added cursor based pagination
   - Added proper HAL-JSON support
   - Renamed `booker` to `purchaser`
 - Address findings of Elisa for v.1.4.
