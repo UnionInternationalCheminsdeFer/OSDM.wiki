@@ -9,11 +9,11 @@ Must have:
 * Corporate agreements (on booking level)
 * Possibility to add ancillary to a booking
 * Support for night trains
-> New types of seats/berths
-> start travel one day, finishes the next
-> Male/female/mixed compartments
-> Booking of an entire compartments --> update booking to include another passenger
-> Specific ancillaries (services)
+    - New types of seats/berths
+    - start travel one day, finishes the next
+    - Male/female/mixed compartments
+    - Booking of an entire compartments --> update booking to include another passenger
+    - Specific ancillaries (services)
 
 
 Could have:
