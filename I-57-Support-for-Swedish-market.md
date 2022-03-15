@@ -4,8 +4,11 @@
 
 Fix functional gaps for the Swedish market.
 
+Must have:
 * Adjustments to support BoB standard (non-booked tickets)
 * Corporate agreements (on booking level)
+
+Could have:
 * Customer details for non-trip sales?
 * Additional parameters for booking search
 * Ticket validation
