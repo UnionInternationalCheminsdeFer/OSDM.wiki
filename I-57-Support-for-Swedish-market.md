@@ -13,6 +13,7 @@ Could have:
 * Additional parameters for booking search
 * Ticket validation
 * Split bookings
+* Passenger type category (????)
 
 ### Owner
 
