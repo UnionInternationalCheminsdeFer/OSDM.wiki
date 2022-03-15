@@ -4,10 +4,17 @@
 
 Fix functional gaps for the Swedish market.
 
+* Adjustments to support BoB standard (non-booked tickets)
+* Corporate agreements (on booking level)
+* Customer details for non-trip sales?
+* Additional parameters for booking search
+* Ticket validation
+* Split bookings
+
 ### Owner
 
 - Stina  Carlstedt (SJ)
-- Gunnar Alexandersson (SJ)
+- Sverker Östman (Samtrafiken)
 
 ### Business Value
 
