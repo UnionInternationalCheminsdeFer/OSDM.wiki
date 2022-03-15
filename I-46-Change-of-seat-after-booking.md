@@ -9,6 +9,8 @@ We can have the following scenario.
 2. **Near to a given seat**. The user provides in the request a seat number he wishes to be seated next to.
 3. **Seat preferences**. The user provides seat arrangement such as window, aisle etc…
 
+It was noted that some providers give the possibility to upsell to a better seat after booking. This is an adjacent but not equivalent case, as the change of seat should not affect allocation or update the inventory.
+
 ### Owner
 
 - Roland Klapwijk (Sqills)
