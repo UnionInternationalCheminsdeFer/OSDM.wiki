@@ -56,7 +56,7 @@
 - [I-41 Option to indicate CarrierConstraints (Offline only)](I-41-Option-to-indicate-CarrierConstraints) (SBB, DB) **designed**
 - [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)  **designed**
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-able-to-reference-a-passenger-constraint) (DB, SNCB) **designed**
-- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)  **finalising**
+- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT /  Amadeus)  **designed**
 - [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data) (SNCB)  **designed**
 
 ### Enablers PI-4
