@@ -5,10 +5,7 @@
 Fix functional gaps for the Swedish market.
 
 Must have:
-* Adjustments to support BoB standard (non-booked tickets)
-    - Activation of dormant BoB tickets
-    - Information regarding validity of the ticket (zones, time validity etc)
-    - Use of the BoB manifest in OSDM
+
 * Corporate agreements (on booking level)
 * Possibility to add ancillary to a booking
 * Support for night trains
@@ -17,7 +14,11 @@ Must have:
     - Male/female/mixed compartments
     - Booking of an entire compartments --> update booking to include another passenger
     - Specific ancillaries (services)
-
+* Adjustments to support BoB standard (non-booked tickets)
+    - Activation of dormant BoB tickets
+    - Information regarding validity of the ticket (zones, time validity etc)
+    - Use of the BoB manifest in OSDM
+* Passenger type category (Student and Study pace (50%, 75%), Early_Retiree)
 
 Could have:
 * Split bookings
@@ -25,7 +26,7 @@ Could have:
 * Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 * Ticket validation
 * Additional support for multiride/passes (right to check validity or see remaining rides left)
-* Passenger type category (Student and Study pace (50%, 75%), Early_Retiree)
+
 
 ### Owner
 
