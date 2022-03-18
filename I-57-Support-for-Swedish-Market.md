@@ -18,7 +18,7 @@ Must have:
     - Activation of dormant BoB tickets
     - Information regarding validity of the ticket (zones, time validity etc)
     - Use of the BoB manifest in OSDM
-* Passenger type category (Student and Study pace (50%, 75%), Early_Retiree)
+* Passenger type category (Student and Study pace (50%, 75%), Early_Retiree) (can potentially be modeled as a reduction card).
 
 Could have:
 * Split bookings
