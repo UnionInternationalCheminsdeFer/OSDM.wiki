@@ -6,7 +6,7 @@ Fix functional gaps for the Swedish market.
 
 Must have:
 
-* Corporate agreements (on booking level)
+* Corporate agreements (on booking level) (can be mixed with promotion codes)
 * Possibility to add ancillary to a booking
 * Support for night trains
     - New types of seats/berths
