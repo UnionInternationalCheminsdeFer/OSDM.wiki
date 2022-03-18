@@ -67,7 +67,7 @@
 - Documentation update
 - Security review using [42Crunch](https://42crunch.com/api-security-audit/)
 
-## Scope of PI-5 (Proposed)
+## Scope of PI-5
 
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
 - [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (?)
@@ -75,6 +75,7 @@
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
 - [I-53 Add Support to activate a journey of a multi-joureny products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills)
+- [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
 
 ### Enablers PI-5
 
@@ -102,7 +103,7 @@
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
 - [I-55 Closing Gaps for domestic fares: indication of payment on board](I-55-Closing-Gaps-for-domestic-fares---indication-of-payment-on-board)(UIC/CER)
 - [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER)
-- [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
+
 
 ### Enablers
 
