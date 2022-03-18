@@ -8,6 +8,7 @@ Inform passengers of CO2 emissions saved.
 ### Owner
 
 - Koffi-Frédéric Konan (Amadeus)
+- Andreas Schlapbach (SBB)
   
 ### Business Value
 
