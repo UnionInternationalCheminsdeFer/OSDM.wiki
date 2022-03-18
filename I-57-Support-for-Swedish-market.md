@@ -25,8 +25,10 @@ Could have:
 * (additional)customer details for non-trip sales?
 * Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 * Ticket validation
-* Additional support for multiride/passes (right to check validity or see remaining rides left)
+* Additional support for multi-ride/passes (right to check validity or see remaining rides left)
 
+### Important Link
+- [Introduction to the BoB standard](https://samtrafiken.atlassian.net/wiki/spaces/BOB/pages/2908651521/Introduction+to+the+BoB+Standard)
 
 ### Owner
 
