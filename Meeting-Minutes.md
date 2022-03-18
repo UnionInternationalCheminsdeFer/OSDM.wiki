@@ -1,7 +1,15 @@
 ## 2022-03-18 Meeting Minutes
 
 - Fix "PlaceRef" in V.1.4
+
+> keep oneOf semantic and remove topographicPlaceRef
+   
+- Fix recursion on Via Stations 
+
+> Remove `route`and `alternativeRoute` for now, properly fix as soon as Clements is back. 
+
 - Work on PI-53 and PI-46
+
 
 ## 2022-03-11 Meeting Minutes
 
