@@ -77,6 +77,10 @@
 - [I-53 Add Support to activate a journey of a multi-joureny products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills)
 - [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
 
+Stretch:
+
+- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
+
 ### Enablers PI-5
 
 - Add resource to properly search for bookings (including pagination) --> Nicolas
@@ -96,7 +100,6 @@
 
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
