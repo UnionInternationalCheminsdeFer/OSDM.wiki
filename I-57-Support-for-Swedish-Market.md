@@ -22,7 +22,7 @@ Must have:
 
 Could have:
 * Split bookings
-  - Split bookings on the booking level
+  - Split bookings on the booking flow
   - Split bookings in after sale
 * (additional)customer details for non-trip sales?
 * Additional parameters for booking search - e.g. possibility to search bookings by passenger details
