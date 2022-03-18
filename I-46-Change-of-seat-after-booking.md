@@ -42,4 +42,9 @@ During the OSDM working group discussion it was brought to the attention of the 
 
 ## Initial analysis
 
+- Allow seat changes using the graphical seat map on confirmed bookings. Note, coach layouts is already supported in 90918-3 (Hermes/Hosa).
+- Extension of the patch booking with a new endpoint.
+- Patch triggers a provisional seat change.
+- Confirmation confirms the seat change and triggers the creation of new fulfillments with  new ticket control numbers (TCNs).
+
 Roland adds the business analysis.
