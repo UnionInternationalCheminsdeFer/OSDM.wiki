@@ -84,7 +84,6 @@ Stretch:
 ### Enablers PI-5
 
 - Add resource to properly search for bookings (including pagination) --> Nicolas
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)  --> Andreas
 - Establish Certification Process (PATRIC group)
   - Engineer requirements for the automatization of the certifcation process
 - Validation test set
