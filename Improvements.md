@@ -75,7 +75,7 @@
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
 - [I-53 Add Support to activate a journey of a multi-joureny products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills)
-- [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
+- [I-57 Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
 
 Stretch:
 
