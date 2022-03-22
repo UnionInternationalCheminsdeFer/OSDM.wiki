@@ -70,7 +70,6 @@
 ## Scope of PI-5
 
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
-- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (?)
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
@@ -98,8 +97,9 @@ Stretch:
 ### Epics
 
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
+- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (?)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
