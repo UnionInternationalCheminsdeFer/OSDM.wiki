@@ -46,4 +46,7 @@ Calculation of CO2 must be fast (t < 20 ms).
 
 ### Need
 
-..
+Information per leg:
+ - CO2 per car/per train
+ - Petrol per car/per train
+ - duration per car/per train
