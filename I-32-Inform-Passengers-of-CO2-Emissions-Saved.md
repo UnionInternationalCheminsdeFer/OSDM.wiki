@@ -42,7 +42,7 @@ CO2 information saved is present on distribution solutions in 2022.
 
 *Nonfunctional requirements (NFRs) associated with the epic.*
 
-*Calculation of CO2 must be fast < 20 ms in calculation.
+Calculation of CO2 must be fast < 20 ms in calculation.
 
 ### Need
 
