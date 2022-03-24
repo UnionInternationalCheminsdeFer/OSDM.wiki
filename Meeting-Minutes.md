@@ -4,7 +4,9 @@
 
 - Work on PI-53 and PI-46
 
-- Bileto clarification question: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
+* Bileto clarification question:
+ * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
+ * POST Booking request - is Purchaser.id required?
 
 ## 2022-03-18 Meeting Minutes
 
