@@ -4,6 +4,8 @@
 
 - Work on PI-53 and PI-46
 
+- Bileto clarification question: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
+
 ## 2022-03-18 Meeting Minutes
 
 - Fix "PlaceRef" in V.1.4
