@@ -19,7 +19,7 @@ It was noted that some providers give the possibility to upsell to a better seat
 
 ### Business Value
 
-The provider can get additional revenue by taking a fee when the customer requests a seat change. 
+The provider can get additional revenue by taking a fee when the customer requests a seat change.
 The traveler gets more flexibility as he can change his/her seat to be next to a travelling companion or to have a better seating arrangement.
 
 ### Business Outcomes
@@ -40,11 +40,38 @@ N/A
 
 During the OSDM working group discussion it was brought to the attention of the group that some providers do support seat change after provisional booking. So, the decision was made to submit a change request to have the functionality added to OSDM functionality backlog.
 
-## Initial analysis
+## Implementation ideas
 
-- Allow seat changes using the graphical seat map on confirmed bookings. Note, coach layouts is already supported in 90918-3 (Hermes/Hosa).
-- Extension of the patch booking with a new endpoint.
-- Patch triggers a provisional seat change.
-- Confirmation confirms the seat change and triggers the creation of new fulfillments with  new ticket control numbers (TCNs).
+### Change the place selection of a reservation
+A seat change impacts the allocation but does not impact the booked offer or underlying tariff. Therefore, is not regarded as an exchange operation where the original offers is replaced by a new offer.
 
-Roland adds the business analysis.
+The reservation contains a place selection, which the passenger is able to provisionally change. This can lead to a fee or unrefereed seat and must require a confirmation prior to the take the change into effect.
+Provisional changes must be able to be reverted, if the passenger is not willing to pursue the change.
+
+Introducing a reservation resource in booking context enables methods to change the place selection (e.g. `patch`) or revert the provisional change (e.g. `delete` / specific endpoint to revert the provisional change).
+
+### Optional fee
+The result of the provisional seat change fee must be exposed in either:
+* in the response of the patch operation
+* if the patch operation returns no json response, a `get booking` request must be made
+
+The confirmation of the seat change implies an agreement of the fee.
+
+### Change confirmation
+Confirmation of the seat change can result in new fulfillment(s) with new ticket control numbers (TCN).
+The OSDM consumer should retrieve the new fulfillment using the dedicated resource.
+
+### Seat map support
+To support the seat change, a seat map function should be introduced that returns:
+* coach(es) of the itinerary (based on e.g. `tripId` and `legId`)
+* for each returned coach the seat(s) and its details including information to render on the floor map like
+  * sequence number
+  * dimensions in pixels
+  * facing direction
+  * attributes
+  * etc
+* status of each seat preventing passengers selecting a seat that is already occupied
+* ability to render/display floor map
+
+In extension of the seat map introduction, OSDM consumers can introduce functionality to upgrade (or downgrade) using the seat map by selecting a seat in a different inventory class, as currently supported by Turnit. E.g. a passenger having a second class ticket could select a seat in the first class coach.
+This requires client logic to perform a `trip-offer-collection` request in the background and display the offer, followed by an exchange operation. This exchange follows the conditions of the original product and is not inventory neutral as the seat change functionality itself is. 
