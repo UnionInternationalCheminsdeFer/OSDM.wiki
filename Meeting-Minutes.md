@@ -1,13 +1,17 @@
 ## 2022-03-25 Meeting Minutes
 
-- Work on [PI-46](I-46-Change-of-seat-after-booking)
+- Work on [I-46](I-46-Change-of-seat-after-booking)
 
 > Roland & Nicolas for the exchange part including place selection.
 
 - Bileto clarification question:
-  * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
-  * POST Booking request - is Purchaser.id required?
-- Fix recursion in `ViaStations`
+  * Add Accommodation Sub Type as ANY_SEAT -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/265
+  * POST Booking request - is Purchaser.id required?  -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/264
+- Fix recursion in `ViaStations` -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
+
+- Work on [I-53](I-53-Activation-of-multi-journey-products)
+
+> Clemens has prepared a patch (https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/263)
 
 ## 2022-03-18 Meeting Minutes
 
