@@ -2,6 +2,8 @@
 
 - Work on [PI-46](I-46-Change-of-seat-after-booking)
 
+> Roland & Roland for the exchange part including place selection.
+
 - Bileto clarification question:
   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
   * POST Booking request - is Purchaser.id required?
