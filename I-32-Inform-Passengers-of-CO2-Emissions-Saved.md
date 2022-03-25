@@ -47,6 +47,6 @@ Calculation of CO2 must be fast (t < 20 ms).
 ### Need
 
 Information per leg:
- - CO2 per car/per train
- - petrol in liter per car/per train
- - duration per car/per train
+ - CO2 / (duration)
+
+https://github.com/OpendataCH/Transport/blob/master/hafasXMLInterface.xsd#L2058
