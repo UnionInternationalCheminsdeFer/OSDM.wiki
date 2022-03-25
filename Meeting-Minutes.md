@@ -1,6 +1,6 @@
 ## 2022-03-25 Meeting Minutes
 
-- Work on PI-53 and PI-46
+- Work on [PI-46](I-46-Change-of-seat-after-booking)
 
 - Bileto clarification question:
   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
