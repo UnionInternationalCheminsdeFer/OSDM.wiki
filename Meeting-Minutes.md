@@ -1,12 +1,11 @@
 ## 2022-03-25 Meeting Minutes
 
-- Fix recursion in `ViaStations`
-
 - Work on PI-53 and PI-46
 
-* Bileto clarification question:
+- Bileto clarification question:
   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
   * POST Booking request - is Purchaser.id required?
+- Fix recursion in `ViaStations`
 
 ## 2022-03-18 Meeting Minutes
 
