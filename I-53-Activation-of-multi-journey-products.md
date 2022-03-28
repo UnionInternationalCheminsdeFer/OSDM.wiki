@@ -44,4 +44,7 @@ None
 
 Add support to activate on booking level, leading to a new fulfillment, i.e. ticket.
 
+first draft for discussion
+https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/I-53-fulfillment-of-multi-journey-tickets/specification/v1.5.0-rc/OSDM-online-api-v1.5.0-rc.yml
+
 ### Specification Effort: MEDIUM

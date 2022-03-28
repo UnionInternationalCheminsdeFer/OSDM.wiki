@@ -1,12 +1,44 @@
+## 2022-03-25 Meeting Minutes
+
+- Work on [I-46](I-46-Change-of-seat-after-booking)
+
+> Roland & Nicolas for the exchange part including place selection.
+
+- Bileto clarification question:
+  * Add Accommodation Sub Type as ANY_SEAT -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/265
+  * POST Booking request - is Purchaser.id required?  -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/264
+- Fix recursion in `ViaStations` -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
+
+- Work on [I-53](I-53-Activation-of-multi-journey-products)
+
+> Clemens has prepared a patch (https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/263)
+
+## 2022-03-18 Meeting Minutes
+
+- Fix "PlaceRef" in V.1.4
+
+> keep oneOf semantic and remove topographicPlaceRef
+   
+- Fix recursion on `ViaStations` 
+
+> Remove `route`and `alternativeRoute` for now, properly fix as soon as Clements is back. 
+
 ## 2022-03-11 Meeting Minutes
 
-- Walkthrough of lastest changes to OSDM
+- Walk through of lastest changes to OSDM
   - Added cursor based pagination
   - Added proper HAL-JSON support
   - Renamed `booker` to `purchaser`
+
+> Accepted, remove cursor.
+
 - Address findings of Elisa for v.1.4.
+
+> Accepted, ASC will patch.
+
 - Address feedback by Nicolas on v.1.4.
-- Work on PI-53 and PI-46
+
+> PRs merged
 
 ## 2022-03-04 Meeting Minutes
 

@@ -67,19 +67,22 @@
 - Documentation update
 - Security review using [42Crunch](https://42crunch.com/api-security-audit/)
 
-## Scope of PI-5 (Proposed)
+## Scope of PI-5
 
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
-- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (?)
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB)
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
-- [I-53 Add Support to activate a journey of a multi-joureny products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills)
+- [I-53 Add Support to activate a journey of a multi-journey products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills)
+- [I-57 Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
+
+Stretch:
+
+- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 
 ### Enablers PI-5
 
 - Add resource to properly search for bookings (including pagination) --> Nicolas
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)  --> Andreas
 - Establish Certification Process (PATRIC group)
   - Engineer requirements for the automatization of the certifcation process
 - Validation test set
@@ -94,15 +97,15 @@
 ### Epics
 
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
+- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (?)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER)
 - [I-55 Closing Gaps for domestic fares: indication of payment on board](I-55-Closing-Gaps-for-domestic-fares---indication-of-payment-on-board)(UIC/CER)
 - [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER)
-- [I-57-Support-for-Swedish-Market](I-57-Support-for-Swedish-Market) (SJ)
+
 
 ### Enablers
 
