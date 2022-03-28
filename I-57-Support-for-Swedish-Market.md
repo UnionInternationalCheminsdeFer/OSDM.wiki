@@ -22,12 +22,12 @@ Could have:
 - (additional)customer details for non-trip sales?
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 - Ticket validation
-- Additional support for multiride/passes (right to check validity or see remaining rides left)
+- Additional support for multi-ride/passes (right to check validity or see remaining rides left)
 - Passenger type category (????)
 
 ### Owner
 
-- Stina  Carlstedt (SJ)
+- Stina Carlstedt (SJ)
 - Sverker Östman (Samtrafiken)
 
 ### Business Value
