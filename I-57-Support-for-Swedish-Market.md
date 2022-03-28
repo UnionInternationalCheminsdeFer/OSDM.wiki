@@ -5,24 +5,25 @@
 Fix functional gaps for the Swedish market.
 
 Must have:
-* Adjustments to support BoB standard (non-booked tickets)
-* Corporate agreements (on booking level)
-* Possibility to add ancillary to a booking
-* Support for night trains
-    - New types of seats/berths
-    - start travel one day, finishes the next
-    - Male/female/mixed compartments
-    - Booking of an entire compartments --> update booking to include another passenger
-    - Specific ancillaries (services)
 
+- Adjustments to support BoB standard (non-booked tickets)
+- Corporate agreements (on booking level)
+- Possibility to add ancillary to a booking
+- Support for night trains
+  - New types of seats/berths
+  - start travel one day, finishes the next
+  - Male/female/mixed compartments
+  - Booking of an entire compartments --> update booking to include another passenger
+  - Specific ancillaries (services)
 
 Could have:
-* Split bookings
-* (additional)customer details for non-trip sales?
-* Additional parameters for booking search - e.g. possibility to search bookings by passenger details
-* Ticket validation
-* Additional support for multiride/passes (right to check validity or see remaining rides left)
-* Passenger type category (????)
+
+- Split bookings
+- (additional)customer details for non-trip sales?
+- Additional parameters for booking search - e.g. possibility to search bookings by passenger details
+- Ticket validation
+- Additional support for multiride/passes (right to check validity or see remaining rides left)
+- Passenger type category (????)
 
 ### Owner
 
