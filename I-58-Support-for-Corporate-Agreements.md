@@ -50,7 +50,7 @@ The suggestion is to provide a Corporate Code-element on the /trip-offers and /n
 
 Suggested structure is:
 
-`  "companyCode":
+   "companyCode":
 
     {
 
@@ -60,7 +60,7 @@ Suggested structure is:
 
       "beneficiary": "Spotify"
 
-    } `
-Code and issuer are mandatory in the request. The response should include the beneficiary, so the client application or the documents have access to the information to ensure the right code has been applied.
+    }
+`code` and `issuer` are mandatory in the request. The response should include the `beneficiary`, so the client application or the documents have access to the information to ensure the right code has been applied.
 
 When a POST /booking is made linked to an offer, the used company code should be found in the `commonOfferPartAttributes` of the admission and ancilllary  portions of the offer; an added `appliedCompanyCode` element containing a `companyCode` object.
