@@ -12,19 +12,7 @@ Corporate agreements need to be supported in the booking flow.
 
 ### Business Value
 
-For _customers_
-
-who _do something_
-
-the _solution_
-
-is a _something – the ‘how’_
-
-that _provides this value_
-
-unlike _competitor, current solution or non-existing solution_
-
-our solution _does something better — the ‘why’_.
+Providing this type of discount mechanism via OSDM will make the coverage better for all parties facing corporate customers, and will make the implementations potentially cleaner, by separating corporate agreeements from promotions, which may have very different implementation in the booking solutions.
 
 ### Business Outcomes
 
