@@ -7,7 +7,7 @@ Fix functional gaps for the Swedish market.
 Must have:
 
 - Adjustments to support BoB standard (non-booked tickets)
-- -Corporate agreements (on booking level)- Moved to 
+- ~~Corporate agreements (on booking level)~~ Moved to [I-58 (Support for Corporate Agreements)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-58-Support-for-Corporate-Agreements)
 - Possibility to add ancillary to a booking
 - Support for night trains
   - New types of seats/berths
