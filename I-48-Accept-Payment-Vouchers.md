@@ -63,7 +63,18 @@ TODO: extend fulfillment, so that vouchers can be easily identified
 
 ## Redeeming of vouchers
 
-Vouchers can be added to a pre-booking (API todo), so that the validity of the voucher can be assessed by the allocator. When the booking is confirmed, the voucher is invalidated in the allocator's system.
+Vouchers can be added to a pre-booking, so that the validity of the voucher can be assessed by the allocator. When the booking is confirmed, the voucher is invalidated in the allocator's system.
+
+API: extend the BookingRequest so that it can hold a structure similar to the promotionCodes in parallel to this:
+
+paymentVouchers: 
+  type: array
+  items:
+    $ref: "#/components/schemas/PaymentVoucher"
+
+with PaymentVoucher having the properties "code" and "issuer", similar to the PromotionCode.
+
+Alternatively: change the existing PromotionCode structure / promotionCodes attribute to something that covers both promotion vouchers / codes and payment vouchers / code, i.e. keep the structure but rename it. Disadvantage is that this would be a breaking change to the API.
 
 Note that overpayment (i.e. voucher value is greater than the value of the products) can be handled in two ways without affecting the API:
 
@@ -86,3 +97,5 @@ When a booking which was partially or fully paid with a voucher, there are again
 ## Security
 
 Note that the voucher codes are basically the equivalent of cash, so they need to be communicated carefully.
+
+Providers may decide to only send them to the email of the purchaser and not transmit them over the API.
