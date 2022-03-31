@@ -15,6 +15,7 @@ Must have:
   - Male/female/mixed compartments
   - Booking of an entire compartments --> update booking to include another passenger
   - Specific ancillaries (services)
+- flagging trips/parts of trips as covered by "train alliances"
 
 Could have:
 
