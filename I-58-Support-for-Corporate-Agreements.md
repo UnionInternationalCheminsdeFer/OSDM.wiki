@@ -12,11 +12,13 @@ Corporate agreements need to be supported in the booking flow.
 
 ### Business Value
 
-Providing this type of discount mechanism via OSDM will make the coverage better for all parties facing corporate customers, and will make the implementations potentially cleaner, by separating corporate agreeements from promotions, which may have very different implementation in the booking solutions.
+Providing this type of discount mechanism via OSDM will make the coverage better for all parties facing corporate customers, and will make the implementations potentially cleaner, by separating corporate agreeements from promotions, which may have very different implementation in the booking solutions. Furthermore, there may be promotions available to corporate customers.
 
 ### Business Outcomes
 
 Carriers and allocators can support providing corporate agreements for better prices or conditions. Distributors can continue to make these agreements available to use via their channels, providing a convenient channel for corporate travel.
+
+Products can be limited to either corporate/business customers or to leisure customers.
 
 To do
 
@@ -51,5 +53,9 @@ Suggested structure is:
 
 When a POST /booking is made linked to an offer, the used company code should be found in the `commonOfferPartAttributes` of the admission and ancilllary  portions of the offer; an added `appliedCompanyCode` element containing a `companyCode` object.
 
+When a company code is present in a request, the provider may check within their own configuration whether the distributor sending the request is allowed to act on behalf of that company.
+
 Error handling:
+* If a company code is provided that which the provider does not associate with the requesting distributor, an error message will be returned.
 * If a company code is provided that does not match a valid agreement, should this result in an error, or simply a non-discounted offer response?
+(Ralf: I think this should result in a non-discounted offer, as there may be an agreement but it is simply not applicable to some of the offers returned)
