@@ -67,14 +67,15 @@ Vouchers can be added to a pre-booking, so that the validity of the voucher can 
 
 API: extend the BookingRequest so that it can hold a structure similar to the promotionCodes in parallel to this:
 
+```yaml
 paymentVouchers: 
   type: array
   items:
     $ref: "#/components/schemas/PaymentVoucher"
+```
+with `PaymentVoucher` having the properties "code" and "issuer", similar to the `PromotionCode`.
 
-with PaymentVoucher having the properties "code" and "issuer", similar to the PromotionCode.
-
-Alternatively: change the existing PromotionCode structure / promotionCodes attribute to something that covers both promotion vouchers / codes and payment vouchers / code, i.e. keep the structure but rename it. Disadvantage is that this would be a breaking change to the API.
+Alternatively: change the existing `PromotionCode` structure / promotionCodes attribute to something that covers both promotion vouchers / codes and payment vouchers / code, i.e. keep the structure but rename it. Disadvantage is that this would be a breaking change to the API.
 
 Note that overpayment (i.e. voucher value is greater than the value of the products) can be handled in two ways without affecting the API:
 
@@ -85,13 +86,13 @@ Both alternatives can be handled without affecting the API.
 
 ## Offer Parts
 
-Vouchers will be a new type of Offer Part. Structure tbd.
+Vouchers will be modeled as an ancillary.
 
 ## After sales of bookings involving vouchers
 
 When a booking which was partially or fully paid with a voucher, there are again two options:
 
-- the original vouchers can be re-instated, any vouchers issued due to overpayment are cancelled
+- the original vouchers can be re-instated, any vouchers issued due to over payment are cancelled
 - a new voucher is generated to cover the amount paid by voucher, any vouchers issued in the booking process remain valid
 
 ## Security
