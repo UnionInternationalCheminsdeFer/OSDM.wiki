@@ -40,22 +40,25 @@ The suggestion is to provide a Corporate Code-element on the /trip-offers and /n
 
 Suggested structure is:
 
-
-      "companyCode":
+corporateCodes: [
+      "corporateCode":
       {
         "code": "1234566",
-        "issuer": "SJ",
+        "companyRef": "1174",
         "beneficiary": "Spotify"
       }
+]
+(1174 - RISC code for the carrier)
 
+`code` and `companyRef` are mandatory in the request. The response should include the `beneficiary`, so the client application or the documents have access to the information to ensure the right code has been applied.
 
-`code` and `issuer` are mandatory in the request. The response should include the `beneficiary`, so the client application or the documents have access to the information to ensure the right code has been applied.
+When a POST /booking is made linked to an offer, the used company code should be found in the `commonOfferPartAttributes` of the admission and ancilllary  portions of the offer; an added `appliedCorporateCode` element containing a `corporateCode` object.
 
-When a POST /booking is made linked to an offer, the used company code should be found in the `commonOfferPartAttributes` of the admission and ancilllary  portions of the offer; an added `appliedCompanyCode` element containing a `companyCode` object.
+When a corporate code is present in a request, the provider may check within their own configuration whether the distributor sending the request is allowed to act on behalf of that company.
 
-When a company code is present in a request, the provider may check within their own configuration whether the distributor sending the request is allowed to act on behalf of that company.
+The format allows sending in multiple corporate codes, for a multileg journey. The system returning the offer uses the companyRef to determine which code is applicable in their system. 
 
 Error handling:
-* If a company code is provided that which the provider does not associate with the requesting distributor, an error message will be returned.
-* If a company code is provided that does not match a valid agreement, should this result in an error, or simply a non-discounted offer response?
+* If a corporate code is provided that which the provider does not associate with the requesting distributor, an error message will be returned.
+* If a corporate code is provided that does not match a valid agreement, should this result in an error, or simply a non-discounted offer response?
 (Ralf: I think this should result in a non-discounted offer, as there may be an agreement but it is simply not applicable to some of the offers returned)
