@@ -59,7 +59,7 @@ Issuing and reedeeming of vouchers is only relevant for the allocator-ticket ven
 
 Vouchers are issued as fulfillments both in compensation claims and in after sales (i.e. refund of certain tariffs, e.g. DB Sparpreis) transactions.
 
-TODO: extend fulfillment, so that vouchers can be easily identified
+`FulfillmentDocument.type` allows to indicate vouchers.
 
 ## Redeeming of vouchers
 
