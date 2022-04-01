@@ -5,6 +5,8 @@
 - Work on [I-53](I-53-Activation-of-multi-journey-products) and other open tasks
 
 > Clemens has prepared a patch (https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/263)
+>
+> Added state diagramm for activation
 
 ## 2022-03-25 Meeting Minutes
 
