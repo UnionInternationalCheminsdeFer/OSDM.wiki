@@ -6,7 +6,14 @@
 
 > Clemens has prepared a patch (https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/263)
 >
-> Added state diagramm for activation
+> Added activation to fulfillment state diagram
+
+- Work on I-58
+
+> Review
+> - `Company`--> `CompanyRef`
+> - `CompanyCode` --> `CoporateCode`
+> - add list of `CoporateCode`
 
 ## 2022-03-25 Meeting Minutes
 
