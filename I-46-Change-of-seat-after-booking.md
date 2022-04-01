@@ -76,22 +76,22 @@ To support the seat change, a seat map function should be introduced that return
 In extension of the seat map introduction, OSDM consumers can introduce functionality to upgrade (or downgrade) using the seat map by selecting a seat in a different inventory class, as currently supported by Turnit. E.g. a passenger having a second class ticket could select a seat in the first class coach.
 This requires client logic to perform a `trip-offer-collection` request in the background and display the offer, followed by an exchange operation. This exchange follows the conditions of the original product and is not inventory neutral as the seat change functionality itself is. 
 
-# Solution proposal (R.Klapwijk, N.Selleslagh
+## Solution proposal
 We propose to see all changes as exchange, but use dedicated structure for non-trip-related changes
 
-## Pros:
+### Pros:
 * Uniform, easy for consumer as everything is an exchange flow
 * financial impact guaranteed to be taken into account through the existing exchange structure
 * Because we use another structure in the exchangeOffer request (a changeRequest instead of a tripofferRequest),we are not held by the constraints specific to an exchange, and for the OSDM provider, it is easy to see the intent of the consumer (= change something on the existing trip, not the trip itself)
 
-## Cons:
+### Cons:
 * In some cases the offer step may seem useless.
 
-## Changes needed to the specifications to make it work
+### Changes needed to the specifications to make it work
 * add a "changeRequest" next to tripOfferRequest, describing the change. Using this implicitly means you do not want to change trains, only seats (or potentially fares) or even just passenger details
 * add an attribute in the exchangeTRipOffer to indicate whether it is an operation considered an exchange or a change to an existing booking
 * add a passengers section in the exchangeOperation, to later hold potential provisional passanger data changes (which will be copied in teh booking itself once confirmed, as the exchange offers already are)
 
-## Other catches during the analysis
+### Other catches during the analysis
 * PlaceSelection on the patch booking must be an array
 * booking state model to be updated (exchange ongoing is not represented)
