@@ -13,7 +13,11 @@
 > Review
 > - `Company`--> `CompanyRef`
 > - `CompanyCode` --> `CoporateCode`
-> - add list of `CoporateCode`
+> - add list of `CorporateCode`s
+
+- Work on I-43
+
+> Review incorporated
 
 ## 2022-03-25 Meeting Minutes
 
