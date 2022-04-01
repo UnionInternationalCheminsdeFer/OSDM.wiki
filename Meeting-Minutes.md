@@ -1,3 +1,11 @@
+## 2022-04-01 Meeting Minutes
+
+- Announcement by Turnit
+
+- Work on [I-53](I-53-Activation-of-multi-journey-products) and other open tasks
+
+> Clemens has prepared a patch (https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/263)
+
 ## 2022-03-25 Meeting Minutes
 
 - Work on [I-46](I-46-Change-of-seat-after-booking)
