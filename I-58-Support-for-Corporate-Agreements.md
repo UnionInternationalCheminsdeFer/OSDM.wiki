@@ -40,15 +40,15 @@ The suggestion is to provide a Corporate Code-element on the /trip-offers and /n
 
 Suggested structure is:
 
-corporateCodes: [
+    corporateCodes: [
       "corporateCode":
-      {
-        "code": "1234566",
-        "companyRef": "1174",
-        "beneficiary": "Spotify"
-      }
-]
-(1174 - RISC code for the carrier)
+       {
+         "code": "1234566",
+         "companyRef": "1174",  (1174 - RISC code for the carrier)
+         "beneficiary": "Spotify"
+       }
+    ]
+     
 
 `code` and `companyRef` are mandatory in the request. The response should include the `beneficiary`, so the client application or the documents have access to the information to ensure the right code has been applied.
 
