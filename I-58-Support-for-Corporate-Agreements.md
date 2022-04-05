@@ -62,3 +62,6 @@ Error handling:
 * If a corporate code is provided that which the provider does not associate with the requesting distributor, an error message will be returned.
 * If a corporate code is provided that does not match a valid agreement, should this result in an error, or simply a non-discounted offer response?
 (Ralf: I think this should result in a non-discounted offer, as there may be an agreement but it is simply not applicable to some of the offers returned)
+
+Update:
+Patched in corporateCode support in OfferSearch, commonOfferPartAttributes and TripofferRequest. No addition in the Booking calls.
