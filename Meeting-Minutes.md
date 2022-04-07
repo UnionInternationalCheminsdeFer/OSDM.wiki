@@ -1,3 +1,10 @@
+## 2022-04-08 Meeting Minutes
+
+- 
+- Issues found by SBB's öV platform team
+- Next OSDM Meeting in Utrecht: Physical Meeting?
+- Asc on vacation for two weeks
+
 ## 2022-04-01 Meeting Minutes
 
 - Announcement by Turnit
