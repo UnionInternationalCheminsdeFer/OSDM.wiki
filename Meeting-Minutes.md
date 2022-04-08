@@ -1,7 +1,6 @@
 ## 2022-04-08 Meeting Minutes
 
-- 
-- Issues found by SBB's öV platform team
+- Issues found by SBB's öV platform team; suggestions for Java/C# compatibility of openapi spec to be provided as PR
 - Next OSDM Meeting June 23th in Utrecht: Hybrid Meeting
 - Asc on vacation for two weeks  --> Clemens holds Meetings
 
