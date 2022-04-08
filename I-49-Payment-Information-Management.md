@@ -34,3 +34,39 @@ Prevent money laundring using refund or exchange operations.
 ### Context
 
 The request is to upgrade OSDM interface to align it with existing standard payment and fulfilment processes.
+
+The Payment information can be added to a PRE-BOOKED booking via the PATCH /bookings/{bookingId}/ endpoint.
+ 
+## Implementation Details 
+
+To be added to the booking model as well as the `PATCH bookings`:
+
+```yaml
+Payments:
+  type: array
+  items: 
+    $ref: Payment
+
+Payment:
+  type: object
+  required:
+    - paymentMethod
+    - price
+  properties:
+   paymentMethod:
+     $ref: PaymentMethod
+   voucherInformation
+    $ref: VoucherInformation
+   price:
+     $ref: Price
+
+PaymentMethod:
+   type: string
+   x-extensible-enum
+   - CASH
+   - INVOICE
+   - VOUHCER
+   - CARD
+```
+
+## Estimation: Small
