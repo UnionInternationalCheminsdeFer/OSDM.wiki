@@ -2,8 +2,8 @@
 
 - 
 - Issues found by SBB's öV platform team
-- Next OSDM Meeting June 23th in Utrecht: Physical Meeting?
-- Asc on vacation for two weeks
+- Next OSDM Meeting June 23th in Utrecht: Hybrid Meeting
+- Asc on vacation for two weeks  --> Clemens holds Meetings
 
 ## 2022-04-01 Meeting Minutes
 
