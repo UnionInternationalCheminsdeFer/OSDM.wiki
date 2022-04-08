@@ -79,7 +79,7 @@
 
 Stretch:
 
-- [I-32 Inform passengers of CO2 emissions saved](I-32-Inform-passengers-of-CO2-emissions-saved)
+- [I-32 Inform passengers of CO2 generated](I-32-Inform-passengers-of-CO2-generated) (Amadeus)
 
 ### Enablers PI-5
 

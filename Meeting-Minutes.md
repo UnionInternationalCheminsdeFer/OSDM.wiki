@@ -1,8 +1,26 @@
+## 2022-04-22 Meeting Minutes
+
+- Present Work on I-48 Change of Seat after Bookings
+
+- Present Work on I-57 Support for Swedish Market
+
+## 2022-04-15 Meeting Minutes
+
+Good Friday, no meeting
+
 ## 2022-04-08 Meeting Minutes
 
 - Issues found by SBB's öV platform team; suggestions for Java/C# compatibility of openapi spec to be provided as PR
-- Next OSDM Meeting June 23th in Utrecht: Hybrid Meeting
-- Asc on vacation for two weeks  --> Clemens holds Meetings
+
+> OSDM v.1.4.1 to be released until 2022-04-14
+
+- Next OSDM Meeting June 23th in Utrecht
+
+> Hybrid Meeting
+
+- Asc on vacation for two weeks
+
+> Clemens holds Meetings
 
 ## 2022-04-01 Meeting Minutes
 
