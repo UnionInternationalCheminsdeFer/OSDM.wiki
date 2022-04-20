@@ -1,6 +1,8 @@
 ## 2022-04-22 Meeting Minutes
 
-- Present Work on I-48 Change of Seat after Bookings
+- Present Work on I-46 Change of Seat after Bookings
+
+- Present Work on I-48 Payment by Voucher
 
 - Present Work on I-57 Support for Swedish Market
 
