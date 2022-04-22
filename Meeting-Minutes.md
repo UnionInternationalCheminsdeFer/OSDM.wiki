@@ -25,11 +25,11 @@
      - beneficiary is a name
      - code and issuer should be mandatory
 
-- Train Facilities
+- Train Facilities --> To be continued on the next meeting
      - facilities per class needed?
      - clean-up of codes, remove codes not used in MERITS --> Fabrice??
 
-- Ancillaries
+- Ancillaries --> To be continued on the next meeting
      - use standard codes (urn and add a list in  the code lists urn/uic/osdm/anc/... ) for "category" in the ancillaryOffer, not just  a string
      - check for codes in NeTEX, MERITS/TAP-TSI-/Train Facilities
          + PAYMENT_VOUCHER 
