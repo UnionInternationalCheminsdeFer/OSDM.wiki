@@ -35,7 +35,10 @@
          + PAYMENT_VOUCHER 
          + MERCHANDISE_PRODUCT
          + LUGGAGE
-             ...
+         + ...
+         + generic types ON_BOARD_SERVICE, FOOD_ON_BOARD,, ... 
++ content from NetEX: NETEX SUPLEMENT_PRODUCT does not fit as it includes admissionas and reservations and is lacking of most other items. USeful to be reused is LUGGAGE, MEAL and WIFI which are in the Train Facility list already and additionally PARKING. 
+
 
 - TODO add description on the urn for codes within an company defined list (currently used for stations) --> Nicolas
          
