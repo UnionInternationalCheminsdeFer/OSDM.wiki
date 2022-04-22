@@ -6,10 +6,22 @@
 
 - Present work on I-49 Payment information
 
+      - solution is available in a separate branch extending the patch booking service 
+      - more payment types need to be added  E_PAYMENT,..
+      - alignment with I-48  needed
+
 - Present Work on I-48 Payment by Voucher
 
-- Present Work on I-57 Support for Swedish Market
+     - solution is available in a separate branch extending the patch booking service 
+     - alignment with I-49  needed
+     - passengerIds shoule be optional (Gift-Voucher, Merchandising) 
+     - process description 
 
+- Present Work on I-58 Corpporate Code
+
+     - solution is available in a separate branch extending the patch booking service 
+     - companyRef to e renamed to issuer 
+     - beneficiarry is a name
 
 ## 2022-04-15 Meeting Minutes
 
