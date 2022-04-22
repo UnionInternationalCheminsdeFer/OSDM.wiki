@@ -36,8 +36,8 @@
          + MERCHANDISE_PRODUCT
          + LUGGAGE
          + ...
-         + generic types ON_BOARD_SERVICE, FOOD_ON_BOARD,, ... 
-+ content from NetEX: NETEX SUPLEMENT_PRODUCT does not fit as it includes admissions and reservations and is lacking most other items. Useful to be reused is LUGGAGE, MEAL and WIFI which are in the Train Facility list already and additionally PARKING. 
+         + generic types ON_BOARD_SERVICE, FOOD_ON_BOARD, ... 
+         + content from NetEX: NETEX SUPLEMENT_PRODUCT does not fit as it includes admissions and reservations and is lacking most other items. Useful to be reused is LUGGAGE, MEAL and WIFI which are in the Train Facility list already and additionally PARKING. 
 
 
 - TODO add description on the urn for codes within an company defined list (currently used for stations) --> Nicolas
