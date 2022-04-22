@@ -16,12 +16,14 @@
      - alignment with I-49  needed
      - passengerIds shoule be optional (Gift-Voucher, Merchandising) 
      - process description 
+     - vcode and issuer should be manadtory (also for Promos)
 
-- Present Work on I-58 Corpporate Code
+- Present Work on I-58 Corporate Code
 
      - solution is available in a separate branch extending the patch booking service 
      - companyRef to e renamed to issuer 
-     - beneficiarry is a name
+     - beneficiary is a name
+     - code and issuer should be mandatory
 
 ## 2022-04-15 Meeting Minutes
 
