@@ -1,6 +1,7 @@
 ## 2022-04-29 Meeting
 
 - Present Work on I-49 Change of Seat after Bookings
+- Ability to tag certain legs as being part of a train “alliance" (SJ)
 
 ## 2022-04-22 Meeting Minutes
 
