@@ -8,15 +8,14 @@ Must have:
 
 - Adjustments to support BoB standard (non-booked tickets)
 - ~~Corporate agreements (on booking level)~~ Moved to [I-58 (Support for Corporate Agreements)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-58-Support-for-Corporate-Agreements)
-- Possibility to add ancillary to a booking
+- Possibility to add ancillary to a booking - does patch booking cover this?
 - Support for night trains
   - ~~New types of seats/berths~~ covered in existing standard
-  - start travel one day, finishes the next
+  - ~~start travel one day, finishes the next~~
   - Male/female/mixed compartments
-  - Booking of an entire compartments --> update booking to include another passenger
-  - Specific ancillaries (services)
-  - New attribute for Accomodation Subtype to distinguish between different types of sleepers
-- flagging trips/parts of trips as covered by "train alliances"
+  - ~~Booking of an entire compartments --> update booking to include another passenger~~
+  - ~~Specific ancillaries (services)~~
+- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/serviceRestrictions ??
 
 Could have:
 
