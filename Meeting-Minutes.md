@@ -6,9 +6,9 @@
 ## 2022-04-22 Meeting Minutes
 
 - Present work on I-49 Payment information
-      - solution is available in a separate branch extending the patch booking service 
-      - more payment types need to be added  E_PAYMENT,..
-      - alignment with I-48  needed
+     - solution is available in a separate branch extending the patch booking service 
+     - more payment types need to be added  E_PAYMENT,..
+     - alignment with I-48  needed
 
 - Present Work on I-48 Payment by Voucher
      - solution is available in a separate branch extending the patch booking service 
