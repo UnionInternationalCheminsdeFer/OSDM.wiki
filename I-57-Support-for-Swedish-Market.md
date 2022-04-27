@@ -13,8 +13,6 @@ Must have:
   - ~~New types of seats/berths~~ covered in existing standard
   - ~~start travel one day, finishes the next~~
   - Male/female/mixed compartments: additional Accomodation Subtypes (MENS, MENS_COUCHETTE_4, MENS_COUCHETTE_6, MIXED, MIXED_COUCHETTE_4, MIXED_COUCHETTE_6)
-
-for co
   - ~~Booking of an entire compartments --> update booking to include another passenger~~
   - ~~Specific ancillaries (services)~~
 - flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/serviceRestrictions ??
