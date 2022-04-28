@@ -70,3 +70,5 @@ PaymentMethod:
 ```
 
 ## Estimation: Small
+
+PR merged: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/268
