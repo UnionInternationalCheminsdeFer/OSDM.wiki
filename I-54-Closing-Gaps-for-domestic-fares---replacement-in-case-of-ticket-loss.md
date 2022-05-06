@@ -34,4 +34,7 @@
 
 None
 
-### Specification Effort: MEDIUM
+### Analyse
+
+- Non trip-offer flow where the replacment product is requested.  In the required information necessary information about the e.g. the card number can requested. 
+- In offer a fee can be added if required.
