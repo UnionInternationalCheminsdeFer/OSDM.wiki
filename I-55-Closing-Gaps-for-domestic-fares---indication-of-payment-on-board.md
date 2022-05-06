@@ -24,7 +24,7 @@
 
 *The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
 
-- Exchange of conditions and selling of add on ancilliaries will fix the gap in domestic fares
+- Exchange of conditions and selling of add on ancillaries will fix the gap in domestic fares
 
 ### Nonfunctional Requirements
 
@@ -32,4 +32,6 @@
 
 None
 
-### Specification Effort: SMALL
+### Analyse
+
+Add code to facility code list `BOOKING_ON_BOARD_ONLY` to indicate for each leg --> Clemens adds a patch
