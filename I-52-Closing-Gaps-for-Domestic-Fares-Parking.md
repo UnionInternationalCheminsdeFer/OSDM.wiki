@@ -23,12 +23,11 @@
 - Passes for parking
 - Individual slots
 
-
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
 
-Parking is sometimes integrated in local tariffs (Parkl&Ride,...). These products could then be sold.  
+Parking is sometimes integrated in local tariffs (Park&Ride,...). These products could then be sold.  
 
 Parking is part of IRS 90918-9 (barcodes) and 90918-4 (control data exchange).  
 
@@ -38,4 +37,17 @@ Parking is part of IRS 90918-9 (barcodes) and 90918-4 (control data exchange).
 
 None
 
-### Specification Effort: MEDIUM
+### Analyzes
+
+Parking products are ancillaries
+
+1. an up-selling offer to a trip (trip offer flow)
+2. a pure ancillary offer as an non-trip offer (non-trip offer flow)
+
+The license plate needs to be registered for open scenarios. Others would return a token in the fullfilement to enter/leave a closed parking slot.
+
+Requesting would be to ask for an offer for of passenger type "car".
+
+If license plate is needed, it can be requested as an information to get an offer.  --> `height, weight, width` become optional for the flow. Needs good documentation --> ASC prepares a patch
+
+Whether to offer a day pass independent or dependent of slots available is open to the allocator.
