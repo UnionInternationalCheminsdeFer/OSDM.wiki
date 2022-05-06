@@ -1,4 +1,4 @@
-## I-55: Closing Gaps for domestic fares - indication of booking on board only
+## I-55: Closing Gaps for domestic fares - indication of booking locally only
 
 ### Description
 
