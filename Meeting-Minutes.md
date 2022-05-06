@@ -1,7 +1,14 @@
-## 2022-04-29 Meeting
+## 2022-05-06 Meeting
 
+- OSDM EC Meeting
+  - Short debriefing
+  - Proposal of dedicated website: https://osdm.io (?)
 - Present Work on I-49 Change of Seat after Bookings
 - Ability to tag certain legs as being part of a train “alliance" (SJ)
+
+## 2022-04-29 Meeting Minutes
+
+No meeting due to many absences.
 
 ## 2022-04-22 Meeting Minutes
 
