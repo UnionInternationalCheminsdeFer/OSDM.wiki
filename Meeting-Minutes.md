@@ -1,12 +1,13 @@
 ## 2022-05-13 Meeting
-- Present Work on I-49 Change of Seat after Bookings
+- Present OSDM modelled in OSDM (SBB)
+- Present Work on I-49 Change of Seat after Bookings (Sqills/Amadeus)
 - Ability to tag certain legs as being part of a train “alliance" (SJ)
 
 ## 2022-05-06 Meeting
 
 - OSDM EC Meeting
   - Short debriefing
-  - Proposal of dedicated website: https://osdm.io (/)
+  - Proposal of dedicated website: https://osdm.io
 - Designed I-47, I-51, I-52, I-54, I-55 and I-56.
 
 ## 2022-04-29 Meeting Minutes
