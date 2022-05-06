@@ -3,7 +3,6 @@
 ### Description
 
 - OSDM needs to close gaps for domestic fares in order to proof towards ERA / EU that is a valid solution for all domestic fares
-
 - The Gap Analysis has discovered a gap on the indication of collected points
 
 ### Owner
@@ -32,4 +31,34 @@
 
 None
 
-### Specification Effort: SMALL
+### Analyze
+
+Indicate loyalty points earned if offer is bought on offer level as well as on fare level.
+
+```yaml
+LoyaltyPoint:
+  type: object
+  description: >-
+   Lorem ipsum
+  properties:
+    name:
+      type: string
+      example: Miles & More
+    unit: 
+      type: string
+      example: Points
+    number: 
+      type: number
+      format: int32
+    issuer:
+      $ref: "/.../Company"
+    type:
+      $ref: "/.../LoyaltyPointType"
+
+LoyaltyPointType:
+  type: string
+  x-extensible-enum:
+    - BONUS_POINT
+    - STATUS_POINT
+```
+
