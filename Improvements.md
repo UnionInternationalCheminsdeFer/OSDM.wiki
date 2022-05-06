@@ -75,7 +75,7 @@
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares)
 - [I-53 Add Support to activate a journey of a multi-journey products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills) (**designed 2022-04-01**)
 - [I-57 Support for Swedish Market](I-57-Support-for-Swedish-Market) (SJ)
-- [I-58 Support for Corporate Agreements](I-58-Support-for-Corporate-Agreements) (SJ)
+- [I-58 Support for Corporate Agreements](I-58-Support-for-Corporate-Agreements) (SJ) (**designed 2022-04-28**)
 
 Stretch:
 
