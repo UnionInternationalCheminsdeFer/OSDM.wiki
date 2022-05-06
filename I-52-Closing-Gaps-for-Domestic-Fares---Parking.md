@@ -51,3 +51,6 @@ Requesting would be to ask for an offer for of passenger type "car".
 If license plate is needed, it can be requested as an information to get an offer.  --> `height, weight, width` become optional for the flow. Needs good documentation --> ASC prepares a patch
 
 Whether to offer a day pass independent or dependent of slots available is open to the allocator.
+
+### PR
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/271
