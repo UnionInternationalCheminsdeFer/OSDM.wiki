@@ -83,7 +83,7 @@ Stretch:
 - [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (DB)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER)
-- [I-55 Closing Gaps for domestic fares: indication of local booking only](I-55-Closing-Gaps-for-domestic-fares---indication-of-payment-on-board)(UIC/CER)
+- [I-55 Closing Gaps for domestic fares: indication of local booking only](I-55-Closing-Gaps-for-domestic-fares---indication-of-booking-locally-only)(UIC/CER)
 
 ### Enablers PI-5
 
