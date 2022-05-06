@@ -6,23 +6,23 @@ Add the reimbursement process to OSDM. In a nutshell, if a passenger can prove, 
 
 ### Owner
 
-- Stefan Jugelt (ERA)
+- Ralf Bayer (DB)
   
 ### Business Value
 
-Customers who have bought a ticket which allows reimboursement and which have not travelled or travelled partially only can claim to be reimboursed. The customer must prove that he has not or only partially used the ticket. A partial use might be a only a part of the trip was travelled or only some of the travelers were travelling or a combination of both. The non use of a ticket might be proven by documents that were provided to the customer/traveler on a train or at a station. This prove can also be provided in electronic form by a carrier or TCO (UIC IRS 909181-4).
+Customers who have bought a ticket which allows reimbursement and which have not traveled or traveled partially only can claim to be reimbursed. The customer must prove that he has not or only partially used the ticket. A partial use might be a only a part of the trip was traveled or only some of the travelers were travelling or a combination of both. The non use of a ticket might be proven by documents that were provided to the customer/traveler on a train or at a station. This prove can also be provided in electronic form by a carrier or TCO (UIC IRS 909181-4).
 
-The customer must be able to make his claim via a ticket vendor to the allocator which needs to request the reimboursement from the involved carriers.
+The customer must be able to make his claim via a ticket vendor to the allocator which needs to request the reimbursement from the involved carriers.
 
 ### Business Outcomes
 
-The reimboursement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
+The reimbursement can be initiated by a ticket vendor and it can be processed electronically between allocators and carriers/TCOs.
 
 ..
 
 ### Leading Indicators
 
-Reimboursement was included in UIC 90918-7 alongside with the handling of compensation claims.
+Reimbursement was included in UIC 90918-7 (complaints management) alongside with the handling of compensation claims.
 
 ..
 
@@ -34,17 +34,15 @@ Reimboursement was included in UIC 90918-7 alongside with the handling of compen
 
 ### Need
 
-The functionality is requested by ERA to be provided in TAP-TSI revision 2022.
+The functionality is requested by DB as it's part of German law. Other countries are also legally required for full fare tariffs to provide reimbursement.
 
-In some countries the reimboursement is legally required for full fare tariffs.
+### Analyze
 
-### Solutions
+- Flow 1: asynchronous process similar to process of the compensation claim in the complaint flow.
 
-## Option 1: asynchronous process similar to process of the compensation claim 
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
 
-https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/ERA-request-to-support-reimbursement
+- Flow 2: integration in after sales offer and booking.
 
-## Option 2: integration in after sales offer and booking
-
-...
+  Some additional `OverruleCode` would be needed: `ILLNESS`, `DEATH`. --> Ralf does a patch.
 
