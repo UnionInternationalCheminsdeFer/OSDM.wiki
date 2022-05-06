@@ -27,7 +27,7 @@
 
 *The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
 
-- Exchange of conditions and selling of add on ancilliaries will fix the gap in domestic fares
+- Exchange of conditions and selling of add on ancillaries will fix the gap in domestic fares
 
 ### Nonfunctional Requirements
 
@@ -35,4 +35,9 @@
 
 None
 
-### Specification Effort: SMALL
+### Analyzes
+
+Customer need: If you want to transport extra large luggage, you should get an ancillary offer. Restriction of the size/weight need to mentioned in the conditions of an offer. --> no improvement necessary
+
+Fare: Limit concerning number/size/weight. --> Clemens prepares a patch to fares.
+
