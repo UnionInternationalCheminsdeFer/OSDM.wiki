@@ -2,7 +2,7 @@
 
 ### Description
 
-The current OSDM Offline fare definition covers a wide range of international fares. Concerning national fares there are uncovered fare types such a mulit-journey fares. The aim is to research how whether domestic fares can be described fully by the fare data model (offline or online) where needed and identify features of domestic fares that are not jet covered. 
+The current OSDM Offline fare definition covers a wide range of international fares. Concerning national fares there are uncovered fare types such a multi-journey fares. The aim is to research how whether domestic fares can be described fully by the fare data model (offline or online) where needed and identify features of domestic fares that are not jet covered. 
 
 ### Owner
 
@@ -21,7 +21,7 @@ Report on the gaps found if any.
 
 ### Leading Indicators
 
-The [ERA report](https://www.era.europa.eu/sites/default/files/library/docs/studies/tariff_data_exchange_for_domestic_rail_tariffs_en.pdf) on the coverage of domestic fares by NeTex provides all fare conditions to be looked at. 
+The [ERA report](https://www.era.europa.eu/sites/default/files/library/docs/studies/tariff_data_exchange_for_domestic_rail_tariffs_en.pdf) on the coverage of domestic fares by NeTEx provides all fare conditions to be looked at. 
 
 ### Nonfunctional Requirements
 
@@ -32,3 +32,8 @@ The [ERA report](https://www.era.europa.eu/sites/default/files/library/docs/stud
 
 *MEDIUM*
 
+### State
+
+A detailed review has been compiled and shared with CEN.
+
+Gaps have been transformed into improvements and are currently planned to be addressed in PI-5 in stretch.
