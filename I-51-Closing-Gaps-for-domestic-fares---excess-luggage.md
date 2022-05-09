@@ -39,5 +39,9 @@ None
 
 Customer need: If you want to transport extra large luggage, you should get an ancillary offer. Restriction of the size/weight need to mentioned in the conditions of an offer. --> no improvement necessary
 
-Fare: Limit concerning number/size/weight. --> Clemens prepares a patch to fares. --> https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/272
+Fare: Limit concerning number/size/weight.
+
+### Patch Merged
+
+https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/272
 
