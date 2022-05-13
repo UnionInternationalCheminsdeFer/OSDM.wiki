@@ -1,6 +1,6 @@
 ## 2022-05-13 Meeting
 - We havwe moved to osdm.io.
-- Present OSDM modeled in OSDM (SBB)
+- Present OSDM modeled in UML (SBB)
 - Present Work on I-49 Change of Seat after Bookings (Sqills/Amadeus)
 - Ability to tag certain legs as being part of a train “alliance" (SJ)
 - Adress issues identified by Sqills
