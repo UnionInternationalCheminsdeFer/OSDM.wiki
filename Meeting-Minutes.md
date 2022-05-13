@@ -1,9 +1,32 @@
 ## 2022-05-13 Meeting
-- We havwe moved to osdm.io.
+- We have moved to osdm.io.
+
+> Hurray!
+
 - Present OSDM modeled in UML (SBB)
+
+> Potential on the approach is big, we try it using lead modelers for a start.
+
+- Adding an abstract class to offer
+
+> Accepted. 
+
 - Present Work on I-49 Change of Seat after Bookings (Sqills/Amadeus)
+
+> Tim will add analyses to page.
+
 - Ability to tag certain legs as being part of a train “alliance" (SJ)
-- Adress issues identified by Sqills
+
+> Slides
+
+![image](https://user-images.githubusercontent.com/18540761/168250028-ce214886-265e-4415-b009-1449e2618074.png)
+![image](https://user-images.githubusercontent.com/18540761/168249696-41581d06-021e-43cb-ae7b-4c8dffa6c0ee.png)
+
+> The experts will work finalizing a proposal
+
+- Address issues identified by Sqills
+
+> Using the UML model should help in keeping consistency.
 
 ## 2022-05-06 Meeting
 
