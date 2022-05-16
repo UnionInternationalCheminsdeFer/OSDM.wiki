@@ -22,7 +22,7 @@
 ![image](https://user-images.githubusercontent.com/18540761/168250028-ce214886-265e-4415-b009-1449e2618074.png)
 ![image](https://user-images.githubusercontent.com/18540761/168249696-41581d06-021e-43cb-ae7b-4c8dffa6c0ee.png)
 
-> The experts will work finalizing a proposal
+> The experts continue working on finalizing a proposal
 
 - Address issues identified by Sqills
 
