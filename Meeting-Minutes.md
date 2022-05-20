@@ -4,13 +4,13 @@
 
   Extended RefundOfferRequest 
 
-TODO align Overrule Codes between yml and documentation 
+> TODO align Overrule Codes between yml and documentation 
 
 - Reseller Authentication
   
   Towards the remote inventories themselves most likely tokens will be used, but we have a chained situation in Sweden where the reseller connects to a GDS, who connects to an allocator, and then to the individual inventories. We would like to explore the possibility to transport identifying information in the header or the payload as a compliment to the token management.
 
-- Adiing bstract Offer - Version 1.4.2
+- Adding an `Abstract Offer` -> Version 1.4.2
 
 ## 2022-05-13 Meeting
 - We have moved to osdm.io.
