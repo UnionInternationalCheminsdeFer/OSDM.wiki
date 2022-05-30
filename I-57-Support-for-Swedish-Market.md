@@ -8,15 +8,16 @@ Must have:
 
 - Adjustments to support BoB standard (non-booked tickets)
 - ~~Corporate agreements (on booking level)~~ Moved to [I-58 (Support for Corporate Agreements)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-58-Support-for-Corporate-Agreements)
-- Possibility to add ancillary to a booking - does patch booking cover this?
+- ~~Possibility to add ancillary to a booking~~ - patch booking covers this
 - Support for night trains
   - ~~New types of seats/berths~~ covered in existing standard
   - ~~start travel one day, finishes the next~~
-  - Male/female/mixed compartments: additional Accomodation Subtypes (MENS, MENS_COUCHETTE_4, MENS_COUCHETTE_6, MIXED, MIXED_COUCHETTE_4, MIXED_COUCHETTE_6)
+  - Male/female/mixed compartments: additional Accomodation Subtypes (MENS, MENS_COUCHETTE_4, MENS_COUCHETTE_6)
   - ~~Booking of an entire compartments --> update booking to include another passenger~~
   - ~~Specific ancillaries (services)~~
-- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS)
-- Indication of VAT exemption
+- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); __patch prepared__
+- ****Indication of VAT exemption****
+
 
 Could have:
 
