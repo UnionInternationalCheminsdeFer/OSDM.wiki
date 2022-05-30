@@ -15,7 +15,8 @@ Must have:
   - Male/female/mixed compartments: additional Accomodation Subtypes (MENS, MENS_COUCHETTE_4, MENS_COUCHETTE_6)
   - ~~Booking of an entire compartments --> update booking to include another passenger~~
   - ~~Specific ancillaries (services)~~
-- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); __patch prepared__
+- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); patch prepared
+
 - ****Indication of VAT exemption****
 
 
