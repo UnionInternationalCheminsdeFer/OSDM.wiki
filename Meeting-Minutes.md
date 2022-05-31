@@ -1,5 +1,7 @@
 ## 2022-06-03 Meeting
 
+- Requestor information added: 
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/279
 - Adding an `Abstract Offer` -> Version 1.4.2
 
 ## 2022-05-20 Meeting
