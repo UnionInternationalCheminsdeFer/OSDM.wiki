@@ -16,7 +16,8 @@
   
   Towards the remote inventories themselves most likely tokens will be used, but we have a chained situation in Sweden where the reseller connects to a GDS, who connects to an allocator, and then to the individual inventories. We would like to explore the possibility to transport identifying information in the header or the payload as a compliment to the token management.
 
-![TokenFlowOSDM](https://user-images.githubusercontent.com/18540761/169501818-b5016af6-499c-4976-9282-2734ccdba35a.png)
+  ![TokenFlowOSDM](https://user-images.githubusercontent.com/18540761/169501818-b5016af6-499c-4976-9282-2734ccdba35a.png)
+
 
 ## 2022-05-13 Meeting
 - We have moved to osdm.io.
