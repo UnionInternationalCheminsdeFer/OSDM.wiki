@@ -50,3 +50,10 @@ Information per leg:
  - CO2 / (duration)
 
 https://github.com/OpendataCH/Transport/blob/master/hafasXMLInterface.xsd#L2058
+
+### Design
+
+- Add information on all the different type of leg
+- Add the possiblity to trigger the the creation of documents unrelated to "tickets" to the API.
+  - `FulfillmentDocument` inherits from new `AbstractDocument` and add a new type `AuxillaryDocuments`
+  - `AuxillaryDocuments` would type CO2 Document, Covid Document, Receipts,...
