@@ -2,7 +2,25 @@
 
 - Requestor information added: 
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/279
-- Adding an `Abstract Offer` -> Version 1.4.2
+
+> Accepted
+
+- Fix `externalRef`
+
+> Patch will be provided
+
+- Adding an `AbstractOffer` -> Version 1.4.2
+
+> Decision: Release 1.4.2 is accepted
+
+> Transforming `CommonOfferPart` into inheritance in 1.5 - *Decision*
+
+> Adhere to semantic versioning --> 1.5 becomes 2.0 - *Decision*: right thing to do, as we claim to support semantic versioning.
+
+- CO2 emission (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-32-Inform-Passengers-of-CO2-Generated)
+
+> Design defined, needs a patch.
+
 - Points identified by Turnit:
   1. POST /trip-offer-collection response doesn't contain operator names. The names are needed for displaying in the sales applications. Would it be possible to add the names to the response?
   2. POST /trip-offer-collection response doesn't contain the service/timetable attributes like WiFi, A/C, WC, etc. Hafas supports it and perhaps it would be a good idea to support it in OSDM as well?
