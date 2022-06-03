@@ -23,9 +23,22 @@
 
 - Points identified by Turnit:
   1. POST /trip-offer-collection response doesn't contain operator names. The names are needed for displaying in the sales applications. Would it be possible to add the names to the response?
+
+  > Add `operaterName` to DatedService (extension to OJP)
+
   2. POST /trip-offer-collection response doesn't contain the service/timetable attributes like WiFi, A/C, WC, etc. Hafas supports it and perhaps it would be a good idea to support it in OSDM as well?
+
+  > Needs to be added, check OJP how to do it.
+
+  > Facilities are part of the of  `attributes` in `DatedService`
+
+  > Service Facilities in the code list needs cleaning 
+
   3. In some cases the response of POST /trip-offer-collection may contain offers for hundreds of trips (e.g. airport shuttle that departs every 5 to 10 minutes) and there is a need for pagination. I read from swagger that _links[] can be used for pagination. Do you know if anyone has already implemented pagination this way? 
 
+  >
+
+  
 
 ## 2022-05-20 Meeting
 
