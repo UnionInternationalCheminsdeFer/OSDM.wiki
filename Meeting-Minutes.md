@@ -43,8 +43,13 @@
 * Add a "query" parameter allowing to steer pagination using a parameter (as opposed to just linking to the next/previous tripcollection id, for trips)
 => Nicolas Selleslagh to update 
 
-  4. the abstract property name needs to be changed to "summary" in 2.0 as it causes problems in code generators for languages where this is a reserved word. We should apply this to 1.4.2 as well, even though it is strictly a breaking change => to be documented as deviation from the semantic versioning guideline 
+  4. the abstract property name needs to be changed to "summary" in 2.0 as it causes problems in code generators for languages where this is a reserved word. We should apply this to 1.4.2 as well, even though it is strictly a breaking change => to be documented as deviation from the semantic versioning guideline.
+Update: was actually supposedly changed already in 1.4.0. Is only still visilbe in callbacks => to be updated as well
 => Koffi to do the update
+
+5. Q from Sqills (Tim): Origin & destination in tripsearch criteria now only contain the discriminator objectType, and not the place where the ref can be placed
+=> *must* be corrected before publishing 
+@Andreas ?  @Nicolas
 
 
 ## 2022-05-20 Meeting
