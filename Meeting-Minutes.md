@@ -13,7 +13,7 @@
 
 > Decision: Release 1.4.2 is accepted
 
-> Transforming `CommonOfferPart` into inheritance in 1.5 - *Decision*
+> Transforming `CommonOfferPart` into inheritance in 1.5 - *Decision*: Model first and then check with group
 
 > Adhere to semantic versioning --> 1.5 becomes 2.0 - *Decision*: right thing to do, as we claim to support semantic versioning.
 
