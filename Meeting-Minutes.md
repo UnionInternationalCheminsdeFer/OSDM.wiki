@@ -44,6 +44,7 @@
 => Nicolas Selleslagh to update 
 
   4. the abstract property name needs to be changed to "summary" in 2.0 as it causes problems in code generators for languages where this is a reserved word. We should apply this to 1.4.2 as well, even though it is strictly a breaking change => to be documented as deviation from the semantic versioning guideline 
+=> Koffi to do the update
 
 
 ## 2022-05-20 Meeting
