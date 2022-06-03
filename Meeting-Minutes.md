@@ -37,7 +37,11 @@
   3. In some cases the response of POST /trip-offer-collection may contain offers for hundreds of trips (e.g. airport shuttle that departs every 5 to 10 minutes) and there is a need for pagination. I read from swagger that _links[] can be used for pagination. Do you know if anyone has already implemented pagination this way? 
 
   > See [OSDM Pagination](https://osdm.io/spec/pagination/).
- 
+
+> TODOs
+* Update pagination documentation to match actual specs
+* Add a "query" parameter allowing to steer pagination using a parameter (as opposed to just linking to the next/previous tripcollection id, for trips)
+=> Nicolas Selleslagh to update 
 
 ## 2022-05-20 Meeting
 
