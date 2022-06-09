@@ -2,7 +2,9 @@
 
 - Review CO2 Patch
 
-- Updates from SJ
+- Updates from SJ @stina
+
+- Update from @Ralf on reimbursement of unused ticket.
 
 - Added small patch for special luggage rules
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/285
