@@ -1,3 +1,8 @@
+## 2022-06-17 Meeting
+
+- Switched to Redoc
+- Fixed bug in `PlaceRef`concerning `GeoPosition`.
+
 ## 2022-06-10 Meeting
 
 - Review CO2 Patch @nokkan
