@@ -79,8 +79,8 @@
 
 Stretch:
 
-- [I-32 Inform passengers of CO2 generated](I-32-Inform-passengers-of-CO2-generated) (Amadeus) (PR on its way)
-- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (DB) (**desigend 2022-06-10**)
+- [I-32 Inform passengers of CO2 generated](I-32-Inform-passengers-of-CO2-generated) (Amadeus) (**designed 2022-06-10**)
+- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (DB) (PR on its way)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER) (**designed 2022-05-13**)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER) (**designed 2022-05-13**)
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER) (**designed 2022-05-13**)
