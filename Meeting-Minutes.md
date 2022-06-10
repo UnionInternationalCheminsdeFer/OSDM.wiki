@@ -18,7 +18,7 @@
 - On `placeRef`: The specification is correct, however the UI of Swagger has problems in properly displaying inheritance.
   - Possible action: Use [ReDoc](https://github.com/Redocly/redoc) instead.
 
-- In 1.4.2 the `summary` attribute already replaces `abstract`
+- In 1.4.2 the `summary` attribute already replaces `abstract`, backported to 1.4.0.
 
 ## 2022-06-03 Meeting
 
