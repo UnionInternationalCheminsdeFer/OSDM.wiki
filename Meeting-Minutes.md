@@ -14,14 +14,19 @@
 
 > PR merged
 
+- On `placeRef`: The specification is correct, however the UI of Swagger has problems in properly displaying inheritance.
+  - Possible action: Use [ReDoc](https://github.com/Redocly/redoc) instead.
+
+> Switch to Redoc
+
+
 - In two weeks the PI-5 ends. What needs to be done until then?
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/273
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284
   - Update from @Ralf on reimbursement of unused ticket.
 
-- On `placeRef`: The specification is correct, however the UI of Swagger has problems in properly displaying inheritance.
-  - Possible action: Use [ReDoc](https://github.com/Redocly/redoc) instead.
+
 
 - In 1.4.2 the `summary` attribute already replaces `abstract`, backported to 1.4.0.
 
