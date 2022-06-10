@@ -10,8 +10,10 @@
 - Added small patch for special luggage rules
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/285
 
-- In two weeks the PI-5 ends. What needs to be done until then? 
-  - #278](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278)
+- In two weeks the PI-5 ends. What needs to be done until then?
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/273
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284
 
 - On `placeRef`: The specification is correct, however the UI of Swagger has problems in properly displaying inheritance.
   - Possible action: Use [ReDoc](https://github.com/Redocly/redoc) instead.
