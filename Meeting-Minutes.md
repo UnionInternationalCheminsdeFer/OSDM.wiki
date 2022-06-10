@@ -3,17 +3,22 @@
 - Review CO2 Patch @nokkan
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/280
 
+> Merged
+
 - Updates from SJ @stina
 
-- Update from @Ralf on reimbursement of unused ticket.
+> Must have features are in, PR soon avaible
 
 - Added small patch for special luggage rules
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/285
+
+> PR merged
 
 - In two weeks the PI-5 ends. What needs to be done until then?
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/273
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284
+  - Update from @Ralf on reimbursement of unused ticket.
 
 - On `placeRef`: The specification is correct, however the UI of Swagger has problems in properly displaying inheritance.
   - Possible action: Use [ReDoc](https://github.com/Redocly/redoc) instead.
