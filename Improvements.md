@@ -74,13 +74,13 @@
 - [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus) (**designed 2022-04-28**)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares) (**gaps identified and are to be addressed (see below) 2022-05-02**)
 - [I-53 Add Support to activate a journey of a multi-journey products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills) (**designed 2022-04-01**)
-- [I-57 Support for Swedish Market](I-57-Support-for-Swedish-Market) (SJ)
+- [I-57 Support for Swedish Market](I-57-Support-for-Swedish-Market) (SJ) (PR on its way)
 - [I-58 Support for Corporate Agreements](I-58-Support-for-Corporate-Agreements) (SJ) (**designed 2022-04-28**)
 
 Stretch:
 
-- [I-32 Inform passengers of CO2 generated](I-32-Inform-passengers-of-CO2-generated) (Amadeus)
-- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (DB)
+- [I-32 Inform passengers of CO2 generated](I-32-Inform-passengers-of-CO2-generated) (Amadeus) (PR on its way)
+- [I-47 Reimbursement of Unused Tickets](I-47-Reimbursement-of-Unused-Tickets) (DB) (**desigend 2022-06-10**)
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER) (**designed 2022-05-13**)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER) (**designed 2022-05-13**)
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER) (**designed 2022-05-13**)
