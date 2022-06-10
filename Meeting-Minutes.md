@@ -23,8 +23,10 @@
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/273
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284
+  - Add proper pagination
   - Update from @Ralf on reimbursement of unused ticket.
-  - Document exchange
+  - Document exchange, including changes of seats.
+  - Add PR for fulfillment documentation.
   - Add `AbstractOffer` to replace `CommonOfferPart`
   - Model in UML and generate V.2.0.0 API
 
