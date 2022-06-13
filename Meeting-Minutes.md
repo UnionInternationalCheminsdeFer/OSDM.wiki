@@ -2,6 +2,8 @@
 
 - Switched to Redoc
 - Fixed bug in `PlaceRef`concerning `GeoPosition`.
+- UML modelling of V2.0 (fna V1.4):
+  - 
 
 ## 2022-06-10 Meeting
 
