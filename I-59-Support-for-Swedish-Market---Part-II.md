@@ -19,7 +19,7 @@ Could have:
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 - Ticket validation
 - Additional qsupport for multi-ride/passes (right to check validity or see remaining rides left)
-- Passenger type category (????)
+- Flag to indicate if passenger DoB is derived (by age) or provided (by passenger)
 
 ### Owner
 
