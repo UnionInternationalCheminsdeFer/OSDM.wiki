@@ -101,7 +101,7 @@ Stretch:
 
 ## Scope of PI-6
 
-- [I-59 Support Swedish Market - Part II](I-59-Support-Swedish-Market-Part-II) (SJ)
+- [I-59 Support for Swedish Market - Part II](I-59-Support-for-Swedish-Market---Part-II) (SJ)
 
 ### Enablers PI-6
 
