@@ -2,32 +2,12 @@
 
 ### Description
 
-Fix functional gaps for the Swedish market.
+Fix critical gaps for the Swedish market.
 
-Must have:
-
-- Adjustments to support BoB standard (non-booked tickets)
 - ~~Corporate agreements (on booking level)~~ Moved to [I-58 (Support for Corporate Agreements)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-58-Support-for-Corporate-Agreements)
-- ~~Possibility to add ancillary to a booking~~ - patch booking covers this
-- Support for night trains
-  - ~~New types of seats/berths~~ covered in existing standard
-  - ~~start travel one day, finishes the next~~
-  - Male/female/mixed compartments: additional Accomodation Subtypes (MENS, MENS_COUCHETTE_4, MENS_COUCHETTE_6)
-  - ~~Booking of an entire compartments --> update booking to include another passenger~~
-  - ~~Specific ancillaries (services)~~
+- Support for night trains :  additional Accomodation Subtypes (MEN, MENS_COUCHETTE_4, MENS_COUCHETTE_6)
 - flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); patch prepared
-
-- ****Indication of VAT exemption****
-
-
-Could have:
-
-- Split bookings
-- (additional)customer details for non-trip sales?
-- Additional parameters for booking search - e.g. possibility to search bookings by passenger details
-- Ticket validation
-- Additional support for multi-ride/passes (right to check validity or see remaining rides left)
-- Passenger type category (????)
+- Support for payment vouchers (covered by [I-48 (Accept Payment Vouchers)] (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-48-Accept-Payment-Vouchers)
 
 ### Owner
 
