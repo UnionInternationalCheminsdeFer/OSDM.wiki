@@ -1,0 +1,28 @@
+## Deltas
+
+- D01: add `GeoPositionRef` to fix `GeoPosition`
+- D02:`operatorRefs` to `operators` with NamedCompany
+- D03:`abstract` to `summary`
+- D04: add quantity class
+- D05: add support for CO2 emission
+- D06: add luggage Constraints
+- D07: add RESPLUS to conditory conditions
+- D08: add mandatory relationship to ancillary
+- D09: add requestor
+- D10: add overrule code
+- D11: add service facilities
+- D12: add `externalRef` to `Trip`
+- D13: `plate`--> `licensePlate`
+- D14: add `CorporateCode`
+- D15: `PaymentMethod` to `PaymentType`
+- D16: add `PaymentMethod`, `VoucherInformation` and `Payment`
+- D17: change `refreshUrl: "https://required.refresh.url/tbd"`
+- D18: add `PurchaserSpecification` in requests
+- D19: refactor `ViaStations`--> `Route`
+- D20: add `ANY_SEAT`as accommodation type
+- D21: add support for `zones`
+- D22: `FulfillmentPatch`  / `FulfillmentUsage`
+- D23: `geoCoordinate` --> `geoPosition`
+- D24: rm `PassengerSpecification.id`
+- D25: change file ending from `*.yaml` to `*.yml`
+- D26: add pagination control
