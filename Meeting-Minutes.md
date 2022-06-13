@@ -2,8 +2,8 @@
 
 - Switched to Redoc
 - Fixed bug in `PlaceRef`concerning `GeoPosition`.
-- UML modelling of V2.0 (fna V1.4):
-  - d
+- UML modelling of V2.0 (formerly known as V1.4):
+  - [Modelling of Version 2.0](./Modelling-of-Version-2.0)
 
 ## 2022-06-10 Meeting
 
@@ -41,7 +41,7 @@
 
 ## 2022-06-03 Meeting
 
-- Requestor information added: 
+- Requestor information added:
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/279
 
 > Accepted
@@ -107,8 +107,8 @@ Update: was actually supposedly changed already in 1.4.0. Is only still visible 
 
   ![TokenFlowOSDM](https://user-images.githubusercontent.com/18540761/169501818-b5016af6-499c-4976-9282-2734ccdba35a.png)
 
-
 ## 2022-05-13 Meeting
+
 - We have moved to osdm.io.
 
 > Hurray!
