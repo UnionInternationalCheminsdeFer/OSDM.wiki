@@ -11,7 +11,7 @@
 - D09: add requestor
 - D10: add overrule code
 - D11: add service facilities
-- D12: add `externalRef` to `Trip`
+- D12: make `externalRef` mandatory in `Trip`
 - D13: `plate`--> `licensePlate`
 - D14: add `CorporateCode`
 - D15: `PaymentMethod` to `PaymentType`
