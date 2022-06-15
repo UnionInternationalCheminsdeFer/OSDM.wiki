@@ -6,7 +6,7 @@
 - D04: add quantity class
 - D05: add support for CO2 emission
 - D06: add luggage Constraints
-- D07: add RESPLUS to `regulatoryConditons`
+- D07: add RESPLUS to `regulatoryConditions`
 - D08: add mandatory relationship to ancillary
 - D09: add requestor
 - D10: add overrule code
