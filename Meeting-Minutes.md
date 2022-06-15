@@ -1,7 +1,8 @@
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
-- Fixed bug in `PlaceRef`concerning `GeoPosition`.
+- Fixed bug in `PlaceRef` concerning `GeoPosition`.
+- Todo: fix embed or remove
 - UML modelling of V2.0 (formerly known as V1.4):
   - [Modelling of Version 2.0](./Modelling-of-Version-2.0)
 
