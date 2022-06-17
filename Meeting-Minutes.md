@@ -1,10 +1,37 @@
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
+
+> ok
+
 - Fixed bug in `PlaceRef` concerning `GeoPosition`.
+
+> ok
+
 - Fixed `externalRef` (#273)
+
+> ok
+
 - Todo embed: fix, reduce or remove
+
+> add `_links` to `PlaceRef`, add `rel` to `links` and review embed.
+
 - Short demo of new version of sandbox
+
+> Thank you Tim, Roland and Sqills
+
+- Discussion
+
+> improve the documentation of POST fullfilments
+
+> add POST, GET, DELETE /documents
+
+> `fulfillment.document` -> `fullfilmenetDocuments`
+
+> Add "DOCUMENT_AVAILABLE` event
+
+> Koffi prepares patch
+
 - UML modelling of V2.0 (formerly known as V1.4):
   - [Modelling of Version 2.0](./Modelling-of-Version-2.0)
 
