@@ -3,7 +3,8 @@
 - Switched to Redoc
 - Fixed bug in `PlaceRef` concerning `GeoPosition`.
 - Fixed `externalRef` (#273)
-- Todo: fix embed or remove
+- Todo embed: fix, reduce or remove
+- Short demo of new version of sandbox
 - UML modelling of V2.0 (formerly known as V1.4):
   - [Modelling of Version 2.0](./Modelling-of-Version-2.0)
 
