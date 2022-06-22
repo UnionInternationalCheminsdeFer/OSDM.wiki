@@ -36,4 +36,4 @@ The [ERA report](https://www.era.europa.eu/sites/default/files/library/docs/stud
 
 A detailed review has been compiled and shared with CEN.
 
-Gaps have been transformed into improvements and are currently planned to be addressed in PI-5 in stretch.
+Gaps have been transformed into improvements and are all addressed in PI-5.
