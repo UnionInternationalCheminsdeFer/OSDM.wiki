@@ -99,9 +99,10 @@ Stretch:
 - Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
 - Model hardening with edge cases (non-happy flows)
 
-## Scope of PI-6
+## Scope of PI-6 (to be confirmed)
 
 - [I-59 Support for Swedish Market - Part II](I-59-Support-for-Swedish-Market---Part-II) (SJ)
+- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6
 
@@ -118,7 +119,7 @@ Stretch:
 
 ### Epics
 
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 
