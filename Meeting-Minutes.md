@@ -1,3 +1,25 @@
+## 2022-06-24 Meeting
+
+From OSDM Meeting/Call 2022-06-23
+
+- Reminder: OSDM logo is approved and should be used along with osdm.io domain to promote the specification
+- Announcement by DB: DB starts the implementation of OSDM with Phase 1 - Products (2022-2025) and Phase 2 - Fares (2025 and beyond). OSDM will publish the announcement in the community channels
+
+To provide overview how the OSDM is used, please update [Implementation Details](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) with your projects, and possibly technology details if possible.
+
+### Completion of PI-5
+
+- #278 Update of terminology: [Clemenc](https://github.com/CGantert345), what is the status? We are waiting for contribution of Stefan Jugelt from ERA on 28.6.?
+- #284 Revise embeds: [Andreas](https://github.com/schlpbch) - does it cover selected endpoint, or entire OSDM online?
+- Pagination - issue, assignment, what is needed
+- [I-47 Reimbursement of Unused Tickets](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-47-Reimbursement-of-Unused-Tickets) - what is status? [Ralf Bayer](https://github.com/ralfbayer-db)
+- Related to [I-32 Inform Passengers of CO2 Emissions Generated](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-32-Inform-passengers-of-CO2-generated): support for Auxiliary Documents different from Fulfillments Documents to provided the CO2 Report, and related webhook event DOCUMENT_AVAILABLE. - Status? - Kofi
+- I-46: Change of Seat after Booking: documentation is missing. Who will provide?
+
+### Scope of PI-6
+
+Epics, Enablers
+
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
