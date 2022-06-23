@@ -71,7 +71,7 @@
 
 - [I-46 Change of seat after booking](I-46-Change-of-seat-after-booking) (Amadeus/Sqills)
 - [I-48 Accept Payment-Vouchers](I-48-Accept-Payment-Vouchers) (DB) (**designed 2022-04-28**)
-- [I-49 Payment Information Management](I-49-Payment-Information-Management) (Amadeus) (**designed 2022-04-28**)
+- [I-49 Payment Information Management](I-49-Payment-Information-Management) (PR on its way) (**designed 2022-04-28**)
 - [I-50 Functional Gap Analysis of OSDM Fares](I-50-Functional-Gap-Analysis-of-OSDM-Fares) (**gaps identified and are to be addressed (see below) 2022-05-02**)
 - [I-53 Add Support to activate a journey of a multi-journey products](I-53-Activation-of-multi-journey-products) (SJ/Samtrafiken/DB/SBB/Sqills) (**designed 2022-04-01**)
 - [I-57 Support for Swedish Market - Part I](I-57-Support-for-Swedish-Market) (SJ) (PR on its way)
@@ -86,6 +86,7 @@ Stretch:
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER) (**designed 2022-05-13**)
 - [I-55 Closing Gaps for domestic fares: indication of local booking only](I-55-Closing-Gaps-for-domestic-fares---indication-of-booking-locally-only) (UIC/CER)  (**designed 2022-05-13**)
 - [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER)  (**designed 2022-05-13**)
+- [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording)  (PR on its way)
 
 ### Enablers PI-5
 
