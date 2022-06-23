@@ -8,9 +8,7 @@ Must have:
 
 - Adjustments to support BoB standard (non-booked tickets)
 - ~~Possibility to add ancillary to a booking~~ - patch booking covers this
-- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); patch prepared
-
-- ****Indication of VAT exemption****
+- ****Indication of VAT exemption**** (covered by tripSpecification ?)
 
 Could have:
 
