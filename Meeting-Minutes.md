@@ -7,6 +7,9 @@ From OSDM Meeting/Call 2022-06-23
 
 To provide overview how the OSDM is used, please update [Implementation Details](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) with your projects, and possibly technology details if possible.
 
+> We need to create separate page for implementations, functional part coverage.
+> Josef to start, consult Clemenc, Andreas on major functional parts, share in community.
+
 ### Completion of PI-5
 
 - #278 Update of terminology: [Clemenc](https://github.com/CGantert345), what is the status? We are waiting for contribution of Stefan Jugelt from ERA on 28.6.?
