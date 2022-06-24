@@ -3,6 +3,9 @@
 From OSDM Meeting/Call 2022-06-23
 
 - Reminder: OSDM logo is approved and should be used along with osdm.io domain to promote the specification
+
+> Publish logo on the website - Clemenc
+
 - Announcement by DB: DB starts the implementation of OSDM with Phase 1 - Products (2022-2025) and Phase 2 - Fares (2025 and beyond). OSDM will publish the announcement in the community channels
 
 To provide overview how the OSDM is used, please update [Implementation Details](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) with your projects, and possibly technology details if possible.
