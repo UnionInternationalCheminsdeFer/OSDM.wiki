@@ -10,11 +10,32 @@ To provide overview how the OSDM is used, please update [Implementation Details]
 ### Completion of PI-5
 
 - #278 Update of terminology: [Clemenc](https://github.com/CGantert345), what is the status? We are waiting for contribution of Stefan Jugelt from ERA on 28.6.?
+
+> Replace Ticket Vendor to Retailer.
+> Changes on the website only.
+> Wording will be provided on Tuesday June 28.
+
 - #284 Revise embeds: [Andreas](https://github.com/schlpbch) - does it cover selected endpoint, or entire OSDM online?
+
+> ? Nicholas
+
 - Pagination - issue, assignment, what is needed
+
+> rel was added, _links is missing yet
+> See https://github.com/UnionInternationalCheminsdeFer/OSDM/commit/ab977e9a70e9af3b1e29cfd7df0795ee6276d2fd
+
 - [I-47 Reimbursement of Unused Tickets](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-47-Reimbursement-of-Unused-Tickets) - what is status? [Ralf Bayer](https://github.com/ralfbayer-db)
+
+> Andreas to restore the old branch with former implementation.
+
 - Related to [I-32 Inform Passengers of CO2 Emissions Generated](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-32-Inform-passengers-of-CO2-generated): support for Auxiliary Documents different from Fulfillments Documents to provided the CO2 Report, and related webhook event DOCUMENT_AVAILABLE. - Status? - Kofi
+
+> still awaiting PR, could be contributed by anyone, not a blocker of I-32
+> CO2 report is implemented
+
 - I-46: Change of Seat after Booking: documentation is missing. Who will provide?
+
+> Roland will provide PR for documentation
 
 ### Scope of PI-6
 
