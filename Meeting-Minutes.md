@@ -60,6 +60,13 @@ Epics, Enablers
 > Bileto to provide basic support for agencies paying turnover tax instead of VAT
 > ? Margenbesteuerung / margin taxation
 
+> _Additional parameters for booking search - e.g. possibility to search bookings by passenger details_
+> Booking search was part of 1.3, and removed later
+> Search to be reintroduced
+> Separate search by personal data (POST with body)
+
+> _Ticket validation_ - outside of OSDM, please see UIC-IRS-90918-4 (ETCD)
+
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
