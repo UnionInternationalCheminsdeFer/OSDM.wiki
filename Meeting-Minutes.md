@@ -47,6 +47,19 @@ To provide overview how the OSDM is used, please update [Implementation Details]
 
 Epics, Enablers
 
+- Migration to OpenAPI 3.1 as the swagger for changed for ReDoc
+- [I-6 Add Support for New Mobility Services](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-6-Add-support-for-new-mobility-services#i-6-add-support-for-new-mobility-services)
+
+> I-6 to be expanded; for the implementation, split to tasks covering required features
+
+- [I-59 Support for Swedish Market - Part II](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-59-Support-for-Swedish-Market---Part-II)
+
+> VAT exemption - elaborate with Swedish Team why it should be part of trip and request
+> VAT exemption is also needed for Czechia, Slovakia
+> VAT exemption vs VAT deduction
+> Bileto to provide basic support for agencies paying turnover tax instead of VAT
+> ? Margenbesteuerung / margin taxation
+
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
