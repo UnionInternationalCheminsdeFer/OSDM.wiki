@@ -8,6 +8,8 @@
 ### Owner
 
 - UIC D2D project
+- Andreas Schlapbach
+- Clemens Gantert
 
 ### Business Value
 
