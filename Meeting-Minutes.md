@@ -23,7 +23,9 @@ To provide overview how the OSDM is used, please update [Implementation Details]
 
 - #284 Revise embeds: [Andreas](https://github.com/schlpbch) - does it cover selected endpoint, or entire OSDM online?
 
-> ? Nicholas
+> ReDoc might not be updated, embed `"TRIPS.PLACES"` was already removed from 1.5.0 POST /trip-collection
+> remove this embed
+> check if conflicting changes happen or not
 
 - Pagination - issue, assignment, what is needed
 
