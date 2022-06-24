@@ -67,6 +67,14 @@ Epics, Enablers
 
 > _Ticket validation_ - outside of OSDM, please see UIC-IRS-90918-4 (ETCD)
 
+> _Additional support for multi-ride/passes_ - support already included
+> Clemens to check if the API provides information about remaining validity
+
+> _Flag to indicate if passenger DoB is derived (by age) or provided (by passenger)_
+> Boolean indicator if the DoB is derived/provided vs separate property "pricing age"
+> Additionally, how to have correct pricing age for return journeys (probably covered by terms of conditions only, not OSDM)
+> PassengerSpecification and Passenger must be adjusted
+
 ## 2022-06-17 Meeting
 
 - Switched to Redoc
