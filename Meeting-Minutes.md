@@ -47,6 +47,11 @@ To provide overview how the OSDM is used, please update [Implementation Details]
 
 Epics, Enablers
 
+- Tooling and guidance for UML modelling of OSDM
+
+> Probably to first tasks to do, to spare the double work in UML and YAML
+> Combine online and webhooks yamls
+
 - Migration to OpenAPI 3.1 as the swagger for changed for ReDoc
 - [I-6 Add Support for New Mobility Services](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-6-Add-support-for-new-mobility-services#i-6-add-support-for-new-mobility-services)
 
@@ -74,6 +79,17 @@ Epics, Enablers
 > Boolean indicator if the DoB is derived/provided vs separate property "pricing age"
 > Additionally, how to have correct pricing age for return journeys (probably covered by terms of conditions only, not OSDM)
 > PassengerSpecification and Passenger must be adjusted
+
+To be discussed
+
+- Establish Certification Process (PATRIC group)
+-- Engineer requirements for the automatization of the certifcation process
+- Validation test set
+-- Review each others POSTMAN collections
+- Documentation update
+-- Clarify dealing with passengers without need for a ticket.
+- Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
+- Model hardening with edge cases (non-happy flows)
 
 ## 2022-06-17 Meeting
 
@@ -1577,3 +1593,10 @@ Changes applied are exactly those discussed last week + a few naming changes for
 - I-5, I-9, I-23, I-24 and I-25 have been approved and merged.
 - Adding Errors & Warnings is generally supported by members.
   https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
+
+
+
+
+
+
+
