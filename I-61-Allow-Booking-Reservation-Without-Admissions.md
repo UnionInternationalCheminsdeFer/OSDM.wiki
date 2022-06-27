@@ -19,7 +19,7 @@ Full replacement of 90918-3.
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-OSDM supports booking of reservation and ancillary without admissions.
+OSDM supports booking of reservation and ancillary without simultaneously booking an admissions.
 
 ### Leading Indicators
 
