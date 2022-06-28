@@ -1,3 +1,7 @@
+## 2022-07-01 Meeting
+
+- Difference between warning and message
+
 ## 2022-06-24 Meeting
 
 From OSDM Meeting/Call 2022-06-23
