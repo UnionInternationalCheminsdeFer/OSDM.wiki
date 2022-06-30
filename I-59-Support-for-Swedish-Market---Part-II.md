@@ -7,8 +7,8 @@ Fix functional gaps for the Swedish market.
 Must have:
 
 - Adjustments to support BoB standard (non-booked tickets)
-- Possibility to add ancillary to a booking - patch booking covers this?
-- ****Indication of VAT exemption**** (covered by tripSpecification ?)
+- ~~Possibility to add ancillary to a booking~~ - patch booking supports
+- Indication of VAT exemption (covered by tripSpecification)
 
 Could have:
 
