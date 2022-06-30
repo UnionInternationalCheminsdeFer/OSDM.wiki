@@ -17,7 +17,7 @@ Could have:
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 - Ticket validation
 - Additional support for multi-ride/passes (right to check validity or see remaining rides left)
-- Flag to indicate if passenger DoB is derived (by age) or provided (by passenger)
+- Possibility to provide age or DoB, depending on what customer has entered. To ensure fake DoB is not presented on fulfillment
 
 ### Owner
 
