@@ -1,18 +1,24 @@
 ## 2022-07-01 Meeting
 
-The 1.4.2 version of OSDM specification has been stable for the last week so we are making it official
+- The 1.4.2 version of OSDM specification has been stable for the last week so we are making it official
 
-https://github.com/UnionInternationalCheminsdeFer/OSDM/commits/master/specification/v1.4.0/OSDM-online-api-v1.4.2.yaml
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/commits/master/specification/v1.4.0/OSDM-online-api-v1.4.2.yaml
 
-Delta to 1.4.2-rc2:
--	The -rc2 postfix has been removed
--	`Trip.externalRef` is removed
--	`TripSpecification.externalRef` no longer is mandatory
--	GeoPostions as PlaceRef are supported
+  Delta to 1.4.2-rc2:
+  - The -rc2 postfix has been removed
+  - `Trip.externalRef` is removed
+  - `TripSpecification.externalRef` no longer is mandatory
+  - GeoPositions as PlaceRef are supported
 
-Known issues:
--	The issue with embed will be addressed [https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284 with V.1.5](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284%20with%20V.1.5) together with the FareConnectonPointRef/GeoPosition issue.
-- Difference between warning and message
+  Known issues:
+  - The issue with embed will be addressed [https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284 with V.1.5] (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284%20with%20V.1.5) together with the FareConnectonPointRef/GeoPosition issue.
+
+> Version 1.4.2 officially released.
+
+- Do we have the need for a mechanism to rely messages directly to passengers?
+
+> To do: find convincing use case in a new improvement.
+
 
 ## 2022-06-24 Meeting
 
@@ -20,7 +26,7 @@ From OSDM Meeting/Call 2022-06-23
 
 - Reminder: OSDM logo is approved and should be used along with osdm.io domain to promote the specification
 
-> Publish logo on the website - Clemenc
+> Publish logo on the website - Clemens
 
 - Announcement by DB: DB starts the implementation of OSDM with Phase 1 - Products (2022-2025) and Phase 2 - Fares (2025 and beyond). OSDM will publish the announcement in the community channels
 
