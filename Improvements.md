@@ -8,13 +8,13 @@
 
 ## Scope Released with Version 1.1
 
-- [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (PR on its way)  **designed 2021-02-05**
+- [I-1 Enable combination rules between offers](I-1-Enable-combination-rules-between-offers) (PR on its way) **designed 2021-02-05**
 - [I-2 Support for stateless offers/booking processes](I-2-Support-for-stateless-offers-booking-processes) (Sqills/DB) **designed 2021-01-29**
 - [I-5 Add support for a fee](I-5-Add-support-for-a-fee) (DB) **designed 2021-01-08**
 - [I-9 Add binary in fulfillment messages](I-9-Add-binary-in-fulfillment-messages) (DB) **designed 2021-01-08**
-- [I-23 Handle reduction cards that include other cards (Offline-Only)](I-23-Handle-reduction-cards-that-include-other-cards)  (DB) **designed 2021-01-08**
-- [I-24 Add rules for minimum number of passengers (Offline Only)](I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)) (DB) **designed 2021-01-08**
-- [I-25 Short station name for route descriptions needed (Offline-Only)](I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)) (DB, UIC) **designed 2021-01-08**
+- [I-23 Handle reduction cards that include other cards (Offline-Only)](I-23-Handle-reduction-cards-that-include-other-cards) (DB) **designed 2021-01-08**
+- [I-24 Add rules for minimum number of passengers (Offline Only)](<I-24-Add-rules-for-minimum-number-of-passengers-(Offline-Only)>) (DB) **designed 2021-01-08**
+- [I-25 Short station name for route descriptions needed (Offline-Only)](<I-25-Short-station-name-for-route-descriptions-needed-(Offline-Only)>) (DB, UIC) **designed 2021-01-08**
 - [I-31-Remove-SEPERATE_TICKET-as-cluster-type (Offline-Only)](I-31-Remove-SEPERATE_TICKET-as-cluster-type) (DB) **designed 2021-01-29**
 - [I-26 Fares should be bundled in the offline data delivery (Offline-Only)](I-26-fares-should-be-bundled-in-the-offline-data-delivery) (DB)
 
@@ -26,7 +26,7 @@
 - [I-18 Combinations of offers onto one fulfillment](I-18-Combinations-of-offers-onto-one-fulfillment) (SBB/Amadeus) **designed 2021-04-09**
 - [I-7 Add full support for PRMs](I-7-Add-full-support-for-PRMs) (UIC/CIT) **designed 2021-03-19**
 - [I-37 additional information text for a service restriction](I-37-additional-information-text-for-a-service-restriction) **designed**
-- [I-34 service constraints for route parts (fare model)](I-34-service-constraints-for-route-parts-(fare-model)) **designed**
+- [I-34 service constraints for route parts (fare model)](<I-34-service-constraints-for-route-parts-(fare-model)>) **designed**
 - [I-37 Additional Information Text for Service Restrictions](I-37-additional-information-text-for-a-service-restriction) **designed**
 
 ## Scope of PI-3
@@ -37,7 +37,7 @@
 - [I-8 Add real time support](I-8-Add-real-time-support) (DB, SBB) **designed 2021-10-01**
 - [I-29 Add support for promotions](I-29-Add-support-for-promotions) (DB, SBB) **designed**
 - [I-27 Add support for group reservations](I-27-Add-support-for-group-reservations) (DB, SBB) **part 1 designed**
-- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT)  **designed**
+- [I-30 Add the possibility for direct booking](I-30-Add-the-possibility-for-direct-booking) (ETT) **designed**
 - [I-40 Indicate test data in offline data exchange](I-40-Indicate-test-data-in-offline-data-exchange) (UIC PSS members) **designed and implemented 2021-07-01**
 
 ### Enablers PI-3
@@ -51,13 +51,13 @@
 
 ### Epics PI-4
 
-- [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management) (ERA)  **designed**
-- [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL)  **designed**
+- [I-39 Add support for paperless complaint management](I-39-Add-support-for-paperless-complaint-management) (ERA) **designed**
+- [I-35 Travel validity depending on boarding time only](I-35-travel-validity-depending-on-boarding-time-only) (EURAIL) **designed**
 - [I-41 Option to indicate CarrierConstraints (Offline only)](I-41-Option-to-indicate-CarrierConstraints) (SBB, DB) **designed**
-- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus)  **designed**
+- [I-42 Reduction cards should be made available to ticket vendors](I-42-Reduction-cards-should-be-made-available-to-ticket-vendors) (Amadeus) **designed**
 - [I-43 free included passengers should defined for a passenger constraint, not only a traveller type (Offline only)](I-43-free-included-passengers-should-be-linked-to-a-generic-passenger-constraint) (DB, SNCB) **designed**
-- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT/Amadeus)  **designed**
-- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data) (SNCB)  **designed**
+- [I-44 synchronization of bookings between carriers and distributors](I-44-booking-synchronization-management) (ETT/Amadeus) **designed**
+- [I-45 Add the responsible TCOs in the booking data provided by a fare provider](I-45-Add-the-responsible-TCOs-in-the-booking-data) (SNCB) **designed**
 
 ### Enablers PI-4
 
@@ -84,9 +84,8 @@ Stretch:
 - [I-51 Closing Gaps for domestic fares: exceed luggage](I-51-Closing-Gaps-for-domestic-fares---excess-luggage) (UIC/CER) (**designed 2022-05-13**)
 - [I-52 Closing Gaps for domestic fares: parking](I-52-Closing-Gaps-for-domestic-fares---parking) (UIC/CER) (**designed 2022-05-13**)
 - [I-54 Closing Gaps for domestic fares: replacement in case of ticket loss](I-54-Closing-Gaps-for-domestic-fares---replacement-in-case-of-ticket-loss) (UIC/CER) (**designed 2022-05-13**)
-- [I-55 Closing Gaps for domestic fares: indication of local booking only](I-55-Closing-Gaps-for-domestic-fares---indication-of-booking-locally-only) (UIC/CER)  (**designed 2022-05-13**)
-- [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER)  (**designed 2022-05-13**)
-- [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording)  (PR on its way)
+- [I-55 Closing Gaps for domestic fares: indication of local booking only](I-55-Closing-Gaps-for-domestic-fares---indication-of-booking-locally-only) (UIC/CER) (**designed 2022-05-13**)
+- [I-56 Closing Gaps for domestic fares: indication of collected points in fare provider api](I-56-Closing-Gaps-for-domestic-fares---indication-of-collected-points-in-fare-provider-api) (UIC/CER) (**designed 2022-05-13**)
 
 ### Enablers PI-5
 
@@ -103,7 +102,8 @@ Stretch:
 ## Scope of PI-6 (to be confirmed)
 
 - [I-59 Support for Swedish Market - Part II](I-59-Support-for-Swedish-Market---Part-II) (SJ)
-- [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+- [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording) (UIC, ETT)
+- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6
 
@@ -120,10 +120,8 @@ Stretch:
 
 ### Epics
 
-
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
-
 
 ### Enablers
 
