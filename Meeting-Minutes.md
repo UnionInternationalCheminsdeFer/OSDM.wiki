@@ -1,5 +1,17 @@
 ## 2022-07-01 Meeting
 
+The 1.4.2 version of OSDM specification has been stable for the last week so we are making it official
+
+https://github.com/UnionInternationalCheminsdeFer/OSDM/commits/master/specification/v1.4.0/OSDM-online-api-v1.4.2.yaml
+
+Delta to 1.4.2-rc2:
+-	The -rc2 postifx is released
+-	Trip.externalRef is removed
+-	TripSpecification.externalRef no longer is mandatory
+-	GeoPostions as PlaceRef are supported
+
+Known issues:
+-	The issue with embed will be addressed [https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284 with V.1.5](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284%20with%20V.1.5) together with the FareConnectonPointRef/GeoPosition issue.
 - Difference between warning and message
 
 ## 2022-06-24 Meeting
