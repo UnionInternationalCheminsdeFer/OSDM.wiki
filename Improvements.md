@@ -103,7 +103,6 @@ Stretch:
 ## Scope of PI-6 (to be confirmed)
 
 - [I-59 Support for Swedish Market - Part II](I-59-Support-for-Swedish-Market---Part-II) (SJ)
-- [I-61 Allow Booking of Reservations/Ancillaries Without Admissions](I-61-Allow-Booking-Reservation-Without-Admissions) (SBB/Hitrail)
 - [I-6 Add support for new mobility services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6
