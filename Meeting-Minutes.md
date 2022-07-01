@@ -5,7 +5,7 @@ The 1.4.2 version of OSDM specification has been stable for the last week so we 
 https://github.com/UnionInternationalCheminsdeFer/OSDM/commits/master/specification/v1.4.0/OSDM-online-api-v1.4.2.yaml
 
 Delta to 1.4.2-rc2:
--	The -rc2 postifx has benn removed
+-	The -rc2 postfix has been removed
 -	`Trip.externalRef` is removed
 -	`TripSpecification.externalRef` no longer is mandatory
 -	GeoPostions as PlaceRef are supported
