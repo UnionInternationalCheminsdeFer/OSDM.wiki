@@ -19,4 +19,5 @@ The following increments are planned:
 - `PI-2` (24.06.2021): delivered in V.1.2
 - `PI-3` (28.10.2021): delivered in V.1.3
 - `PI-4` (14.02.2022): delivered in V.1.4
-- `PI-5` (26.06.2022): work in progress
+- `PI-5` (26.06.2022): OSDM v.1.5 is being bundled
+- `PI-6` (28.10.2022): scoping on OSDM v.1.6 ongoing
