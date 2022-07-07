@@ -1,3 +1,7 @@
+## 2022-07-08 Meeting
+
+- Fix Fullfilment Part
+
 ## 2022-07-01 Meeting
 
 - The 1.4.2 version of OSDM specification has been stable for the last week so we are making it official
