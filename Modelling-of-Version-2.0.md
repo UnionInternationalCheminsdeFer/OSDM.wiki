@@ -4,7 +4,7 @@
 - D01: add `GeoPositionRef` to fix `GeoPosition`
 - D22: `FulfillmentPatch`  / `FulfillmentUsage`
 - D26: add pagination control
-- D28: add Abstract document class
+- D29: add Abstract document class
 
 ### Done
 - D02:`operatorRefs` to `operators` with NamedCompany
