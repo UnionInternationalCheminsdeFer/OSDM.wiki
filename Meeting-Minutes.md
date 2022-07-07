@@ -1,6 +1,11 @@
 ## 2022-07-08 Meeting
 
-- Fix Fullfilment Part
+- Small Issues
+  - Fix Fulfillment Patch Part
+  - Applied CorporateCodes
+  - getZones(): What is returned?
+  - PaymentMethod.money
+  - Fix Document
 
 ## 2022-07-01 Meeting
 
