@@ -33,3 +33,4 @@
 - D25: change file ending from `*.yaml` to `*.yml`
 
 - D27: add document resource
+- D28: add `offerMode` to `OfferSearchCriteria` (see PR 302)
