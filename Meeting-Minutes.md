@@ -26,7 +26,9 @@
 
 > Round trips are supported (see: `returnSearchParameters`)
 
-  2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM?
+  2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM? (see `ancillary-->product-->legIds)`
+
+
 
 > Needs two improvements
 >  1. Add/remove elements to a unconfirmed booking ("cart functionality") 
