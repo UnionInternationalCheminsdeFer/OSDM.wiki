@@ -1,15 +1,17 @@
+## 2022-07-15 Meeting
+
+- Use case *Optional place properties* --> need for message?
+
 ## 2022-07-08 Meeting
-
-
 
 - Small Issues in OSDM 1.5
   - Fix Fulfillment Patch Part
   - Applied CorporateCodes
   - getZones(): What is returned?
   - PaymentMethod.money
-  - Fix Document
+  - Improve documents
 
-- Use case: "Optional place properties" --> need for message?
+> Voiding tickets needs an improvement
 
 - Functional Questions
   1. Let's say I need to travel between A and B two times next week. So, I need to buy 2 round-trip tickets (A <-> B). 
@@ -22,8 +24,13 @@
 
      3. Multiple journeys in one booking vol 2 - let's say I have managed somehow to add all my four offers to the booking and for some reason would like to remove one of them (because I just remembered that my dear friend John promised to give me a ride). Not sure how to achieve that in OSDM.
 
+> Round trips are supported (see: `returnSearchParameters`)
+
   2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM?
 
+> Needs two improvements
+>  1. Add/remove elements to a unconfirmed booking ("cart functionality") 
+>  2. Add elements to a confirmed booking
 
 ## 2022-07-01 Meeting
 
