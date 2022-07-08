@@ -1,11 +1,15 @@
 ## 2022-07-08 Meeting
 
+
+
 - Small Issues in OSDM 1.5
   - Fix Fulfillment Patch Part
   - Applied CorporateCodes
   - getZones(): What is returned?
   - PaymentMethod.money
   - Fix Document
+
+- Use case: "Optional place properties" --> need for message?
 
 - Functional Questions
   1. Let's say I need to travel between A and B two times next week. So, I need to buy 2 round-trip tickets (A <-> B). 
