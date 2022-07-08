@@ -1,11 +1,25 @@
 ## 2022-07-08 Meeting
 
-- Small Issues
+- Small Issues in OSDM 1.5
   - Fix Fulfillment Patch Part
   - Applied CorporateCodes
   - getZones(): What is returned?
   - PaymentMethod.money
   - Fix Document
+
+- Functional Questions
+  1. Let's say I need to travel between A and B two times next week. So, I need to buy 2 round-trip tickets (A <-> B). 
+
+     1. How should we handle round-trip tickets? I guess it's two separate offers - one for outbound and one for inbound. And if I have two of them then I'll end up with four offers. 
+
+        Some of our customers use "round-trip pricing", i.e. if you buy one round-trip instead of two one-way trips (separate trips for outbound and inbound) then you'll get a better price. How could that be handled?
+
+     2. Multiple journeys in one booking vol 1 - let's take a case where I would like to buy two round-trip tickets. I couldn't find a way in OSDM to add additional offers to an existing booking. Should the offer searches be conducted for all the journeys first and then added all at once? If there is a race condition caused by capacity limitation then you may end up losing a place if you can't book it right away.
+
+     3. Multiple journeys in one booking vol 2 - let's say I have managed somehow to add all my four offers to the booking and for some reason would like to remove one of them (because I just remembered that my dear friend John promised to give me a ride). Not sure how to achieve that in OSDM.
+
+  2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM?
+
 
 ## 2022-07-01 Meeting
 
