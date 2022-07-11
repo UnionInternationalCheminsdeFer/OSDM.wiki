@@ -105,6 +105,7 @@ Stretch:
 - [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording) (UIC, ETT)
 - [I-61 Add support to void a ticket](I-61-Add-support-to-void-a-ticket) (Amadeus, SNCF)
 - [I-62 Add or remove elements from a pre booking](I-62-Add-or-remove-elements-from-a-pre-booking) (Turnit)
+- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6

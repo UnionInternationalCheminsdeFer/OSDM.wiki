@@ -1,6 +1,8 @@
 ## 2022-07-15 Meeting
 
-- Use case *Optional place properties* --> need for message?
+- OSDM API generated from UML model is available for review.
+- Use case _Optional place properties_ --> need for message?
+- New improvments I-61, I-62, and I-63.
 
 ## 2022-07-08 Meeting
 
@@ -14,9 +16,10 @@
 > Voiding tickets needs an improvement
 
 - Functional Questions
-  1. Let's say I need to travel between A and B two times next week. So, I need to buy 2 round-trip tickets (A <-> B). 
 
-     1. How should we handle round-trip tickets? I guess it's two separate offers - one for outbound and one for inbound. And if I have two of them then I'll end up with four offers. 
+  1. Let's say I need to travel between A and B two times next week. So, I need to buy 2 round-trip tickets (A <-> B).
+
+     1. How should we handle round-trip tickets? I guess it's two separate offers - one for outbound and one for inbound. And if I have two of them then I'll end up with four offers.
 
         Some of our customers use "round-trip pricing", i.e. if you buy one round-trip instead of two one-way trips (separate trips for outbound and inbound) then you'll get a better price. How could that be handled?
 
@@ -26,13 +29,12 @@
 
 > Round trips are supported (see: `returnSearchParameters`)
 
-  2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM? (see `ancillary-->commonOfferPartAttributes-->products-->legIds)`
-
-
+2. It seems that the ancillary services that can be added as optional ones (not included in the trip offer) cannot be related to any of the legs. Let's take a case where I booked a multi-leg journey and I would like to add breakfast for leg 1 and lunch for leg 2. How to implement it in OSDM? (see `ancillary-->commonOfferPartAttributes-->products-->legIds)`
 
 > Needs two improvements
->  1. Add/remove elements to a unconfirmed booking ("cart functionality") 
->  2. Add elements to a confirmed booking
+>
+> 1.  Add/remove elements to a unconfirmed booking ("cart functionality")
+> 2.  Add elements to a confirmed booking
 
 ## 2022-07-01 Meeting
 
@@ -41,12 +43,14 @@
   https://github.com/UnionInternationalCheminsdeFer/OSDM/commits/master/specification/v1.4.0/OSDM-online-api-v1.4.2.yaml
 
   Delta to 1.4.2-rc2:
+
   - The -rc2 postfix has been removed
   - `Trip.externalRef` is removed
   - `TripSpecification.externalRef` no longer is mandatory
   - GeoPositions as PlaceRef are supported
 
   Known issues:
+
   - The issue with embed will be addressed [https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284 with V.1.5] (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284%20with%20V.1.5) together with the FareConnectonPointRef/GeoPosition issue.
 
 > Version 1.4.2 officially released.
@@ -54,7 +58,6 @@
 - Do we have the need for a mechanism to rely messages directly to passengers?
 
 > To do: find convincing use case in a new improvement.
-
 
 ## 2022-06-24 Meeting
 
@@ -87,7 +90,7 @@ To provide overview how the OSDM is used, please update [Implementation Details]
 
 - Pagination - issue, assignment, what is needed
 
-> rel was added, _links is missing yet
+> rel was added, \_links is missing yet
 > See https://github.com/UnionInternationalCheminsdeFer/OSDM/commit/ab977e9a70e9af3b1e29cfd7df0795ee6276d2fd
 
 - [I-47 Reimbursement of Unused Tickets](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-47-Reimbursement-of-Unused-Tickets) - what is status? [Ralf Bayer](https://github.com/ralfbayer-db)
@@ -143,11 +146,11 @@ Epics, Enablers
 To be discussed
 
 - Establish Certification Process (PATRIC group)
--- Engineer requirements for the automatization of the certifcation process
+  -- Engineer requirements for the automatization of the certifcation process
 - Validation test set
--- Review each others POSTMAN collections
+  -- Review each others POSTMAN collections
 - Documentation update
--- Clarify dealing with passengers without need for a ticket.
+  -- Clarify dealing with passengers without need for a ticket.
 - Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
 - Model hardening with edge cases (non-happy flows)
 
@@ -210,6 +213,7 @@ To be discussed
 > Switch to Redoc
 
 - In two weeks the PI-5 ends. What needs to be done until then?
+
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/273
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/278
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/284
@@ -237,15 +241,16 @@ To be discussed
 
 > Decision: Release 1.4.2 is accepted
 
-> Transforming `CommonOfferPart` into inheritance in 1.5 - *Decision*: Model first and then check with group
+> Transforming `CommonOfferPart` into inheritance in 1.5 - _Decision_: Model first and then check with group
 
-> Adhere to semantic versioning --> 1.5 becomes 2.0 - *Decision*: right thing to do, as we claim to support semantic versioning.
+> Adhere to semantic versioning --> 1.5 becomes 2.0 - _Decision_: right thing to do, as we claim to support semantic versioning.
 
 - CO2 emission (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-32-Inform-Passengers-of-CO2-Generated)
 
 > Design defined, needs a patch.
 
 - Points identified by Turnit:
+
   1. POST /trip-offer-collection response doesn't contain operator names. The names are needed for displaying in the sales applications. Would it be possible to add the names to the response?
 
   > Add `operaterName` to DatedService (extension to OJP)
@@ -254,38 +259,38 @@ To be discussed
 
   > Needs to be added, check OJP how to do it.
 
-  > Facilities are part of the of  `attributes` in `DatedService`
+  > Facilities are part of the of `attributes` in `DatedService`
 
-  > Service Facilities in the code list needs cleaning 
+  > Service Facilities in the code list needs cleaning
 
-  3. In some cases the response of POST /trip-offer-collection may contain offers for hundreds of trips (e.g. airport shuttle that departs every 5 to 10 minutes) and there is a need for pagination. I read from swagger that _links[] can be used for pagination. Do you know if anyone has already implemented pagination this way? 
+  3. In some cases the response of POST /trip-offer-collection may contain offers for hundreds of trips (e.g. airport shuttle that departs every 5 to 10 minutes) and there is a need for pagination. I read from swagger that \_links[] can be used for pagination. Do you know if anyone has already implemented pagination this way?
 
   > See [OSDM Pagination](https://osdm.io/spec/pagination/).
 
 > TODOs
-* Update pagination documentation to match actual specs
-* Add a "query" parameter allowing to steer pagination using a parameter (as opposed to just linking to the next/previous tripcollection id, for trips)
-=> Nicolas Selleslagh to update 
+
+- Update pagination documentation to match actual specs
+- Add a "query" parameter allowing to steer pagination using a parameter (as opposed to just linking to the next/previous tripcollection id, for trips)
+  => Nicolas Selleslagh to update
 
   4. The abstract property name needs to be changed to "summary" in 2.0 as it causes problems in code generators for languages where this is a reserved word. We should apply this to 1.4.2 as well, even though it is strictly a breaking change => to be documented as deviation from the semantic versioning guideline.
-Update: was actually supposedly changed already in 1.4.0. Is only still visible in callbacks => to be updated as well
-=> Koffi to do the update
+     Update: was actually supposedly changed already in 1.4.0. Is only still visible in callbacks => to be updated as well
+     => Koffi to do the update
 
   5. Question from Sqills (Tim): Origin & destination in tripsearch criteria now only contain the discriminator objectType, and not the place where the ref can be placed
 
-=> *must* be corrected before publishing 
-
+=> _must_ be corrected before publishing
 
 ## 2022-05-20 Meeting
 
 - Refund of unused tickets
 
-  Extended RefundOfferRequest 
+  Extended RefundOfferRequest
 
-> TODO align Overrule Codes between yml and documentation 
+> TODO align Overrule Codes between yml and documentation
 
 - Reseller Authentication
-  
+
   Towards the remote inventories themselves most likely tokens will be used, but we have a chained situation in Sweden where the reseller connects to a GDS, who connects to an allocator, and then to the individual inventories. We would like to explore the possibility to transport identifying information in the header or the payload as a compliment to the token management.
 
   ![TokenFlowOSDM](https://user-images.githubusercontent.com/18540761/169501818-b5016af6-499c-4976-9282-2734ccdba35a.png)
@@ -302,7 +307,7 @@ Update: was actually supposedly changed already in 1.4.0. Is only still visible 
 
 - Adding an abstract class to offer
 
-> Accepted. 
+> Accepted.
 
 - Present Work on I-49 Change of Seat after Bookings (Sqills/Amadeus)
 
@@ -335,47 +340,43 @@ No meeting due to many absences.
 ## 2022-04-22 Meeting Minutes
 
 - Present work on I-49 Payment information
-     - solution is available in a separate branch extending the patch booking service 
-     - more payment types need to be added  E_PAYMENT,..
-     - alignment with I-48  needed
+
+  - solution is available in a separate branch extending the patch booking service
+  - more payment types need to be added E_PAYMENT,..
+  - alignment with I-48 needed
 
 - Present Work on I-48 Payment by Voucher
-     - solution is available in a separate branch extending the patch booking service 
-     - alignment with I-49  needed
-     - passengerIds shoule be optional (Gift-Voucher, Merchandising) 
-     - process description 
-     - vcode and issuer should be manadtory (also for Promos)
+
+  - solution is available in a separate branch extending the patch booking service
+  - alignment with I-49 needed
+  - passengerIds shoule be optional (Gift-Voucher, Merchandising)
+  - process description
+  - vcode and issuer should be manadtory (also for Promos)
 
 - Present Work on I-58 Corporate Code
-     - solution is available in a separate branch extending the patch booking service 
-     - companyRef to e renamed to issuer 
-     - beneficiary is a name
-     - code and issuer should be mandatory
+
+  - solution is available in a separate branch extending the patch booking service
+  - companyRef to e renamed to issuer
+  - beneficiary is a name
+  - code and issuer should be mandatory
 
 - Train Facilities --> To be continued on the next meeting
-     - facilities per class needed?
-     - clean-up of codes, remove codes not used in MERITS --> Fabrice??
+
+  - facilities per class needed?
+  - clean-up of codes, remove codes not used in MERITS --> Fabrice??
 
 - Ancillaries --> To be continued on the next meeting
-     - use standard codes (urn and add a list in  the code lists urn/uic/osdm/anc/... ) for "category" in the ancillaryOffer, not just  a string
-     - check for codes in NeTEX, MERITS/TAP-TSI-/Train Facilities
-         + PAYMENT_VOUCHER 
-         + MERCHANDISE_PRODUCT
-         + LUGGAGE
-         + ...
-         + generic types ON_BOARD_SERVICE, FOOD_ON_BOARD, ... 
-         + content from NetEX: NETEX SUPLEMENT_PRODUCT does not fit as it includes admissions and reservations and is lacking most other items. Useful to be reused is LUGGAGE, MEAL and WIFI which are in the Train Facility list already and additionally PARKING. 
 
+  - use standard codes (urn and add a list in the code lists urn/uic/osdm/anc/... ) for "category" in the ancillaryOffer, not just a string
+  - check for codes in NeTEX, MERITS/TAP-TSI-/Train Facilities
+    - PAYMENT_VOUCHER
+    - MERCHANDISE_PRODUCT
+    - LUGGAGE
+    - ...
+    - generic types ON_BOARD_SERVICE, FOOD_ON_BOARD, ...
+    - content from NetEX: NETEX SUPLEMENT_PRODUCT does not fit as it includes admissions and reservations and is lacking most other items. Useful to be reused is LUGGAGE, MEAL and WIFI which are in the Train Facility list already and additionally PARKING.
 
 - TODO add description on the urn for codes within an company defined list (currently used for stations) --> Nicolas
-         
-
-                 
-        
-       
-
-
-
 
 ## 2022-04-15 Meeting Minutes
 
@@ -408,6 +409,7 @@ Good Friday, no meeting
 - Work on I-58
 
 > Review
+>
 > - `Company`--> `CompanyRef`
 > - `CompanyCode` --> `CoporateCode`
 > - add list of `CorporateCode`s
@@ -423,8 +425,8 @@ Good Friday, no meeting
 > Roland & Nicolas for the exchange part including place selection.
 
 - Bileto clarification question:
-  * Add Accommodation Sub Type as ANY_SEAT -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/265
-  * POST Booking request - is Purchaser.id required?  -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/264
+  - Add Accommodation Sub Type as ANY_SEAT -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/265
+  - POST Booking request - is Purchaser.id required? -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/264
 - Fix recursion in `ViaStations` -> https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/262
 
 - Work on [I-53](I-53-Activation-of-multi-journey-products)
@@ -436,10 +438,10 @@ Good Friday, no meeting
 - Fix "PlaceRef" in V.1.4
 
 > keep oneOf semantic and remove topographicPlaceRef
-   
-- Fix recursion on `ViaStations` 
 
-> Remove `route`and `alternativeRoute` for now, properly fix as soon as Clements is back. 
+- Fix recursion on `ViaStations`
+
+> Remove `route`and `alternativeRoute` for now, properly fix as soon as Clements is back.
 
 ## 2022-03-11 Meeting Minutes
 
@@ -483,7 +485,7 @@ Good Friday, no meeting
   - `from/to`, `entry/terminal` or `start/end` (spatial) ?
   - `quay` vs `platform` ?
 
-> `from/until` for temporal 
+> `from/until` for temporal
 
 > `start/end` for spatial
 
@@ -512,10 +514,10 @@ Good Friday, no meeting
 - Feedback on executive commitee 31/01/2022 (Andreas)
 - API versioning & production upgrade planning (Josef)
 
-> *Best Practices*
+> _Best Practices_
 >
 > - Add no **major** version to the path
-> - Respect *semantic versioning* in OSDM spec versions
+> - Respect _semantic versioning_ in OSDM spec versions
 > - Optionally: support content negotiation
 > - Support of the lastest and latest-1 versron at least
 > - A version should be supported for at least to OSDM PIs, where a PI is ~4 months
@@ -534,13 +536,14 @@ Good Friday, no meeting
 ## 2022-02-04 Meeting Minutes
 
 - Finalize web hook specification.
-> * recommended receiver action
-> * documentation: how it works, how to use it
-> * Misalignment discovered between use case on trip events and expected logic . Leads to needed update in the booking design so it is possible to retrieve both saved trip and real-time version of 
-> * Trip event seem irrelevant in the context of OSDM. Only booking event which may consist in an updated on a related trip is relevant. Means that booking updates will be sent by RUs when a trip is modified even in case of open tickets.
-> * BOOKING_CANCELLED EVENT is put in question:cancellation event should not be relevant: each party should proactively clean up when a cancellation occurs.
+  > - recommended receiver action
+  > - documentation: how it works, how to use it
+  > - Misalignment discovered between use case on trip events and expected logic . Leads to needed update in the booking design so it is possible to retrieve both saved trip and real-time version of
+  > - Trip event seem irrelevant in the context of OSDM. Only booking event which may consist in an updated on a related trip is relevant. Means that booking updates will be sent by RUs when a trip is modified even in case of open tickets.
+  > - BOOKING_CANCELLED EVENT is put in question:cancellation event should not be relevant: each party should proactively clean up when a cancellation occurs.
 
 the trip (with a clear distinction) => Subject to a future fix
+
 - Clarify Question on Coach Layout: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/244
 
 - Passengers without ticket: is it something we really want ? If so what are the exact requirements
@@ -549,11 +552,10 @@ the trip (with a clear distinction) => Subject to a future fix
 
 - Review the `TripSpecification`: <Klaus Kovar> Is asking whether the latest updates on tripSpecifications have been committed & merged on the 1.4 branch.
 
- 
-
 ## 2022-01-28 Meeting Minutes
+
 - Superfluous entry/exit points in fare
- 
+
 > Not needed, Clemens will do a patch
 
 - Debriefing meeting with DG Move / Shift2Rail
@@ -579,88 +581,99 @@ the trip (with a clear distinction) => Subject to a future fix
 > ASC prepares patch for client credential flow.
 
 ## 2022-01-21 Meeting Minutes
-- Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
-  -  I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
 
-  **Decision**: 
+- Concerning the length of `vehicleNumber` the size of H/H the field is restricted to 5,
+
+  - I see two possibilities, either constrain `vehicleNumber` to max 5 or add a `vehicleNumber`.
+
+  **Decision**:
+
   - Leave `vehicleNumber` and add a comment concerning the limitation of H/H. This reflects the `commercial train number`, no the `operational train number`
     - In Merits there's a field of 35 characters.
 
 - On trip: We see two scenarios
 
   1. The trip is created by the caller, i.e. the distributor
-     
+
      To identify the requested trip, the relevant attributes per leg are:
+
      - origin and destination per scheduled legs (`legBoard.stopPlace.stopPlaceRef`)
      - vehicle number (`legBoard.service.vehicleNumber` or `logBoard.service.lineNumeber` respectively)
-     - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of *+/- 5 Minutes*
+     - departure times (`legBoard.stopPlace.serviceDeparture.timetabledTime`) with a certain fuzziness of _+/- 5 Minutes_
 
      **Review:**
+
      - Naming: `TripSpecifcation`and `TripLegSpecification`
-     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic) 
+     - Add `lineNumber` as alternative to `vehicleNumber` (especially for regional traffic)
      - Add array of `vehicleNumber` and `lineNumber`
      - A allocator should be flexible in matching departure times, however it's up to the system to define, if the trip matches.
 
   2. The trip is created by the receiver, i.e. the allocator
 
      To communicate the trip to the caller and the passenger, to following attributes need to be set:
-    
+
      On Trip level:
+
      - `tripId`
      - `duration`
      - `origin`and `destination`
-     - origin (`origin.stopPlace.stopPlaceRef` and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`) 
+     - origin (`origin.stopPlace.stopPlaceRef` and `stopPlaceName`) and destination (`destination.origin.stopPlace.stopPlaceRef` and `stopPlaceName`)
      - `transfers`
      - `startTime`
-     - `endTime`  
+     - `endTime`
      - on `TripLeg` level:
        - `legId`
        - on `TimedLeg`
          - `legBoard.stopPlace.stopPlaceRef` and `stopPlaceName` and `serviceArrival` or `serviceDeparture`
-         - ~~`legBoard.plannedQuay`~~ - SNCF only publishes this information shortly before 
+         - ~~`legBoard.plannedQuay`~~ - SNCF only publishes this information shortly before
          - `service.productionCategory.shortName` and `.name`
          - `vehicleNumber`s xor `lineNumber`s
          - `operatorRef`
        - on `TransferLeg`: no changes
        - on `ContinuousLeg`: no changes
-    
+
      Add to version to v.1.4
 
 - How to use vouchers which we give out in complaint management
+
   - Def. voucher: form of payment
   - Next Step: define improvements to properly plan and scope:
     1. Indicate form of payment of a booking as it has impact on after sale (real currency / virtual currency)
        - Koffi-Frédéric formulates improvement for v1.5
-    2. Use "payment vouchers"  <== ERA / TAP- TSI relevant
+    2. Use "payment vouchers" <== ERA / TAP- TSI relevant
        - Clemens and Ralf formulates improvement for v1.5
     3. Redeem loyalty points
        - Address later
 
 - Reimboursement
+
   - Clemens has defined a version and will define a pull request
 
 - Claim Managements
+
   - a claim needs an id
   - train number --> vehicle number
   - remove iban --> accout number
 
 - Fix `tripSearchCriteria`
+
   - `tripSearchCriteria.TripRequest` for round trip with one leg
 
 - Operator change on a trip leg - how to deal with it?
   - Example: Chur to Brig
 
 ## 2022-01-14 Meeting Minutes
+
 - Address issues found in v.1.3.0:
   - `Access-Token` --> `Authorization` - accepted
   - `trips.startTime | endTime | transfers` optional, as redundant to same info in leg - rejected
   - Def. MOUNTAIN_TRAIN
   - `publishedServiceName` optional - rejected its Service Brand Code of Merits
   - `tripLegIndices` --> `tripLegIds` - alternative approch, use a tripRef, to be defined
-  - `tripKey`:  What is semantic? --> "externalRef" - accepted
+  - `tripKey`: What is semantic? --> "externalRef" - accepted
   - `passengerIds`: add array - accepted
   - `product.code`: make mandatory - accepted
-  - `accommodationSubType`: make mandatory 
+  - `accommodationSubType`: make mandatory
   - `coveredTripLegIndexes` --> `coveredTripLegIndexes`
   - add `FEE` as enum to `requestedOfferParts` - rejected, clarification in documentation that fees are returned as part of admissions or reservations if exsiting
 - Reimboursement of unused tickets (I-48)
@@ -674,30 +687,31 @@ the trip (with a clear distinction) => Subject to a future fix
   - Certification can be done by two persons in one day.
 
   - Means to upload relevant information to certification group
+
     - information about credentials and URL
     - set of tests, including documentation
     - information on trains, products, fares, reduction cards, (seat map if needed)
 
   - Support different levels of certification
+
     - Mandatory, i.e. **basic** certification
     - Functional extensions to the the basic set
- 
+
   - The party wanting be certified should be able to run the process py its own prior to the submitting it to the offical certification process.
 
   - Provide a means to show the results of the test run.
 
   - Tooling support
+
     - Test driver on the API level. AIM: functional correctness
     - Simple shop implementation interface that allows to validate replies of a given reply. AIM: semantically correctness
 
-
-  - *Optional*: Measure of response time.
+  - _Optional_: Measure of response time.
 
   - Provided by OSDM tech group to solution provider
     - OSDM API
-    - Test variations needed 
+    - Test variations needed
     - Supoort
- 
 
 ## 2021-12-10 Metting Minutes
 
@@ -707,23 +721,27 @@ the trip (with a clear distinction) => Subject to a future fix
 ## 2021-12-03 Meeting Minutes
 
 Discuss & address the encoding of names:
+
 - [ICAO] (https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf)
 
 Split group
- - Group 1: Documentation
- - Group 2: Event Modelling  
+
+- Group 1: Documentation
+- Group 2: Event Modelling
 
 ## 2021-11-26 Meeting Minutes
 
 1. Small demo on events in S3
 
 > Lessons learned:
+>
 > - Address security
 > - Add subscription mechanism
 >
-> **Decision**: 
->  - Update specification to OpenApi 3.1 to benefit from web hooks
->  - Model eventing (webhooks) in a different version
+> **Decision**:
+>
+> - Update specification to OpenApi 3.1 to benefit from web hooks
+> - Model eventing (webhooks) in a different version
 
 2. Synchronization
 
@@ -785,7 +803,7 @@ I-45 Add responsible TCOs in the data from fare providers
 
 - FYI: Finalized v1.3 and forward ported v1.3 to v1.4-rc
 - Add documentation reviews.
-- Discuss improvement by Amadeus 
+- Discuss improvement by Amadeus
 
 > Approved by work group, should be scheduled for v1.5.
 
@@ -807,9 +825,10 @@ I-45 Add responsible TCOs in the data from fare providers
 > I-35, I-41, I-42 and I-43 are designed
 
 - Documentation to improve:
+
   - Search for Booking
-  - Direct Booking 
-  - Master data resource 
+  - Direct Booking
+  - Master data resource
   - Claim Management
   - Non-Homogenous offers (Trenitalia case)
   - Asynchronous communication
@@ -824,6 +843,7 @@ I-45 Add responsible TCOs in the data from fare providers
 - Add search for bookings including pagination (Nicolas)
 
 URN
+
 - Adding stations, service brands/products, companies as name spaces
 
 ## 2021-10-29 Meeting Minutes
@@ -835,9 +855,10 @@ URN
 - Discussion on Master Data
 
 > Possibilities
+>
 > - Synchronous Download (opt. with paging)
->   -  GET /masterdata/
-> - Asynchronous 
+>   - GET /masterdata/
+> - Asynchronous
 >   - Queue
 >
 > Versioning is needed, time to life indicates frequency needed to update
@@ -847,22 +868,22 @@ URN
 > **Decision**: Add masterdata to the existing YAML file.
 >
 > Interesting master data
+>
 > - OSDM offline package
 > - reductions (code + description, Online: CardReference, Offline:)
-> - stations (uic code, list of alternate names, coordinates, i18n, type,  Online Place)
+> - stations (uic code, list of alternate names, coordinates, i18n, type, Online Place)
 > - (products)
 > - code lists
 >
 > Master: provider
 >
-> - */masterdata/reductions*
-> - */masterdata/places*
-> - (*/masterdata/products*)
+> - _/masterdata/reductions_
+> - _/masterdata/places_
+> - (_/masterdata/products_)
 >
 > Master: UIC (excel list)
 >
-> - */masterdata/codes/cardType*
->
+> - _/masterdata/codes/cardType_
 
 ## 2021-10-22 Meeting Minutes
 
@@ -870,7 +891,7 @@ URN
 
 > PI should by part of PI 1.4
 
-- Clarification *AccommodationSubType* and *PlaceProperty*
+- Clarification _AccommodationSubType_ and _PlaceProperty_
 
 > Overlapping semantics -> Clemens does an overview of the concepts map
 
@@ -907,14 +928,14 @@ URN
 ## 2021-10-08 Meeting Minutes
 
 - Add idempotency headers (@Nicolas)
-- Fix coachLayout semantics (@Clemens) 
+- Fix coachLayout semantics (@Clemens)
 - Finalize groups
 
 ## 2021-10-01 Meeting Minutes
 
 Discuss #227
 
-- *Decision*: you can search an offer either by `OfferSearchCriteria`, a list of trips or a list of tripIds. In all cases you have to indicate which part of the trip should be priced. Both need to be passed in as a pair, e.g (trip, sub trip to price).
+- _Decision_: you can search an offer either by `OfferSearchCriteria`, a list of trips or a list of tripIds. In all cases you have to indicate which part of the trip should be priced. Both need to be passed in as a pair, e.g (trip, sub trip to price).
 
 State of PI 3
 
@@ -938,7 +959,7 @@ Review Enablers changes
 
 - cf https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/224
 
- URNs code, code list => domain:codelist:code => URN:STTN:UIC:880001 => go for it
+URNs code, code list => domain:codelist:code => URN:STTN:UIC:880001 => go for it
 
 - update swagger
 - update code list page & documentation
@@ -949,7 +970,7 @@ Idempotent post, patch and put
 - We do not want it on offers.
 - We may want it on post /booking (to be discussed cf re-usable offers etc).
 - We probably want that on most "change" operations (post subresource, puts and patches) => is mostly documentation
-**** raises up the concurrency and last resource version discussions (cf etags and use of if-match if-none-exists etc) => todo nicolas
+  \*\*\*\* raises up the concurrency and last resource version discussions (cf etags and use of if-match if-none-exists etc) => todo nicolas
 
 Make embeds a parameter in POST as well?
 
@@ -957,17 +978,17 @@ Make embeds a parameter in POST as well?
 
 Add train number as a trip search criteria?
 
-- agreement to add it, to be understood as "returns connections that contain that train number" (as opposed to connections that *only* contains that train number.
+- agreement to add it, to be understood as "returns connections that contain that train number" (as opposed to connections that _only_ contains that train number.
 - check what OJP does about this
 - could later evolve to a list of trains but this implies further discussions on interpretation (is it and, or, x-or ?)
 
 How to add reduction cards to the code list
 
-- *Proposal*: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
+- _Proposal_: have a specific format in which the UIC and each provider's own list of codes would be specified. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider) The format could be taken over from the OSDM offline format.
 
 - OK as a principle, the question is how to spread the codes
 - Since those are used in bi-lateral contexts, communicating applicable codes is up to the two parties
-- A publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?)  => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
+- A publishing mechanism should be proposed (=> git (with osdm offline format), or OSDM platform ?) => should be discussed with OSDM offline so this part of the dataset can be made public => Clemens.
 
 A lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set => todo (Nicolas)
 
@@ -1010,10 +1031,11 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 - Work on I-30 Add the possibility for direct booking
 
 > Two aspects need to be taken into account:
->  1. Speedup for experts
->  2. Reduced look to book ratio
 >
-> If offers are *reusable* a distributor needs to search for offers once, but then can cache these offers (equivalent passenger type
+> 1.  Speedup for experts
+> 2.  Reduced look to book ratio
+>
+> If offers are _reusable_ a distributor needs to search for offers once, but then can cache these offers (equivalent passenger type
 > (age category and reductions), same itinenary (same trains, same date), same product). The price can possibly change at booking time.
 >
 > Especially if offers are not train bound / trip bound offers are reusable.
@@ -1021,7 +1043,7 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 > Todo: @Eliza adds a documentation and sequence diagram.
 >
 > Special offers (e.g. "Bundeswehr", "Légion étrangère", "Vote in Italia") are modelled as promoCodes.
-> *Important*: A allocator needs to check whether the requesting party is *authorized* to offer such special offers.
+> _Important_: A allocator needs to check whether the requesting party is _authorized_ to offer such special offers.
 
 - Open Topics
   - How to process a request for reaccommodations in case of missed connection and through ticket?
@@ -1035,12 +1057,13 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 2. Work on patches & questions
 3. Finalizing support for promotions (I-29)
 
-*PromotionCode*: 
-  - Token that reduces the price at pre-booking time OR
-  - Token that reduces the price at shopping time OR
-  - Token to receivce offers that are not available without it.
+_PromotionCode_:
 
-*Voucher*: Token that reduces the price at payment time
+- Token that reduces the price at pre-booking time OR
+- Token that reduces the price at shopping time OR
+- Token to receivce offers that are not available without it.
+
+_Voucher_: Token that reduces the price at payment time
 
 ## 2021-07-16 Meeting Minutes
 
@@ -1051,8 +1074,9 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 2. Discuss OJP review results
 
 > Roland & Nicolas:
+>
 > - Make it less ambiguous
-> - Remove oneOf/allOf/anyOf - preferably by using 
+> - Remove oneOf/allOf/anyOf - preferably by using
 > - Code list for station codes
 
 3. Resolve remaining open points
@@ -1074,9 +1098,11 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 ## 2021-07-02 Meeting Minutes
 
 1. Start using Kanban to address open issues
+
    - https://github.com/UnionInternationalCheminsdeFer/OSDM/projects/1
 
 2. Resolve points emerging from the Hackathon of Amadeus & Sqills:
+
    - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
 
 3. Work on I-4 and I-8
@@ -1097,7 +1123,7 @@ Shouldn't vehicles have always either a number or a line ? proposal is to have a
 3. Scoping PI-3
 
 4. Paragraph on authentication, please review:
-https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
+   https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
 
 5. Overview: [Language used by implementing parties](Implementation-Details).
 
@@ -1116,15 +1142,15 @@ https://unioninternationalcheminsdefer.github.io/OSDM/spec/technical-principles/
 4. Multiple Segments
 
 > Describe two possibilities
+>
 > 1. Merging legs of trips but offer two offers.
 > 2. Returning two trips
 
 5. Authentication Process
 
 > Conclusion: JWT token short lived and digitally signed (in production: <10 min)
-> *Don't* reinvent in the wheel (OAuth2 compliance).
+> _Don't_ reinvent in the wheel (OAuth2 compliance).
 > Link to WASP API standard
-
 
 ## 2021-06-04 Meeting Minutes
 
@@ -1139,6 +1165,7 @@ See [OSDM authentication mechanism](https://github.com/UnionInternationalChemins
 See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html).
 
 > Major difference: A `Segment` is called `TripLeg` which is abstract. Concrete implementations then are:
+>
 > - `TimedLeg`: passenger TRIP LEG with timetabled schedule
 > - `TransferLeg`: A leg which links other leg of a trip where a transfers between different locations is required
 > - `ContinousLeg`: A leg of a journey that is not bound to a timetable
@@ -1174,9 +1201,10 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 
 6. Scope of PI-3
 
-  Proposal:
-  - For PI-3 concentrate supporting implementations with mocks/documentations/reviews and only add new features with high
-    business need.
+Proposal:
+
+- For PI-3 concentrate supporting implementations with mocks/documentations/reviews and only add new features with high
+  business need.
 
 **Home Work**: Check with your teams what features are really needed.
 
@@ -1186,20 +1214,22 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 
 > Clemens presented the structure used in the offline model
 > For generic cards, there is no need to specify an issuer
+>
 > - For specific cards, their specificities would be exposed using the Offline format. The code to use in the API > is the id of the offline reduction card format, and starts with the issuer's RICS code
 > - We decide to not consider the case where a specific card number is required to get a price, as it would > complexify the grammar too much.
 > - An additional warning message could be foreseen to indicate a given card was not taken into account. => code change !
 > - The international disabled reduction cards needs to be added in the UIC list, and when it is done we add it in our list.
-> ** Clemens will add it.
+>   \*\* Clemens will add it.
+>
 > * File a new improvement for centralized source for codelists. for ex: predefined format in a csv file on gitHub or other (offline platform is an option as well, of sFTP, or ...) => Nicolas
 
 2. Vehicle (continued)
-> Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified
->
-> Comment Clemens: maybe we should wait for the transmodel alignment as this may be impacted.
->
-> Our discussion is whether we should support line numbers
-=> We should support both at least in the responses, at least one must always be provided.
+   > Shouldn't vehicles have always either a number or a line ? proposal is to have a comment indicating one should always be specified
+   >
+   > Comment Clemens: maybe we should wait for the transmodel alignment as this may be impacted.
+   >
+   > Our discussion is whether we should support line numbers
+   > => We should support both at least in the responses, at least one must always be provided.
 
 ## 2021-05-21 Meeting Minutes
 
@@ -1209,7 +1239,8 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 > All parties check the provided material with respective security experts and come back to the group with conclusions
 >
 > The agreement is that whichever way it goes, it does not impact the API specifications of the transactional messages.
->Specific questions are
+> Specific questions are
+>
 > - Can we live with JWT that are not digitally signed by the client (and survive a security audit)?
 > - Do we need the token factory on bob side as part of the standard, or can it be left to implementer / assigned to consumer (self-issued token mechanism cf open id connect)
 >
@@ -1218,17 +1249,17 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 2.Finalize support for partial refund/exchange (I-3)
 
 > - From an API operations standpoint, the most atomic element we can aftersale on is a ticket/TCN.
-> *Rationale*
+>   _Rationale_
 > - going lower makes the logic really complex
 > - this is what is currently supported by web-oriented systems (some expert systems support manual processes to cover more granular operations)
-> *Consequences*
-> Refunding 1 pax on a multipax collective ticket is considered an exchange => the current API specs are covering this case (to be confirmed)
-> some edge cases may cause an issue
+>   _Consequences_
+>   Refunding 1 pax on a multipax collective ticket is considered an exchange => the current API specs are covering this case (to be confirmed)
+>   some edge cases may cause an issue
 > - if the train is sold out it will not be possible to refund one pax out a multipax ticket
 > - the seats or price ranges of the original booking may not be available anymore
 >
 > Note that supporting individual ticketing only certainly simplifies the case, but would seriously impact adoption of OSDM.
-> Proposal : when just changing passengers set, only provide the passengers element in the `ExchangeTripOfferRequest`. (still supported by the syntax). Note this may still imply complex logic for the provider (ex: check if tariff conditions are still valid, whether seating options are still ok  ex: wheelchair). Or the provider can implicitly refetch the original requests if they do not wish to support the party size change explicitly.
+> Proposal : when just changing passengers set, only provide the passengers element in the `ExchangeTripOfferRequest`. (still supported by the syntax). Note this may still imply complex logic for the provider (ex: check if tariff conditions are still valid, whether seating options are still ok ex: wheelchair). Or the provider can implicitly refetch the original requests if they do not wish to support the party size change explicitly.
 > => to be added in documentation
 > => I-3 is hence closed.
 
@@ -1239,13 +1270,13 @@ See [Online OJP documentation](https://jmaerki.github.io/OJP/generated/OJP.html)
 4.How to add reduction cards to the code list
 
 > Proposal: have a specific format in which the UIC and each provider's own list of codes would be specififed. Each consumer can then build his own list based on the providers he is talking to (UIC+ the list of each provider)
-The format could be taken over from the OSDM offline format.
+> The format could be taken over from the OSDM offline format.
 
 5.Passenger structure
 
-> - Why do we have abstract & links as mandatory ? since we use it in requests as well, it does not make much sense (links in passengers for offer requests  => ??)
+> - Why do we have abstract & links as mandatory ? since we use it in requests as well, it does not make much sense (links in passengers for offer requests => ??)
 > - we should add a list of passengers in the offer (and add it in the embed list). From an implementation standpoint. passengers in commonOfferPart then in reality are populated only with ids and links
-> => todo (Nicolas)
+>   => todo (Nicolas)
 
 6.Trips
 a lot of trips elements are mandatory, so it is an issue when we do not want to embed trips. A solution would be that for each resource you have at the "root" id, links, and an optional "content" element with the actual information, where mandatory flags are set
@@ -1264,15 +1295,15 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 
 ## 2021-05-07 Meeting Minutes
 
-1.*Reservation System Code* in MERITS to find reservation system
+1._Reservation System Code_ in MERITS to find reservation system
 
 > - Information on where to book the seat information can be part of the MERITs exchange format. More precise, it's the carrier.
 > - Unfortunately it's not used by all providers of time table information.
-> - *Conclusion*: Interesting information, should be made consistently available --> Talk to Merits expert (Fabrice)
+> - _Conclusion_: Interesting information, should be made consistently available --> Talk to Merits expert (Fabrice)
 
 2.Complete support for partial refund/exchange (I-3) based on the document by EU TravelTech
 
-> - Definition: *Upselling* is an operation at booking time, *exchanging* which can include *upgrading/downgrading* is an operation at after sale date.
+> - Definition: _Upselling_ is an operation at booking time, _exchanging_ which can include _upgrading/downgrading_ is an operation at after sale date.
 > - Re-Accommodation is interesting, however not in scope for the upcoming OSDM version 1.2. The idea is that the allocating system informs the distributor systems about events, e.g. disruption. Technically this could be done using webhooks for example (webhooks are part of OpenAPI 3.1) --> Add improvement for error and re-accommodation management.
 > - Partial aftersale is the modification (refund or exchange) of a subset of the passengers and/or a subset of the segments of the booking. We discussed what should be the atomic entry point for exchange or refund: fulfillment (that has a 1:1 relation with TCN) vs pax/segment/item (item could even be an ancillary). We have not yet concluded whether it's acceptable to propose that: a) when all passengers and segments covered by a fulfillment have to be cancelled a refund can be triggered on the fulfillment b) when a reduction of the number in party or a change of the itinerary, then an exchange can be triggered on the fulfillment. If the proposal is acceptable, then the fulfillment can be the atomic entity for aftersale and it would be aligned with current grammar definition. If not, then the grammar would need update in order to define the type of aftersale allowed on a fullfillment.
 
@@ -1285,15 +1316,15 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 1. Recap meeting with OJP
    - What is our strategy?
    - Impact on current modelling?
-   - How could an *OSDM profile* for OJP look like?
+   - How could an _OSDM profile_ for OJP look like?
 
 > - OJP light is a way forward, using its semantics makes sense.
 > - OJP needs to be converted to JSON, work is ongoing at SBB.
 > - In case of conflict we go with Transmodel (!)
 > - Real time information as well as free floating legs are added value
-> - *Conclusions*:  "OJP on diet" and "Swimming in the stream" is the way forward
+> - _Conclusions_: "OJP on diet" and "Swimming in the stream" is the way forward
 > - Clarify relationship between Hafas JSON and OJP
-> - ASC will provide a patch and look into the *OSDM profile* thing
+> - ASC will provide a patch and look into the _OSDM profile_ thing
 
 2. Review Sqills token access point service
 
@@ -1312,9 +1343,9 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 > - 6. Add "bikeTransportNeeded" to `TripSearchCriteria` --> OJP
 > - 7. Add additional information on vehicle ("facility code" of Merits) as options.
 
-   - Review home work
+- Review home work
 
-> -  Do home work
+> - Do home work
 
 4. Providing information where to shop to distributors
 
@@ -1325,7 +1356,7 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 1. Non functional requirements
 
 > Looping scenario is not responded.
-> Rename "average" to "95% threshold". 
+> Rename "average" to "95% threshold".
 > Find responsible numbers.
 > Open: Whether these requirements are optional or mandatory
 
@@ -1337,43 +1368,42 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 
 > Scenario: Paris - London by Eurostar and API at api.sqills.com.
 
-  **Fare Level**
+**Fare Level**
 
-  Lookup Allocator to Fare Provider
-  
-  ```
-  carrierLocations:
-    - carrier: Eurostar
-    - serviceBrandCode: Eurostar
+Lookup Allocator to Fare Provider
 
-  trainLocations:
-    - carrier: Eurostar
-    - traindId: 293
+```
+carrierLocations:
+  - carrier: Eurostar
+  - serviceBrandCode: Eurostar
 
-  stationLocations:
-    - Paris: Sqills
-    - London: Sqills
+trainLocations:
+  - carrier: Eurostar
+  - traindId: 293
 
-  onlineResource:
-    - offerType: TripOffer | NonTripOffer
-    - interfaceType: OSDM
-    - version: V1.2
-    - system: Sqills
-  ```
+stationLocations:
+  - Paris: Sqills
+  - London: Sqills
 
-  Allocator to other allocator
-    - *Open question*
+onlineResource:
+  - offerType: TripOffer | NonTripOffer
+  - interfaceType: OSDM
+  - version: V1.2
+  - system: Sqills
+```
 
-  **Offer Level**
+Allocator to other allocator - _Open question_
 
-  Distributor to allocator
-    - *Open question*
+**Offer Level**
+
+Distributor to allocator - _Open question_
 
 4. Design token factory endpoint
 
 **Home Work**: Fill out Nicolas' mock Excel ("Scenario Variations").
 
-> Update: 
+> Update:
+>
 > - Authentication is setup, review of service endpoint is next
 > - Sandbox is ready
 > - Document is ready and will be available soon
@@ -1382,37 +1412,37 @@ a lot of trips elements are mandatory, so it is an issue when we do not want to 
 
 1. Fix needed in the offline schema. There is no impact on the online schema
 
-2. Mock-up grid.  
-> Homework: everyone to look at the grid and place an X in own column to indicate willingness to represen t the variation in the scenario.
+2. Mock-up grid.
+   > Homework: everyone to look at the grid and place an X in own column to indicate willingness to represen t the variation in the scenario.
 3. Mock-up infrastructure
-> Assumption is we can all address the already existing mocklab OSDM endpoint. If so, how can we collaborate in the same mocklab project ?
+   > Assumption is we can all address the already existing mocklab OSDM endpoint. If so, how can we collaborate in the same mocklab project ?
 4. Access to sqills endpoint ?
-> Should be ready in about 3 weeks. At this point the endpoint will be shared.
-> One point to address is how to set the authorization/ authentication part.
-> for the rest, we do not go further than mentioning we follow OAuth2
-> proposal from Sqills: offer a fixed endpoint for the "token factory", part of the OSDM standard. This could act as a proxy that redirects to the provider's actual token factory. 
-> Standardize the way to get the token, not its content (such as validity period)
-> Point for an upcoming agenda: design of the standardized enpoint.
+   > Should be ready in about 3 weeks. At this point the endpoint will be shared.
+   > One point to address is how to set the authorization/ authentication part.
+   > for the rest, we do not go further than mentioning we follow OAuth2
+   > proposal from Sqills: offer a fixed endpoint for the "token factory", part of the OSDM standard. This could act as a proxy that redirects to the provider's actual token factory.
+   > Standardize the way to get the token, not its content (such as validity period)
+   > Point for an upcoming agenda: design of the standardized enpoint.
 5. Yaml improvement
-> Try to follow more RFC-standards
-> Prev Next standard links
-> urn for enumarated values
-> Nicolas to write proper improvements or it so it can be assessed and prioritized
+   > Try to follow more RFC-standards
+   > Prev Next standard links
+   > urn for enumarated values
+   > Nicolas to write proper improvements or it so it can be assessed and prioritized
 6. I-18 review
-> EP: we may need more than one tag in the booking request in case a provider proposes several segments with different through-ticket agreements
-> <Nicolas to add schema>
-> This logic/situation needs to be toroughly documented
+   > EP: we may need more than one tag in the booking request in case a provider proposes several segments with different through-ticket agreements
+   > <Nicolas to add schema>
+   > This logic/situation needs to be toroughly documented
 
-Question from Quentin: should we make post tikcet idempotent ? 
+Question from Quentin: should we make post tikcet idempotent ?
 Nicolas: do we want to have idempotent POST ? At first sight No... but to be discussed further
 
 ## 2020-04-09 Meeting Minutes
 
 1. Finally finalize I-18
 2. Continue to discuss on Mocks
-    2a. Conceptual ideas (by Nicolas)
-    2b. Presentation of Sqill's approach
-    2c. Short presentation of MockLab
+   2a. Conceptual ideas (by Nicolas)
+   2b. Presentation of Sqill's approach
+   2c. Short presentation of MockLab
 
 ### Feedback
 
@@ -1438,10 +1468,10 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 
 (2): Discussion
 
-  - We have to define what the number means (max time, 95% of time)
-  - Find a balance between what is challenging and what is achievable
-  - Add non-functional requirements for distributors
-  - Will be part of version 1.2
+- We have to define what the number means (max time, 95% of time)
+- Find a balance between what is challenging and what is achievable
+- Add non-functional requirements for distributors
+- Will be part of version 1.2
 
 (3): New encoding needed to tag to express reimboursement of offers.
 
@@ -1458,16 +1488,16 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 ## 2020-03-12 Meeting Minutes
 
 1. Short update on OSDM meeting, especially the mocking topic
-2. Short review of compliance section  
+2. Short review of compliance section
 3. Finalize I-16
 4. Work on I-28
 
 (1): Nicolas:
 
-  - Shift to work on assets, that help to implement. For example, work on mocks.
-  - Define and vary scenarios
+- Shift to work on assets, that help to implement. For example, work on mocks.
+- Define and vary scenarios
 
-(2): *Decision*: `/trips` and `/products` are mandatory 
+(2): _Decision_: `/trips` and `/products` are mandatory
 
 (3): Modelling is done, just needs some documentation
 
@@ -1479,30 +1509,34 @@ Nicolas: do we want to have idempotent POST ? At first sight No... but to be dis
 ## 2020-03-05 Meeting Minutes
 
 1. I-16 Add support to sell non-journey based products (passes) => Review changes
-Changes applied are exactly those discussed last week + a few naming changes for clarity 
-  - Still need to add the new fulfillment types in the appropriate code lists (if any)
-  - Still need to update the card types list in the appropriate code lists (if any)
+   Changes applied are exactly those discussed last week + a few naming changes for clarity
+
+- Still need to add the new fulfillment types in the appropriate code lists (if any)
+- Still need to update the card types list in the appropriate code lists (if any)
 
 2. I-28 Add support to query availabilities
-  - Maintain segregation between layout info and availability information
-  - We discussed whether querying availability information would be more relevant to do based on "inventory class", but in the end fall back to
-    the current model, where availability calls are functions on offerparts within the offer
-  - These calls are indirectly per segment ODs (via the offer and reservation id)
+
+- Maintain segregation between layout info and availability information
+- We discussed whether querying availability information would be more relevant to do based on "inventory class", but in the end fall back to
+  the current model, where availability calls are functions on offerparts within the offer
+- These calls are indirectly per segment ODs (via the offer and reservation id)
 
 3. I-7 Add full support for PRMs
-  - Requirements introduced by David S.
-  - We see three levels
-    - Being able to file the request to ABT
-    - Being able to handle unhappy flow
-    - Investigate possibilities for pro-active information on chances of success of the booking
-  - Next session David & Clemens will make a more detailed presentation on the business flow 
-  - Access to leaflet documentation to be checked for the work group members
+
+- Requirements introduced by David S.
+- We see three levels
+  - Being able to file the request to ABT
+  - Being able to handle unhappy flow
+  - Investigate possibilities for pro-active information on chances of success of the booking
+- Next session David & Clemens will make a more detailed presentation on the business flow
+- Access to leaflet documentation to be checked for the work group members
 
 ## 2020-02-26 Meeting Minutes
 
 1. Update:
+
    - V1.1 is tagged and released
-   - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we 
+   - For [I-18](I-18-Combinations-of-tickets-by-distributors) and [I-7](I-7-Add-full-support-for-PRMs) we
      have clarified the requirements.
 
 2. Finalize design of I-16
@@ -1510,32 +1544,37 @@ Changes applied are exactly those discussed last week + a few naming changes for
 4. **Homework**: Please review: https://unioninternationalcheminsdefer.github.io/OSDM/spec/compliance/
 
 (2):
- - Define `NonTripOfferSearch` criteria:
-   - Add `freetext`
-   - Identify students by generic student card, similarly a generic card for military personnel, ...
-   - remove `isReservation`, `serviceClassIds`
 
- - Improve `NonTripoffer`
-   - Add `PassChip` and `PassReference` to `availableFulfillmentTypes`
+- Define `NonTripOfferSearch` criteria:
 
- - Transform `CardReference.type` to an array, x-extensible value and `CHIP-CARD`
+  - Add `freetext`
+  - Identify students by generic student card, similarly a generic card for military personnel, ...
+  - remove `isReservation`, `serviceClassIds`
 
- - Add optional `address` to `PassengerDetail`
- - Rename `street_nr` to `street`
- 
- - Improve `RefundOfferRequest`:
-   - add `refundDate` with default `now`. Date in the future is valid for partial refund of passes only.
+- Improve `NonTripoffer`
 
- - **Decision**: No support exchange operations on passes
+  - Add `PassChip` and `PassReference` to `availableFulfillmentTypes`
 
-(3) Split *availabilities of fares* and *availabilities of places*
-  - Limit availabilities to one day.
-  - Improve `OfferSearchCriteria`:
-   
+- Transform `CardReference.type` to an array, x-extensible value and `CHIP-CARD`
+
+- Add optional `address` to `PassengerDetail`
+- Rename `street_nr` to `street`
+
+- Improve `RefundOfferRequest`:
+
+  - add `refundDate` with default `now`. Date in the future is valid for partial refund of passes only.
+
+- **Decision**: No support exchange operations on passes
+
+(3) Split _availabilities of fares_ and _availabilities of places_
+
+- Limit availabilities to one day.
+- Improve `OfferSearchCriteria`:
 
 ## 2021-02-17 Meeting Minutes
 
 1. Release V1.1, final review
+
    - Review by öBB (ok)
    - `OfferPart` (ok)
    - `feeAmount`(ok)
@@ -1549,10 +1588,10 @@ Changes applied are exactly those discussed last week + a few naming changes for
 
 (1): Needs some alignement
 
-* nearby-Request: "coach" and "place" shoud be mandatory? (ok)
-* in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request (ok)
-* do we also need a test booking request for particularPlaces?
-* in the swagger the text at the attribute preferences and preferencesBundle (place-map, nearby, available-preferences) should be changed from "Place preferences (see code list PLacePreferences) the customer wants to have" to "Place preferences (see code list ReservationPreferences) the customer wants to have"
+- nearby-Request: "coach" and "place" shoud be mandatory? (ok)
+- in the booking request "placeSelections[]/placeSelection{}/referencePlace{} and placeSelections[]/placeSelection{}/selectedCoach{}/..." the attributes should also be named "coach" and "place" as in the corresponding "nearby" Request (ok)
+- do we also need a test booking request for particularPlaces?
+- in the swagger the text at the attribute preferences and preferencesBundle (place-map, nearby, available-preferences) should be changed from "Place preferences (see code list PLacePreferences) the customer wants to have" to "Place preferences (see code list ReservationPreferences) the customer wants to have"
 
 ## 2021-02-12 Meeting Minutes
 
@@ -1589,6 +1628,7 @@ Changes applied are exactly those discussed last week + a few naming changes for
 ## 2021-01-28 Meeting Minutes
 
 1. Finalize [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
+
    - Patch by Nicolas merged, thank you Nicolas!
    - Documentation updated
 
@@ -1597,7 +1637,7 @@ Changes applied are exactly those discussed last week + a few naming changes for
 ### Discussions
 
 - (1): Merge landed, however some seat reservation is broken
-- (1): Joint view on seat reservation to be planned PI-3 
+- (1): Joint view on seat reservation to be planned PI-3
 - (2): Tag concept is valuable and thus should be added
 - (2): Offers until the virtual border point between different allocators: possible to express on the API level.
 
@@ -1605,13 +1645,13 @@ Changes applied are exactly those discussed last week + a few naming changes for
 
 1. Add `requiredInformation` grammar as part of the standard.
 2. Discuss: [I-2 Support for stateless offers booking processes](I-2-Support-for-stateless-offers-booking-processes)
-3. Change cardinality `OfferPart` to `Product` to `1..n` or even `1..2`. --> Document reason why 0..2 is necessary (*included* reservation or ancillary do not have a product).
+3. Change cardinality `OfferPart` to `Product` to `1..n` or even `1..2`. --> Document reason why 0..2 is necessary (_included_ reservation or ancillary do not have a product).
 4. **Homework:** Review [Relationship-Offer-Offerpart-Product-and-Fare](https://unioninternationalcheminsdefer.github.io/OSDM/spec/relationship-offer-offerpart-product-and-fare/)
 
 ### Discussion
 
 - (1): add `ANY` keyword to express "any customer"
-- (2): remove small grained resources 
+- (2): remove small grained resources
 - (4): included reservations do not need a product
 
 ### Decisions
@@ -1653,10 +1693,3 @@ Changes applied are exactly those discussed last week + a few naming changes for
 - I-5, I-9, I-23, I-24 and I-25 have been approved and merged.
 - Adding Errors & Warnings is generally supported by members.
   https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/spec/errors-warnings.md
-
-
-
-
-
-
-
