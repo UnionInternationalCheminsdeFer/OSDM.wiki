@@ -3,7 +3,6 @@
 ### To Be Done
 
 - D01: add `GeoPositionRef` to fix `GeoPosition`
-- D26: add pagination control (`/places`, `/trips-collection`, `trip-offers-collection`, `/offers-collection`, `/products`, `/coachLayouts`, `/reductionCards`, `/zones`)
 
 ### Done
 
@@ -31,7 +30,7 @@
 - D23: `geoCoordinate` --> `geoPosition`
 - D24: rm `PassengerSpecification.id`
 - D25: change file ending from `*.yaml` to `*.yml`
-
+- D26: add pagination control (`/places`, `/trips-collection`, `trip-offers-collection`, `/offers-collection`, `/products`, `/coachLayouts`, `/reductionCards`, `/zones`)
 - D27: add document resource
 - D28: add `offerMode` to `OfferSearchCriteria` (see PR 302)
 - D29: add Abstract document class (rejected)
