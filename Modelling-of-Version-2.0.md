@@ -3,7 +3,7 @@
 ### To Be Done
 
 - D01: add `GeoPositionRef` to fix `GeoPosition`
-- D26: add pagination control
+- D26: add pagination control (/places, /trips-collection, trip-offers-collection, /offers-collection, /products, /coachLayouts, /reductionCards, /zones )
 
 ### Done
 
