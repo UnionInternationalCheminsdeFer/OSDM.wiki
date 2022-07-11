@@ -1,12 +1,12 @@
 ## Deltas
 
 ### To Be Done
+
 - D01: add `GeoPositionRef` to fix `GeoPosition`
-- D22: `FulfillmentPatch`  / `FulfillmentUsage`
 - D26: add pagination control
-- D29: add Abstract document class
 
 ### Done
+
 - D02:`operatorRefs` to `operators` with NamedCompany
 - D03:`abstract` to `summary`
 - D04: add quantity class
@@ -27,10 +27,11 @@
 - D19: refactor `ViaStations`--> `Route`
 - D20: add `ANY_SEAT`as accommodation type
 - D21: add support for `getZones` **tbd**
-
+- D22: `FulfillmentPatch` / `FulfillmentUsage`
 - D23: `geoCoordinate` --> `geoPosition`
 - D24: rm `PassengerSpecification.id`
 - D25: change file ending from `*.yaml` to `*.yml`
 
 - D27: add document resource
 - D28: add `offerMode` to `OfferSearchCriteria` (see PR 302)
+- D29: add Abstract document class (rejected)
