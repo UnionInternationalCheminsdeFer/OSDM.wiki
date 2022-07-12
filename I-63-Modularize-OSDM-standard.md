@@ -45,3 +45,9 @@ Currently tooling (OpenAPI/ReDoc) and code generation tools should still work.
 _To estimate by technical experts_
 
 @tls-sbb: Please comment
+
+### Initial Analysis
+
+_What needs to be done_
+
+@tls-sbb: Please comment
