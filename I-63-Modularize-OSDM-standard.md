@@ -6,42 +6,39 @@ Modularize the OSDM standard to facilitate its implementation and allow for futu
 
 ### Owner
 
-- Business Owner 1
-- ...
+- Clemens Gantert
+- Andreas Schlapbach
+- Nicolas Selleslaugh
 
 ### Business Value
 
-For _customers_
+For _modelers or developers_
 
-who _do something_
+who _use the OSDM specification_
 
 the _solution_
 
 is a _something – the ‘how’_
 
-that _provides this value_
+that _reduces complexity and maintainability_
 
-unlike _competitor, current solution or non-existing solution_
+unlike _the current solution_
 
 our solution _does something better — the ‘why’_.
 
 ### Business Outcomes
 
-_The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct._
-
-To do
+Extensions for e.g. new modes can be easier added and without affecting the core.
 
 ### Leading Indicators
 
-_The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article._
-
-To do
+New modes are added as extensions
 
 ### Nonfunctional Requirements
 
 _Nonfunctional requirements (NFRs) associated with the epic._
 
-To do
+Currently tooling (OpenAPI/ReDoc) and code generation tools should still work.
 
 ### Specification Effort
 
