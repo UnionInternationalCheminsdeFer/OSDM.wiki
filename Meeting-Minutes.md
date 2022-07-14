@@ -4,7 +4,7 @@
 - Clarify passenger ids in `/offers` and `/bookings` 
 - New needs
   - one-of the reservation offers needs to be booked
-  - one-of the ancillary in category needs be booked
+  - one-of the ancillary offers in category needs be booked
   - rename:
     - `optionalsReservationIds` --> `reservationIds`
     - `optionalsAncillaryIds` --> `ancillaryIds`
