@@ -15,7 +15,7 @@ Could have:
 - Split bookings
 - (additional)customer details for non-trip sales?
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
-- Ticket validation
+- Ticket validation  (Ticket Validation is part of UIC IRS 90918-4 and suported by UIC ETCD plattform. Specifications are available at UIC. please contact Clemens Gantert or David Sarfatti)
 - Additional support for multi-ride/passes (right to check validity or see remaining rides left)
 - Possibility to provide age or DoB, depending on what customer has entered. To ensure fake DoB is not presented on fulfillment
 
