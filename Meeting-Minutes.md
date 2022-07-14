@@ -1,8 +1,14 @@
 ## 2022-07-15 Meeting
 
 - OSDM API generated from UML model is available for review.
-- Passenger ids in `/offers` and `/bookings`.
-- Use case _Optional place properties_ --> need for message?
+- Clarify passenger ids in `/offers` and `/bookings` 
+- New needs
+  - one-of the reservation offers needs to be booked
+  - one-of the ancillary in category needs be booked
+  - rename:
+    - `optionalsReservationIds` --> `reservationIds`
+    - `optionalsAncillaryIds` --> `ancillaryIds`
+- Use case _optional place properties not respected_ --> need for message?
 - New improvments I-61, I-62, and I-63.
 
 ## 2022-07-08 Meeting
