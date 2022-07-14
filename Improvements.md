@@ -123,6 +123,7 @@ Stretch:
 
 ### Epics
 
+- [I-64 Add support for a Shopping Chart](I-64-Cart-Functionality) (?)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management) (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies) (SBB, PKP, Avira)
 
