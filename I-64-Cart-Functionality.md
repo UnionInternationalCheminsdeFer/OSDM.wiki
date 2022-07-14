@@ -23,7 +23,7 @@ Nonfunctional Requirements
 
 The passenger data are related to the booking only and bookings include only the necessary informations due to GDPR. Therefore the chart must not relate to passengers as this would establish cross booking personal data with additional legal and functional requirements from GDPR.
 
-The chart functionality must be optional.
+The chart functionality must be optional and will not be applied to fares.
 
 Specification Effort
 To estimate by technical experts
