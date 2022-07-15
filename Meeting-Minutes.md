@@ -3,11 +3,41 @@
 - OSDM API generated from UML model is available for review.
 - Clarify passenger ids in `/offers` and `/bookings` 
 - New needs
-  - one-of the reservation offers needs to be booked
-  - one-of the ancillary offers in category needs be booked
-  - rename:
+  1. one-of the reservation offers needs to be booked
+  2. one-of the ancillary offers in category needs be booked
+
+> Resolution
+
+```json
+ "ancillaryOptions": [ 
+    {
+      "ancillaryReferenceGroup": "Meal",
+      "minimalSelectableOption": 1,
+      "maximalSelectableOption": 1,
+      "selectableOptions": [
+         "2 Course-Menu", 
+         "3 Course-Menu"
+     ]
+    },
+    {
+      "ancillaryReferenceGroup": "Souvenir",
+      "minimalSelectableOption": 0,
+      "maximalSelectableOption": 3,
+      "selectableOptions": [
+         "Heidi Puppet", 
+         "Picture",
+         "Puzzle"
+     ]
+    }
+   ]
+```
+
+ - rename:
     - `optionalsReservationIds` --> `reservationIds`
     - `optionalsAncillaryIds` --> `ancillaryIds`
+
+>
+
 - Use case _optional place properties not respected_ --> need for message?
 - New improvments I-61, I-62, and I-63.
 
