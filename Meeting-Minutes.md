@@ -2,6 +2,13 @@
 
 - OSDM API generated from UML model is available for review.
 - Clarify passenger ids in `/offers` and `/bookings` 
+
+> Add `id` to `PassengerSpecification` and use it in the Offer flow (response and request)
+
+> Add optional gender to `PassengerSpecification`
+
+> Pass in `PassengerSpecfication` in `/bookings` and only create a `Passenger` in the Booking response.
+
 - New needs
   1. one-of the reservation offers needs to be booked
   2. one-of the ancillary offers in category needs be booked
@@ -18,19 +25,19 @@ Todo ASC
       "ancillaryReferenceGroup": "Meal",
       "minimalSelectableOption": 1,
       "maximalSelectableOption": 1,
-      "selectableOptions": [
-         "2 Course-Menu", 
-         "3 Course-Menu"
+      "selectableIds": [
+         "2-Course-Menu-Id", 
+         "3-Course-Menu-Id"
      ]
     },
     {
       "ancillaryReferenceGroup": "Souvenir",
       "minimalSelectableOption": 0,
       "maximalSelectableOption": 3,
-      "selectableOptions": [
-         "Heidi Puppet", 
-         "Picture",
-         "Puzzle"
+      "selectableIds": [
+         "Heidi-Puppet-Id", 
+         "Picture-Id",
+         "Puzzle-Id"
      ]
     }
    ]
@@ -40,7 +47,7 @@ Todo ASC
     - `optionalsReservationIds` --> `reservationIds`
     - `optionalsAncillaryIds` --> `ancillaryIds`
 
->
+> Rename is ok, we will also have to add _all_ `reservationId`s
 
 - Use case _optional place properties not respected_ --> need for message?
 - New improvments I-61, I-62, and I-63.
