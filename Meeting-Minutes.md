@@ -6,7 +6,11 @@
   1. one-of the reservation offers needs to be booked
   2. one-of the ancillary offers in category needs be booked
 
-> Resolution
+> Resolution for Reservation
+
+Todo ASC
+
+> Resolution for Ancillary
 
 ```json
  "ancillaryOptions": [ 
