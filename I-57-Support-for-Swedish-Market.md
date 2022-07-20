@@ -5,8 +5,8 @@
 Fix critical gaps for the Swedish market.
 
 - Corporate agreements (on booking level) Moved to [I-58 (Support for Corporate Agreements)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-58-Support-for-Corporate-Agreements)
-- Support for night trains :  additional Accomodation Subtypes (MEN, MEN_COUCHETTE_4, MEN_COUCHETTE_6)
-- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); patch prepared
+- Support for night trains :  additional Accomodation Subtypes (MEN, MEN_COUCHETTE_4, MEN_COUCHETTE_6) [COMPLETE, included in PR I-57]
+- flagging trips/parts of trips as covered by "train alliances" - potentially using Fare/regulatoryConditions (extended enum to include RESPLUS); [Complete; included in PR "Resplus support"]
 - Support for payment vouchers (covered by [I-48 (Accept Payment Vouchers)](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-48-Accept-Payment-Vouchers)
 
 ### Owner
