@@ -1,3 +1,27 @@
+## 2022-07-22 Meeting
+
+### remaining tasks in 1.5:
+
+- review of reimbourcement 
+ 
+ - request data are ot in the patch requerst 
+ - reason should be an extensible enum 
+ - notification on the decision made should be added via webhook
+
+- change of seat
+
+ - documentation  missing (Roland)
+
+### for 1.6
+
+- combination of ancillaries (Andreas)
+
+- request a fulfillment again (after it is expired) or resend an fulfillment document by e-mail
+
+- I-61 needs more descriptions
+- I-59 to be splitt into separate topics
+- I-6 collect input for the topics  (UIC Door2Door Project, NS bicyles,...)
+
 ## 2022-07-15 Meeting
 
 - OSDM API generated from UML model is available for review.
