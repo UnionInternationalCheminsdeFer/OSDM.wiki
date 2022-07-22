@@ -2,40 +2,38 @@
 
 ### Description
 
-Add support to sdd or remove elements from a pre-booking ("cart functionality").
+Add support for adding or removing elements to/from a pre-booking ("cart functionality").
+More specifically, the following actions on a non-paid booking should be possible:
+* adding trip-offers;
+* adding ancillaries;
+* removing trip-offers;
+* removing ancillaries;
+* removing passengers (nice to have).
+
 
 ### Owner
 
-- Business Owner 1
-- ...
+- Sverker Östman - Samtrafiken
+- Marek Tuul - Turnit
+
 
 ### Business Value
 
-For _customers_
+For the sales tool users, the required functionality provides more flexibility in composing the booking. 
+Probably the most value comes from the option to purchase multiple journeys within one booking, instead of composing multiple bookings and going through separate payment processes.
 
-who _do something_
-
-the _solution_
-
-is a _something – the ‘how’_
-
-that _provides this value_
-
-unlike _competitor, current solution or non-existing solution_
-
-our solution _does something better — the ‘why’_.
+Reduces the need for every retailer to "invent their own basket functionality".
 
 ### Business Outcomes
 
-_The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct._
+The biggest benefit would be the time-saving in the purchase process of a more complex booking.
 
 To do
 
 ### Leading Indicators
 
-_The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article._
-
 To do
+
 
 ### Nonfunctional Requirements
 
