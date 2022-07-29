@@ -1,16 +1,25 @@
+## 2022-07-29 Meeting
+
+- accommodation sub types (cleanuop and ÖBB comfort types)
+
+- reimbourcement
+
+- change of seat - documentation
+ 
+- ssiues founfd by DB (Ralf)
+
 ## 2022-07-22 Meeting
 
 ### remaining tasks in 1.5:
 
 - review of reimbourcement 
  
- - request data are ot in the patch requerst 
+ - request data are not in the patch requerst 
  - reason should be an extensible enum 
  - notification on the decision made should be added via webhook
 
-- change of seat
-
- - documentation  missing (Roland)
+ - change of seat
+     - documentation  missing (Roland)
 
 ### for 1.6
 
