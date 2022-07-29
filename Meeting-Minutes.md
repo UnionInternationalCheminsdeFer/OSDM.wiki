@@ -1,6 +1,6 @@
 ## 2022-07-29 Meeting
 
-- accommodation sub types (cleanuop and ÖBB comfort types)
+- accommodation sub types (cleanup and ÖBB comfort types)
 
 - reimbourcement
 
