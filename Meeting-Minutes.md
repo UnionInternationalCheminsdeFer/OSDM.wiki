@@ -7,15 +7,13 @@
 - accommodation sub types (cleanup and ÖBB comfort types)
 
     - remove SEPARATE_COMPARTMENT
-   changedgroup names:
+
+    - add NEAR_WHEELCHAIR used to indicate places near the wheelchair when booked by an accompagning person.  
+
+   changed group names:
     - BERTH_LOCATION --> PLACE_LOCATION 
     - PLACE_POSITIONING --> PLACE_ALIGNMENT
     - LEVEL --> DECK
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
 
 - reimbourcement
 
