@@ -6,7 +6,7 @@
 
 - change of seat - documentation
  
-- ssiues founfd by DB (Ralf)
+- issues found by DB (Ralf)
 
 ## 2022-07-22 Meeting
 
