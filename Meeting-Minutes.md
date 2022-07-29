@@ -23,6 +23,11 @@
  
   - issues found by DB (Ralf)
 
+         In TripOfferRequest the structure to limit the priced offer to a subset of the trip is placed in the TripSearchCriteria sub-structure, where it does not make any sense at all – when using TripSearchCriteria, there is no predefined trip which is being input, therefore the caller cannot specify for which legs/stations they want an offer. The requestedSection attribute should therefore be moved from TripSearchCriteria to TripSpecification.
+
+
+
+
        - patch will be provided for 1.5 (Ralf)
 
 -  more fulfillment types for mobile tickets (Ralf)
