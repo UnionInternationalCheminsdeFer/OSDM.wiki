@@ -17,16 +17,20 @@
 
 - reimbourcement
 
+  - to be discussed with andreas why generation failed (+ enum --> extensible and Notification Code) 
+
 - change of seat - documentation
  
-- issues found by DB (Ralf)
+  - issues found by DB (Ralf)
 
--  more fulfillment types for mobile tickets
+       - patch will be provided for 1.5 (Ralf)
+
+-  more fulfillment types for mobile tickets (Ralf)
 
     fulfillmentMediaType:
         - ALLOCATOR_APP  content to be imported to an app of the allocator or bilaterally agreed  
 
-        securityElementType and format should become extensible enums and should be explaingd in the code list.
+        securityElementType and format should become extensible enums and should be explaingd in the code list. 
 
 
 ## 2022-07-22 Meeting
