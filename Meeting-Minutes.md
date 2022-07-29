@@ -23,6 +23,10 @@
 
 -  more fulfillment types for mobile tickets
 
+    fulfillmentMediaType:
+        - ALLOCATOR_APP  content to be imported to an app of the allocator or bilaterally agreed  
+
+        securityElementType and format should become extensible enums and should be explaingd in the code list.
 
 
 ## 2022-07-22 Meeting
