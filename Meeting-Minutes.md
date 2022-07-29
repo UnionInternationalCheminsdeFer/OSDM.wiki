@@ -6,6 +6,8 @@
 
 - accommodation sub types (cleanup and ÖBB comfort types)
 
+    - remove SEPARATE_COMPARTMENT
+
 - reimbourcement
 
 - change of seat - documentation
