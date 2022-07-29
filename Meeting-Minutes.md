@@ -1,3 +1,7 @@
+## 2022-08-05 Meeting
+
+- how to do patches in UML? -- Andreas
+
 ## 2022-07-29 Meeting
 
 - accommodation sub types (cleanup and ÖBB comfort types)
@@ -8,13 +12,17 @@
  
 - issues found by DB (Ralf)
 
+-  more fulfillment types for mobile tickets
+
+
+
 ## 2022-07-22 Meeting
 
 ### remaining tasks in 1.5:
 
 - review of reimbourcement 
  
- - request data are not in the patch requerst 
+ - request data are not in the patch request 
  - reason should be an extensible enum 
  - notification on the decision made should be added via webhook
 
