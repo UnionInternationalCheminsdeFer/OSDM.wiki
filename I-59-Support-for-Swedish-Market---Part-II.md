@@ -9,6 +9,7 @@ Must have:
 - Adjustments to support BoB standard (non-booked tickets)
 - ~~Possibility to add ancillary to a booking~~ - patch booking supports
 - Indication of VAT exemption (covered by tripSpecification)
+- "Remise a disposition (RAD)"
 
 Could have:
 
