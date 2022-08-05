@@ -16,6 +16,24 @@
   - not mandatory from a specification point of view, however if required by law needs to be implemented (E.g. Germany)
   - candidate for modularization
  
+- Fulfilement Types and Fulfillment Media Types
+
+  | Code            | Applicable to Fulfillment Type | Description |
+  |-----------------|--------------------------------|-------------| 
+  | `RCT2`          | `CIT_PAPER`                    | RCT2 secure paper format (including compressed format) |
+  | `RCCST`         | `CIT_PAPER`                    | Credit Card Size format |
+  | `UIC_PDF`       | `ETICKET`                      | PDF according to UIC Standard |
+  | `PDF_A4`        | `ETICKET`                      | proprietary A4 pdf format |
+  | `PKPASS`        | `DTICKET`                      | pkpass file format (‘wallet’) |
+  | `ALLOCATOR_APP` | `DTICKET`                      | mobile ticket in allocator specific format to be loaded into mobile app |
+  | `TICKETLESS`    | `TICKETLESS`                   | no ticket, _however_ the customer needs to informed that no ticket is needed |
+
+  What I’m wondering is what the exact meaning of the pass chip / pass reference is, and whether a fulfillment type is missing for “TICKETLESS”.
+
+  - `PASS_CHIP`: The pass is loaded onto the chip. For example multi-journey tickets can be loaded on passes.
+  - `PASS_REFERENCE`: Only a reference to the pass is loaded onto the chip. For example the SBB Half Fare Pass is reference by the SBB pass card.
+  
+  To do: final proposal by Ralf for next week.
 
 
 ## 2022-07-29 Meeting
