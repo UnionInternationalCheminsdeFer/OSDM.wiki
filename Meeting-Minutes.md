@@ -1,15 +1,18 @@
 ## 2022-08-05 Meeting
 
-- how to do patches in UML? -- Andreas
+- How to do patches in UML?
+  - __Aim__: Low entry bar for contribution
+  - Current Stack: MagicDraw (non-free), no option
+  - Alternative: Eclipse Papyrus https://projects.eclipse.org/projects/modeling.mdt.papyrus
+    - SBB will setup the eclipse approach
+
 - tripSpecfication and requestedSections: how much of the trip needs to be spaned
 
 
 ## 2022-07-29 Meeting
 
 - accommodation sub types (cleanup and ÖBB comfort types)
-
     - remove SEPARATE_COMPARTMENT
-
     - add NEAR_WHEELCHAIR used to indicate places near the wheelchair when booked by an accompagning person.  
 
    changed group names:
