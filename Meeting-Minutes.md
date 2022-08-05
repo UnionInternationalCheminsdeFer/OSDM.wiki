@@ -35,6 +35,18 @@
   
   To do: final proposal by Ralf for next week.
 
+- Need for "Remise à disposition (RAD)"
+  Supporting Carriers
+  - SNCF, SJ, DB 
+
+  We need two steps for this process
+  - refund done at the station (not the travel agency) calculating the refund fee and releasing booked places without accounting / payment
+  - refund at the agency for the payment and to trigger the accounting
+
+  We need to extend the refund state model:
+  - Currently:  PROPOSED --> CONFIRMED
+  - New:        PROPOSED --> ACCEPTED (booking is “refunded” but payment and accounting are pending, maybe there is a better word)  CONFIRMED                        
+                To go from PROPOSED to ACCEPTED we can use the existing PATCH with the new state .         
 
 ## 2022-07-29 Meeting
 
