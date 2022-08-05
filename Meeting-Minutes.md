@@ -44,14 +44,14 @@
   - refund at the agency for the payment and to trigger the accounting
 
   We need to extend the refund state model:
-  - Currently:  PROPOSED --> CONFIRMED
-  - New:        PROPOSED --> ACCEPTED (booking is “refunded” but payment and accounting are pending, maybe there is a better word)  CONFIRMED                        
-                To go from PROPOSED to ACCEPTED we can use the existing PATCH with the new state .         
+  - Currently:  `PROPOSED` --> `CONFIRMED`
+  - New:        `PROPOSED` --> `ACCEPTED` (booking is “refunded” but payment and accounting are pending, maybe there is a better word) --> `CONFIRMED`                        
+                To go from `PROPOSED` to `ACCEPTED` we can use the existing PATCH with the new state .         
 
 ## 2022-07-29 Meeting
 
 - accommodation sub types (cleanup and ÖBB comfort types)
-    - remove SEPARATE_COMPARTMENT
+    - remove `SEPARATE_COMPARTMENT`
     - add NEAR_WHEELCHAIR used to indicate places near the wheelchair when booked by an accompagning person.  
 
    changed group names:
