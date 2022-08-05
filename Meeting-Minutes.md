@@ -1,6 +1,7 @@
 ## 2022-08-05 Meeting
 
 - how to do patches in UML? -- Andreas
+- tripSpecfication and re
 
 ## 2022-07-29 Meeting
 
