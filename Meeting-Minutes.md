@@ -1,7 +1,8 @@
 ## 2022-08-05 Meeting
 
 - how to do patches in UML? -- Andreas
-- tripSpecfication and re
+- tripSpecfication and requestedSections: how much of the trip needs to be spaned
+
 
 ## 2022-07-29 Meeting
 
@@ -16,7 +17,7 @@
     - PLACE_POSITIONING --> PLACE_ALIGNMENT
     - LEVEL --> DECK
 
-- reimbourcement
+- reimboursement
 
   - to be discussed with andreas why generation failed (+ enum --> extensible and Notification Code) 
 
