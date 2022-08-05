@@ -11,7 +11,11 @@
    - We can not force a caller to pass in the complete trip.
    - For correct pricing in an international context we need to know the leg at least.
    - However it's useful to know the complete trips for other processes, such as operation planning.
-- 
+
+- reimbursemnt readded
+  - not mandatory from a specification point of view, however if required by law needs to be implemented (E.g. Germany)
+  - candidate for modularization
+ 
 
 
 ## 2022-07-29 Meeting
