@@ -6,7 +6,12 @@
   - Alternative: Eclipse Papyrus https://projects.eclipse.org/projects/modeling.mdt.papyrus
     - SBB will setup the eclipse approach
 
-- tripSpecfication and requestedSections: how much of the trip needs to be spaned
+- tripSpecfications and `requestedSections`: how much of the trip needs to be spanned
+   - For fares `requestedSections` is mandatory
+   - We can not force a caller to pass in the complete trip.
+   - For correct pricing in an international context we need to know the leg at least.
+   - However it's useful to know the complete trips for other processes, such as operation planning.
+- 
 
 
 ## 2022-07-29 Meeting
