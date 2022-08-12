@@ -8,7 +8,7 @@ Proposal from Ralf:
 
   | Code | Description |
   |------|-------------|
-  | `ETICKET`     | Printable Electronic ticket |
+  | `ETICKET`     | Printable electronic ticket |
   | `DTICKET`     | Fully digital ticket |
   | `CIT_PAPER`   | Value paper |
   | `TICKETLESS`    | No ticket, customer needs to provide means of identiy |
