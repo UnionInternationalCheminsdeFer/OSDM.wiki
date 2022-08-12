@@ -106,6 +106,8 @@ Stretch:
 - [I-61 Add support to void a ticket](I-61-Add-support-to-void-a-ticket) (Amadeus, SNCF)
 - [I-62 Add or remove elements from a pre booking](I-62-Add-or-remove-elements-from-a-pre-booking) (Turnit)
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
+- [I-64 Cart Functionality](I-64-Cart-Functionality)(Turnit)
+- [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition) (SJ, Sqills, SNCF, DB)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6

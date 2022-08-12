@@ -10,16 +10,16 @@
   - Alternative: Eclipse Papyrus https://projects.eclipse.org/projects/modeling.mdt.papyrus
     - SBB will setup the eclipse approach
 
-- tripSpecfications and `requestedSections`: how much of the trip needs to be spanned
-   - For fares `requestedSections` is mandatory
-   - We can not force a caller to pass in the complete trip.
-   - For correct pricing in an international context we need to know the leg at least.
-   - However it's useful to know the complete trips for other processes, such as operation planning.
+- tripSpecifications and `requestedSections`: how much of the trip needs to be spanned
+  - For fares `requestedSections` is mandatory
+  - We can not force a caller to pass in the complete trip.
+  - For correct pricing in an international context we need to know the leg at least.
+  - However it's useful to know the complete trips for other processes, such as operation planning.
 
 - reimbursemnt readded
   - not mandatory from a specification point of view, however if required by law needs to be implemented (E.g. Germany)
   - candidate for modularization
- 
+
 - Fulfillment Types and Fulfillment Media Types
 
   | Code            | Applicable to Fulfillment Type | Description |
@@ -49,19 +49,19 @@
 
   We need to extend the refund state model:
   - Currently:  `PROPOSED` --> `CONFIRMED`
-  - New:        `PROPOSED` --> `ACCEPTED` (booking is “refunded” but payment and accounting are pending, maybe there is a better word) --> `CONFIRMED`                        
-                To go from `PROPOSED` to `ACCEPTED` we can use the existing PATCH with the new state .         
+  - New:        `PROPOSED` --> `ACCEPTED` (booking is “refunded” but payment and accounting are pending, maybe there is a better word) --> `CONFIRMED`
+  To go from `PROPOSED` to `ACCEPTED` we can use the existing PATCH with the new state.
 
 ## 2022-07-29 Meeting
 
 - accommodation sub types (cleanup and ÖBB comfort types)
-    - remove `SEPARATE_COMPARTMENT`
-    - add NEAR_WHEELCHAIR used to indicate places near the wheelchair when booked by an accompagning person.  
+  - remove `SEPARATE_COMPARTMENT`
+  - add NEAR_WHEELCHAIR used to indicate places near the wheelchair when booked by an accompagning person.  
 
-   changed group names:
-    - BERTH_LOCATION --> PLACE_LOCATION 
-    - PLACE_POSITIONING --> PLACE_ALIGNMENT
-    - LEVEL --> DECK
+  changed group names:
+  - BERTH_LOCATION --> PLACE_LOCATION 
+  - PLACE_POSITIONING --> PLACE_ALIGNMENT
+  - LEVEL --> DECK
 
 - reimboursement
 
