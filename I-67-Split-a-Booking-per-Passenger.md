@@ -1,4 +1,4 @@
-## I-66: Split a Booking per Passenger
+## I-67: Split a Booking per Passenger
 
 ### Description
 
