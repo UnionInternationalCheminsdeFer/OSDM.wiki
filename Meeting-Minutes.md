@@ -2,6 +2,30 @@
 
 - Fulfillment Types and Fulfillment Media Types
 
+Proposal from Ralf:
+
+-- Remaining Fulfillment Types
+
+  | Code | Description |
+  |------|-------------|
+  | `ETICKET`     | Printable electronic ticket |
+  | `DTICKET`     | Fully digital ticket |
+  | `CIT_PAPER`   | Value paper |
+  | `TICKETLESS`    | No ticket, customer needs to provide means of identiy |
+
+-- Fulfillment Media Types referenced to Fulfillment Types
+
+  | Code            | Applicable to Fulfillment Type | Description |
+  |-----------------|--------------------------------|-------------| 
+  | `RCT2`          | `CIT_PAPER`                    | RCT2 secure paper format (including compressed format) |
+  | `RCCST`         | `CIT_PAPER`                    | Credit Card Size format |
+  | `UIC_PDF`       | `ETICKET`                      | PDF according to UIC Standard |
+  | `PDF_A4`        | `ETICKET`                      | proprietary A4 pdf format |
+  | `PKPASS`        | `DTICKET`                      | pkpass file format (‘wallet’) |
+  | `ALLOCATOR_APP` | `DTICKET`                      | mobile ticket in allocator specific format to be loaded into mobile app |
+  | `NONE`          | `TICKETLESS`                   | no ticket, _however_ the customer needs to informed that no ticket is needed |
+  | `NONE`          | `DTICKET`                      | digital ticket has been referenced to chipcard number given in booking request (passenger.card.number) |
+
 ## 2022-08-05 Meeting
 
 - How to do patches in UML?
