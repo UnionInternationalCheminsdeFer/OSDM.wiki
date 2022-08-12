@@ -1,3 +1,7 @@
+## 2022-08-12 Meeting
+
+- Fulfillment Types and Fulfillment Media Types
+
 ## 2022-08-05 Meeting
 
 - How to do patches in UML?
@@ -16,7 +20,7 @@
   - not mandatory from a specification point of view, however if required by law needs to be implemented (E.g. Germany)
   - candidate for modularization
  
-- Fulfilement Types and Fulfillment Media Types
+- Fulfillment Types and Fulfillment Media Types
 
   | Code            | Applicable to Fulfillment Type | Description |
   |-----------------|--------------------------------|-------------| 
