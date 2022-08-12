@@ -108,6 +108,8 @@ Stretch:
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 - [I-64 Cart Functionality](I-64-Cart-Functionality)(Turnit)
 - [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition) (SJ, Sqills, SNCF, DB)
+- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ, samtrafiken, Sqills)
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6
