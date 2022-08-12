@@ -6,14 +6,14 @@ Fix functional gaps for the Swedish market.
 
 Must have:
 
-- Adjustments to support BoB standard (non-booked tickets)  --> improvement I-65
+- Adjustments to support BoB standard (non-booked tickets)  --> TODO: add Improvement I-66
 - ~~Possibility to add ancillary to a booking~~ - patch booking supports
 - Indication of VAT exemption (covered by tripSpecification)
-- "Remise a disposition (RAD)" --> improvement I-65
+- "Remise a disposition (RAD)" --> Improvement I-65
 
 Could have:
 
-- Split bookings
+- Split bookings --> TODO: add Improvement I-67
 - (additional)customer details for non-trip sales?
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 - Ticket validation  (Ticket Validation is part of UIC IRS 90918-4 and suported by UIC ETCD plattform. Specifications are available at UIC. please contact Clemens Gantert or David Sarfatti)
