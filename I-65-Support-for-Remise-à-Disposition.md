@@ -46,13 +46,13 @@ To do
 
 _Nonfunctional requirements (NFRs) associated with the epic._
 
-As `PROPOSED` is not an end state, we need tp define a cleanup mechanism.
+As `INITIATED` is not an end state, we need tp define a cleanup mechanism.
 
 ### Specification Effort
 
 _To estimate by technical experts_
 
-MEDIUM
+SMALL
 
 ### Initial Analysis
 
@@ -61,6 +61,6 @@ We need two steps for this process
 - refund at the agency for the payment and to trigger the accounting
 
 We need to extend the refund state model:
-- Currently: `PROPOSED` --> `CONFIRMED`
-- New: `PROPOSED` --> `ACCEPTED` (booking is “refunded” but payment and accounting are pending, maybe there is a better word) --> `CONFIRMED`
-To go from `PROPOSED` to `ACCEPTED` we can use the existing PATCH with the new state.
+- Currently: `INITIATED` --> `CONFIRMED`
+- New: `INITIATED` --> `ACCEPTED` (booking is “refunded” but payment and accounting are pending, maybe there is a better word) --> `CONFIRMED`
+To go from `INITIATED` to `ACCEPTED` we can use the existing PATCH with the new state.
