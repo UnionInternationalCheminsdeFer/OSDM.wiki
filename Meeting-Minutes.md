@@ -1,7 +1,7 @@
 ## 2022-08-19 Meeting
 
 - Changes to the v1.5 specification
-  - "You have to by n out of m ancillary/reservation" can now be expressed
+  - "You have to by n out of m ancillary/reservation" can now be expressed via Ancillary Relation / Reservation Relation
 - Questions by öBB
 
 ## 2022-08-12 Meeting
