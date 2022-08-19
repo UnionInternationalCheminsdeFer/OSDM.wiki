@@ -61,6 +61,8 @@ To do
 
 ### Specification Effort
 
+add pagination support
+
 `/bookings/search`
 
     BookingSearchParameter:
