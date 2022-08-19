@@ -1,6 +1,6 @@
 ## 2022-08-19 Meeting
 
-- Changes to the v1.5 specification
+- Changes to the v.1.5 specification
   - "You have to by n out of m ancillary/reservation" can now be expressed via Ancillary Relation / Reservation Relation
   > Use cases exist in Sweden for breakfast, in Switzerland for touristic trains, and in Austria
 
@@ -11,6 +11,14 @@
     > Return a response with a warning object indicating that the optional request parameter was ignored.
 
     > Return an error "NOT SUPPORTED" if the parameter is required. 
+  - How to deal with places that do not have UIC code?
+    > Return the place id in an alternative namespace "x_swe:std:3452345" / "eva:stn:444444"`
+
+    > `/places` return `alternativeIds` if available
+
+    > inform Fabrice
+
+
 
 
 ## 2022-08-12 Meeting
