@@ -2,7 +2,16 @@
 
 - Changes to the v1.5 specification
   - "You have to by n out of m ancillary/reservation" can now be expressed via Ancillary Relation / Reservation Relation
+  > Use cases exist in Sweden for breakfast, in Switzerland for touristic trains, and in Austria
+
 - Questions by öBB
+  - tripId missing in POST offer-collections 
+    > Add as third parameter to query offers.
+  - How to deal with unsupported parameters (e.g. filters in place request) in requests.
+    > Return a response with a warning object indicating that the optional request parameter was ignored.
+
+    > Return an error "NOT SUPPORTED" if the parameter is required. 
+
 
 ## 2022-08-12 Meeting
 
