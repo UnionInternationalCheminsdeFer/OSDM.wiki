@@ -34,3 +34,11 @@
 - D27: add document resource
 - D28: add `offerMode` to `OfferSearchCriteria` (see PR 302)
 - D29: add Abstract document class (rejected)
+
+# For Version 1.5
+
+## 2022-08-18
+- Added `AncillaryRelation` / `ReservationRelation` and `AncillaryGroup` / `ReservationGroup`. Replaces `Optionality`
+- `PlaceInput.name`: made optional
+- `PassengerSpecfication.age`: added as optional attribute
+
