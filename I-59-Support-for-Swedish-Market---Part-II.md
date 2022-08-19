@@ -61,56 +61,43 @@ To do
 
 ### Specification Effort
 
-*To estimate by technical experts*
-
 `/bookings/search`
 
-`
     BookingSearchParameter:
       type: object
       description: >-
         parameter to be used to search for a booking. Contains personal data. 
         For a search via personal data an exact match of all elements 
-        - first name, last name and date of birth - is mandatory. 
+        
         In case a ticket holder is indicated the parameter must match the ticket holder. 
         TODO - legal check by CIT
       properties:
         passengerFirstName:
           type: string
-          description: >-
-            First name of a passenger in the booking.      
+          description: First name of a passenger in the booking.      
         passengerLastName:
           type: string
-          description: >-
-            Last name of a passenger in the booking.
+          description: Last name of a passenger in the booking.
         passengerDateOfBirth:
           type: string
           format: date
-          description: >-
-            Date of birth of a passenger in the booking.
+          description: Date of birth of a passenger in the booking.
         bookingReference:
           type: string
           format: date
-          description: >-
-            Human-readable booking reference for the booking, e.g. PNR.
+          description: Human-readable booking reference for the booking, e.g. PNR.
         fulfillmentReference:
           type: string
-          description: >-
-            Human-readable fulfillment reference for the booking, e.g. ticket number.
+          description: Human-readable fulfillment reference for the booking, e.g. ticket number.
         travelDateBegin:
           type: string
           format: date-time
-          description: >-
-            Begin date for the travel date range to search.
+          description: Begin date for the travel date range to search.
         travelDateEnd:
           type: string
           format: date-time
-          description: >-
-            End date for the travel date range to search.
-        purchaseDate:
-
-
+          description: End date for the travel date range to search.
         origin: 
-          $ref: '#/components/schemas/Location'
+          $ref: '#/components/schemas/Place'
         destination:
-          $ref: '#/components/schemas/Location'
+          $ref: '#/components/schemas/Place'
