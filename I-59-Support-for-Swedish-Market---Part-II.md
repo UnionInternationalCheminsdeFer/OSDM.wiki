@@ -63,7 +63,9 @@ To do
 
 *To estimate by technical experts*
 
+`/bookings/search`
 
+`
     BookingSearchParameter:
       type: object
       description: >-
