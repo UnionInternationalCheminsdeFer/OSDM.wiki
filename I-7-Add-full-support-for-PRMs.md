@@ -74,7 +74,7 @@ The impacts on OSDM are:
 2. If a request of PRM assistance can not be met, a refund/exchange process must be triggered
    by UIC's PRM ABT tool via the OSDM protocol and the PRM must be informed accordingly.
 
-   *Impact on specification*: The over rule code "PRM_SUPPORT_UNAVAILABLE allows a booking to be
+   *Impact on specification*: The over rule code `PRM_SUPPORT_UNAVAILABLE` allows a booking to be
    refunded or exchanged by the UIC PRM ABT tool even when the fare is non-refundable/exchangeable.
 
 *Merged:* https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/180
