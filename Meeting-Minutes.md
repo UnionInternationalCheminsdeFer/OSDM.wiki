@@ -1,3 +1,6 @@
+## 2022-08-26 Meezing
+- max length of string | id
+
 ## 2022-08-19 Meeting
 
 - Changes to the v.1.5 specification
