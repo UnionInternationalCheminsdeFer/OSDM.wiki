@@ -103,3 +103,52 @@ add pagination support
           $ref: '#/components/schemas/Place'
         destination:
           $ref: '#/components/schemas/Place'
+        purchaseDateBegin:
+          type: string
+          format: date-time
+          description: Begin date for the booking/purchase date range to search.
+        purchaseDateEnd:
+          type: string
+          format: date-time
+          description: End date for the booking/purchase date range to search.
+        purchaserFirstName:
+          type: string
+          description: First name of the purchaser in the booking.      
+        purchaserLastName:
+          type: string
+          description: Last name of the purchaser in the booking.
+        purchaserEmail:
+          type: string
+          description: Email address of the purchaser in the booking.
+        purchaserPhoneNumber:
+          type: string
+          description: Phone number of the purchaser in the booking.
+        passengerEmail:
+          type: string
+          description: Email address of a passenger in the booking.
+        passengerPhoneNumber:
+          type: string
+          description: Phone number of a passenger in the booking.
+        publishedServiceName
+          type: string
+          description: Line name or service description as known to the public.
+        travelAgencyName
+          type: string
+          description: Name of the travel agency (retailer organization) that created the booking.
+        agentToolUserName
+          type: string
+          description: Name of the travel agency employee who created the booking.
+        salesChannel
+          type: string
+          description: enum:"AGENT_TOOL", "TICKET_VENDING_MACHINE", ...
+        paymentStatus
+          type: string
+          description: enum:"ALL", "PAID", "UNPAID"
+        corporateCode
+          type: string
+          description: Corporate code issued by the referenced company.
+        travelPassReference
+          type: string
+          description: Reference to the travel pass (multi-journey pass) used for the booking.
+
+
