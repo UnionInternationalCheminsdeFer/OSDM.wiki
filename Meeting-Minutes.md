@@ -1,7 +1,8 @@
 ## 2022-08-26 Meezing
-- max length of string | id
+- max length of a string, especiall of id strings
 - present v1.5-rc3
   - open question: Can we split `Admission` in `AdmissionOffer` and `Admission` etc.
+- Revise [Compliance](https://osdm.io/spec/compliance/)
 
 ## 2022-08-19 Meeting
 
