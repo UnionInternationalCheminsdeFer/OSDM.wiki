@@ -1,5 +1,7 @@
 ## 2022-08-26 Meezing
 - max length of string | id
+- present v1.5-rc3
+  - open question: Can we split `Admission` in `AdmissionOffer` and `Admission` etc.
 
 ## 2022-08-19 Meeting
 
