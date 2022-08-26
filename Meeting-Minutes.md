@@ -5,17 +5,23 @@
 
 > _Summary of discussion_  
 
-> 1. Splitting ReservationOffers and Reservation
+> Splitting ReservationOffers and Reservation is agreed on
 
 > Rename `/offers/{offerId}/reservations/{reservationId}/` to `/offers/{offerId}/reservationOffers/{reservationOfferId}*`
 
-> 2. Two flows
+> Two flows
 
-  >   a. First get offers and then call available places (supported)
+>   a. First get offers and then call available places (supported)
 
-  >   b. First pre-book offer and the call available places (not yet supported)
+>   b. First pre-book offer and the call available places (not yet supported)
 
-  >   Open: How to model the two flows.
+>   Modelling the two flows.
+
+>  `GET /availabilities/nearBy/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+
+>  `GET /avialabilities/seatMap/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+
+>  `GET /avialabilities/placeProperties/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
 - Question by Turnit
 
