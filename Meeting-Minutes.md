@@ -1,7 +1,21 @@
-## 2022-08-26 Meezing
+## 2022-08-26 Meeting
 - max length of a string, especiall of id strings
 - present v1.5-rc3
   - open question: Can we split `Admission` in `AdmissionOffer` and `Admission` etc.
+
+> _Summary of discussion_  
+
+> 1. Splitting ReservationOffers and Reservation
+
+> Rename `/offers/{offerId}/reservations/{reservationId}/` to `/offers/{offerId}/reservationOffers/{reservationOfferId}*`
+
+> 2. Two flows
+
+  >   a. First get offers and then call available places (supported)
+
+  >   b. First pre-book offer and the call available places (not yet supported)
+
+  >   Open: How to model the two flows.
 
 - Question by Turnit
 
