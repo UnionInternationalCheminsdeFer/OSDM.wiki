@@ -2,6 +2,65 @@
 - max length of a string, especiall of id strings
 - present v1.5-rc3
   - open question: Can we split `Admission` in `AdmissionOffer` and `Admission` etc.
+
+- Question by Turnit
+
+  **Provisional price vs confirmed price**
+
+  What is the provisional price in relation to the confirmed price? Is the idea that you can present both the price of the offer response and the price of the booking response in case of a price difference between offer and booking? 
+
+  **Carrier vs Operator**
+
+  In the TimedLeg in the tripLeg, “operator” is used to identify a company, but on other places the word carrier is used. We believe “carrier” is more widely used in this context, but there might be some other good reason to use operator instead of carrier?
+
+  **Discounts**:
+
+  As we see it is possible to apply a discount with a discount card or get an offer with a campaign code.
+
+  But there are also needs to apply a discount on an offer that not really are a campaign and not are driven of a discount card.
+
+  E.g. When issuing a replacement ticket for a delayed passenger it should be possible to issue a new ticket on a later train for free. But there might be other use cases where a passenger is entitled to a discount without having a card tor present.
+
+
+  **Applied promotion code and corporate code:**
+
+  `appliedCorporateCodes` and `appliedPromocodes` are available on booking level and the appliedpromocodes are also available in common offer part attributes, we think it should be on offer level. 
+
+  Suggestion, add appliedCorporateCodes to common offer part attributes. 
+
+  Is there a use case for keeping them on booking level?
+
+  **Purchaser**
+
+  I the Post (and patch-) booking request you can add the “Purchaser”.
+
+  It seems like the purchaser is a physical person only, we believe that it also could be a company, could a new element Company name be added in the Purchaser details?
+
+  **Creation time of booking**
+
+  The getBooking (and the future searchBooking-) response should contain the creation datetime (and timezone). The value should show when the booking (I guess pre-booking) was made.
+
+  There are needs to make it visible to the user when the booking is done.
+
+
+  **“Booking on hold” – (“Stored” but not paid/fulfilled)**
+
+  This might be a bit bigger task.
+
+  As we see it the time between pre-book and confirmation (TicketTimeLimit) is expected to be 20-30 minutes. When the booking is confirmed, an economical transaction has been created between the distributor and the allocation system. 
+
+  We have some use cases where it is expected that an agent should be able to make a booking “put it on hold” and maybe some days (or weeks-) later continue with to fulfillment.
+
+  Is this anything that we have thought about in another way?  
+
+  **State diagram (states of booking)**
+
+  In the booking diagram it seems to be two ways of going from pre-booked. When are the “confirmed” step used? or rather, when do we not go direct between pre-book and fulfilled?
+
+  **Currency object:**
+
+  When looking at the currency object one can believe that it is an array of currencies, but we believe that it is just examples, and only one may occur at the same time. Perhaps it would be better to just have “EUR” as example.
+
 - Revise [Compliance](https://osdm.io/spec/compliance/)
 
 ## 2022-08-19 Meeting
@@ -23,9 +82,6 @@
     > `/places` return `alternativeIds` if available
 
     > inform Fabrice
-
-
-
 
 ## 2022-08-12 Meeting
 
