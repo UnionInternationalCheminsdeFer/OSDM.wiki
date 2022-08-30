@@ -19,9 +19,9 @@
 
 >  `GET /availabilities/nearBy/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
->  `GET /avialabilities/seatMap/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+>  `GET /availabilities/seatMap/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
->  `GET /avialabilities/placeProperties/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+>  `GET /availabilities/placeProperties/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
 - Question by Turnit
 
