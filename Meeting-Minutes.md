@@ -13,15 +13,15 @@
 
 >   a. First get offers and then call available places (supported)
 
->   b. First pre-book offer and the call available places (not yet supported)
+>   b. First pre-book offer and then call available places (not yet supported)
 
 >   Modelling the two flows.
 
 >  `GET /availabilities/nearBy/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
->  `GET /availabilities/seatMap/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+>  `GET /availabilities/placeMap/?contextId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
->  `GET /availabilities/placeProperties/?contexId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
+>  `GET /availabilities/placeProperties/?contextId={contextId}&contextType={offer ¦ booking}&resourceId={resourceId}&resourceType={reservation ¦ fare}`
 
 - Question by Turnit
 
