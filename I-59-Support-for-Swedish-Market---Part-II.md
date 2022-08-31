@@ -11,6 +11,7 @@ Must have:
 - Indication of VAT exemption (covered by tripSpecification)
 - "Remise a disposition (RAD)" --> Improvement I-65
 - Possibility to provide age or DoB, depending on what customer has entered. To ensure fake DoB is not presented on fulfillment
+- Refund to voucher (for rebookable tickets)
 
 Could have:
 
