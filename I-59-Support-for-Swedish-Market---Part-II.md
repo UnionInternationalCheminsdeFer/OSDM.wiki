@@ -20,6 +20,7 @@ Could have:
 - Additional parameters for booking search - e.g. possibility to search bookings by passenger details
 - Ticket validation  (Ticket Validation is part of UIC IRS 90918-4 and suported by UIC ETCD plattform. Specifications are available at UIC. please contact Clemens Gantert or David Sarfatti)
 - Additional support for multi-ride/passes (right to check validity or see remaining rides left)
+- Seatmap enhancements (potential)
 
 ### Owner
 
