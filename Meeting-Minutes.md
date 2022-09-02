@@ -1,3 +1,8 @@
+## 2022-09-02 Meeting
+- Thoroughly review the changes (
+  -  `CommonBookingPart` / using inheritance?
+  -  NonTrip Offers broken
+
 ## 2022-08-26 Meeting
 - max length of a string, especiall of id strings
 - present v1.5-rc3
