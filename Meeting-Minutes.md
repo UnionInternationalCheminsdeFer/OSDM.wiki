@@ -1,3 +1,6 @@
+## 2022-09-09 Meeting
+- trips-collection request or tripSeachrCriteria in the offer-collection request: How to handle meta stations with merits ids? 
+
 ## 2022-09-02 Meeting
 - Thoroughly review the changes (
   -  `CommonBookingPart` / using inheritance?
