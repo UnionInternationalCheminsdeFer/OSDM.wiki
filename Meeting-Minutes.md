@@ -1,8 +1,23 @@
 ## 2022-09-09 Meeting
 - walk trough of proposed changes
+
+> Requirements
+> - An offer needs to cover a whole trip or even a set of trips (return trip). 
+> - 
+> Todos
+> - Review return trips and partial trips
+
 - trips-collection request or tripSeachrCriteria in the offer-collection request: How to handle meta stations with merits ids? 
 - fix patch bookings
 - cart functionality
+
+> `PATCH /bookings/{bookingId}/bookedOffers`
+
+> `GET /bookings/{bookingId}/bookedOffers`
+
+> `DELETE /bookings/{bookingId}/bookedOffers`
+
+> Add `BOOKED_OFFER_STATE` 
 
 ## 2022-09-02 Meeting
 - Thoroughly review the changes (
