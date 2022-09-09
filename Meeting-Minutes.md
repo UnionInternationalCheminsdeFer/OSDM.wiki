@@ -1,5 +1,7 @@
 ## 2022-09-09 Meeting
+- walk trough of proposed changes
 - trips-collection request or tripSeachrCriteria in the offer-collection request: How to handle meta stations with merits ids? 
+- cart functionality
 
 ## 2022-09-02 Meeting
 - Thoroughly review the changes (
