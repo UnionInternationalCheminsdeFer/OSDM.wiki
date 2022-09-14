@@ -4,9 +4,9 @@ Use Case
 
 Trip: Basel - Chur - Brig - Blatten (Lötschen, Dorf)
 
-leg_1: optional reservation (flat world train)
-leg_2: required reservation (touristic train)
-leg_3: - (bus)
+- leg_1: optional reservation (flat world train)
+- leg_2: required reservation (touristic train)
+- leg_3: - (bus)
 
 
 ## 2022-09-09 Meeting
