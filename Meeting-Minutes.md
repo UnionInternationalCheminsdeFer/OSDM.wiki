@@ -1,12 +1,14 @@
 ## 2022-09-16 Meeting
 
-Use Case
+Challenging use case:
 
-Trip: Basel - Chur - Brig - Blatten (Lötschen, Dorf)
+Trip: Basel - Chur - Brig - Blatten (bei Naters)
 
 - leg_1: optional reservation (flat world train)
 - leg_2: required reservation (touristic train)
 - leg_3: - (bus)
+
+Show on-hold modelling.
 
 
 ## 2022-09-09 Meeting
