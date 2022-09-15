@@ -1,5 +1,8 @@
 ## 2022-09-16 Meeting
 
+Snapshot:
+[https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-rc1-2022-09-15#/](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-rc1-2022-09-15#/)
+
 Challenging use case:
 
 Trip: Basel - Chur - Brig - Blatten (bei Naters)
@@ -8,8 +11,9 @@ Trip: Basel - Chur - Brig - Blatten (bei Naters)
 - leg_2: required reservation (touristic train)
 - leg_3: - (bus)
 
-Show on-hold modelling.
+Show on-hold modelling:
 
+![booking-state-model-with-onhold-state](https://user-images.githubusercontent.com/18540761/190398793-b17e998e-b4f1-4673-b405-f50e12825990.png)
 
 ## 2022-09-09 Meeting
 - walk trough of proposed changes
