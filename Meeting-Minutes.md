@@ -11,11 +11,13 @@ Trip: Basel - Chur - Brig - Blatten (bei Naters)
 - leg_2: required reservation (touristic train)
 - leg_3: - (bus)
 
-> Reservation only scenarios (Josef: Please add)
-> -
-> - 
-> -
+## Reservation only scenarios (Josef: Please add)
 
+The Offer API may be approached in three distinct ways
+
+> - User doesn't possess any reservations/admissions (or doesn't provide that information to OSDM), and is presented with offers for admissions, mandatory and optional reservations. Validation that admissions cover entire trip and all mandatory reservations selected is applied.
+> - Power user requests reservations only and optionally details travel class. OSDM provides an offer that covers 1 or more if trip legs, may select 1 or more of these reservations in booking step. **Mandatory reservations are not enforced in reservation-only scenario**.
+> - (API needs to be reviewed/designed) User specifies which admissions/passes/reservation does possess, OSDM offers admissions and reservations to complement the entire trip.
 
 Show on-hold modelling:
 
