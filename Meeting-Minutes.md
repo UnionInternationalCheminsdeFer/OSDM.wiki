@@ -11,6 +11,12 @@ Trip: Basel - Chur - Brig - Blatten (bei Naters)
 - leg_2: required reservation (touristic train)
 - leg_3: - (bus)
 
+> Reservation only scenarios (@Josef)
+> -
+> - 
+> -
+
+
 Show on-hold modelling:
 
 ![booking-state-model-with-onhold-state](https://user-images.githubusercontent.com/18540761/190398793-b17e998e-b4f1-4673-b405-f50e12825990.png)
