@@ -6,7 +6,7 @@ Topics
 2. add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
 3. Discuss states 
 
-We currently have status at the booking level, however it might be sensible to have them at the leaves as well:
+We currently have status at the booking level, however it might be sensible to have at the leaves of a booking as well:
 
 ```
 booking.status
