@@ -3,7 +3,7 @@
 Topics
 
 1. rename `comfortClass` --> `travelClass`
-2. add `type` to `ancillary`
+2. add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
 3. Discuss states 
 
 We currently have status at the booking level, however it might be sensible to have them at the leaves as well:
