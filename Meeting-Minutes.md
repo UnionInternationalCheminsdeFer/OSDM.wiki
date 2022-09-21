@@ -11,7 +11,7 @@ We currently have status at the booking level, however it might be sensible to h
 ```
 booking.status
   bookedOffer
-    admission   <-- status
+    admission   <-- status?
 ```
 If yes what does that mean for the overall state? We have to ensure consistency.
 
