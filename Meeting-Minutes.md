@@ -1,3 +1,21 @@
+## 2022-09-23 Meeting
+
+Topics
+
+1. rename `comfortClass` --> `travelClass`
+2. add `type` to `ancillary`
+3. Discuss states 
+
+We currently have status at the booking level, however it might be sensible to have them at the leaves as well:
+
+```
+booking.status
+  bookedOffer
+    admission   <-- status
+```
+If yes what does that mean for the overall state? We have to ensure consistency.
+
+
 ## 2022-09-16 Meeting
 
 Snapshot:
