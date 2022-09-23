@@ -4,6 +4,7 @@
 - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-2022-09-22
 
 - Changes: passengerSpecification for offer request and response and booking request -> passenger is created at booking step only. 
+DIscussion ensues on whether variations could be allowed i the passenger party described in the offer request and the booking request. The consensus is that while it does not impact the API specs, we should give as implementation rule that the passenger party in the booking request has to be the same as in the offer.
 
 ### Topics
 1. rename `comfortClass` --> `travelClass`
