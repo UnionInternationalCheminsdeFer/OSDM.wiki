@@ -9,12 +9,19 @@
 - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-2022-09-22
 
 - Changes: passengerSpecification for offer request and response and booking request -> passenger is created at booking step only. 
-DIscussion ensues on whether variations could be allowed i the passenger party described in the offer request and the booking request. The consensus is that while it does not impact the API specs, we should give as implementation rule that the passenger party in the booking request has to be the same as in the offer.Should there be a modification, it is up to the provider acutally hosting the product to perform the validation. Distribution systems will not do it.
+
+> Discussion ensues on whether variations could be allowed i the passenger party described in the offer request and the booking request. The consensus is that while it does not impact the API specs, we should give as implementation rule that the passenger party in the booking request has to be the same as in the offer.Should there be a modification, it is up to the provider actually hosting the product to perform the validation. Distribution systems will not do it.
 
 ### Topics
-1. rename `comfortClass` --> `travelClass`
-2. add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
-3. Discuss states 
+- rename `comfortClass` --> `travelClass`
+
+> Confirm with Clemens that change is reflected in 
+
+- add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
+
+> Discussion: model lugagge / bike can be modeled either as passenger type or as ancillary. Both have pro and cons, the group aggrees that it should be handeled consistently --> needs more discussion
+
+- Discuss states 
 
 Driver [I-62](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-62-Add-or-remove-elements-from-a-pre-booking).
 
@@ -28,6 +35,10 @@ booking.status
 If yes what does that mean for the overall state? We have to ensure consistency.
 
 Same question applies to fulfillment.
+
+> No decision taken concerning booking, needs more analysis.
+
+![OnBookingStates](https://user-images.githubusercontent.com/18540761/191981250-3f5b6232-453d-44b2-9bdf-107c09b56a48.png)
 
 ## 2022-09-16 Meeting
 
