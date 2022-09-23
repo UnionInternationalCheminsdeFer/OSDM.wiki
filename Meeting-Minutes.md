@@ -1,10 +1,13 @@
 ## 2022-09-23 Meeting
 
 ### Latest Version
+- multiplicity in the link between offerparts & products: can we have collective offerparts (in pricing or ticketing) but where different passengers have different products
+- we also have to make sure we can support cases with multiple fulfillments (different TCNs) on the same fulfillment DOcument (the model does not seem to support it today
+
 - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-2022-09-22
 
 - Changes: passengerSpecification for offer request and response and booking request -> passenger is created at booking step only. 
-DIscussion ensues on whether variations could be allowed i the passenger party described in the offer request and the booking request. The consensus is that while it does not impact the API specs, we should give as implementation rule that the passenger party in the booking request has to be the same as in the offer.Should there be a modification, it is up to the provider acutally hosting the product to perform the validation. Distribution systems will not do i.
+DIscussion ensues on whether variations could be allowed i the passenger party described in the offer request and the booking request. The consensus is that while it does not impact the API specs, we should give as implementation rule that the passenger party in the booking request has to be the same as in the offer.Should there be a modification, it is up to the provider acutally hosting the product to perform the validation. Distribution systems will not do it.
 
 ### Topics
 1. rename `comfortClass` --> `travelClass`
