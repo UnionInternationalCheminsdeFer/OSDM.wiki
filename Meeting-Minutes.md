@@ -10,6 +10,8 @@
 2. add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
 3. Discuss states 
 
+Driver [I-62](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-62-Add-or-remove-elements-from-a-pre-booking).
+
 We currently have status at the booking level, however it might be sensible to have at the leaves of a booking as well:
 
 ```
@@ -19,6 +21,7 @@ booking.status
 ```
 If yes what does that mean for the overall state? We have to ensure consistency.
 
+Same question applies to fulfillment.
 
 ## 2022-09-16 Meeting
 
