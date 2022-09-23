@@ -1,6 +1,8 @@
 ## 2022-09-23 Meeting
 
 ### Latest Version
+- at the moment there is no alignement on how to distribute bikes or luggage. 2 approaches are competing: bikes as passenger types ot bikes as ancillaries.
+
 - multiplicity in the link between offerparts & products: can we have collective offerparts (in pricing or ticketing) but where different passengers have different products
 - we also have to make sure we can support cases with multiple fulfillments (different TCNs) on the same fulfillment DOcument (the model does not seem to support it today
 
