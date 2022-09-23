@@ -1,7 +1,11 @@
 ## 2022-09-23 Meeting
 
-Topics
+### Latest Version
+- https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-2022-09-22
 
+- Changes: passengerSpecification for offer request and response and booking request -> passenger is created at booking step only. 
+
+### Topics
 1. rename `comfortClass` --> `travelClass`
 2. add `type` to `ancillary` (caveat: BIKE, LUGGAGE are passenger type)
 3. Discuss states 
