@@ -3,7 +3,7 @@
 ### Latest Version
 - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC01
 
-- In the Swedish as well as the Swiss market we need a stable version __now__, as many parties are depending on it. Thus we propose to do have a freeze phase for 1-2 weeks and then release this version as stable. We propose to call it OSDM 2.0, as we have changed the offer structure substantially.
+- In the Swedish as well as the Swiss market we need a stable version __now__, as many parties are depending on it. Thus we propose to do have a freeze phase for 1-2 weeks and then release this version as stable. We propose to call it OSDM 2.0, as we have changed the offer structure substantially. NExt we propose to have incremental patches, adhering to semantic versioning.
 
 - Next we need to have to prioritize next features/improvements and bundle what we release until the end of this PI 6 (28. November).
 
