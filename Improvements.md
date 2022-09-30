@@ -105,12 +105,8 @@ Stretch:
 - [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording) (UIC, ETT)
 - [I-61 Add support to void a ticket](I-61-Add-support-to-void-a-ticket) (Amadeus, SNCF)
 - [I-62 Add or remove elements from a pre booking](I-62-Add-or-remove-elements-from-a-pre-booking) (Turnit)
-- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
-- [I-64 Cart Functionality](I-64-Cart-Functionality)(Turnit)
+- [I-64 Cart Functionality](I-64-Cart-Functionality) (Turnit)
 - [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition) (SJ, Sqills, SNCF, DB)
-- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ, samtrafiken, Sqills)
-- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
-- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
 
 ### Enablers PI-6
 
@@ -124,6 +120,11 @@ Stretch:
 - Model hardening with edge cases (non-happy flows)
 
 ## Scope for Later PIs
+
+- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ, samtrafiken, Sqills)
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
+- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services) (UIC Door2Door Project)
+- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 
 ### Epics
 
