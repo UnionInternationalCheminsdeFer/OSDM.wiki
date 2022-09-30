@@ -5,11 +5,12 @@
 
 - In the Swedish as well as the Swiss market we need a stable version __now__, as many parties are depending on it. Thus we propose to do have a freeze phase for 1-2 weeks and then release this version as stable. We propose to call it OSDM 2.0, as we have changed the offer structure substantially. Next we propose to have incremental patches, adhering to semantic versioning.
 
-- Next we need to have to prioritize next features/improvements and bundle what we release until the end of this PI 6 (28. November).
+> __Decision__: Group supports the proposal
+>
+> Crucial is the following features:
+> - adding pre-booked offers to a booking (cart functionality)
 
-> Crucial are the following features:
-> - adding pre-booked offers to a booking
-> - cart functionality 
+- Next we need to have to prioritize next features/improvements and bundle what we release until the end of this PI 6 (28. November).
 
 - Additionally, we propose to have a discussion / brain storming about a modularization of the API. 
 
