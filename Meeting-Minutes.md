@@ -1,7 +1,21 @@
+## 2022-09-30 Meeting
+
+### Latest Version
+- https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC01
+
+- In the Swedish as well as the Swiss market we need a stable version __now__, as many parties are depending on it. Thus we propose to do have a freeze phase for 1-2 weeks and then release this version as stable. We propose to call it OSDM 2.0, as we have changed the offer structure substantially.
+
+- Next we need to have to prioritize next features/improvements and bundle what we release until the end of this PI 6 (28. November).
+
+- Additionally, we propose to have a discussion / brain storming about a modularization of the API. 
+
+- Last, we want to switch to [Papyrus](https://www.eclipse.org/papyrus/index.php), so that we no longer have a modelling bottleneck.
+
+
 ## 2022-09-23 Meeting
 
 ### Latest Version
-- at the moment there is no alignement on how to distribute bikes or luggage. 2 approaches are competing: bikes as passenger types ot bikes as ancillaries.
+- at the moment there is no alignement on how to distribute bikes or luggage. Two approaches are competing: bikes as passenger types or bikes as ancillaries.
 
 - multiplicity in the link between offerparts & products: can we have collective offerparts (in pricing or ticketing) but where different passengers have different products
 - we also have to make sure we can support cases with multiple fulfillments (different TCNs) on the same fulfillment DOcument (the model does not seem to support it today
