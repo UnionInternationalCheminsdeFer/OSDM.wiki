@@ -91,7 +91,7 @@ Stretch:
 
 - Add resource to properly search for bookings (including pagination) --> Nicolas
 - Establish Certification Process (PATRIC group)
-  - Engineer requirements for the automatization of the certifcation process
+  - Engineer requirements for the automatization of the certification process
 - Validation test set
   - Review each others POSTMAN collections
 - Documentation update
@@ -105,13 +105,12 @@ Stretch:
 - [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording) (UIC, ETT)
 - [I-61 Add support to void a ticket](I-61-Add-support-to-void-a-ticket) (Amadeus, SNCF)
 - [I-62 Add or remove elements from a pre booking](I-62-Add-or-remove-elements-from-a-pre-booking) (Turnit)
-- [I-64 Cart Functionality](I-64-Cart-Functionality) (Turnit)
 - [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition) (SJ, Sqills, SNCF, DB)
 
 ### Enablers PI-6
 
 - Establish Certification Process (PATRIC group)
-  - Engineer requirements for the automatization of the certifcation process
+  - Engineer requirements for the automatization of the certification process
 - Validation test set
   - Review each others POSTMAN collections
 - Documentation update
@@ -135,8 +134,3 @@ Stretch:
 ### Enablers
 
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1) (SBB)
-
-## Epics Withdrawn
-
-- I-21 Add support to support zone-based offer (SBB)
-- I-10 Add support for offers only spanning part of a trip (SBB)
