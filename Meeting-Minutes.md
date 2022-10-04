@@ -1,3 +1,11 @@
+## 2022-10-07 Meeting
+
+- Cart functionality added
+  - Walk through of solution proposed
+
+- Impact of "booking state in leaves" on refund and exchange
+  - Do we want to support partial refund / partial exchange(!)
+
 ## 2022-09-30 Meeting
 
 ### Latest Version
