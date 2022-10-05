@@ -43,4 +43,14 @@ To do
 
 ### Specification Effort
 
-_To estimate by technical experts_
+MEDIUM
+
+### Initial Analysis
+
+- Rename `Cart` to `BookingPart`
+
+- Add the `placeSelections` on the `BookingPart` level to `reservation` 
+
+- Don't add the following attributes to the Cart level to `usedPaymentMethods`, `requestedFullmentType` or `usedPaymentMethods`.  
+
+- remove `promotionCodes` from `BookingPatchRequest`
