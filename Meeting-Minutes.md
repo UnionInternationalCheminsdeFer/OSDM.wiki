@@ -3,6 +3,9 @@
 - Cart functionality added
   - Walk through of solution proposed
 
+- Regulatory Conditions
+  - Feedback
+
 - Impact of "booking state in leaves" on refund and exchange
   - Do we want to support partial refund / partial exchange(!)
 
