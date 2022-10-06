@@ -1,10 +1,18 @@
 ## 2022-10-07 Meeting
 
+### Relevant for OSDM 2.0
+
 - Cart functionality added
   - Walk through of solution proposed
 
 - Regulatory Conditions
   - Feedback
+
+- `ComfortClass` to `TravelClass`?
+
+- Fixing `embed`
+
+### Outlook
 
 - Impact of "booking state in leaves" on refund and exchange
   - Do we want to support partial refund / partial exchange(!)
