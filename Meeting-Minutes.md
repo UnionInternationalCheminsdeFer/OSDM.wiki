@@ -17,6 +17,8 @@
 - Impact of "booking state in leaves" on refund and exchange
   - Do we want to support partial refund / partial exchange(!)
 
+- Andreas on autumn vacation for the next two weeks.
+
 ## 2022-09-30 Meeting
 
 ### Latest Version
