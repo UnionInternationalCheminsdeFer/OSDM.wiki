@@ -6,11 +6,12 @@ https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC02
 
 ### Relevant for OSDM 2.0
 
-- Cart functionality added
-  - Walk through of solution proposed
+- Add Booking Part functionality added
 
-- Regulatory Conditions
-  - Feedback
+> Accepted
+
+- Regulatory Conditions - How to indicate which one was chosen?
+  - Add `addRegulatoryConition` to POST booking.
 
 - `ComfortClass` to `TravelClass`?
 
