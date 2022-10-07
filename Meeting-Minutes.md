@@ -14,6 +14,12 @@ https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC02
 
 - `ComfortClass` to `TravelClass`?
 
+> deprecate `ComfortClass` and add `TravelClass`
+
+- Status on `BookingSearch`
+
+> removed status from response
+
 - Fixing `embed`
 
 ### Outlook
