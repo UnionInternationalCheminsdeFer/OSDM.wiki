@@ -13,6 +13,10 @@ https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC02
 - Regulatory Conditions - How to indicate which one was chosen?
   
 > Add `addRegulatoryCondition` to POST booking.
+>
+> Highlight special situation in Swedish market.
+>
+> Patrick discusses relationship of `throughTicketTag` and regulatory conditions. 
 
 - `ComfortClass` to `TravelClass`?
 
