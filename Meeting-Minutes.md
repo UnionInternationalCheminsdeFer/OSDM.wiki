@@ -1,3 +1,67 @@
+## 2022-10-14 Meeting
+
+needed fixes in V2.0.0:
+  - add description to POST fulfillment to indicate that this confirms the booking!  (in V2.0)
+  - add description in POST return offers that this applies to trips only
+  - add description of Fee also in the schema / UML model
+  - POST offers collection in the version send by mail misses the parameters for non-trip offers --> needs to be fixed in 2.0.0
+  - change from comfortClass to travleClass is not jet in the schema update needs to be in the V2.0.0 update
+  - the id in the POST refund offers respons is obsolte and not documented. To be removed.
+  - exhangeOffers in PATCH booking must not be required!
+
+  - descriptions in product got lost:
+       - conditions on usage description (as string)
+       - regional validity description text (as string) long and short ("Season ticket Berlin and Frankfurt" not more than half of a line) version
+
+  - productLegAssociation must not include product biut the productid only. Products are separate and are not neccessarily associated with a leg.
+  - trip in exchangeOffer should be optional for non-trip offers
+
+  - in embed tags: BOOKING_RELEASEOFFER, BOOKING_CANCELFULFILLMENTOFFERS, BOOKING_DOCUMENTS is missing
+  
+
+
+
+  
+in V2.1:
+  - new requirement to add a history on status changes
+              - required on the fulfillment including timestamp and status change (Koffi makes a proposal for V2.1) 
+
+
+
+
+
+
+## 2022-10-13 Approval Meeting Praha
+
+The Version 2.0 of OSDM was approved by the workgroup including the last minute change on RESPLUS (still to be integrated in the model):
+
+  The Swedisch though ticket „RESPLUS“ will be include in OSDM via the generic OSDM through ticket mechanism for Distributors in the offers:
+
+  The offer will provide the throughTicketTag
+
+    - a dedicated name „RESPLUS“ will be defined for RESPLUS. The string of the througTicketTag will therfore become an extensible enum with the entry „RESPLUS“
+    - the throughTicketTags will be moved one level higher from product to commonOfferPartAttributes 
+
+  Distributors can apply the throughTicket if the tags match and inform the provider in the post booking by providing the throughTicketTag.
+
+  The RESPLUS value in regulary conditions will be removed 
+  The regulary conditions in the post booking will be removed
+
+The next Increment will concentrate on:
+
+   - I-6 Add Support for New Mobility Services
+
+                Contact with SmartTicketingAlliance via Door-2-Door Project
+                ENTUR will provide a contact
+		https://www.openmobilityfoundation.org/
+		https://mobilitydata.org/
+		https://maas-alliance.eu/
+                Do a proof of concept for other modes of transport
+
+    - I-67 Split a Booking per Passenger
+    - I-63 Modularize the API
+
+
 ## 2022-10-07 Meeting
 
 ### Latest Version
