@@ -16,7 +16,7 @@ needed fixes in V2.0.0:
   - productLegAssociation must not include product biut the productid only. Products are separate and are not neccessarily associated with a leg.
   - trip in exchangeOffer should be optional for non-trip offers
 
-  - in embed tags: BOOKING_RELEASEOFFER, BOOKING_CANCELFULFILLMENTOFFERS, BOOKING_DOCUMENTS is missing
+  - in embedd tags: BOOKING_RELEASEOFFER, BOOKING_CANCELFULFILLMENTOFFERS, BOOKING_DOCUMENTS is missing
   
 
 
@@ -27,6 +27,28 @@ in V2.1:
               - required on the fulfillment including timestamp and status change (Koffi makes a proposal for V2.1) 
 
 
+Modularize the API documentation:
+
+          examples: https://wiki2.railml.org/wiki/UC:Use_cases 
+
+           seperate per use case and per role:
+                - without trip search
+                - Reservation 
+                - without reservation
+                - Without Fares
+                - no change in prebooking
+                - no return trips
+                - Fares only
+                - Exchange
+                - Claims
+                - Reembourcements
+                - Webhook on Booking / ... 
+   
+          solutions:
+              - Document which objects/end points are needed for which use cases.
+              - Postman collections per use case
+
+   
 
 
 
@@ -47,7 +69,7 @@ The Version 2.0 of OSDM was approved by the workgroup including the last minute 
   The RESPLUS value in regulary conditions will be removed 
   The regulary conditions in the post booking will be removed
 
-The next Increment will concentrate on:
+The next Increment PI-7 will concentrate on:
 
    - I-6 Add Support for New Mobility Services
 
