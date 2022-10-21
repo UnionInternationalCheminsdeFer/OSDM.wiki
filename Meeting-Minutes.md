@@ -7,8 +7,8 @@ needed fixed in V2.0.0: (currently at RC03: https://app.swaggerhub.com/apis/schl
   - why are code and name on Address mandatory?
   - why are PersonDetails included at offer creation time
   - in AdmissionOfferPart (and the other OfferParts as well)
-  -- availableFulfillmentTypes is redundant with the subfield type of the availableFulfillmentOptions
-  -- availableFulfillmentOptions should be an array (as it is plural)
+     - availableFulfillmentTypes is redundant with the subfield type of the availableFulfillmentOptions
+     - availableFulfillmentOptions should be an array (as it is plural)
 
 Homework: please review the RC.
 
