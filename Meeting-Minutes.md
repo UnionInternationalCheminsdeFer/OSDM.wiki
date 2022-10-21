@@ -1,3 +1,25 @@
+## 2022-10-21 Meeting
+
+needed fixed in V2.0.0: (currently at RC03: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC03)
+  - paging (previous/next) on trip collection / trip offer collection has been lost
+  - non-trip-offer structure is missing from offer request, however some parameters applicable to it have been moved to offer search criteria (nutsCode, place)
+  - should CorporateCode.beneficiary be mandatory on input?
+  - why are code and name on Address mandatory?
+  - why are PersonDetails included at offer creation time
+  - in AdmissionOfferPart (and the other OfferParts as well)
+  -- availableFulfillmentTypes is redundant with the subfield type of the availableFulfillmentOptions
+  -- availableFulfillmentOptions should be an array (as it is plural)
+
+Homework: please review the RC.
+
+(from Linus Johansson) improvement required for the shopping basket functionality: need to be able to review the available options for adding to the basket at a later time. (refer to eMail sent to Andreas and Clemens) 
+
+- discuss in detail at next meeting
+
+(from Patrick Heuguet) What is the status of BoB? Improvement I-66 is still at template status, input will be provided in spring '23
+
+
+
 ## 2022-10-14 Meeting
 
 needed fixes in V2.0.0:
