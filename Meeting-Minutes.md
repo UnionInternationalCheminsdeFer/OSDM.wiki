@@ -1,6 +1,8 @@
 ## 2022-10-21 Meeting
 
-needed fixed in V2.0.0: (currently at RC03: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC03)
+**needed fixed in V2.0.0:**
+
+(currently at RC03: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC03)
   - paging (previous/next) on trip collection / trip offer collection has been lost
   - non-trip-offer structure is missing from offer request, however some parameters applicable to it have been moved to offer search criteria (nutsCode, place)
   - should CorporateCode.beneficiary be mandatory on input?
@@ -10,7 +12,9 @@ needed fixed in V2.0.0: (currently at RC03: https://app.swaggerhub.com/apis/schl
      - availableFulfillmentTypes is redundant with the subfield type of the availableFulfillmentOptions
      - availableFulfillmentOptions should be an array (as it is plural)
 
-Homework: please review the RC.
+_Homework: please review the RC._
+
+**Further discussions:**
 
 (from Linus Johansson) improvement required for the shopping basket functionality: need to be able to review the available options for adding to the basket at a later time. (refer to eMail sent to Andreas and Clemens) 
 
@@ -18,11 +22,29 @@ Homework: please review the RC.
 
 (from Patrick Heuguet) What is the status of BoB? Improvement I-66 is still at template status, input will be provided in spring '23
 
+**PTA’s integration in OSDM**
 
+1. Swedish Market case: SAMTRAFIKEN is hosting in its IT solution (Turnit) all PTA’s sold in conjunction with other mode of transports. SAMTRAFIKEN will manage the integrationof those PTA’s insode OSDM. Aside potential template changes, they do not forsee changes in the OSDM API, but should be confirm after detailed study. Target is to have a visibility in spring 2023.
+
+2. PTA’s distribution standards : As PTA’s world is very heterogenous, there is not a distribution standard emerging, even if with DG Move MDMS initiative we could expect that the sector will progress on standardisation.
+
+In some countries, there are standardisation promoting at country level like VDV in Germany.
+
+In some other countries like CZ PTA’s are looking at OSDM to become the standard to be used.
+
+Over all, we see  three major type of PTA’s type of distribution on the market:
+-	The historical Fare Collection system
+-	The evolution to account based system
+-	The trend to use CheckIn/CheckOut system to calculate the price on a pay as you use basis.
+The first 2 system could be integrated in OSDM easily, the third one is a more tricky subject for an integration in OSDM
+
+On fulfilment side, the trend is to move from Secure in media (smart card) to secure in system (Smart phone) fulfilment solutions. Integrating the smart card in an OSDM fulfilment process is challenging, Smart Phone could be easier, the distributor producing a secured token that the end user will use on the PTA’s apps on its smart phone to generate the "ticket".
+
+3. Commercial: Aside the technical challenges above. There is a commercial challenge. Some Railways distribute PTA’s content, but by contract only on their direct channels. 3rd parties distributors will have then to integrate all PTA’s, but with a question mark on the associated business case. Important investment to integrate as no standardisation, and low revenue stream due to the level of price of a PTA’s ticket
 
 ## 2022-10-14 Meeting
 
-needed fixes in V2.0.0:
+**needed fixes in V2.0.0:**
   - add description to POST fulfillment to indicate that this confirms the booking!  (in V2.0)
   - add description in POST return offers that this applies to trips only
   - add description of Fee also in the schema / UML model
@@ -40,9 +62,6 @@ needed fixes in V2.0.0:
 
   - in embedd tags: BOOKING_RELEASEOFFER, BOOKING_CANCELFULFILLMENTOFFERS, BOOKING_DOCUMENTS is missing
   
-
-
-
   
 in V2.1:
   - new requirement to add a history on status changes
