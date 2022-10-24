@@ -11,6 +11,7 @@
   samtrafiken, Sqills)
 - [I-68-Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
   (SJ, samtrafiken, Sqills)
+- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
 
