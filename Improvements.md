@@ -4,8 +4,7 @@
 
 ### Epics PI-7
 
-- [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording)
-  (UIC, ETT)
+
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
   samtrafiken, Sqills)
@@ -57,6 +56,8 @@
   (Turnit) (**designed**)
 - [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition)
   (SJ, Sqills, SNCF, DB) (**designed**)
+- [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording)
+  (UIC, ETT) (**done**)
 
 ### Enablers PI-6
 
