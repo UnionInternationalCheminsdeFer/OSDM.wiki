@@ -36,9 +36,6 @@ N/A
 
 N/A
 
-### Context
-
-During the OSDM working group discussion it was brought to the attention of the group that some providers do support seat change after provisional booking. So, the decision was made to submit a change request to have the functionality added to OSDM functionality backlog.
 
 ## Implementation ideas
 
