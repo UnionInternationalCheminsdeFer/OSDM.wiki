@@ -7,7 +7,7 @@ Status changes need to be historized because the distributor needs to provide in
 ### Owner
 
 - Koffi Konan
-- ...
+
 
 ### Business Value
 
