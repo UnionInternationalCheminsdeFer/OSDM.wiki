@@ -1,5 +1,7 @@
 ## 2022-10-28 Meeting
 
+[OSDM v2.0 RC04](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC04)
+
 **needed fixes in V2.0.0:**
 
 Based on RC04
@@ -7,12 +9,13 @@ Based on RC04
 - POST offers-collection accepts ExchangeOfferCollectionRequest when new offers are requested? And returns ExchangeOffer and not just Offer?
 - same for GET offers/ID ?
 
+
+
 ## 2022-10-21 Meeting
 
-**needed fixes in V2.0.0:**
+[OSDM v2.0 RC03](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC03)
 
-(currently at RC03:
-https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC03)
+**needed fixes in V2.0.0:**
 
 - paging (previous/next) on trip collection / trip offer collection has been
   lost
