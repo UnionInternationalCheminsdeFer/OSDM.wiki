@@ -7,13 +7,17 @@ ancillaries and reservations before patching them to a bookedOffer.
 
 The reason for the need of a new endpoint is that the sales tool can put a
 booking on hold and continue working on the booking hours and maybe days after
-the pre-booking was done. In that stage the initial `POST /offerSearch` response
+the pre-booking was done. In that stage the initial `POST /offers` response
 is no longer available for the sales tool where the list of ancillaries and
 reservation possibilities was returned from the beginning.
 
-It is probably possible to rerun a new POST /offerSearch to get a new actual
+It is probably possible to rerun a new `POST /offers` to get a new actual
 list, but if the transport is sold out at this stage, no admission is offered
 and with that, no ancillaries/reservations are available as well.
+
+#### Additional improvement (from meeting 28/10/2022)
+In the discussion of the feature, we identified an additional important improvement in the possibility for adding offers into an already (pre)booked booking. 
+From an API spec standpoint, we want to introduce this by adding the offer-related properties of the POST /bookings verb in the PATCH /booking.
 
 ### Owner
 
@@ -22,8 +26,9 @@ and with that, no ancillaries/reservations are available as well.
 
 ### Business Value
 
-Ability of a sales tool to add reservations/ancillaries to a booking in
+* Ability of a sales tool to add reservations/ancillaries to a booking in
 hindsight.
+* (added 28/10/2022): Ability to add a new offer to a booking in hindsight
 
 ### Business Outcomes
 

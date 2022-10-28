@@ -2,46 +2,36 @@
 
 ### Description
 
-Status changes need to be historized because...
+Status changes need to be historized because the distributor needs to provide in the back office file the date time of operation such as fulfilment, refund etc...
 
 ### Owner
 
-- Frédéric Koffi
-- ...
+- Koffi Konan
+
 
 ### Business Value
 
-For *customers*
+For *distributors*
 
-who *do something*
+who *need to provide accurate accounting information via back office feed to travel sellers*
+who *need to investigate the changes that occurred to a given booking*.
 
-the *solution*
-
-is a *something – the ‘how’*
-
-that *provides this value*
-
-unlike *competitor, current solution or non-existing solution*
-
-our solution *does something better — the ‘why’*.
+The booking history will provide the timestamp of a given operation on the booking.
 
 ### Business Outcomes
 
-*The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
-
-To do
+Existing back office processes will continue to process back office feed without errors.
+Distributors will have access to the booking history.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
+*NA*
 
 To do
 
 ### Nonfunctional Requirements
 
-*Nonfunctional requirements (NFRs) associated with the epic.*
-
-To do
+*NA*
 
 ### Specification Effort
 

@@ -4,9 +4,9 @@
 
 To align with the new official TAP-TSI glossary, the following changes are needed:
 
-- OSDM-Allocator is kept but the description will be extended to say that this corresponds to the TAP-TSI distributor and issuer roles
-- OSDM-Ticket Vendor --> Retailer (ERA plans to use the term Ticket vendor in a more generic term similar to railway undertaking and not as a role name)
-- OSDM-Distributor --> Retailer
+- **OSDM-Ticket Vendor** --> **Retailer** 
+- **OSDM-Distributor** --> **Retailer**
+- **OSDM-Allocator** --> **Distributor**
 - The following roles keep their names but we need to copy the TAP-TSI definitions (which are almost identical to ours):
   - Carrier
   - Passenger
