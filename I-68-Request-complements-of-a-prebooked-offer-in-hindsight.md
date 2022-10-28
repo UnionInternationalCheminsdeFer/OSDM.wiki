@@ -26,9 +26,9 @@ From an API spec standpoint, we want to introduce this by adding the offer-relat
 
 ### Business Value
 
-Ability of a sales tool to add reservations/ancillaries to a booking in
+* Ability of a sales tool to add reservations/ancillaries to a booking in
 hindsight.
-(added 28/10/2022): Ability to add a new offer to a booking in hindsight
+* (added 28/10/2022): Ability to add a new offer to a booking in hindsight
 
 ### Business Outcomes
 
