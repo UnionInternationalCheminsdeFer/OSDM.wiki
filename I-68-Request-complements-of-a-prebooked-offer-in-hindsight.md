@@ -15,6 +15,10 @@ It is probably possible to rerun a new `POST /offers` to get a new actual
 list, but if the transport is sold out at this stage, no admission is offered
 and with that, no ancillaries/reservations are available as well.
 
+#### Additional improvement (from meeting 28/10/2022)
+In the discussion of the feature, we identified an additional important improvement in the possibility for adding offers into an already (pre)booked booking. 
+From an API spec standpoint, we want to introduce this by adding the offer-related properties of the POST /bookings verb in the PATCH /booking.
+
 ### Owner
 
 - Linus Johannson (turnit)
@@ -24,6 +28,7 @@ and with that, no ancillaries/reservations are available as well.
 
 Ability of a sales tool to add reservations/ancillaries to a booking in
 hindsight.
+(added 28/10/2022): Ability to add a new offer to a booking in hindsight
 
 ### Business Outcomes
 
