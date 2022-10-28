@@ -9,6 +9,9 @@ Based on RC04
 - POST offers-collection accepts ExchangeOfferCollectionRequest when new offers are requested? And returns ExchangeOffer and not just Offer?
 - same for GET offers/ID ?
 
+*Decisions*
+- rename POST `/offer-collections` to POST `/offers` and POST `/exchangeOffer-collections` to POST `/exchangeOffers`
+- delete GET `offers`and GET `exchangeOffers`
 
 
 ## 2022-10-21 Meeting
