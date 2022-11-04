@@ -3,6 +3,44 @@
 - Address feedback on OSDM 2.0.0 release
 - Work on improvements for Swedish market
 
+**Improvement to be able to add not-yet-booked optional items to a pre-booking:**
+
+- need a GET unbooked-offers, i.e. GET /bookings/{bookingId}/bookedOffer/{bookedOfferId}/unbooked-options
+- need to be able to add reservations and ancilliaries, i.e. POST /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations and ../ancilliaries
+
+Input for the POST would be similar to the patch request (i.e. BookedOfferReservationPatchRequest / BookedOfferAncilliaryPatchRequest, but with the addition of the id of the item to be added, i.e.
+
+BookedOfferReservationPostRequest:
+   reservation-id: string
+   ...
+
+The flow would be:
+- POST the original booking, selecting some of the optional items while we do this
+- GET unbooked-offers
+- POST reservations
+- POST ancillaries
+- confirm/fulfill the booking
+
+**Shopping Cart Functionality within pre-booking**
+
+- need to be able to add offers to a pre-booking
+- need to be able to remove offers from a pre-booking
+
+Note: adding something to a confirmed/fulfilled booking is, while also desirable, another topic and shall be discussed a another time
+
+To add: POST /bookings/{booking-id}/offers, with the following payload:
+
+BookingPostOffersRequest:
+- array of offers (mandatory)
+- array of passengers (optional)
+- array of promoCodes (Optional)
+
+Response: same as for POST /booking, i.e. the usual array of Warnings and the resulting booking
+
+To remove: DELETE /bookings/{booking-id}/bookedOffer/{booked-offer-id}
+
+Note: "bookedOffer" should really, really be "bookedOffers" but that would be a breaking change.
+
 ## 2022-10-28 Meeting
 
 [OSDM v2.0 RC04](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC04)
