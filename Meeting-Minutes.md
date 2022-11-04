@@ -35,11 +35,13 @@ BookingPostOffersRequest:
 - array of passengers (optional)
 - array of promoCodes (Optional)
 
-Response: same as for POST /booking, i.e. the usual array of Warnings and the resulting booking
+Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
 
 To remove: DELETE /bookings/{booking-id}/bookedOffer/{booked-offer-id}
 
-Note: "bookedOffer" should really, really be "bookedOffers" but that would be a breaking change.
+Note: we're not implementing a complete shopping cart function, as there are enough standards out there which specifiy these, e.g. (https://www.tmforum.org/resources/specification/tmf663-shopping-cart-api-rest-specification-r17-0-1)
+
+Note: "bookedOffer" should really, really be "bookedOffers" but that would be a breaking change. See new improvement I-666 for a wishlist of such changes.
 
 ## 2022-10-28 Meeting
 
