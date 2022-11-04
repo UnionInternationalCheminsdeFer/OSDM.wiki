@@ -41,6 +41,8 @@
 
 ### Enablers
 
+[I-666 Wishlist for breaking changes](I 666 Wishlist of breaking changes)
+
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
 
