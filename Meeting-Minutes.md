@@ -1,3 +1,8 @@
+## 2022-11-04 Meeting
+
+- Address feedback on OSDM 2.0.0 release
+- Work on improvements for Swedish market
+
 ## 2022-10-28 Meeting
 
 [OSDM v2.0 RC04](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.0-RC04)
