@@ -10,7 +10,7 @@
 
 Input for the POST would be similar to the patch request (i.e. `BookedOfferReservationPatchRequest` / `BookedOfferAncilliaryPatchRequest`, but with the addition of the id of the item to be added, i.e.
 
-```
+```yaml
 BookedOfferReservationPostRequest:
    reservation-id: string
    ...
