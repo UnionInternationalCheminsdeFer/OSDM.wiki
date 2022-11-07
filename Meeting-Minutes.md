@@ -5,14 +5,16 @@
 
 **Improvement to be able to add not-yet-booked optional items to a pre-booking:**
 
-- need a GET unbooked-offers, i.e. GET /bookings/{bookingId}/bookedOffer/{bookedOfferId}/unbooked-options
-- need to be able to add reservations and ancilliaries, i.e. POST /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations and ../ancilliaries
+- need a GET unbooked-offers, i.e. `GET /bookings/{bookingId}/bookedOffer/{bookedOfferId}/unbooked-options`
+- need to be able to add reservations and ancilliaries, i.e. `POST /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations` and `../ancilliaries`
 
-Input for the POST would be similar to the patch request (i.e. BookedOfferReservationPatchRequest / BookedOfferAncilliaryPatchRequest, but with the addition of the id of the item to be added, i.e.
+Input for the POST would be similar to the patch request (i.e. `BookedOfferReservationPatchRequest` / `BookedOfferAncilliaryPatchRequest`, but with the addition of the id of the item to be added, i.e.
 
+```
 BookedOfferReservationPostRequest:
    reservation-id: string
    ...
+```
 
 The flow would be:
 - POST the original booking, selecting some of the optional items while we do this
@@ -28,7 +30,7 @@ The flow would be:
 
 Note: adding something to a confirmed/fulfilled booking is, while also desirable, another topic and shall be discussed a another time
 
-To add: POST /bookings/{booking-id}/offers, with the following payload:
+To add: `POST /bookings/{booking-id}/offers`, with the following payload:
 
 BookingPostOffersRequest:
 - array of offers (mandatory)
@@ -37,7 +39,7 @@ BookingPostOffersRequest:
 
 Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
 
-To remove: DELETE /bookings/{booking-id}/bookedOffer/{booked-offer-id}
+To remove: `DELETE /bookings/{booking-id}/bookedOffer/{booked-offer-id}`
 
 Note: we're not implementing a complete shopping cart function, as there are enough standards out there which specifiy these, e.g. (https://www.tmforum.org/resources/specification/tmf663-shopping-cart-api-rest-specification-r17-0-1)
 
