@@ -1,3 +1,9 @@
+## 2022-11-11 Meeting
+
+- Review proposed modelling
+- Is there a business need for `bookedOffers`
+  - Assumption: yes, there is. For discussion, see I-71.
+
 ## 2022-11-04 Meeting
 
 - Address feedback on OSDM 2.0.0 release
@@ -5,10 +11,10 @@
 
 **Improvement to be able to add not-yet-booked optional items to a pre-booking:**
 
-- need a GET unbooked-offers, i.e. `GET /bookings/{bookingId}/bookedOffer/{bookedOfferId}/unbooked-options`
-- need to be able to add reservations and ancilliaries, i.e. `POST /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations` and `../ancilliaries`
+- need a GET unbooked-offers, i.e. `GET /bookings/{bookingId}/bookedOffer/{bookedOfferId}/unbookedOffers`
+- need to be able to add reservations and ancillaries, i.e. `POST /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations` and `../ancillaries`
 
-Input for the POST would be similar to the patch request (i.e. `BookedOfferReservationPatchRequest` / `BookedOfferAncilliaryPatchRequest`, but with the addition of the id of the item to be added, i.e.
+Input for the POST would be similar to the patch request (i.e. `BookedOfferReservationPatchRequest` / `BookedOfferAncillaryPatchRequest`, but with the addition of the id of the item to be added, i.e.
 
 ```yaml
 BookedOfferReservationPostRequest:
@@ -17,6 +23,7 @@ BookedOfferReservationPostRequest:
 ```
 
 The flow would be:
+
 - POST the original booking, selecting some of the optional items while we do this
 - GET unbooked-offers
 - POST reservations
@@ -30,14 +37,15 @@ The flow would be:
 
 Note: adding something to a confirmed/fulfilled booking is, while also desirable, another topic and shall be discussed a another time
 
-To add: `POST /bookings/{booking-id}/offers`, with the following payload:
+To add: `POST /bookings/{booking-id}/bookedOffer`, with the following payload:
 
 BookingPostOffersRequest:
+
 - array of offers (mandatory)
 - array of passengers (optional)
 - array of promoCodes (Optional)
 
-Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
+Response: same as for `POST /booking`, i.e. the usual array of warnings and the resulting booking
 
 To remove: `DELETE /bookings/{booking-id}/bookedOffer/{booked-offer-id}`
 

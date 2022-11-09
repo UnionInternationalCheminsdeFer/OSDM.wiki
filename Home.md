@@ -21,4 +21,4 @@ The following increments are planned:
 - `PI-4` (14.02.2022): delivered in V.1.4
 - `PI-5` (26.06.2022): OSDM v.1.5 was never released
 - `PI-6` (28.10.2022): delivered in V.2.0
-- `PI-7` (24.02.2023): scoped, specification work on going
+- `PI-7` (10.02.2023): scoped, specification work on going
