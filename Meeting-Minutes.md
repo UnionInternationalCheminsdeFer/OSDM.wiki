@@ -4,7 +4,7 @@
   - OfferCollectionRequest.tripIds is now nullable
   - TripCoverage.coveredLegIds is now nullable
   - Changes data type of Longitude and Latitude from float to double. This solves precision issues and ensures compatibility with Java's Bean Validation mechanism
-- Minor changes to some comments
+  - Minor changes to some comments
   - fixed typos:
     - `/BookedOfferAncillaryPatchRequest`
     - `cancelFulfillmentsOffer:`
