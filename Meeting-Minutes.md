@@ -1440,7 +1440,8 @@ the trip (with a clear distinction) => Subject to a future fix
 
 - OSDM for Buses, Josef prepares a deep dive
 
-> Todo: add slide
+[Bileto: Buses in OSDM](Bileto-Presentation-2022-01-28-OSDM-Tech-Call-Buses-in-OSDM.pdf)
+
 
 - Review the `TripSpecification`
 
