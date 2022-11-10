@@ -1,7 +1,7 @@
 ## 2022-11-11 Meeting
 
-- Review proposed modelling:
-  - lorem
+- Review proposed modelling of OSDM v.2.1 
+  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre
   - How to group operations on `bookedOffer`?
   - Do we allow to pass in `passengerSpecifications` in `POST /bookings/{bookingId}/bookedOffer/`
 - Is there a business need for `bookedOffers`
