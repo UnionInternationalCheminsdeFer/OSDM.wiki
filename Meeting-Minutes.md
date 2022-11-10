@@ -39,7 +39,7 @@ Note: adding something to a confirmed/fulfilled booking is, while also desirable
 
 To add: `POST /bookings/{booking-id}/bookedOffer`, with the following payload:
 
-BookingPostOffersRequest:
+`BookingPostOffersRequest`:
 
 - array of offers (mandatory)
 - array of passengers (optional)
