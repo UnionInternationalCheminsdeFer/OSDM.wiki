@@ -1,6 +1,9 @@
 ## 2022-11-11 Meeting
 
-- Review proposed modelling
+- Review proposed modelling:
+  - lorem
+  - How to group operations on `bookedOffer`?
+  - Do we allow to pass in `passengerSpecifications` in `POST /bookings/{bookingId}/bookedOffer/`
 - Is there a business need for `bookedOffers`
   - Assumption: yes, there is. For discussion, see I-71.
 
