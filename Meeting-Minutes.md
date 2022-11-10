@@ -6,8 +6,9 @@
   - Changes data type of Longitude and Latitude from float to double. This solves precision issues and ensures compatibility with Java's Bean Validation mechanism
   - Minor changes to some comments
   - fixed typos:
-    - `/BookedOfferAncillaryPatchRequest`
+    - `BookedOfferAncillaryPatchRequest`
     - `cancelFulfillmentsOffer:`
+  - add `bookedOffer` to `BookedOfferAncillaryPatchResponse`
 - Review proposed modelling of OSDM v.2.1 
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre
   - How to group operations on `bookedOffer`?
