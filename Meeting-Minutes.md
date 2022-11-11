@@ -16,6 +16,13 @@
 - Is there a business need for `bookedOffers`
   - Assumption: yes, there is. For discussion, see I-71.
 
+>
+> *Decision*: 
+> intermediary release 2.1.0 end of November for Swedish Market:
+> - I-68
+> - I-70
+> - `bookedOffer` --> `bookedOffers`
+
 ## 2022-11-04 Meeting
 
 - Address feedback on OSDM 2.0.0 release
