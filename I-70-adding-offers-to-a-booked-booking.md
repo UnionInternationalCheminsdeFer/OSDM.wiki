@@ -6,8 +6,9 @@ Need to add offers to a booking with booked offers. For a retailer to use the bo
 
 ### Owner
 
-- Business Owner 1
-- ...
+- SJ
+- samtrafiken
+- turnit
 
 ### Business Value
 
