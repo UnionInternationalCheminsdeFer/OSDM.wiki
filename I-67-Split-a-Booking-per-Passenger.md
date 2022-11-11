@@ -6,8 +6,8 @@ One sentence that expresses the improvement.
 
 ### Owner
 
-- Business Owner 1
-- ...
+- samtrafiken
+- Sqills
 
 ### Business Value
 
@@ -43,6 +43,13 @@ _Nonfunctional requirements (NFRs) associated with the epic._
 
 To do
 
-### Specification Effort
+### Initial Analysis
 
-_To estimate by technical experts_
+#### Pre-Conditions
+  - BookingPartStatus: pre-booked (SJ) / booked (GDS)
+  - Individual offer mode helps by producing individual prices and fulfillment
+  - All parties need involved need to support the split operation 
+
+#### Business Rules
+ - Repricing is optional <-> splitting can be prohibited if price changes would occur
+ - Fee?
