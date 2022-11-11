@@ -50,7 +50,7 @@ To add: `POST /bookings/{booking-id}/bookedOffer` , with the following payload:
 BookingPostOffersRequest:
 
 - array of offers (mandatory)
-- array of passengers (optional)
+- array of `passengerSecifications` iff we want to add new passengers (To be clarified)
 - array of promoCodes (Optional)
 
 Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
