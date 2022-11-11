@@ -2,7 +2,7 @@
 
 ### Description
 
-Need to add offers to a booking with booked offers.
+Need to add offers to a booking with booked offers. For a retailer to use the booking as a lightweight basket.
 
 ### Owner
 
@@ -43,7 +43,14 @@ To do
 
 To do
 
-### Specification Effort
+### Initial Analysis
 
-*To estimate by technical experts*
+To add: `POST /bookings/{booking-id}/bookedOffer` , with the following payload:
 
+BookingPostOffersRequest:
+
+- array of offers (mandatory)
+- array of passengers (optional)
+- array of promoCodes (Optional)
+
+Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
