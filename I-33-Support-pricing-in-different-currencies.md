@@ -1,4 +1,3 @@
-
 ## I-33 Support Pricing in Different Currencies
 
 ### Description
@@ -11,6 +10,7 @@ Support pricing in currencies other than Euro.
 - Marek Andrzejewsk (PL)
 - XYZ (SJ)
 - Arriva (to be confirmed)
+- Josef Petrák (Bileto)
 
 ### Business Value
 
@@ -26,19 +26,19 @@ that *allows to price in a country's main currency.*
 
 unlike *a mono currency approach*
 
-our solution *allow the adoption of OSDM in non Euro countries*.
+our solution *allow the adoption of OSDM in non-Euro countries*.
 
 ### Business Outcomes
 
 *The measurable benefits that the business can anticipate if the epic hypothesis is proven to be correct.*
 
-Adoption of OSDM in countries with non Euro currencies, e.g. by Poland, Switzerland or USA.
+Adoption of OSDM in countries with non-Euro currencies, e.g., by Poland, Switzerland or USA.
 
 ### Leading Indicators
 
 *The early measures that will help predict the business outcome hypothesis.*
 
-An API's implementation supports non Euro prices.
+An API's implementation supports non-Euro prices.
 
 ### Nonfunctional Requirements
 
@@ -48,5 +48,5 @@ No specific requirements.
 
 ### Specification Effort: MEDIUM
 
-The support of non Euros needs clarification about the management of foreign exchange risks as well as
+The support of non-Euros needs clarification about the management of foreign exchange risks as well as
 reconciliation and billing processes.
