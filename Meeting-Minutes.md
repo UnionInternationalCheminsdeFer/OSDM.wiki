@@ -1,5 +1,5 @@
 ## 2022-11-11 Meeting
-- Released a v.2.0.1 version
+- Released a v.2.0.2 version
   - TripCoverage.coveredLegIds is now nullable
   - OfferCollectionRequest.tripIds is now nullable
   - TripCoverage.coveredLegIds is now nullable
