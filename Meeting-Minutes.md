@@ -1,3 +1,40 @@
+## 2022-11-18 Meeting
+
+- Bug in Get booked offer for a given booking: --> not usable in the curent version
+  
+  parameter for the id of the booked offer is missing 
+
+  --> Can we remove it?
+  --> do we need a get booked offer that returns all the context of the booked offer (+ trips + products + passengers)?
+
+  Decision: remove the endpoint and do it properly with the cart functionality improvement
+
+
+- Bug Fix on Products
+
+  Product got lost in Products:
+
+   --> add list of Products (sibling to trips) in post offer response (OfferCollectionResponse)
+   --> add list of Products (sibling to trips) in booked offers (Booking)
+
+
+- Discussion on PassengerType?
+
+  - option to use fulfillment parts depending on bilateral agreements
+    --> option to get fulfillment parts in the get fulfillment request
+
+  + extend available fulfillment media type by FULFILLMENT_PARTS  
+
+  + option to request different fulfillment media in the get fulfillment request including Fulfillment type and fulfillment media type
+
+  + option for named value list on the fulfillment parts
+
+  --> new Improvement to be added (Who? Josef, Ralf)
+
+- News from TAP-TSI
+
+
+
 ## 2022-11-11 Meeting
 - Released a v.2.0.2 version
   - TripCoverage.coveredLegIds is now nullable
