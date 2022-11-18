@@ -1,6 +1,7 @@
 ## 2022-11-25 Meeting
 
 - News from TAP-TSI
+- Proposal [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 
 
 ## 2022-11-18 Meeting
