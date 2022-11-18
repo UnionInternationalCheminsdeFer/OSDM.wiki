@@ -15,6 +15,7 @@
 - [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 
 ### Enablers PI-7
 
