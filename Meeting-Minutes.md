@@ -1,3 +1,8 @@
+## 2022-11-25 Meeting
+
+- News from TAP-TSI
+
+
 ## 2022-11-18 Meeting
 
 - Bug in Get booked offer for a given booking: --> not usable in the curent version
@@ -12,27 +17,26 @@
 
 - Bug Fix on Products
 
-  Product got lost in Products:
+  Product got lost in `Offer.products`:
 
-   --> add list of Products (sibling to trips) in post offer response (OfferCollectionResponse)
-   --> add list of Products (sibling to trips) in booked offers (Booking)
+   --> add list of Products (sibling to trips) in post offer response (`OfferCollectionResponse`)
+   --> add list of Products (sibling to trips) in booked offers (`Booking`)
 
 
 - Discussion on PassengerType?
 
-  - option to use fulfillment parts depending on bilateral agreements
-    --> option to get fulfillment parts in the get fulfillment request
+  - Product should be utilized to gather textual information to present on final distributed fulfillment.
 
-  + extend available fulfillment media type by FULFILLMENT_PARTS  
+  - `Offer` produces `FulfillmentDocument` nd `Fare` produces `FulFillmentPart`. Add option to use `Fulfillment.fulfillmentParts` depending on bilateral agreements
+    --> option to get fulfillment parts in the get fulfillment request for booked offer
 
-  + option to request different fulfillment media in the get fulfillment request including Fulfillment type and fulfillment media type
+  + extend available `FulfillmentMediaType` by `FULFILLMENT_PARTS` that disables fulfillment document generation and populates fulfillment parts instead.
 
-  + option for named value list on the fulfillment parts
+  + query string parameter to request different fulfillment media in the get fulfillment request including Fulfillment type and fulfillment media type; OSDM specification will hint that this may be whitelisted in the backend system based on Requestor or Application/Client ID associated with the JWT, HTTP 4xx series error code for forbidden fulfillment overrides.
 
-  --> new Improvement to be added (Who? Josef, Ralf)
+  + option for named value list on the fulfillment parts (e.g. for custom pairing code list values of a distributor)
 
-- News from TAP-TSI
-
+  --> new Improvement to be added (Josef - Bileto, Ralf - DB)
 
 
 ## 2022-11-11 Meeting
