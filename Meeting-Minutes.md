@@ -1,6 +1,13 @@
 ## 2022-11-25 Meeting
 
 - News from TAP-TSI
+- A long time ago we discussed different code lists for locations and found that there is a need for at least:
+  * UIC location codes (urn:uic:stn)
+  * UIC reservation codes
+  * Proprietary codes for a specific system
+
+  Many of the existing reservation systems use UIC reservation codes when exchanging reservation messages using IRS 90918-1 messages today. It would therefore be beneficial for us to be able to use UIC reservation codes in OSDM as well. 
+
 - Proposal [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 
 
