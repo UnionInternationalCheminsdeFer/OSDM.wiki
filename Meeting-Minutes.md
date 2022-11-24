@@ -1,5 +1,8 @@
 ## 2022-11-25 Meeting
-
+- Updated version [OSDM v2.0.3](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.3):
+  - Adresses points decided in meeting last week:
+    - remove `GET /bookings/{id}/bookedOffer`
+    - add `products` to `OfferCollectionResponse` and `Booking`
 - News from TAP-TSI
 - A long time ago we discussed different code lists for locations and found that there is a need for at least:
   * UIC location codes (urn:uic:stn)
