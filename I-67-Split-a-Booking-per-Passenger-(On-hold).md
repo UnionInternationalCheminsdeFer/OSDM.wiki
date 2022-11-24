@@ -1,13 +1,13 @@
 ## I-67: Split a Booking per Passenger
 
 ### Description
+This is an improvement related to the way travel agencies are working in SilverRails current sales application. Samtrafiken and Silverrail had some meetings and agreed that we probably not need this improvement in the OSDM standard. We put this improvement on hold for now and it is not necessary for PI-7.
 
-One sentence that expresses the improvement.
 
 ### Owner
 
-- samtrafiken
-- Sqills
+- samtrafiken (Sverker)
+- Silverrail
 
 ### Business Value
 
