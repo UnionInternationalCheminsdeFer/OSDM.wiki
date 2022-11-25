@@ -5,7 +5,7 @@
     - add `products` to `OfferCollectionResponse` and `Booking`
 - News from Bileto: OSDM at bus exhibition CZECHBUS
 
-> https://www.bileto.com/files/leaflet-czechbus-2022-bileto-osdm-en.pdf
+> https://www.bileto.com/en/blog/bileto-exhibited-osdm-capability-at-czechbus-2022 (English leaftlet included)
 
 - News from TAP-TSI
 - A long time ago we discussed different code lists for locations and found that there is a need for at least:
