@@ -12,7 +12,22 @@
 
   Many of the existing reservation systems use UIC reservation codes when exchanging reservation messages using IRS 90918-1 messages today. It would therefore be beneficial for us to be able to use UIC reservation codes in OSDM as well. 
 
+  > As UIC location codes replaces UIC reservation codes, the UIC reservation codes are deprecated and thus should not be officially supported.
+
 - Proposal [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
+
+  > Need to structure the information in the offerpart.
+
+- Questions from DB
+  - How do I know whether graphical seat reservation is supported or not for a given offer?
+
+  > Information is available on fare `graphicalReservation`, needs to be exposed on the offer side. --> Ralf makes improvement
+
+  - How do I know how to refund (on voucher or on credit card)? 
+
+  > Add information to conditions. --> Ralf make improvement
+  
+  
 
 
 ## 2022-11-18 Meeting
