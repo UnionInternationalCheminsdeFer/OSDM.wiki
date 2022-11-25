@@ -25,10 +25,14 @@
   - How do I know whether graphical seat reservation is supported or not for a given offer?
 
   > Information is available on fare `graphicalReservation`, needs to be exposed on the offer side. --> Ralf makes improvement
+  
+  Ralf: when preparing the improvement, i noticed that the relevant structure is already present in the ReservationOfferPart. Sorry for the confusion.
 
   - How do I know how to refund (on voucher or on credit card)? 
 
-  > Add information to conditions. --> Ralf make improvement
+  > Add information to conditions. --> Ralf make improvement 
+
+  Ralf: done, see [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods).
 
   - How should an offer for a collective ticketing look like?
 
