@@ -4,6 +4,9 @@
     - remove `GET /bookings/{id}/bookedOffer`
     - add `products` to `OfferCollectionResponse` and `Booking`
 - News from Bileto: OSDM at bus exhibition CZECHBUS
+
+> https://www.bileto.com/files/leaflet-czechbus-2022-bileto-osdm-en.pdf
+
 - News from TAP-TSI
 - A long time ago we discussed different code lists for locations and found that there is a need for at least:
   * UIC location codes (urn:uic:stn)
