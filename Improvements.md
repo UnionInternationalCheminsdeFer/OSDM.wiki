@@ -39,10 +39,11 @@
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
+- [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
 
 ### Enablers
 
-- [I 666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
+- [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
 
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
