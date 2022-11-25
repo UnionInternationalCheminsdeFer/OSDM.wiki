@@ -26,8 +26,10 @@
   - How do I know how to refund (on voucher or on credit card)? 
 
   > Add information to conditions. --> Ralf make improvement
-  
-  
+
+  - How should an offer for a collective ticketing look like?
+
+  > Ralf add picture here.  
 
 
 ## 2022-11-18 Meeting
