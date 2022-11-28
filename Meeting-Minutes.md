@@ -34,9 +34,16 @@
 
   Ralf: done, see [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods).
 
-  - How should an offer for a collective ticketing look like?
+  - How should an offer for a individual ticketing look like?
 
-  > Ralf add picture here.  
+  ![OfferCollectionResponse for individual ticketing](https://user-images.githubusercontent.com/69343965/204225743-df1c8fc8-9908-47af-86ad-b70f6ea1c766.png)
+
+  Note that there are variations for the ReservationOfferParts:
+  - there could be a separate ReservationOfferPart for each passenger and each leg
+  - there could be a common ReservationOfferPart for all passengers for each leg
+  - there could be a separate ReservationOfferPart for each passenger, but for multiple legs
+  - and there could be a common ReservationOfferPart for all passengers, but for multiple legs (i.e. one ReservationOfferPart covering everything in this offer)
+
 
 
 ## 2022-11-18 Meeting
