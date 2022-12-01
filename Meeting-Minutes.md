@@ -1,3 +1,27 @@
+## 2022-12-02 Meeting
+
+- Address feedback by Linus
+  - GET [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers)
+    Maybe we shall have a slimmer more tailored offer in `AdditionalOfferCollectionResponse`. `AdmissionOfferParts`, fees and fares are not in scope. But it works with your suggestion.
+
+  - POST [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
+    We have an array of PlaceSelections with reservationIds in the payload at the same time as we have a reservationId as a parameter. I don’t think reservationId shall be a parameter and we can use the reservationId in the pay-load.
+    The result is a `bookedOffer`. It is not self-contained in the meaning passengers, products and trips are not there ☹. I think we need them as well. 
+    Is the response a BookingResponse? Clients will probably run GET /booking anyway.
+  - Do we really need `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}`. I think POST replace it.
+  - POST [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
+    We have `ancillaryOfferId` in the payload at the same time as we have ancillaryId as a parameter. I don’t think ancillaryId shall be a parameter.
+    The result is a bookedOffer. It is not self-contained in the meaning passengers, products and trips are not there ☹. I think we need them as well. Is the response a BookingResponse?
+  - Do we really need `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}`. I think POST replace it.
+
+  - `POST /bookings/{bookingId}/bookedOffer`
+    The result is a bookedOffer. It is not self-contained in the meaning passengers, products and trips are not there ☹. I think we need them as well. 
+    Is the response a BookingResponse?
+
+  Add the plural s on bookedOffer since this are new endpoints.
+
+  We still miss the DELETE /bookings/{bookingId}/bookedOffer/{bookedOfferId} endpoint to remove a pre-booked offer from a booking before confirmation.
+
 ## 2022-11-25 Meeting
 - Updated version [OSDM v2.0.3](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.3):
   - Adresses points decided in meeting last week:
