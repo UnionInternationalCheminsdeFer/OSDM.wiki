@@ -1,6 +1,10 @@
+## 2022-12-09 Meeting
+
+- Where to bundle `/bookings/{bookingId}/bookedOffers/*`?
+
 ## 2022-12-02 Meeting
 
-- Address feedback by Linus
+- Address feedback by Linus for 2.1.pre:
 
   - GET
     [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers)
@@ -43,8 +47,16 @@
   - We still miss the `DELETE /bookings/{bookingId}/bookedOffer/{bookedOfferId}`
     endpoint to remove a pre-booked offer from a booking before confirmation.
 
-  - We need to add externalRef in the tripSummary in the response for
-    `POST /bookings-search`.
+  - We need to add externalRef in the tripSummary in the response for `POST /bookings-search`.
+
+> Decisions:
+> - remove `PATCH /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries/ancillaryId` and `../reservations/reservationId`
+> - fix `POST /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries` and `../reservations`  
+> - add `DELETE /bookings/{bookingId}/bookedOffers/{offerId}`
+> - rename `bookedOffer` to `bookedOffers`
+> - improve booking search:
+>   - add `externalRefs` to `TripSummary`
+>   - add `BookedOfferSummary` and `BookingPartSummary`  
 
 ## 2022-11-25 Meeting
 
