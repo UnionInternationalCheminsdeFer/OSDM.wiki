@@ -1,6 +1,11 @@
 ## 2022-12-09 Meeting
 
-- Where to bundle `/bookings/{bookingId}/bookedOffers/*`?
+- Address feedback by Linus for 2.1.pre:
+  - We have gone into one unexpected problem with the GET [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers) response. The reservations and ancillaries have references to productId’s, but the product list is not provided in the response ☹.
+
+    We need a product description to show the end user when selecting reservations/ancillaries. We can probably not relay on the summary. This problem happened when we moved product outside the offer. The offer is not self-contained anymore.
+- Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of *BookingPart* or as part of *Booking*?
+ 
 
 ## 2022-12-02 Meeting
 
