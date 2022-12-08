@@ -17,9 +17,9 @@
   - Support different levels of certification
 
     - Mandatory, i.e. **basic** certification
-    - Functional extensions to the the basic set
+    - Functional extensions to the basic set
 
-  - The party wanting be certified should be able to run the process py its own
+  - The party wanting be certified should be able to run the process by its own
     prior to the submitting it to the offical certification process.
 
   - Provide a means to show the results of the test run.
