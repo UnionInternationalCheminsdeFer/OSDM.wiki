@@ -35,7 +35,7 @@
   - Provided by OSDM tech group to solution provider
     - OSDM API
     - Test variations needed
-    - Supoort
+    - Support
 
 ## 2021-12-10 Metting Minutes
 
