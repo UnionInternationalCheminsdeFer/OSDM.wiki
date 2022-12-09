@@ -13,6 +13,8 @@
 
 **To be consistent, within the Booking object, the products list should also be moved from the Booking object level into the BookedOffer object.**
 
+Note: the Product object itself does not say what kind of product this is. This may be a problem in the future, when consumers of the interface retrieve all the products a provider offers (GET /products) and try to build an offline "catalog" of the non-trip related products.
+
 - Koffi & al.: Booking History feature
 
 - Question by Andreas:
