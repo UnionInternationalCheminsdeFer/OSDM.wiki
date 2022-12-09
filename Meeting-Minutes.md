@@ -9,6 +9,8 @@
     
     For me it is more and more obvious to have the product in the offer to be more self-contained. An offer must have a product but not bind to a traveller or a person. Yes, we lose some band with, but is that so critical?
 
+- Koffi & al.: Booking History feature
+
 - Question by Andreas:
   - Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of *BookingPart* or as part of *Booking*?
  
