@@ -29,6 +29,16 @@ Proposal by Koffi:
 Response by the meeting: neither, put them under a new heading "BookedOffers".
 
 Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bookingId}/bookedOffers/{bookedOfferId} to retrieve an individual bookedOffer.
+
+- Questions by Ralf:
+
+  - What should be put into BookingRequest.offers.passengerRefs? The PassengerSpecification currently doesn't contain an appropriate "local id" field.
+  - Response: the PassengerSpecification object needs an "localId" field which can be referenced in the offers for being put into the booking.
+  - Also, on the OfferRequest/Response, the AnonymousPassengerSpecification also needs a localId field for referencing from the returned offers. This would only be filed on response.
+
+  - how to actually book an ExchangeOffer - response: do a PATCH /bookings/{bookingid} and put it into the exchangeOffers field there. The next step is to GET the exchangeOperations and to PATCH (confirm) it.
+
+  - The proposal is to make the flow more clearly by adding a POST /booking/{bookingid}/exchangeOperations endpoint which will have the functionality of the PATCH /booking with exchange offers.
  
 
 ## 2022-12-02 Meeting
