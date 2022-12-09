@@ -55,6 +55,12 @@ Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bo
 
   - documentation of Trip.id says "unique within the trip", which is obviously wrong, it needs to say "unique for the trip".
 
+Information: Rainer has created an issue to add a GET /version endpoint
+
+Suggestion: update the list of participants of the original meeting (i.e. remove people no longer participating, add new regualars).
+
+Also, add a link to the meeting at the beginning of the meeting minutes.
+
 ## 2022-12-02 Meeting
 
 - Address feedback by Linus for 2.1.pre:
