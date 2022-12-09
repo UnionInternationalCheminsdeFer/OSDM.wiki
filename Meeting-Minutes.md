@@ -42,6 +42,19 @@ Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bo
 
 - Question by Koffi: how do we change seats? This could be done by PATCHing the /booking and giving a new place selection. Should the new seats have a different price, the provider will return an error and the exchange flow would have to be used.
 
+- Questions by Klaus:
+
+  - what is, in the TripSearchCriteria.TripParameters, the semantics of numberOfResults, numberOfResultsBefore, numberOfResultsAfter
+    - this is a kind of "window" over the timestamp, it can be requested (with ...Before) to also get the train at 10:59 when the search was for 11:00.
+
+  - in TripSummary (on Trip search responses), origin should be mandatory and distance should be optional (now it is the other way around).
+
+  - in Trip.TripLeg.TimedLeg.DatedJourney, the details on the train (e.g. is reservation required, reservation for bikes required, sleeper cars available, restaurant car available etc.) are missing. We need to add a structure (similar to the coveredSection structure) with MERITs attribute lists.
+
+  - productCategory within the same structure references to service brands.
+
+  - documentation of Trip.id says "unique within the trip", which is obviously wrong, it needs to say "unique for the trip".
+
 ## 2022-12-02 Meeting
 
 - Address feedback by Linus for 2.1.pre:
