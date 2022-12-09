@@ -57,7 +57,7 @@ Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bo
 
 Information: Rainer has created an issue to add a GET /version endpoint
 
-Suggestion: update the list of participants of the original meeting (i.e. remove people no longer participating, add new regualars).
+Suggestion: update the list of participants of the original meeting (i.e. remove people no longer participating, add new regualars, kind of new-years-cleaning).
 
 Also, add a link to the meeting at the beginning of the meeting minutes.
 
