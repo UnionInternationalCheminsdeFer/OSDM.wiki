@@ -9,8 +9,7 @@
     
     For me it is more and more obvious to have the product in the offer to be more self-contained. An offer must have a product but not bind to a traveller or a person. Yes, we lose some band with, but is that so critical?
 
-**Conclusion: In order to avoid having to add a products list to all of the different response objects which could contain an offer, we decided to add the list of products to the Offer object, i.e. Offer now contains a products attribute which is an array of Product objects.**
-
+**Conclusion: In order to avoid having to add a products list to all of the different response objects which could contain an offer, we decided to add the list of products to the Offer object, i.e. Offer now contains a products attribute which is an array of Product objects. Also, any response objects (e.g. OfferCollectionResponse) which now have the product list beside the offer list should have the product list removed as it is redundant.**
 
 - Koffi & al.: Booking History feature
 
