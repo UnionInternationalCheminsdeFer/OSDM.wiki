@@ -11,6 +11,8 @@
 
 **Conclusion: In order to avoid having to add a products list to all of the different response objects which could contain an offer, we decided to add the list of products to the Offer object, i.e. Offer now contains a products attribute which is an array of Product objects. Also, any response objects (e.g. OfferCollectionResponse) which now have the product list beside the offer list should have the product list removed as it is redundant.**
 
+**To be consistent, within the Booking object, the products list should also be moved from the Booking object level into the BookedOffer object.**
+
 - Koffi & al.: Booking History feature
 
 - Question by Andreas:
