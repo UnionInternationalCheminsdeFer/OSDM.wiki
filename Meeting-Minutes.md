@@ -39,7 +39,8 @@ Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bo
   - how to actually book an ExchangeOffer - response: do a PATCH /bookings/{bookingid} and put it into the exchangeOffers field there. The next step is to GET the exchangeOperations and to PATCH (confirm) it.
 
   - The proposal is to make the flow more clearly by adding a POST /booking/{bookingid}/exchangeOperations endpoint which will have the functionality of the PATCH /booking with exchange offers.
- 
+
+- Question by Koffi: how do we change seats? This could be done by PATCHing the /booking and giving a new place selection. Should the new seats have a different price, the provider will return an error and the exchange flow would have to be used.
 
 ## 2022-12-02 Meeting
 
