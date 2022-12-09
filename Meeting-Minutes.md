@@ -17,6 +17,12 @@ Note: the Product object itself does not say what kind of product this is. This 
 
 - Koffi & al.: Booking History feature
 
+Proposal by Koffi:
+
+- add a new endpoint GET /bookings/{id}/history, returns a list of modification events 
+- add created/confirmed timestamps to the after sales offers within a booking (e.g. refund, exchange etc.)
+- Koffi will create a pull request
+
 - Question by Andreas:
   - Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of *BookingPart* or as part of *Booking*?
  
