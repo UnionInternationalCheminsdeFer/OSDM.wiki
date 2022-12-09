@@ -25,6 +25,10 @@ Proposal by Koffi:
 
 - Question by Andreas:
   - Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of *BookingPart* or as part of *Booking*?
+
+Response by the meeting: neither, put them under a new heading "BookedOffers".
+
+Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bookingId}/bookedOffers/{bookedOfferId} to retrieve an individual bookedOffer.
  
 
 ## 2022-12-02 Meeting
