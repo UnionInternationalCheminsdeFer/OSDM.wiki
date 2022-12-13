@@ -1,121 +1,177 @@
+## 2022-16-08 Meeting
+
+Review latest version.
+
 ## 2022-12-09 Meeting
 
-- Address feedback by Linus for 2.1.pre:
-  - We have gone into one unexpected problem with the GET [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers) response. The reservations and ancillaries have references to productId’s, but the product list is not provided in the response ☹.
+Address feedback by Linus for 2.1.pre:
 
-    We need a product description to show the end user when selecting reservations/ancillaries. We can probably not relay on the summary. This problem happened when we moved product outside the offer. The offer is not self-contained anymore.
+- We have gone into one unexpected problem with the GET
+  [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers)
+  response. The reservations and ancillaries have references to productId’s, but
+  the product list is not provided in the response ☹.
 
-  - Another place where we have the product problem is POST [/exchange-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/createExchangeOffersCollection). Here offers possible to exchange to are returned, but there is no way to describe for the end-user what the offer is since the product description and other product elements are missing in the response.
-    
-    For me it is more and more obvious to have the product in the offer to be more self-contained. An offer must have a product but not bind to a traveller or a person. Yes, we lose some band with, but is that so critical?
+  We need a product description to show the end user when selecting
+  reservations/ancillaries. We can probably not relay on the summary. This
+  problem happened when we moved product outside the offer. The offer is not
+  self-contained anymore.
 
-**Conclusion: In order to avoid having to add a products list to all of the different response objects which could contain an offer, we decided to add the list of products to the Offer object, i.e. Offer now contains a products attribute which is an array of Product objects. Also, any response objects (e.g. OfferCollectionResponse) which now have the product list beside the offer list should have the product list removed as it is redundant.**
+- Another place where we have the product problem is POST
+  [/exchange-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/createExchangeOffersCollection).
+  Here offers possible to exchange to are returned, but there is no way to
+  describe for the end-user what the offer is since the product description and
+  other product elements are missing in the response.
 
-**To be consistent, within the Booking object, the products list should also be moved from the Booking object level into the BookedOffer object.**
+  For me it is more and more obvious to have the product in the offer to be more
+  self-contained. An offer must have a product but not bind to a traveller or a
+  person. Yes, we lose some band with, but is that so critical?
 
-Note: the Product object itself does not say what kind of product this is. This may be a problem in the future, when consumers of the interface retrieve all the products a provider offers (GET /products) and try to build an offline "catalog" of the non-trip related products.
+  **Conclusion: In order to avoid having to add a products list to all of the
+  different response objects which could contain an offer, we decided to add the
+  list of products to the Offer object, i.e. Offer now contains a products
+  attribute which is an array of Product objects. Also, any response objects
+  (e.g. OfferCollectionResponse) which now have the product list beside the
+  offer list should have the product list removed as it is redundant.**
 
-- Koffi & al.: Booking History feature
+  **To be consistent, within the Booking object, the products list should also
+  be moved from the Booking object level into the BookedOffer object.**
 
-Proposal by Koffi:
+  _Note_: the Product object itself does not say what kind of product this is.
+  This may be a problem in the future, when consumers of the interface retrieve
+  all the products a provider offers (GET /products) and try to build an offline
+  "catalog" of the non-trip related products.
 
-- add a new endpoint GET /bookings/{id}/history, returns a list of modification events 
-- add created/confirmed timestamps to the after sales offers within a booking (e.g. refund, exchange etc.)
+Koffi & al.: Booking History feature
+
+- add a new endpoint `GET /bookings/{id}/history`, returns a list of
+  modification events
+- add created/confirmed timestamps to the after sales offers within a booking
+  (e.g. refund, exchange etc.)
 - Koffi will create a pull request
 
-- Question by Andreas:
-  - Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of *BookingPart* or as part of *Booking*?
+Question by Andreas:
 
-Response by the meeting: neither, put them under a new heading "BookedOffers".
+- Where to bundle `/bookings/{bookingId}/bookedOffers/*`? As part of
+  _BookingPart_ or as part of _Booking_?
 
-Also: remove GET /bookings/{bookingId}/bookedOffers, but add a GET /bookings/{bookingId}/bookedOffers/{bookedOfferId} to retrieve an individual bookedOffer.
+- Response by the meeting: neither, put them under a new heading "BookedOffers".
 
-- Questions by Ralf:
+- Also: remove `GET /bookings/{bookingId}/bookedOffers`, but add a
+  `GET /bookings/{bookingId}/bookedOffers/{bookedOfferId}` to retrieve an
+  individual bookedOffer.
 
-  - What should be put into BookingRequest.offers.passengerRefs? The PassengerSpecification currently doesn't contain an appropriate "local id" field.
-  - Response: the PassengerSpecification object needs an "localId" field which can be referenced in the offers for being put into the booking.
-  - Also, on the OfferRequest/Response, the AnonymousPassengerSpecification also needs a localId field for referencing from the returned offers. This would only be filed on response.
+Questions by Ralf:
 
-  - how to actually book an ExchangeOffer - response: do a PATCH /bookings/{bookingid} and put it into the exchangeOffers field there. The next step is to GET the exchangeOperations and to PATCH (confirm) it.
+- What should be put into BookingRequest.offers.passengerRefs? The
+  PassengerSpecification currently doesn't contain an appropriate "local id"
+  field.
+- Response: the PassengerSpecification object needs an "localId" field which can
+  be referenced in the offers for being put into the booking.
+- Also, on the OfferRequest/Response, the AnonymousPassengerSpecification also
+  needs a localId field for referencing from the returned offers. This would
+  only be filed on response.
 
-  - The proposal is to make the flow more clearly by adding a POST /booking/{bookingid}/exchangeOperations endpoint which will have the functionality of the PATCH /booking with exchange offers.
+- How to actually book an ExchangeOffer - response: do a
+  `PATCH /bookings/{bookingid}` and put it into the exchangeOffers field there.
+  The next step is to GET the exchangeOperations and to PATCH (confirm) it.
 
-- Question by Koffi: how do we change seats? This could be done by PATCHing the /booking and giving a new place selection. Should the new seats have a different price, the provider will return an error and the exchange flow would have to be used.
+- The proposal is to make the flow more clearly by adding a
+  `POST /booking/{bookingid}/exchangeOperations` endpoint which will have the
+  functionality of the PATCH /booking with exchange offers.
 
-- Questions by Klaus:
+- Question by Koffi: how do we change seats? This could be done by PATCHing the
+  /booking and giving a new place selection. Should the new seats have a
+  different price, the provider will return an error and the exchange flow would
+  have to be used.
 
-  - what is, in the TripSearchCriteria.TripParameters, the semantics of numberOfResults, numberOfResultsBefore, numberOfResultsAfter
-    - this is a kind of "window" over the timestamp, it can be requested (with ...Before) to also get the train at 10:59 when the search was for 11:00.
+Questions by Klaus:
 
-  - in TripSummary (on Trip search responses), origin should be mandatory and distance should be optional (now it is the other way around).
+- What is, in the TripSearchCriteria.TripParameters, the semantics of
+  numberOfResults, numberOfResultsBefore, numberOfResultsAfter
 
-  - in Trip.TripLeg.TimedLeg.DatedJourney, the details on the train (e.g. is reservation required, reservation for bikes required, sleeper cars available, restaurant car available etc.) are missing. We need to add a structure (similar to the coveredSection structure) with MERITs attribute lists.
+- This is a kind of "window" over the timestamp, it can be requested (with
+  ...Before) to also get the train at 10:59 when the search was for 11:00.
 
-  - productCategory within the same structure references to service brands.
+- In TripSummary (on Trip search responses), origin should be mandatory and
+  distance should be optional (now it is the other way around).
 
-  - documentation of Trip.id says "unique within the trip", which is obviously wrong, it needs to say "unique for the trip".
+- In Trip.TripLeg.TimedLeg.DatedJourney, the details on the train (e.g. is
+  reservation required, reservation for bikes required, sleeper cars available,
+  restaurant car available etc.) are missing. We need to add a structure
+  (similar to the coveredSection structure) with MERITs attribute lists.
+
+- productCategory within the same structure references to service brands.
+
+- documentation of Trip.id says "unique within the trip", which is obviously
+  wrong, it needs to say "unique for the trip".
 
 Information: Rainer has created an issue to add a GET /version endpoint
 
-Suggestion: update the list of participants of the original meeting (i.e. remove people no longer participating, add new regualars, kind of new-years-cleaning).
+Suggestion: update the list of participants of the original meeting (i.e. remove
+people no longer participating, add new regulars, kind of new-years-cleaning).
 
 Also, add a link to the meeting at the beginning of the meeting minutes.
 
 ## 2022-12-02 Meeting
 
-- Address feedback by Linus for 2.1.pre:
+Address feedback by Linus for 2.1.pre:
 
-  - GET
-    [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers)
-    Maybe we shall have a slimmer more tailored offer in
-    `AdditionalOfferCollectionResponse`. `AdmissionOfferParts`, fees and fares
-    are not in scope. But it works with your suggestion.
+- GET
+  [/bookings/{bookingId}/bookedOffers/{bookedOfferId}/additionalOffers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Offers/getBookingBookedOffersAdditionalOffers)
+  Maybe we shall have a slimmer more tailored offer in
+  `AdditionalOfferCollectionResponse`. `AdmissionOfferParts`, fees and fares are
+  not in scope. But it works with your suggestion.
 
-  - POST
-    [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
-    We have an array of PlaceSelections with reservationIds in the payload at
-    the same time as we have a reservationId as a parameter. I don’t think
-    reservationId shall be a parameter and we can use the reservationId in the
-    pay-load. The result is a `bookedOffer`. It is not self-contained in the
-    meaning passengers, products and trips are not there ☹. I think we need them
-    as well. Is the response a BookingResponse? Clients will probably run GET
-    /booking anyway.
+- POST
+  [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
+  We have an array of PlaceSelections with reservationIds in the payload at the
+  same time as we have a reservationId as a parameter. I don’t think
+  reservationId shall be a parameter and we can use the reservationId in the
+  pay-load. The result is a `bookedOffer`. It is not self-contained in the
+  meaning passengers, products and trips are not there ☹. I think we need them
+  as well. Is the response a BookingResponse? Clients will probably run GET
+  /booking anyway.
 
-  - Do we really need
-    `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}`.
-    I think POST replace it.
+- Do we really need
+  `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/reservations/{reservationId}`.
+  I think POST replace it.
 
-  - POST
-    [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
-    We have `ancillaryOfferId` in the payload at the same time as we have
-    ancillaryId as a parameter. I don’t think ancillaryId shall be a parameter.
-    The result is a `bookedOffer`. It is not self-contained in the meaning
-    passengers, products and trips are not there ☹. I think we need them as
-    well. Is the response a BookingResponse?
+- POST
+  [/bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/BookingPart/createBookingBookedOfferReservations)
+  We have `ancillaryOfferId` in the payload at the same time as we have
+  ancillaryId as a parameter. I don’t think ancillaryId shall be a parameter.
+  The result is a `bookedOffer`. It is not self-contained in the meaning
+  passengers, products and trips are not there ☹. I think we need them as well.
+  Is the response a BookingResponse?
 
-  - Do we really need
-    `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}`.
-    I think POST replace it.
+- Do we really need
+  `PATCH /bookings/{bookingId}/bookedOffer/{bookedOfferId}/ancillaries/{ancillaryId}`.
+  I think POST replace it.
 
-  - `POST /bookings/{bookingId}/bookedOffer` The result is a bookedOffer. It is
-    not self-contained in the meaning passengers, products and trips are not
-    there ☹. I think we need them as well. Is the response a BookingResponse?
+- `POST /bookings/{bookingId}/bookedOffer` The result is a bookedOffer. It is
+  not self-contained in the meaning passengers, products and trips are not there
+  ☹. I think we need them as well. Is the response a BookingResponse?
 
-  - Add the plural s on bookedOffer since this are new endpoints.
+- Add the plural s on bookedOffer since this are new endpoints.
 
-  - We still miss the `DELETE /bookings/{bookingId}/bookedOffer/{bookedOfferId}`
-    endpoint to remove a pre-booked offer from a booking before confirmation.
+- We still miss the `DELETE /bookings/{bookingId}/bookedOffer/{bookedOfferId}`
+  endpoint to remove a pre-booked offer from a booking before confirmation.
 
-  - We need to add externalRef in the tripSummary in the response for `POST /bookings-search`.
+- We need to add externalRef in the tripSummary in the response for
+  `POST /bookings-search`.
 
 > Decisions:
-> - remove `PATCH /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries/ancillaryId` and `../reservations/reservationId`
-> - fix `POST /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries` and `../reservations`  
+>
+> - remove
+>   `PATCH /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries/ancillaryId`
+>   and `../reservations/reservationId`
+> - fix `POST /bookings/{bookingId}/bookedOffers/{offerId}/ancillaries` and
+>   `../reservations`
 > - add `DELETE /bookings/{bookingId}/bookedOffers/{offerId}`
 > - rename `bookedOffer` to `bookedOffers`
 > - improve booking search:
 >   - add `externalRefs` to `TripSummary`
->   - add `BookedOfferSummary` and `BookingPartSummary`  
+>   - add `BookedOfferSummary` and `BookingPartSummary`
 
 ## 2022-11-25 Meeting
 
