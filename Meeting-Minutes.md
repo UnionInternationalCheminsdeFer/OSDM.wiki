@@ -48,6 +48,10 @@ Address feedback by Linus
    > Todos: 
    >  - Add new POST Operation of (2) --> Andreas
    >  - Detailed documentation of exchange --> Ralf
+   >  - Update swagger documentation:
+   >    - `PATCH /bookings/{bookingId}`: updates fulfillment types, place selection and add payment. Does _not_ confirm the booking 
+   >    - `POST /bookings/{bookingId}/fulfillments` confirms the booking and can return the fullfillments (1 step mode, fulfillment in state fulfilled directly)
+   >    - `PATCH /bookings/{bookingId}/fulfillments` is used in 2-step fulfillment mode with the Fulfillment.confirmed intermediate state.
 
 - *Exchange of reservations and ancillaries.*
 
@@ -65,6 +69,8 @@ or can we extend the already available POST /exchange-offers.
 
   The endpoint shall return lists of ancillaries and reservations, possible to replace, add and remove.
 
+> Interesting business use case as it involves upselling, to be addressed as an imrpovment.
+
 - *Numeric Availability*
 
   I have explored the availability response a bit more and have a suggestion to do a change. In my opinion is the numericAvailability is limited to show on accommodationSubType level but not on placeProperty level. I.e., it can be interesting how many free places with ANIMALS_ALLOWED there are at the service,ANIMAL_ALLOWED is a placePropperty for me.
@@ -74,6 +80,8 @@ or can we extend the already available POST /exchange-offers.
   - amount on placeProperty level is optional, but if it is used it present the number of places of that type. i.e, WHEEL_CHAIR, ANIMALS_ALLOWED. placeProperties not counted like WINDOW has no amount.
 
   ![image](https://user-images.githubusercontent.com/18540761/208049506-4500dc8e-71a2-479a-aa05-4bf0a3aa79a1.png)
+
+> Addressed, no API change needed only documentation.
 
 Address feedback by Andreas on Booking state.
 
