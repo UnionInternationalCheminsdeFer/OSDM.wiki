@@ -1,8 +1,9 @@
-## 2022-16-08 Meeting
+## 2022-12-16 Meeting
 
 Address feedback by Linus
 - *Availabilities*
-  To get selectable seat preferences like Aisle, Window … I assume, use end point  GET /availabilities/preferences.
+
+  To get selectable seat preferences like Aisle, Window … I assume, use end point  `GET /availabilities/preferences`.
   But I need an clarification of how to use the parameters.
    - What is contextId? Is it offerId or bookedOfferId depending on ContextType?
    - ContextType OFFER/BOOKING is obvious. 
@@ -13,6 +14,7 @@ Address feedback by Linus
 
 
 - *Exchange flow*
+  
   In our point of view, the current flow for exchange of trips is:
     1. POST [/exchange-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/createExchangeOffersCollection)
         a.	To get alternative exchange offers (exchangeOperationIds) for the fulfillments
