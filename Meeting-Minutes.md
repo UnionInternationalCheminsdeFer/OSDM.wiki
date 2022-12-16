@@ -12,29 +12,42 @@ Address feedback by Linus
 
    I think we need to add a better and richer documentation around the availability end points.
 
+  > Josef and Linus add documentation
 
 - *Exchange flow*
   
   In our point of view, the current flow for exchange of trips is:
-    1. POST [/exchange-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/createExchangeOffersCollection)
-        a.	To get alternative exchange offers (exchangeOperationIds) for the fulfillments
-    2. PATCH /bookings/{bookingId}
-        a.	With information of what to change to
-        b.	Puts the new offer (exchangeOperationId) to the booking
+
+    1. `POST /exchange-offers`
+
+        a. To get alternative exchange offers (exchangeOperationIds) for the fulfillments
+
+    2. ~~`PATCH /bookings/{bookingId}`~~ -> `POST /bookings/{bookingId}/exchangeOperations` with exchangeOffer in body
+   
+        a. with information of what to change to
+
+        b. Puts the new offer (exchangeOperationId) to the booking
+
     3. If confirm the change
-       a.	PATCH  [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/patchExchangeOperation)
-         i.	Release the original offerParts
-        ii.	Confirms the change and fulfill
-    4. Else
-       a.	DELETE /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
-         i.	To remove the prebooked offer added in step 2 from the booking
+
+       a. `PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}`
+
+           1. Release the original offerParts
+           2. Confirms the change 
+
+       Else (good practice):
+
+        a. `DELETE /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}`
+  
+           1. To remove the prebooked offer added in step 2 from the booking
+
+    4. Confirm using `POST /bookings/{bookingId}/fulfillments`
+
+    5. Optionally `PATCH /bookings/{bookingId}/fulfillments` if the fulfillment is in state 
  
-  At the meeting 2022-12-09 we discussed to add POST /booking/{bookingId}/exchangeOperations to replace step 2 in this flow. I think this is clearer, especially if the confirmation of the preBookedOffer will happen in 3.a, not in 2.
-
-  Questions:
-  - Is my view of the flow, correct?
-  - Is the new offer fulfilled after step 3a or do we need to run POST [/bookings/{bookingId}/fulfillments](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Fulfillments/postFulfillments) to do the ordinary fulfilment once again to fulfil the new bookedOffer?
-
+   > Todos: 
+   >  - Add new POST Operation of (2) --> Andreas
+   >  - Detailed documentation of exchange --> Ralf
 
 - *Exchange of reservations and ancillaries.*
 
