@@ -1,6 +1,67 @@
 ## 2022-16-08 Meeting
 
-Review latest version.
+Address feedback by Linus
+- *Availabilities*
+  To get selectable seat preferences like Aisle, Window … I assume, use end point  GET /availabilities/preferences.
+  But I need an clarification of how to use the parameters.
+   - What is contextId? Is it offerId or bookedOfferId depending on ContextType?
+   - ContextType OFFER/BOOKING is obvious. 
+   - resourceId, in case of seat preferences it must be reservationId?
+   - resourceType should be RESERVATION in this case.
+
+   I think we need to add a better and richer documentation around the availability end points.
+
+
+- *Exchange flow*
+  In our point of view, the current flow for exchange of trips is:
+    1. POST [/exchange-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/createExchangeOffersCollection)
+        a.	To get alternative exchange offers (exchangeOperationIds) for the fulfillments
+    2. PATCH /bookings/{bookingId}
+        a.	With information of what to change to
+        b.	Puts the new offer (exchangeOperationId) to the booking
+    3. If confirm the change
+       a.	PATCH  [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Exchange/patchExchangeOperation)
+         i.	Release the original offerParts
+        ii.	Confirms the change and fulfill
+    4. Else
+       a.	DELETE /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
+         i.	To remove the prebooked offer added in step 2 from the booking
+ 
+  At the meeting 2022-12-09 we discussed to add POST /booking/{bookingId}/exchangeOperations to replace step 2 in this flow. I think this is clearer, especially if the confirmation of the preBookedOffer will happen in 3.a, not in 2.
+
+  Questions:
+  - Is my view of the flow, correct?
+  - Is the new offer fulfilled after step 3a or do we need to run POST [/bookings/{bookingId}/fulfillments](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre#/Fulfillments/postFulfillments) to do the ordinary fulfilment once again to fulfil the new bookedOffer?
+
+
+- *Exchange of reservations and ancillaries.*
+
+  There are no possibilities to add/remove ancillaries and reservations on confirmed/fulfilled bookedOffers in version 2.1. I guess the first thing is to figure out if this is something we shall support in OSDM or not. In Sweden the functionality is currently not used, even that it exists but there can be changes in the future.  If we decide that this is a wanted functionality, it can probably wait with to be specified to a later version.
+
+  Since this relates to economical transactions it should probably be a part of the exchange flow where you currently can search for offers the normal way, with an existing fulfilment provided to give the provider the possibility to return matching offers to change to. So, exchange on admission level is probably covered, but on other offer-part levels we can’t see any endpoints today.
+
+  Use case
+  1.	As a passenger I want to add (buy) meal to my already confirmed booking.
+  2.	As a passenger I want to change meal in my already confirmed booking.
+  3.	As a passenger I want to remove (refund) the meal from my already confirmed booking.
+
+  To get information of exchange possibilities on a fulfillment we probably need a separate end point like, GET /bookings/{bookingId}/fulfillments/{fulfillmentId}/exchange-possibilities
+or can we extend the already available POST /exchange-offers.
+
+  The endpoint shall return lists of ancillaries and reservations, possible to replace, add and remove.
+
+- *Numeric Availability*
+
+  I have explored the availability response a bit more and have a suggestion to do a change. In my opinion is the numericAvailability is limited to show on accommodationSubType level but not on placeProperty level. I.e., it can be interesting how many free places with ANIMALS_ALLOWED there are at the service,ANIMAL_ALLOWED is a placePropperty for me.
+  To make this possible, I think we shall have a totalAmount of free places on accommodation type level and an optional amount of places on placeProperty level. Also, the accommodationSubType is optional since it is probably not interesting for SEAT.
+
+  - totalAmount on accomodationType level describes the total amount of available reservations for the offer
+  - amount on placeProperty level is optional, but if it is used it present the number of places of that type. i.e, WHEEL_CHAIR, ANIMALS_ALLOWED. placeProperties not counted like WINDOW has no amount.
+
+  ![image](https://user-images.githubusercontent.com/18540761/208049506-4500dc8e-71a2-479a-aa05-4bf0a3aa79a1.png)
+
+Address feedback by Andreas on Booking state.
+
 
 ## 2022-12-09 Meeting
 
