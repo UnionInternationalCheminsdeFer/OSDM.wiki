@@ -123,6 +123,8 @@ Address feedback by Linus
 
 Address feedback by Andreas on Booking state.
 
+> Main issue is that state has moved from `Booking` to `BookingPart`.
+
 ## 2022-12-09 Meeting
 
 Address feedback by Linus for 2.1.pre:
