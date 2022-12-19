@@ -60,10 +60,10 @@ Address feedback by Linus
   >   - `PATCH /bookings/{bookingId}`: updates fulfillment types, place
   >     selection and add payment. Does _not_ confirm the booking
   >   - `POST /bookings/{bookingId}/fulfillments` confirms the booking and can
-  >     return the fulfillments (1 step mode, fulfillment in state fulfilled
+  >     return the fulfillments (1 step mode, fulfillment in state `FULFILLED`
   >     directly)
   >   - `PATCH /bookings/{bookingId}/fulfillments` is used in 2-step fulfillment
-  >     mode with the Fulfillment.confirmed intermediate state.
+  >     mode with the intermediate state `CONFIRMED`.
 
 - _Exchange of reservations and ancillaries._
 
