@@ -26,10 +26,10 @@ MEDIUM
 ## Initial Analysis
 The changes end up in economical transactions (refund for removed/cheaper offer parts, additional payments for new and changed offerParts to a more expensive product). Try to follow the existing exchange flow.
 Suggested flow.
-•	Get lists of possible changes (exchangeOperations for reservations, ancillaries) on a confirmed offer. Possible actions are CHANGE, REMOVE and ADD for each offer part type.
-•	Update the booking with the changes. Notice: the provider must have the capacity to rollback the change until confirmation of the change is done in step 3. exchangeOperation status is PREBOOKED. Offer part status is EXCHANGE_ONGOING
-•	To confirm the change
-o	Confirm the modification. exchangeOperation status is moved from PREBOOKED -> CONFIRMED. Offer part status is moved from EXCHANGE_ONGOING -> COMFIRMED
-o	Ordinary fulfillment the modified booked offer part. ExchangeOperation status is moved from CONFIRMED -> FULFILLED. Offer part status is moved from CONFIRMED -> FULFILLED
-•	Else
-o	Rollback the change
+* Get lists of possible changes (exchangeOperations for reservations, ancillaries) on a confirmed offer. Possible actions are CHANGE, REMOVE and ADD for each offer part type.
+* Update the booking with the changes. Notice: the provider must have the capacity to rollback the change until confirmation of the change is done in step 3. exchangeOperation status is PREBOOKED. Offer part status is EXCHANGE_ONGOING
+* To confirm the change
+* * 	Confirm the modification. exchangeOperation status is moved from PREBOOKED -> CONFIRMED. Offer part status is moved from EXCHANGE_ONGOING -> COMFIRMED
+* * 	Ordinary fulfillment the modified booked offer part. ExchangeOperation status is moved from CONFIRMED -> FULFILLED. Offer part status is moved from CONFIRMED -> FULFILLED
+*  	Else
+* * 	Rollback the change
