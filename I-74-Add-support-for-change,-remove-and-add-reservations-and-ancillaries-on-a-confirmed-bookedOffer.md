@@ -1,6 +1,7 @@
 ## Description
 
 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer.
+
 Use cases:
 * i.	As a passenger I want to add (buy) meal to my already confirmed booked offer.
 * ii.	As a passenger I want to change meal in my already confirmed booked offer.
