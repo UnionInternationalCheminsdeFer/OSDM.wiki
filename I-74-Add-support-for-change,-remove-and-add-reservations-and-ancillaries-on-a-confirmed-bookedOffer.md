@@ -17,7 +17,7 @@ Possibility to do up sales for the provider until departure.
 The passenger has a more flexible experience where it is possible to customize the booking until departure.
 Business Outcomes
 The functionality is currently available in various inventory systems and should probably be supported by the OSDM specification as well.
-Leading Indicators
+## Leading Indicators
 -
 ## Nonfunctional Requirements
 Before a change is confirmed. Dangling offerParts are in the booking and must be handed by a clean-up process.
