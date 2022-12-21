@@ -2,12 +2,12 @@
 
 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer.
 Use cases:
-i.	As a passenger I want to add (buy) meal to my already confirmed booked offer.
-ii.	As a passenger I want to change meal in my already confirmed booked offer.
-iii.	As a passenger I want to remove (refund) the meal from my already confirmed booked offer.
-iv.	As a passenger I want to add a seat reservation to my already confirmed booked offer.
-v.	As a passenger I want to remove a seat reservation to my already confirmed booked offer.
-vi.	As a passenger I want to change my seat reservation to another place in my already confirmed booked offer.
+* i.	As a passenger I want to add (buy) meal to my already confirmed booked offer.
+* ii.	As a passenger I want to change meal in my already confirmed booked offer.
+* iii.	As a passenger I want to remove (refund) the meal from my already confirmed booked offer.
+* iv.	As a passenger I want to add a seat reservation to my already confirmed booked offer.
+* v.	As a passenger I want to remove a seat reservation to my already confirmed booked offer.
+* vi.	As a passenger I want to change my seat reservation to another place in my already confirmed booked offer.
 ## Owner
 Linus Johansson (Turnit)
 
