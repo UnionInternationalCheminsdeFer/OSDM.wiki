@@ -41,6 +41,7 @@
   (SBB, PKP, Avira)
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
 
+- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 ### Enablers
 
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
