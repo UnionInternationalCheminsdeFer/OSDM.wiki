@@ -19,7 +19,7 @@
 
   (2) **GET /bookings/{bookingId}**
 
-  The current balance of a multi ride ticket is not presented in GET /bookings/{bookingId}. Also, a call off history is good to have, 
+  The current balance of a multi ride ticket is not presented in `GET /bookings/{bookingId}`. Also, a call off history is good to have, 
 
   Can we add something like this to the admissionPart?
   
@@ -37,6 +37,6 @@
      }
    ```
   
-- Hardening the modelling of Refund, too many attributes are optional.
+- Hardening the modelling of Refund, too many attributes are optional (ASC).
 
 ![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
