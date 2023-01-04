@@ -4,3 +4,39 @@
   putting the Offer into Bookings means automatically add the Reservation. This
   field is not present in 2.0/2.1. How to express an Offer with Reservation
   always included? (Direct Reservation Booking use case).
+
+- Questions by Turnit
+
+  (1) Primarily we support three types of non-trip products.
+  - Carrier pass, where you can travel on all trains for the carrier during a certain period
+  - Season-passes (period cards), where you travel between two locations for free during a certain period. E.g. Stockholm C – Uppsala C, 30 days
+  - Multi ride passes where you travel between two locations 10-times during a certain period.
+    - This product uses a call off functionality, where you book a normal ticket to 100% discount with a reference to the multiride ticket to reduce the remaining amount of trips.
+
+   Identified missing parts in OSDM
+   - In Offer search there is no possibility to specify the relation ( from and to places) when searching for non-trip offers
+   - Valid from date (Start date), is not possible to specify either
+
+  (2) **GET /bookings/{bookingId}**
+
+  The current balance of a multi ride ticket is not presented in GET /bookings/{bookingId}. Also, a call off history is good to have, 
+
+  Can we add something like this to the admissionPart?
+  
+  ```
+  "multiRideUsage":
+    {
+      "used": "integer",
+      "total": "integer",
+      "callOffHistory": [
+         {
+           "fulfillmentid": "string",
+           "travelDateTime": "string"
+         }
+      ]
+     }
+   ```
+  
+- Hardening the modelling of Refund, too many attributes are optional.
+
+![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
