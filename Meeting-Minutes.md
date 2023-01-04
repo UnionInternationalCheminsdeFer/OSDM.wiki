@@ -5,6 +5,9 @@
   field is not present in 2.0/2.1. How to express an Offer with Reservation
   always included? (Direct Reservation Booking use case).
 
+![image](https://user-images.githubusercontent.com/18540761/210578301-ac6b7988-9c37-44b4-87b3-fb3e97959d37.png)
+
+
 - Questions by Turnit
 
   (1) Primarily we support three types of non-trip products.
