@@ -1,4 +1,9 @@
 ## 2023-01-06 Meeting
+- Hardening the modelling of Refund, too many attributes are optional (ASC).
+
+![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
+
+- Fix BookingPart state model
 
 - 1.4.2 contained `Offer.reservations[].optionality=INCLUDED` to express that
   putting the Offer into Bookings means automatically add the Reservation. This
@@ -40,6 +45,4 @@
      }
    ```
   
-- Hardening the modelling of Refund, too many attributes are optional (ASC).
 
-![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
