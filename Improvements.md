@@ -10,12 +10,11 @@
   (SJ, samtrafiken, Sqills) **important**  -- modelled
 
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
-- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
-  samtrafiken, Sqills)
-- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)
+
+- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  -- work ongoing
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB)
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB) -- work ongoing
 
 ### Enablers PI-7
 
@@ -39,9 +38,13 @@
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
+  samtrafiken, Sqills)
+
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
 
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
+
 ### Enablers
 
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
