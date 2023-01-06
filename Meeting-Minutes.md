@@ -73,10 +73,10 @@
 >
 > This should be already expressible by now: Either filter using `productTags` or using `nutsCodes`.
 > 
-> We probably can standardize on productTag slightly.
+> We probably need to standardize on productTags slightly.
 >
-![image](https://user-images.githubusercontent.com/18540761/210973131-b675c64d-2e6a-480a-84a0-b9fd865e719c.png)
-
+> ![image](https://user-images.githubusercontent.com/18540761/210973131-b675c64d-2e6a-480a-84a0-b9fd865e719c.png)
+>
 
   (2) **GET /bookings/{bookingId}**
 
