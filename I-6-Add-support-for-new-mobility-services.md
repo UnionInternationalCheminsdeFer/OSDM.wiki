@@ -40,15 +40,15 @@ MAAS standard integrating TOMP / products / services).
 
 ### Requirement Analysis:
 
-#### Support of account based travel
+#### Support of account based travel (easy to support)
 
 The passenger is participating in a post payment scheme which overlaps with the trip requested via OSDM and wants an offer that takes this into account.
 
-#### Support of On-Demand Services
+#### Support of On-Demand Services (easy to support)
 
 The passenger wants an offer and a booking for an On-Demand Service provided in the trip. The On-Demand Service is priced at shopping time.
 
-#### Support of On-Demand Services with pricing after use
+#### Support of On-Demand Services with pricing after use (post payment process if out-of-scope of current OSDM scope)
 
 The passenger wants an offer and a booking for an On-Demand Service provided in the trip. The On-Demand Service is partially or completely priced after use.
 
