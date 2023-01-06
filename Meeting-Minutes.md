@@ -68,12 +68,14 @@
 >
 > This should be already expressible by now: Either filter using `productTags` or using `nutsCodes`.
 > 
+> We probably can standardize on productTag slightly.
+>
 ![image](https://user-images.githubusercontent.com/18540761/210973131-b675c64d-2e6a-480a-84a0-b9fd865e719c.png)
 
 
   (2) **GET /bookings/{bookingId}**
 
-  The current balance of a multi ride ticket is not presented in `GET /bookings/{bookingId}`. Also, a call off history is good to have, 
+  The current balance of a multi ride ticket is not presented in `GET /bookings/{bookingId}`. Also, a call of history is good to have, 
 
   Can we add something like this to the admissionPart?
   
