@@ -1,3 +1,8 @@
+## 2023-01-13 Meeting
+
+- Support of account based travel
+- Support of On-Demand Services 
+
 ## 2023-01-06 Meeting
 - Hardening the modelling of Refund, too many attributes are optional (ASC).
 
@@ -92,5 +97,6 @@
       ]
      }
    ```
-  
-
+>
+> We need more information on the use case, i.e., a better distinction between multi-ride and abo 
+>
