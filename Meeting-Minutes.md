@@ -65,6 +65,12 @@
    - In Offer search there is no possibility to specify the relation ( from and to places) when searching for non-trip offers
    - Valid from date (Start date), is not possible to specify either
 
+>
+> This should be already expressible by now:
+> 
+![image](https://user-images.githubusercontent.com/18540761/210972495-7fcf8581-2280-44f2-bf93-c7d1cb881d24.png)
+
+
   (2) **GET /bookings/{bookingId}**
 
   The current balance of a multi ride ticket is not presented in `GET /bookings/{bookingId}`. Also, a call off history is good to have, 
