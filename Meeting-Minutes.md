@@ -3,6 +3,8 @@
 
 ![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
 
+> `validUntil`: time until the offer can be used, however its availability is not guaranteed
+
 - Fix BookingPart state model
 
 - Finalize history feature from Koffi
