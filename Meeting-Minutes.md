@@ -5,6 +5,43 @@
 
 - Fix BookingPart state model
 
+- Finalize history feature from Koffi
+  ```
+  Offer
+    createdOn
+    ?
+
+  OfferPart
+    ?
+
+  Booking
+   createdOn
+   confirmedOn
+
+  BookingPart
+    ?
+
+  RefundOffer
+    createdOn
+    confirmedOn
+
+  ExchangeOffer
+    createdOn
+    confirmedOn
+
+  CancelFulfillmentsOffer
+    createdOn
+    confirmedOn
+
+  OnholdOffer
+    createdOn
+    confirmedOn
+
+  Fulfillment
+    createdOn
+  ```
+
+
 - 1.4.2 contained `Offer.reservations[].optionality=INCLUDED` to express that
   putting the Offer into Bookings means automatically add the Reservation. This
   field is not present in 2.0/2.1. How to express an Offer with Reservation
