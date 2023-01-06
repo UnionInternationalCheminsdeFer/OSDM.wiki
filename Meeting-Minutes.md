@@ -16,16 +16,15 @@
   ```
   Offer
     createdOn
-    ?
 
-  OfferPart
+  AbstractOfferPart
     createdOn
 
   Booking
    createdOn
    confirmedOn
 
-  BookingPart
+  AbstractBookingPart
     createdOn
     confirmedOn
 
