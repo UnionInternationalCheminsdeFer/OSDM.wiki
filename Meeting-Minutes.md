@@ -14,14 +14,15 @@
     ?
 
   OfferPart
-    ?
+    createdOn
 
   Booking
    createdOn
    confirmedOn
 
   BookingPart
-    ?
+    createdOn
+    confirmedOn
 
   RefundOffer
     createdOn
