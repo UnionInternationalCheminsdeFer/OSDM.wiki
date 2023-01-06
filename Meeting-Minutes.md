@@ -66,9 +66,9 @@
    - Valid from date (Start date), is not possible to specify either
 
 >
-> This should be already expressible by now:
+> This should be already expressible by now: Either filter using `productTags` or using `nutsCodes`.
 > 
-![image](https://user-images.githubusercontent.com/18540761/210972495-7fcf8581-2280-44f2-bf93-c7d1cb881d24.png)
+![image](https://user-images.githubusercontent.com/18540761/210973131-b675c64d-2e6a-480a-84a0-b9fd865e719c.png)
 
 
   (2) **GET /bookings/{bookingId}**
