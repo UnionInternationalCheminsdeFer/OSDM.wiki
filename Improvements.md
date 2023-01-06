@@ -5,9 +5,9 @@
 ### Epics PI-7
 
 - [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
-  (SJ, samtrafiken, Sqills) **important**
-- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking)
-  (SJ, samtrafiken, Sqills) **important**
+  (SJ, samtrafiken, Sqills) **important**  -- modelled
+- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking) 
+  (SJ, samtrafiken, Sqills) **important**  -- modelled
 
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
