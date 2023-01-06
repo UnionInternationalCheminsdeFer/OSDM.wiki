@@ -55,3 +55,9 @@ The passenger wants an offer and a booking for an On-Demand Service provided in 
 #### Support for Integration into a MaaS API (TOMP)
 
 Can OSDM be used to retrieve Offers and bookings that can fed into a MaaS API (e.g. TOMP)?
+
+>
+> Two variations
+> 1. integrate TOMP content to OSDM so that it can be sold using OSDM
+> 2. integrate OSDM content to TOMP so that it can be sold using TOMP
+>
