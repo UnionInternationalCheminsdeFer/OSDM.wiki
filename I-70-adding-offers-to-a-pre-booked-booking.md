@@ -1,4 +1,4 @@
-## I-70: Adding offers to a booked booking
+## I-70: Adding offers to a pre-booked booking
 
 ### Description
 
@@ -46,12 +46,12 @@ To do
 
 ### Initial Analysis
 
-To add: `POST /bookings/{booking-id}/bookedOffer` , with the following payload:
+To add: `POST /bookings/{booking-id}/bookedOffers` , with the following payload:
 
 BookingPostOffersRequest:
 
 - array of offers (mandatory)
-- array of `passengerSecifications` iff we want to add new passengers (To be clarified)
+- array of `passengerSpecifications` iff we want to add new passengers (To be clarified)
 - array of promoCodes (Optional)
 
 Response: same as for POST /booking, i.e. the usual array of warnings and the resulting booking
