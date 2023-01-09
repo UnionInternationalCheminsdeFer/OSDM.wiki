@@ -11,6 +11,7 @@
 
   If we decide to go that way, we would need to improve the Accept-Header and Content-Header. E.g.: `Accept: application/osdm-json, version=2`
 
+- Address "Question 2" by turnit
 - Modeling of support for account based travel
 - Modeling of Support of On-Demand Services 
 
