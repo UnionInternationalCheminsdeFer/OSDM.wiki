@@ -5,13 +5,13 @@
 ### Epics PI-7
 
 - [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
-  (SJ, samtrafiken, Sqills) **important**  -- modelled
+  (SJ, samtrafiken, Sqills) **important**  - *modeled*
 - [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking) 
-  (SJ, samtrafiken, Sqills) **important**  -- modelled
+  (SJ, samtrafiken, Sqills) **important**  - *modeled*
 
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 
-- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  -- work ongoing
+- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  - *work ongoing*
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB) -- work ongoing
