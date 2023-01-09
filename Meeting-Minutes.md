@@ -56,6 +56,8 @@
 
 ![image](https://user-images.githubusercontent.com/18540761/210578301-ac6b7988-9c37-44b4-87b3-fb3e97959d37.png)
 
+> Reservation.optionality was intended to design IRT products, not to provide relation of optionality of Reservation within an Offer. If the Offer is reservation-only, system should indeed validate if Reservation was selected in the prebooking request.
+
 
 - Questions by Turnit
 
