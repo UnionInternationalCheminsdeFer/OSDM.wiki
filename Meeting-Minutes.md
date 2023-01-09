@@ -1,7 +1,18 @@
 ## 2023-01-13 Meeting
 
-- Support of account based travel
-- Support of On-Demand Services 
+- API versioning (ASC)
+
+  We discussed the topic a while ago.
+ 
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/deployment/deployment-best-practice.png
+ 
+  So far we have deliberately avoided versioning in the URL and have been thinking in the direction of content negotiation. From a migration point of 
+ view, versioning with content negotiation is charming (e.g.: https://apisyouwonthate.com/blog/api-versioning-has-no-right-way or https://opensource.zalando.com/restful-api-guidelines/#114)
+
+  If we decide to go that way, we would need to improve the Accept-Header and Content-Header. E.g.: "Accept: application/osdm-json, version=2"
+
+- Modeling of support for account based travel
+- Modeling of Support of On-Demand Services 
 
 ## 2023-01-06 Meeting
 - Hardening the modelling of Refund, too many attributes are optional (ASC).
