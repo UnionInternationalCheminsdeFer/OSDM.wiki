@@ -1,5 +1,63 @@
 ## 2023-01-13 Meeting
 
+- New: The modelling date is available in the API version's field.
+
+- **Different types of non-trip tickets**
+
+  * **Season Pass**
+  
+    Travel unlimited within a date range with a carrier
+
+    Example: SJ, Yearly card
+
+    Parameters needed:
+      * Start date
+      * Passenger category
+
+    Can need a seat-reservation on some services. Book a 100% discount ticket with the Season Pass as a REDUCTION_CARD. 
+
+  * **Season ticket**
+  
+    Travel unlimited between two locations in both directions within a date range
+  
+    Example: 
+     * 30 days travel between Stockholm and Uppsala with Mälartåg.
+     * 30 days travel in Stockholm area.
+
+    Parameters needed:
+     * Start date
+     * StopPlace relation or an area
+     * Passenger category
+
+  * **Multi ride ticket**
+
+    Travel n-times between two locations in both directions within a date range
+    
+    Example: 10-trip between Stockholm and Uppsala with SJ
+  
+    Parameters needed:
+     * Start date
+     * StopPlace relation or an area
+     * Passenger category
+
+    Need a call off functionality to register each travel. Book a 100% discount ticket with the multi ride ticket as a REDUCTION_CARD
+
+  * **Changes in OSDM**
+
+    When searching for non-trip offers, parameters for start date and StopPlace relation is missing. Passenger category works as it is specified.
+
+    With a stopPlaceCoverage array it is possible to ask for products for one stopPlace and stopPlace-relations like Stockholm C to Uppsala C, or even 
+    more stopPlaces involved in the offer if that is needed.  
+
+    It is also possible for the provider to return alternative valid stopplaces for a Multi-Ride ticket.
+
+    Example: You have a 10-trip multi ride ticket between A and C. Then it is possible to make a call-off between A and B since B is located between A and C. StopPlace coverage is then StopPlace A,B,C
+
+   Change suggestions:
+
+   ![image](https://user-images.githubusercontent.com/18540761/211789741-601c7c09-859b-49d4-9823-926de63d6429.png)
+
+
 - API versioning (ASC)
 
   We discussed the topic a while ago.
