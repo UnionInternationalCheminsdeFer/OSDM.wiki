@@ -57,6 +57,14 @@
 
    ![image](https://user-images.githubusercontent.com/18540761/211789741-601c7c09-859b-49d4-9823-926de63d6429.png)
 
+- GET /booking/{bookingId}
+
+  The response of a booked non-trip offer is not complete. Missing elements in the admissionPart are:
+  - ValidFrom (date-time)
+   - StopPlaceCoverage. What places are the admission valid for. 
+   - Mult-ride ticket balance. Used 5 of 10.
+
+  ![image](https://user-images.githubusercontent.com/18540761/211800079-6f4f6788-813f-4607-b36c-069b44107981.png)
 
 - API versioning (ASC)
 
