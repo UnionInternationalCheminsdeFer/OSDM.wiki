@@ -59,6 +59,52 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
    ![image](https://user-images.githubusercontent.com/18540761/211789741-601c7c09-859b-49d4-9823-926de63d6429.png)
 
+
+Alternative change agreed in the meeting:
+
+1. add a "nonTripSearchCriteria" to the OfferCollectionRequest, with the understanding
+   that exactly one of tripSpecification, tripSearchCriteria, tripIds or nonTripSearchCriteria 
+   will be specified
+2. define the NonTripSearchCriteria as follows:
+
+```
+    NonTripSearchCriteria:
+      type: object
+      description: >-
+        This defines the requested validity when searching specifically for a non-trip Offer.
+        The geographical validity can either be specified by a list of nutsCodes, by a list
+        of places (i.e. stations) with the semantics that trips between either of any of
+        the listed stations are covered (e.g. Frankfurt (Main)Hbf, Friedberg(Hess) 
+        and Hanau Hbf, which would imply that any travel between these stations is to
+        be covered), or a list of zones (e.g. with carrier urn:vdv:rmv, the zones with the 
+        ids 50, 2501 and 3001 would cover the same area as the list of stations above)
+      additionalProperties: false
+      properties:
+        validFrom:
+          type: string
+          format: date
+        nutsCodes:
+          description: >-
+            Nomenclature des units territoriales statistiques COMMISSION REGULATION (EU) No 31/2011
+          type: array
+          items:
+            type: string
+        places:
+          type: array
+          items: 
+            $ref: '#/components/schemas/PlaceRef'
+        zones:
+          type: array
+          items:
+            $ref: '#/components/schemas/ZoneDefinition'
+```
+
+
+
+
+3. remove the nutsCode and place attributes from OfferSearchCriteria structure, making the 
+  OfferSearchCriteria a pure filter specification
+
 - GET /booking/{bookingId}
 
   The response of a booked non-trip offer is not complete. Missing elements in the admissionPart are:
