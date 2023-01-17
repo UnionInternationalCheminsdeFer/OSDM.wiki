@@ -5,6 +5,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 - `NonTripSearchCriteria` has been added
 - Decide on *API Versioning*
 
+Form Linus at Turnit
+
+POST [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre-2023-01-16#/Exchange/createBookingExchangeOperations)
+
+If the operation is meant to return the prebooked offers in the response, the trips are missing. 
+Fulfillment for the new offer is not in scope since the offers are in PREBOOKED state and status on admission-level is missing.
+
+![image](https://user-images.githubusercontent.com/122451962/212886008-d5dc090e-cebf-4a08-849c-253d7cededba.png)
+
+An alternative is to reduce the response and return the new offerIds in the booking. Then the sales channel can then do a GET /bookings/{bookingId} to identify the new offers through the status = PREEBOOKED, the replaced offers though the status = EXCHANGED to get the full new picture.
 
 ## 2023-01-13 Meeting
 
