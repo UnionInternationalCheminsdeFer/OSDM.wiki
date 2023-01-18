@@ -5,7 +5,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 - `NonTripSearchCriteria` has been added
 - Decide on *API Versioning*
 
-Form Linus at Turnit
+**Form Linus at Turnit**
 
 POST [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre-2023-01-16#/Exchange/createBookingExchangeOperations)
 
