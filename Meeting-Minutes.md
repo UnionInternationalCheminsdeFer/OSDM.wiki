@@ -18,6 +18,9 @@ The booking on the distributor side will be updated with new bookedOffers in the
 
 ![image](https://user-images.githubusercontent.com/122451962/212886008-d5dc090e-cebf-4a08-849c-253d7cededba.png)
 
+Status is missing in a Fee offer
+![image](https://user-images.githubusercontent.com/122451962/213485870-e0fdf249-76cf-4be7-aac7-125bfc4daf83.png)
+
 
 ## 2023-01-13 Meeting
 
