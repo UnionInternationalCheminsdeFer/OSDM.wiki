@@ -8,7 +8,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 Decide on *API Versioning*
 
-> Three dimensions
+> Decision Tree
+>
 > 1. Versioning of resource or suite?
 >
 > __Decision__: We version a suite
@@ -19,8 +20,12 @@ Decide on *API Versioning*
 >
 > 3. Which kind of header versioning
 >    1. HTTP version (RFC 4229): `version: 2.0`
->    2. Media Type Profile (6906) `Accept: application/json; profile="https://osdm.io/2.0"`
+>    2. Media Type Profile (RFC 6906) `Accept: application/json; profile="https://osdm.io/2.0"`
 >    3. Media Type Version `Accept: application/vnd.example+json;version=2.0` 
+>
+> __Decision__: Version 2 allows content negotiation
+>
+> 4. 
 
 **Form Linus at Turnit**
 
