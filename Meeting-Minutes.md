@@ -23,10 +23,11 @@ Decide on *API Versioning*
 >
 > Many questions: Form a small group of experts
 >
-> __Decision__: We must adhere to semantic versioning
+> __Decisions__: 
+> - We must adhere to semantic versioning
+> - OSDM 2.1 will be OSDM 3.0 as we have breaking changes
 
-
-**Form Linus at Turnit**
+**From Linus at Turnit**
 
 POST [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre-2023-01-16#/Exchange/createBookingExchangeOperations)
 
@@ -46,8 +47,21 @@ The booking on the distributor side will be updated with new bookedOffers in the
 Status is missing in a Fee offer
 ![image](https://user-images.githubusercontent.com/122451962/213485870-e0fdf249-76cf-4be7-aac7-125bfc4daf83.png)
 
-> Fee's state are linked to an offer
+> Fee's state are linked to an offer, no change required.
 
+Points raised by Sqills
+
+- add flexibility to `Product`
+
+> Agreed
+
+- remove `Purchaser.id`
+
+> Agreed
+
+- add `MIXED`to accommodation
+
+> Agreed
 
 ## 2023-01-13 Meeting
 
