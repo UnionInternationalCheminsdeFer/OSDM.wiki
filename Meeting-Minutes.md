@@ -14,7 +14,7 @@ The operation is meant to return the prebooked offers in the response:
 * Fulfillment for the new offer is not in scope since the offers are in PREBOOKED state. 
 * exchangeOffer shall have the same definition as a bookedOffer with the extension of exchangeFee and exchangePrice. 
 
-The booking on the distributor side will be updated with new bookedOffers in the same way as for a normal booking. Probably it would be good for the distributor to get the replaced offer as well to update e.g. offerPartStatus to EXCHANGED
+The booking on the distributor side will be updated with new bookedOffers in the same way as for a normal booking. Probably it would be good for the distributor to get the replaced offer as well to update e.g. offerPartStatus to EXCHANGE_ONGOING
 
 ![image](https://user-images.githubusercontent.com/122451962/212886008-d5dc090e-cebf-4a08-849c-253d7cededba.png)
 
