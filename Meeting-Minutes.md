@@ -22,6 +22,8 @@ Decide on *API Versioning*
 > 4. Backward compatibility and semantic versions
 >
 > Many questions: Form a small group of experts
+>
+> __Decision__: We must adhere to semantic versioning
 
 
 **Form Linus at Turnit**
@@ -37,8 +39,14 @@ The booking on the distributor side will be updated with new bookedOffers in the
 
 ![image](https://user-images.githubusercontent.com/122451962/212886008-d5dc090e-cebf-4a08-849c-253d7cededba.png)
 
+> The exchange offer should only reference the fulfillment(s) that the exchange offers are created for.
+>
+> To do: rename to `exchangedFulfillmentIds`
+
 Status is missing in a Fee offer
 ![image](https://user-images.githubusercontent.com/122451962/213485870-e0fdf249-76cf-4be7-aac7-125bfc4daf83.png)
+
+> Fee's state are linked to an offer
 
 
 ## 2023-01-13 Meeting
