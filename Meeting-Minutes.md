@@ -12,20 +12,17 @@ Decide on *API Versioning*
 >
 > 1. Versioning of resource or suite?
 >
-> __Decision__: We version a suite
->
 > 2. How/where do we version (path, header,...)?`
->
-> __Decision__: Header versioning, as it does'not pollute resources
 >
 > 3. Which kind of header versioning
 >    1. HTTP version (RFC 4229): `version: 2.0`
 >    2. Media Type Profile (RFC 6906) `Accept: application/json; profile="https://osdm.io/2.0"`
 >    3. Media Type Version `Accept: application/vnd.example+json;version=2.0` 
 >
-> __Decision__: Version 2 allows content negotiation
+> 4. Backward compatibility and semantic versions
 >
-> 4. 
+> Many questions: Form a small group of experts
+
 
 **Form Linus at Turnit**
 
