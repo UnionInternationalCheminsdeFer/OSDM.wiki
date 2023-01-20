@@ -2,8 +2,25 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-01-20 Meeting
 
-- `NonTripSearchCriteria` has been added
-- Decide on *API Versioning*
+`NonTripSearchCriteria` has been added
+
+> Check
+
+Decide on *API Versioning*
+
+> Three dimensions
+> 1. Versioning of resource or suite?
+>
+> __Decision__: We version a suite
+>
+> 2. How/where do we version (path, header,...)?`
+>
+> __Decision__: Header versioning, as it does'not pollute resources
+>
+> 3. Which kind of header versioning
+>    1. HTTP version (RFC 4229): `version: 2.0`
+>    2. Media Type Profile (6906) `Accept: application/json; profile="https://osdm.io/2.0"`
+>    3. Media Type Version `Accept: application/vnd.example+json;version=2.0` 
 
 **Form Linus at Turnit**
 
