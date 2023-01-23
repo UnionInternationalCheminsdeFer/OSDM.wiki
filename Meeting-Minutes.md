@@ -2,11 +2,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-01-27 Meeting
 
-* `BookingRequest.externalRef` is required, but `Booking.externalRef` in `POST /bookings` response is optional. Bileto question: optional or required?
-* Hardening `Product`:
+* Josef from Bileto: `BookingRequest.externalRef` is required, but `Booking.externalRef` in `POST /bookings` response is optional. Bileto question: optional or required?
+* Andreas from SBB: Hardening `Product`:
 ![image](https://user-images.githubusercontent.com/18540761/213741612-c1a10e79-6558-44c9-a58a-e9bf312bba3a.png)
 
-* Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
+* Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
  
 * Stina from SJ: In our implementation, we have seen we need a link between the legs and the corresponding product (e.g., include a product ID in the legs element) for the Booking Response, to be able to specify product/flex/service type/etc per leg of the journey rather than just the journey as a whole.  
