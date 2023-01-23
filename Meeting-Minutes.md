@@ -9,6 +9,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
  
+* Stina from SJ: In our implementation, we have seen we need a link between the legs and the corresponding product (e.g., include a product ID in the legs element) for the Booking Response, to be able to specify product/flex/service type/etc per leg of the journey rather than just the journey as a whole.  
+
 ## 2023-01-20 Meeting
 
 `NonTripSearchCriteria` has been added
