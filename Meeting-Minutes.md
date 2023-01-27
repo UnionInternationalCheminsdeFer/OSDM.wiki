@@ -17,6 +17,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
 
+- Include the complete booking in the reply and a list of the new bookedOfferIds created by the Post request.
+- Do the same for adding a reservation or ancillary 
+
 * Linus from Turnit: CarrierRef is currently represented as RICS-codes. For the namespace UIC this is probably good, but we must introduce a x_swe name space in Sweden since we have a lot of PTA's and Express bus carriers not members of UIC in the system. Suggested is to replace RICS to carrier.
 
 ![image](https://user-images.githubusercontent.com/122451962/215032257-945e5a91-e492-4fa0-8d9a-8af24ccb13c4.png)
