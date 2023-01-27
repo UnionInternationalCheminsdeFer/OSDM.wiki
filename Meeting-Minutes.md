@@ -11,7 +11,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
  
-* Stina from SJ: I’m not sure this would lead to a change in the standard, but I’d like to reason with the others who also issue vouchers with a rebook value, how they see this working within OSDM. We introduced the use of vouchers to pay for part of a journey, but this would be the case that the customer has a rebookable ticket, choses to cancel it and get the value of the ticket as a voucher, which can then be used for coming bookings instead.
+* Stina from SJ: Hopefully this can be handled within the standard, but we would like to reason about the sale of the full compartment (primarily for night trains) - where would the accomodationSubType be set for in the offer search to get the right response?
 
 ## 2023-01-20 Meeting
 
