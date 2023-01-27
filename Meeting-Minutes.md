@@ -11,7 +11,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
 
-* Linus from Turnit: CarrierRef is currently represented as RICS-codes. For the namespace UIC this is probaly good, but we must introduce a x_swe name space in Sweden since we have a lot of PTA's and express bus carriers not members of UIC in the system. Sugested is to replace RICS to carrier.
+* Linus from Turnit: CarrierRef is currently represented as RICS-codes. For the namespace UIC this is probably good, but we must introduce a x_swe name space in Sweden since we have a lot of PTA's and Express bus carriers not members of UIC in the system. Suggested is to replace RICS to carrier.
+
 ![image](https://user-images.githubusercontent.com/122451962/215032257-945e5a91-e492-4fa0-8d9a-8af24ccb13c4.png)
  
 * Stina from SJ: Hopefully this can be handled within the standard, but we would like to reason about the sale of the full compartment (primarily for night trains) - where would the accomodationSubType be set for in the offer search to get the right response?
