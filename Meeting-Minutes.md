@@ -29,6 +29,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
  
 * Stina from SJ: Hopefully this can be handled within the standard, but we would like to reason about the sale of the full compartment (primarily for night trains) - where would the accomodationSubType be set for in the offer search to get the right response?
 
+TODO : improve error message examples
+
 ## 2023-01-20 Meeting
 
 `NonTripSearchCriteria` has been added
