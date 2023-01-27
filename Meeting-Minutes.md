@@ -4,6 +4,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 * Patrick - OSDM Test Scenarios Team - Organisation and Kick-Off
 * Josef from Bileto: `BookingRequest.externalRef` is required, but `Booking.externalRef` in `POST /bookings` response is optional. Bileto question: optional or required?
+
+ - make externalRef optional in the bookingRequest
+ - change the comment in the booking as the externalRef is a reference from the requestor. The element has to be provided in the reply in case it was provided in the request.
+ - add a providerRef in the booking to include an optional provider reference
+
+
+
 * Lookup for multi-ride ticket/account/pass balance API proposal: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/317
 * Andreas from SBB: Hardening `Product`:
 ![image](https://user-images.githubusercontent.com/18540761/213741612-c1a10e79-6558-44c9-a58a-e9bf312bba3a.png)
