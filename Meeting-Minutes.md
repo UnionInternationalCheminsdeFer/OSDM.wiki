@@ -14,6 +14,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Andreas from SBB: Hardening `Product`:
 ![image](https://user-images.githubusercontent.com/18540761/213741612-c1a10e79-6558-44c9-a58a-e9bf312bba3a.png)
 
+--> Example errors owith http reply codes should be improved to show valid reasons.
+
+
 * Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
 ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
 
