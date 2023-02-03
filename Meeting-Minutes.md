@@ -2,9 +2,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-01-03 Meeting
 
-* Josef: Finalize account Feature
+* Stina: Finalize discussion
+* Josef: Finalize account feature
 * Andreas: Hardening Product
-* Koffi: Finalize history Feature
+* Koffi: Finalize history feature
 
 ## 2023-01-27 Meeting
 
