@@ -10,13 +10,22 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 > pattern: '(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d)'
 
-* Stina: Finalize discussion
+* Stina: Identifying the settlement
 
->
+> Every booking is finalized by creating fulfillment id(s). A fulfillment id most be unique, e.g. as a uuid or nanoid. The fulfillment id shall be used for settlement process. 
 
-* Josef: Finalize account feature
-* Andreas: Hardening Product
+> A new settlement specification IRS-30301 will replace the existing 301.G4/G5 as the latter can not deal with online transfer. Planned for release by middle of 2023.
+
+> See github for more information.
+
+* Josef/Ralf: Finalize account feature
+
+> Todo Ralf.
+
 * Koffi: Finalize history feature
+
+* Andreas: Hardening Product
+
 
 ## 2023-01-27 Meeting
 
