@@ -2,6 +2,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-01-03 Meeting
 
+* Roland: Clarify time zones
 * Stina: Finalize discussion
 * Josef: Finalize account feature
 * Andreas: Hardening Product
