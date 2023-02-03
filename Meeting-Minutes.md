@@ -3,7 +3,17 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-01-03 Meeting
 
 * Roland: Clarify time zones for destination
+
+> *Decision*: Use local time at the arrival or destination, respectively. Most be enforced by using a string with a pattern. 
+
+> Datetime in the form '2017-02-17T13:35:08'. Interpreted as localtime. The seconds are mandatory.
+
+> pattern: '(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d)'
+
 * Stina: Finalize discussion
+
+>
+
 * Josef: Finalize account feature
 * Andreas: Hardening Product
 * Koffi: Finalize history feature
