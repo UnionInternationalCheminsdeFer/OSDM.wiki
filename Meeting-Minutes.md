@@ -3,12 +3,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-01-10 Meeting
 
 * Ralf: Change `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be more RESTful (for 3.0)
-* Josef: Finalize modelling of **travel account** in (for 3.0)
+* Josef: Finalize modelling of **travel account** in (for 3.0) 
   - Agree on business use cases to support:
     1. Initial creation of account by buying an offer
     2. Using the travel account to pay for/discount another offer/product
     3. Charging ("topping up") units to a travel account. Idea: Buy an offer and charge it to the account in the PATCH /booking/ step
     4. Dissolving a travel account (not in self service, only point-of-sale/back office)
+  - Clarify relationship between passenger and travel account
   - Design: How to model the resources. 
 
 ## 2023-01-03 Meeting
