@@ -1,5 +1,12 @@
 # Work in progress
 
+## Scope of PI-8
+
+### Epics PI-8
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
+
+- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
+
 ## Scope of PI-7
 
 ### Epics PI-7
@@ -38,12 +45,10 @@
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
-- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
-  samtrafiken, Sqills)
+
 
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
 
-- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 
 ### Enablers
 
