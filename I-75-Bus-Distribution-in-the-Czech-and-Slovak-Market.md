@@ -1,8 +1,8 @@
-## I-75: Bus Distribution at the Czech Market
+## I-75: Bus Distribution in the Czech and Slovak Market
 
 ### Description
 
-Changes and documentation necessary for the distribution of bus routes from OSDM into the Czech market incumbent distributor [amsbus.cz](https://amsbus.cz) / [idos.cz](https://idos.cz).
+Changes and documentation necessary for the distribution of bus routes from OSDM into the Czech and Slovak market incumbent distributor [amsbus.cz](https://amsbus.cz) / [idos.cz](https://idos.cz) / [cp.sk](https://cp.sk).
 
 ### Owner
 
