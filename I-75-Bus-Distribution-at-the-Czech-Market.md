@@ -2,12 +2,12 @@
 
 ### Description
 
-One sentence that expresses the improvement.
+Changes and documentation necessary for the distribution of bus routes from OSDM into the Czech market incumbent distributor.
 
 ### Owner
 
-- Business Owner 1
-- ...
+- Josef Petrak (Bileto)
+- Chaps/ČSAD SVT Praha (consulted out of the OSDM TG)
 
 ### Business Value
 
