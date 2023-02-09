@@ -4,16 +4,20 @@
 
 ### Epics PI-8
 
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB) -- work ongoing
-- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
+  (Bileto, DB) -- work ongoing
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
+  samtrafiken, Sqills)
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
 
 ### Enabler
+
 - Documentation update
 
-Building the test/validation test set is addressed by a dedicated team led by Patrick Heuget.
+Building the test/validation test set is addressed by a dedicated team led by
+Patrick Heuget.
 
 ---
 
@@ -29,10 +33,11 @@ Building the test/validation test set is addressed by a dedicated team led by Pa
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
 
-- [I-76-Add-more-information-to-the-passenger](I-76-Add-more-information-to-the-passenger) (Samtrafiken, Turnit)
+- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
+  (Samtrafiken, Turnit)
 
-- [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
-
+- [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
+  (DB)
 
 ### Enablers
 
@@ -43,15 +48,17 @@ Building the test/validation test set is addressed by a dedicated team led by Pa
 
 ---
 
-
 ## Scope of PI-7 - Approved 09.02.2023
 
 ### Epics PI-7
+
 - [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
-  (SJ, samtrafiken, Sqills) **important**  - *modeled*
-- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking) (SJ, samtrafiken, Sqills) **important**  - *modeled*
+  (SJ, samtrafiken, Sqills) **important** - _modeled_
+- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking)
+  (SJ, samtrafiken, Sqills) **important** - _modeled_
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
-- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  - *work ongoing*
+- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus) -
+  _work ongoing_
 
 ### Enablers PI-7
 
