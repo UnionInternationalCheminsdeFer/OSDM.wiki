@@ -1,36 +1,19 @@
 # Work in progress
 
-## Scope of PI-8
+## Scope of PI-8 - Proposed
 
 ### Epics PI-8
+
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB) -- work ongoing
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ, samtrafiken, Sqills)
-
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
-
-## Scope of PI-7
-
-### Epics PI-7
-
-- [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
-  (SJ, samtrafiken, Sqills) **important**  - *modeled*
-- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking) 
-  (SJ, samtrafiken, Sqills) **important**  - *modeled*
-
-- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
-
-- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  - *work ongoing*
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project)
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) (Bileto, DB) -- work ongoing
 
-### Enablers PI-7
-
-- Validation test set
-  - Review each others POSTMAN collections
+### Enabler
 - Documentation update
-  - Clarify dealing with passengers without need for a ticket.
-- Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
-- Model hardening with edge cases (non-happy flows)
+
+Building the test/validation test set is addressed by a dedicated team led by Patrick Heuget.
 
 ---
 
@@ -58,6 +41,25 @@
   (SBB)
 
 ---
+
+
+## Scope of PI-7 - Approved 09.02.2023
+
+### Epics PI-7
+- [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
+  (SJ, samtrafiken, Sqills) **important**  - *modeled*
+- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking) (SJ, samtrafiken, Sqills) **important**  - *modeled*
+- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
+- [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus)  - *work ongoing*
+
+### Enablers PI-7
+
+- Validation test set
+  - Review each others POSTMAN collections
+- Documentation update
+  - Clarify dealing with passengers without need for a ticket.
+- Security review --> [42Crunch](https://42crunch.com/api-security-audit/)
+- Model hardening with edge cases (non-happy flows)
 
 ## Scope of PI-6 - Released 28.10.2022
 
