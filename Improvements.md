@@ -29,6 +29,7 @@ Building the test/validation test set is addressed by a dedicated team led by Pa
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
 
+- [I-76-Add-more-information-to-the-passenger](I-76-Add-more-information-to-the-passenger) (Samtrafiken, Turnit)
 
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods) (DB)
 
