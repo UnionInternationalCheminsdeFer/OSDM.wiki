@@ -10,7 +10,7 @@
   samtrafiken, Sqills)
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
-  (UIC Door2Door Project)
+  (UIC Door2Door Project) - for account based ticketing, enable offer&booking&fulfillment with multiple trip specifications in the past and indicated post-paid point of sale
 
 ### Enabler
 
