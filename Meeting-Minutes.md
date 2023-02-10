@@ -28,6 +28,8 @@ needed changes:
   - add tripSummary in TravelAccountConsumption and bookingId only 
 
 
+Service attributes are at Board an not at the service. Is that OJP style? or can we improve that? 
+
 ------------------ next version ------------------------------------------
 
 * Koffi: Split of bookings
@@ -55,6 +57,15 @@ I-76:
        - category:  
              MANDATORY - mandatory to be displayed (e.g. for legal reasons)
              ...
+
+  additional texts in TripLeg: 
+       - display priority
+       - text (for web sites)
+       - short text  (for mobile devices)
+       - category:  
+
+  additional structure in offerpart to include the applied passenger types
+
 
 
 ## 2023-02-03 Meeting
