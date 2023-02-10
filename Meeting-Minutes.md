@@ -32,6 +32,10 @@ needed changes:
 
 * Koffi: Split of bookings
 
+One booking will be split into individual bookings per passenger.
+
+
+
 * Error codes and Warnings
 
 
