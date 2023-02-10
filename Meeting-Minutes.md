@@ -11,6 +11,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
     4. Dissolving a travel account (not in self service, only point-of-sale/back office)
   - Clarify relationship between passenger and travel account
   - Design: How to model the resources. 
+* Koffi: Split of Bookings
 
 ## 2023-02-03 Meeting
 
