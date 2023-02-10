@@ -44,6 +44,18 @@ needed changes:
 
           Tim will provide a proposal for new codes
 
+I-76:
+
+   additional texts in Product:
+
+       - product features
+       - display priority
+       - text (for web sites)
+       - short text  (for mobile devices)
+       - category:  
+             MANDATORY - mandatory to be displayed (e.g. for legal reasons)
+             ...
+
 
 ## 2023-02-03 Meeting
 
