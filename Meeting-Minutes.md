@@ -32,11 +32,17 @@ needed changes:
 
 * Koffi: Split of bookings
 
-One booking will be split into individual bookings per passenger.
+          One booking will be split into individual bookings per passenger before booking confirmation.
 
+          Koffi will make a draft
 
+* Tim: Error codes and Warnings
 
-* Error codes and Warnings
+          there are more error and wrning codes than in:
+
+          https://osdm.io/spec/errors-warnings/
+
+          Tim will provide a proposal for new codes
 
 
 ## 2023-02-03 Meeting
