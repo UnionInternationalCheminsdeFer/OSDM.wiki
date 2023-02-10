@@ -2,7 +2,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-02-10 Meeting
 
-* Ralf: Change `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be more RESTful (for 3.0)
+* Ralf: Change `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to `PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be more RESTful (for 3.0)
+
+from Meeting 2022-12-09 the change got lost but needs to be in 3.0:
+
+          PATCH /bookings/{bookingId} -> POST /bookings/{bookingId}/exchangeOperations with exchangeOffer in body is missing 
+
+          The change of the POST is already included:
+          POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId} -> PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
+
+
 * Josef: Finalize modelling of **travel account** in (for 3.0) 
   - Agree on business use cases to support:
     1. Initial creation of account by buying an offer
@@ -11,7 +20,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
     4. Dissolving a travel account (not in self service, only point-of-sale/back office)
   - Clarify relationship between passenger and travel account
   - Design: How to model the resources. 
+
 * Koffi: Split of Bookings
+
 * Error codes and warnings
 
 ## 2023-02-03 Meeting
