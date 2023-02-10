@@ -21,6 +21,40 @@ from Meeting 2022-12-09 the change got lost but needs to be in 3.0:
   - Clarify relationship between passenger and travel account
   - Design: How to model the resources. 
 
+needed changes:  
+  - default for included objects is ALL
+  - anyOf on the different cards/passes should be a oneOff
+  - scale and vat is needed for MONEY --> use Price object
+  - add tripSummary in TravelAccountConsumption and bookingId only 
+
+
+------------------ next version ------------------------------------------
+
+* Koffi: Split of bookings
+
+* Error codes and Warnings
+
+## 2023-02-10 Meeting
+
+* Ralf: Change `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to `PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be more RESTful (for 3.0)
+
+from Meeting 2022-12-09 the change got lost but needs to be in 3.0:
+
+          PATCH /bookings/{bookingId} -> POST /bookings/{bookingId}/exchangeOperations with exchangeOffer in body is missing 
+
+          The change of the POST is already included:
+          POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId} -> PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
+
+
+* Josef: Finalize modelling of **travel account** in (for 3.0) 
+  - Agree on business use cases to support:
+    1. Initial creation of account by buying an offer
+    2. Using the travel account to pay for/discount another offer/product
+    3. Charging ("topping up") units to a travel account. Idea: Buy an offer and charge it to the account in the PATCH /booking/ step
+    4. Dissolving a travel account (not in self service, only point-of-sale/back office)
+  - Clarify relationship between passenger and travel account
+  - Design: How to model the resources. 
+
 * Koffi: Split of Bookings
 
 * Error codes and warnings
