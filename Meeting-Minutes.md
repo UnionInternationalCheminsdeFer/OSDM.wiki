@@ -12,6 +12,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - Clarify relationship between passenger and travel account
   - Design: How to model the resources. 
 * Koffi: Split of Bookings
+* Error codes and warnings
 
 ## 2023-02-03 Meeting
 
