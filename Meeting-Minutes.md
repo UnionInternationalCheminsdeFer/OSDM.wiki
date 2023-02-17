@@ -2,7 +2,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-02-17 Meeting
 
-* Finalize the modeling
+* Finalize open points and the modeling
 
 ## 2023-02-10 Meeting
 
