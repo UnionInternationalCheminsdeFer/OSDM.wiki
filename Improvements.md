@@ -12,6 +12,9 @@
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project) - for account based ticketing, enable offer&booking&fulfillment with multiple trip specifications in the past and indicated post-paid point of sale
 
+- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
+  (Samtrafiken, Turnit)
+
 ### Enabler
 
 - Documentation update
@@ -33,8 +36,7 @@ Patrick Heuget.
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
 
-- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
-  (Samtrafiken, Turnit)
+
 
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
