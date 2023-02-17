@@ -6,8 +6,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Finalize open points and the modeling
 * Nicolas (looking at 2.1): On offer: As far as I can see, the removal of the get offer-collection (or get offers) killed the scrolling capability. Are we ok with this (I think it is quite a loss) ?
 * Nicolas (looking at 2.1): Why do we still have an objectType in post offer ? I see no oneOf or other kind of structure requiring a discriminator ?
-* Nicolas: same remark on stopPlaceRef
-* Nicolas: the whole stopPlace constructino is sketchy IMO: in trips they make sense, only I would call the PlaceRefs, but in places we again have stopPlaceRef and that one is confusing + I would not know what to put in there
+* Nicolas: same remark on stopPlaceRef in trips: if it s meant to indicate the kind of places, the discriminant should be in place not in the ref.
+* Nicolas: the whole stopPlace construction is sketchy IMO: in trips they make sense, only I would call them PlaceRefs (optional), but in places we again have stopPlaceRef and that one is confusing. I would not know what to put in there: you are already in the place itself ??
 
 ## 2023-02-10 Meeting
 
