@@ -203,7 +203,7 @@ Points raised by Sqills
 
 > Agreed
 
-- add `MIXED`to accommodation
+- add `MIXED`to accommodation sub type
 
 > Agreed
 
