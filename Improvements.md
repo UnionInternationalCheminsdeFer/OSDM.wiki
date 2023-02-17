@@ -4,6 +4,8 @@
 
 ### Epics PI-8
 
+- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
+  (Samtrafiken, Turnit)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
   (Bileto, DB) -- work ongoing, split to 3 separate improvements
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
@@ -11,9 +13,6 @@
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project) - for account based ticketing, enable offer&booking&fulfillment with multiple trip specifications in the past and indicated post-paid point of sale
-
-- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
-  (Samtrafiken, Turnit)
 
 ### Enabler
 
