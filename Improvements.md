@@ -12,9 +12,13 @@
   samtrafiken, Sqills)
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
-  (UIC Door2Door Project) - for account based ticketing, enable offer&booking&fulfillment with multiple trip specifications in the past and indicated post-paid point of sale
+  (UIC Door2Door Project) - for account based ticketing, enable
+  offer&booking&fulfillment with multiple trip specifications in the past and
+  indicated post-paid point of sale
 
-### Enabler
+### Enabler PI-8
+
+- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 
 - Documentation update
 
@@ -34,16 +38,12 @@ Patrick Heuget.
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
-
-
-
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
 
 ### Enablers
 
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
-
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
 
@@ -55,9 +55,8 @@ Patrick Heuget.
 
 - [I-68 Request ancillaries/reservations for a pre-booked offer in hindsight](I-68-Request-complements-of-a-prebooked-offer-in-hindsight)
   (SJ, samtrafiken, Sqills) **important** - _modeled_
-- [I-70 Adding-offers to a booked booking](I-70-adding-offers-to-a-booked-booking)
+- [I-70 Adding-offers to a pre-booked booking](I-70-adding-offers-to-a-pre-booked-booking)
   (SJ, samtrafiken, Sqills) **important** - _modeled_
-- [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
 - [I-69 Historize status changes](I-69-Historize-status-changes) (Amadeus) -
   _work ongoing_
 
