@@ -3,8 +3,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-02-24 Meeting
 
 * Simplify fulfillment state diagram as we no longer need activation thanks to travel account
-* fix providerRef/allocatorRef and bookingRef/bookingProviderRef
+* fix `providerRef`/`allocatorRef` and `bookingRef`/`bookingProviderRef`
   * align with TAP-TSI 
+* Discuss **exchange refactoring** --> two ways to book an `ExchangeOffer`
 
 ## 2023-02-17 Meeting
 
