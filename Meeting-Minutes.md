@@ -6,6 +6,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * fix `providerRef`/`allocatorRef` and `bookingRef`/`bookingProviderRef`
   * align with TAP-TSI 
 * Discuss **exchange refactoring** --> two ways to book an `ExchangeOffer`
+* Update **error codes** as well as **warning codes**
 
 ## 2023-02-17 Meeting
 
