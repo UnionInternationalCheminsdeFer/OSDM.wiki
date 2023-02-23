@@ -7,6 +7,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   * align with TAP-TSI 
 * Discuss **exchange refactoring** --> two ways to book an `ExchangeOffer`
 * Update **error codes** as well as **warning codes**
+  * The list of functional warning code is missing on https://osdm.io/spec/errors-warning/.
+  * Clarify: code or url (as requested by RFC 7807 (https://www.rfc-editor.org/rfc/rfc7807)
 
 ## 2023-02-17 Meeting
 
