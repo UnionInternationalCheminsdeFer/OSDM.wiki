@@ -9,6 +9,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 * Update **error codes** as well as **warning codes**
   * The list of functional warning code is missing on https://osdm.io/spec/errors-warning/.
   * Clarify: code or url (as requested by RFC 7807 (https://www.rfc-editor.org/rfc/rfc7807)
+  * Area: Code Title-Code ohne Prozess/Funktion
+    * REFUND:	CONFIRMATION_REFUNDOFFER_ALREADY_CONFIRMED	RefundOffer already confirmed	REFUNDOFFER_ALREADY_CONFIRMED
+    * REFUND: 	CONFIRMATION_REFUNDOFFER_EXPIRED	RefundOffer is no longer valid (expired) (*)	REFUNDOFFER_EXPIRED 
+    * REFUND:	CONFIRMATION_REFUNDOFFER_NOT_FOUND	RefundOffer does not exist or was deleted	REFUNDOFFER_NOT_FOUND
+    * BOOKING:	BOOKING_BOOKING_NOT_FOUND	Booking does not exist or was deleted	BOOKING_NOT_FOUND
 
 ## 2023-02-17 Meeting
 
