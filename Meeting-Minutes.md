@@ -14,6 +14,19 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
     * REFUND: 	CONFIRMATION_REFUNDOFFER_EXPIRED	RefundOffer is no longer valid (expired) (*)	REFUNDOFFER_EXPIRED 
     * REFUND:	CONFIRMATION_REFUNDOFFER_NOT_FOUND	RefundOffer does not exist or was deleted	REFUNDOFFER_NOT_FOUND
     * BOOKING:	BOOKING_BOOKING_NOT_FOUND	Booking does not exist or was deleted	BOOKING_NOT_FOUND
+* Ralf:
+  1. In offer search, the anonymousPassengerSpecification should also contain a travel account (to be taken into account when creating the offer)
+  2. MoneyConsumptionUnit contains a re-modelling of the Price object, why not re-use Price?
+  3. GET /bookings/{bookingId}/bookedOffers is still there. We agreed to remove this (as it is 90% of the GET /booking/{bookingId}), but add a GET /bookings/{bookingId}/bookedOffers/{bookedOffersId}
+  4. POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationId} is also still there. We agreed to
+     a.	Add a POST /bookings/{bookingId}/exchangeOperations, which takes the exchangeOffer as a parameter
+     b.	Remove the exchangeOffer parameter from the PATCH /bookings/{bookingId}
+     c.	If we still need to update an exchange Operation, we would have a PATCH (instead of POST) /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
+  5. I don’t understand the difference between the Cancel Fulfillment flow and the Refund flow – why do we have this, and could this not be modeled (at the API level) with only one of the options, so that we don’t fatten the API?
+  6. In various places where “Legs” are used (e.g. in the Trip, and in the TripSpecification), a Leg contains a number of different Leg-Types (e.g. TimedLeg, TransferLeg, ContinousLeg). I think the understanding is that each Leg contains exactly one of these sub-types, shouldn’t we use some kind of inheritance here? We originally worked with “OneOf"-Specifications, but this killed some of the code generators in use, but still.
+  7. With the new model for multi ride tickets, PATCH /fulfillments/{fulfillmentId} should be removed
+
+
 
 ## 2023-02-17 Meeting
 
