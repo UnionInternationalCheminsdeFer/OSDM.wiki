@@ -14,6 +14,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
     * REFUND: 	CONFIRMATION_REFUNDOFFER_EXPIRED	RefundOffer is no longer valid (expired) (*)	REFUNDOFFER_EXPIRED 
     * REFUND:	CONFIRMATION_REFUNDOFFER_NOT_FOUND	RefundOffer does not exist or was deleted	REFUNDOFFER_NOT_FOUND
     * BOOKING:	BOOKING_BOOKING_NOT_FOUND	Booking does not exist or was deleted	BOOKING_NOT_FOUND
+
 * Ralf:
   1. In offer search, the anonymousPassengerSpecification should also contain a travel account (to be taken into account when creating the offer)
   2. MoneyConsumptionUnit contains a re-modelling of the Price object, why not re-use Price?
@@ -25,6 +26,14 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   5. I don’t understand the difference between the Cancel Fulfillment flow and the Refund flow – why do we have this, and could this not be modeled (at the API level) with only one of the options, so that we don’t fatten the API?
   6. In various places where “Legs” are used (e.g. in the Trip, and in the TripSpecification), a Leg contains a number of different Leg-Types (e.g. TimedLeg, TransferLeg, ContinousLeg). I think the understanding is that each Leg contains exactly one of these sub-types, shouldn’t we use some kind of inheritance here? We originally worked with “OneOf"-Specifications, but this killed some of the code generators in use, but still.
   7. With the new model for multi ride tickets, PATCH /fulfillments/{fulfillmentId} should be removed
+
+* Shopping Cart
+  * Need for a cart functionality from a distributor point of view.
+  * Release OSDM 3.0 within the next days as it otherwise blocks other parties.
+  * Start to work on a true cart functionality after the release on a dedicated resource. 
+  * We probably have to increase the pace, so I imagine we build a small sub group to work on it. Koffi has already indicated to me that he is willing to support such an initiative. 
+  * Focus should be on fully understanding the business requirements and business rules before diving into the API modelling.
+  * Have a discussion whether such a cart functionality is part of OSDM core or an extension to the OSDM standard for distributors.
 
 
 
