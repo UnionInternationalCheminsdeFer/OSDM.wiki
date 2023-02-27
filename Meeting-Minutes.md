@@ -3,6 +3,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-03-03 Meeting
 
 - Review OSDM v3 Pre 3 findings
+  - lorem ipsum
 
 
 ## 2023-02-24 Meeting
