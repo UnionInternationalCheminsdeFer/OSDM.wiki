@@ -6,7 +6,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - By Linus: The cardReference in anonymousPassengerSpecification will not work. I think the old one describes the need. 
 ![image](https://user-images.githubusercontent.com/122451962/221561590-571600cb-f11e-4a80-a335-8d1ebd7ca94b.png)
 
-- Add TRAIN in ptMode enum-list
+- By Linus: Add TRAIN in ptMode enum-list
+
+- By Linus: What is the difference between offerParts and bookingParts in fulfillment?
+![image](https://user-images.githubusercontent.com/122451962/221786037-5ac8af9b-f2f6-4582-b7e2-b8affa0ccdc1.png)
 
 
 ## 2023-02-24 Meeting
