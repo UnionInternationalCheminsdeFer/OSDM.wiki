@@ -21,23 +21,26 @@ Some mandatory parameters should be configurable like
 
 **3)	Scenario test report :**
 
-Action: Tim Van Berg from Sqills will test the 1st prototype on the Sqills Sandbox
+**Action:** Tim Van Berg from Sqills will test the 1st prototype on the Sqills Sandbox
 He will see what type of reporting can be produced based on the Postman result checks done.
 
 
 **4)	Scenario solution architecture:**
 
 Postman cannot allow to have code done to support shared functions or libraries to avoid some copy/paste between the different scenarios. 
-Decision: the team agreed to keep Postman and live with its coding limitation and find solutions (like embedding a function to be stored in the environment). The focus is today on delivering the first test prototype. Once done this discussion will be reopen.
+
+**Decision:** the team agreed to keep Postman and live with its coding limitation and find solutions (like embedding a function to be stored in the environment). The focus is today on delivering the first test prototype. Once done this discussion will be reopen.
 
 ## 2023-02-21 Kick off Meeting
 **Discussion:**
 
 On top of the Functional (offer / Booking / Fullfillment, etc…) and Feautures ( Nbr of PAX, Reduction cards, Seat resa, Ancilaries…), there are other dimensions:
+
 1. Mandatory / Optional parameters
 2. Providers / Distributors
 
 The focus is to do a validation of the OSDM Railways implemenation to re-inforce the message about the willingness of the sector to have a standardisation of their distribution. The priority is givent o this validation.
+
 On the distribution side; the validation will be more diffcult as anyway it should be beyond only the exhange of messae bt more on the way the provider responses are used and displayed. It is out of scope of OTST
 
 **Catalogue matrix:**
@@ -57,6 +60,7 @@ The test scenarios will provide a report listing all features tested succesfully
 On some specific use cases like passenger type, the scenario, will test the 2 possible options (age or PAX type), in the report at least one of them should be succesfull. No need to define in advance wich one is used. The scenario will check automatically both options.
 
 As a future enhancement, we could have as an input a matric of features the provider is willing to support and check that the test report is compliant with this wish list. This enhancement is out of scope of the OTST 2023 delivery scope
+
 **Conclusions:**
 Catalogue matrix is limited to the list of functions the provider is supporting
 Test scenarios will detect which features are offered in the offer response and will validate them automatically, producing a report listing the features tested succesfully, and the one failing.
