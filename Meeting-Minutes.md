@@ -17,6 +17,13 @@ Turnit can unfortunately not participate in this meeting.
 
   - By Josef: For using a TravelAccount in POST Offer request, the CardTypeReference is not sufficient at the moment. Needed changes:
 
+  - By Ralf: The master data endpoints have different ways to express cache control instructions (4 have an "Expires" header: 
+        Coach Layouts, Coach Layout Reduction Card Types, Zone, 3 have a "CacheControl" header: Places, Products, Product). In addition, 
+        "Reduction Card Types", "Zones" has "deliveryDate" in the payload.
+
+  - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. 
+     
+
 ## 2023-02-24 Meeting
 
 * Simplify fulfillment state diagram as we no longer need activation thanks to travel account
