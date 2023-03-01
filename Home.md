@@ -9,6 +9,7 @@
 ### Meeting Minutes
 
 - [Meeting Minutes](./meeting-minutes)
+- [OTSTS Meeting Minutes](./OTST-meeting-minutes)
 
 ### Dates
 
