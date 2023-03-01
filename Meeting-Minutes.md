@@ -21,7 +21,30 @@ Turnit can unfortunately not participate in this meeting.
         Coach Layouts, Coach Layout Reduction Card Types, Zone, 3 have a "CacheControl" header: Places, Products, Product). In addition, 
         "Reduction Card Types", "Zones" has "deliveryDate" in the payload.
 
-  - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. 
+  - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. Possible solution:
+       remove the "remaining" attribute from the Balance type and rename the current "unit" attribut (of type "AbstractConsumptionUnit) to "remaining".
+
+  - By Ralf: SupportingDocument.content should also be mandatory. Doesn't make sense to send a title and a format but no content
+
+  - By Ralf: Reimbursement&Complaint UpdatedStatus (Type "BackOfficeStatus") should have a value "UPDATED" to indicate that additional 
+       documents have been filed (endpoint PATCH /bookings/{bookingid}/reimbursements/{reimbursementid}
+
+  - By Ralf: Almost all offer requests to change a booking or fulfillment are of the form POST /bookings/{bookingId}/xxxOffer
+       (with xxx = exchange, release, cancelFulfillment), with the exception of exchange, which has a straight POST /exchange-offers.
+       This should be changed to POST /bookings/{bookingId}/exchangeOffers (also removing one of the last few remaining dashes (-) in an endpoint URL)
+
+  - By Ralf: (cosmetic) In the Passenger type, age should be next to dateOfBirth to make it more visible that these two are related
+
+  - By Ralf: BookingSearchResult should have no other attributes but id as mandatory. Reason: booking search can potentially return a many bookings,
+       and if the mandatory results contain too many details, this can lead to large scale data extraction which is a security risk.
+
+  - By Ralf: (cosmetic) change POST /trips-collection to POST /tripsCollection in order to have consistent use of camelCase throughout the API
+
+  - By Ralf: (in "OfferSearch") CardTypeReference.id should become "type" or "cardType"
+
+  - By Ralf: (in GET /availabilities/placeMap) Coach has layoutId, layoutIdUpperDeck and layoutIdLowerDeck, and the layoutId is manadatory. 
+       Which layout should be in the (mandatory) layoutId when this is a coach with upper and lower deck, or should layoutId become optional?
+
      
 
 ## 2023-02-24 Meeting
