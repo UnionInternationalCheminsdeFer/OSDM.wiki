@@ -2,6 +2,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-03-03 Meeting
 
+Turnit can unfortunately not participate in this meeting.
+
 - Review OSDM v3 Pre 3 findings
   - By Linus: The cardReference in anonymousPassengerSpecification will not work. I think the old one describes the need. 
 ![image](https://user-images.githubusercontent.com/122451962/221561590-571600cb-f11e-4a80-a335-8d1ebd7ca94b.png)
