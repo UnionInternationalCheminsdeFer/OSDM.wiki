@@ -13,7 +13,9 @@ Some mandatory parameters should be configurable like
 * Origin and Destination stations
 * Hour of departure
 * PAX info potentially with birth date or age depending on Railway behavior.
+
 2 ways of entering the parameters
+
 1. Updating the parameters in the Postman environment ( current way)
 2. A script asking the parameters to the end user and updating postman config. Need some devs, maybe for a later stage
 
