@@ -7,13 +7,13 @@ Decision : The test scenarios will be based on version V3.0 of OSDM. Bileto, Sqi
 
 **2)	Test scenario configuration :**
 Some mandatory parameters should be configurable like
-> * End Point (the URN to target)
-> * Origin and Destination stations
-> * Hour of departure
-> * PAX info potentially with birth date or age depending on Railway behavior.
+* End Point (the URN to target)
+* Origin and Destination stations
+* Hour of departure
+* PAX info potentially with birth date or age depending on Railway behavior.
 2 ways of entering the parameters
-> 1. Updating the parameters in the Postman environment ( current way)
-> 1. A script asking the parameters to the end user and updating postman config. Need some devs, maybe for a later stage
+1. Updating the parameters in the Postman environment ( current way)
+2. A script asking the parameters to the end user and updating postman config. Need some devs, maybe for a later stage
 
 **3)	Scenario test report :**
 Action: Tim Van Berg from Sqills will test the 1st prototype on the Sqills Sandbox
@@ -27,8 +27,8 @@ Decision: the team agreed to keep Postman and live with its coding limitation an
 ## 2023-02-21 Kick off Meeting
 **Discussion:**
 On top of the Functional (offer / Booking / Fullfillment, etc…) and Feautures ( Nbr of PAX, Reduction cards, Seat resa, Ancilaries…), there are other dimensions:
-> 1. Mandatory / Optional parameters
-> 2. Providers / Distributors
+1. Mandatory / Optional parameters
+2. Providers / Distributors
 The focuss is to do a validation of the OSDM Railways implemenation to re-inforce the message about the willingness of the sector to have a standardisation of their distribution. The priority is givent o this validation.
 On the distribution side; the validation will be more diffcult as anyway it should be beyond only the exhange of messae bt more on the way the provider responses are used and displayed. It is out of scope of OTST
 **Catalogue matrix:**
