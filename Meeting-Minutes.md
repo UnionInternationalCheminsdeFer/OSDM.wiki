@@ -10,8 +10,12 @@ Turnit can unfortunately not participate in this meeting.
 
   - By Linus: Add TRAIN in ptMode enum-list
 
+> Add TRAIN to PTMode enum, it is contained in the code list on the osdm.io
+
   - By Linus: What is the difference between offerParts and bookingParts in fulfillment?
 ![image](https://user-images.githubusercontent.com/122451962/221786037-5ac8af9b-f2f6-4582-b7e2-b8affa0ccdc1.png)
+
+> Removing offerParts as marked deprecated in 2.0.4
 
   - By öBB: There is an issue with names: They are defined on the general Place level and also in the Subtypes (StopPlace, PointOfInterest). 
 
