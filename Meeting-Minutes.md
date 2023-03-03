@@ -85,7 +85,7 @@ Turnit can unfortunately not participate in this meeting.
 
 Additional Remarks on the call
 
-> Offer and OfferParts miss validFrom
+> OfferPart objects miss validFrom as it represents validity of the product (timeframe of travel/usage rights), Offer.validUntil should be renamed to bookableUntil
 
 ## 2023-02-24 Meeting
 
