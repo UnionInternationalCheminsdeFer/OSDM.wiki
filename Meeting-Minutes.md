@@ -8,6 +8,8 @@ Turnit can unfortunately not participate in this meeting.
   - By Linus: The cardReference in anonymousPassengerSpecification will not work. I think the old one describes the need. 
 ![image](https://user-images.githubusercontent.com/122451962/221561590-571600cb-f11e-4a80-a335-8d1ebd7ca94b.png)
 
+> Same as Josef, Ralf
+
   - By Linus: Add TRAIN in ptMode enum-list
 
 > Add TRAIN to PTMode enum, it is contained in the code list on the osdm.io
@@ -21,9 +23,19 @@ Turnit can unfortunately not participate in this meeting.
 
   - By Josef: For using a TravelAccount in POST Offer request, the CardTypeReference is not sufficient at the moment. Needed changes:
 
+> Same as Linus, Ralf
+>
+> Separate CardReference object for request and response, and create two request objects - ReductionCardReference where type links ReductionCardType (required) and number (optional) identifies the instance; TravelAccountReference has issuers and number both required.
+>
+> Alternative solution was have type, issuer and number all optional and validate in the implementation.
+>
+> TravelAccount doesn't have an ID, 
+
   - By Ralf: The master data endpoints have different ways to express cache control instructions (4 have an "Expires" header: 
         Coach Layouts, Coach Layout Reduction Card Types, Zone, 3 have a "CacheControl" header: Places, Products, Product). In addition, 
         "Reduction Card Types", "Zones" has "deliveryDate" in the payload.
+
+> Expires (HTTP/1.0) can be expressed by Cache-Control (HTTP/1.1), not vica versa. Use Cache-Control everywhere and remove deliveryDate from the master data responses.
 
   - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. Possible solution:
        remove the "remaining" attribute from the Balance type and rename the current "unit" attribut (of type "AbstractConsumptionUnit) to "remaining".
