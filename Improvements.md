@@ -80,7 +80,7 @@ Patrick Heuget.
 - [I-62 Add or remove elements from a pre booking](I-62-Add-or-remove-elements-from-a-pre-booking)
   (Turnit) (**designed**)
 - [I-65 Support for Remise à Disposition](I-65-Support-for-Remise-à-Disposition)
-  (SJ, Sqills, SNCF, DB) (**designed**)
+  (Amadeus, SJ, Sqills, SNCF, DB) (**designed**)
 - [I-60 Align with Official TAP-TSI Wording](I-60-Align-with-Official-TAP-TSI-wording)
   (UIC, ETT) (**done**)
 
