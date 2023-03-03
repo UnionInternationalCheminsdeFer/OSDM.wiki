@@ -40,7 +40,11 @@ Turnit can unfortunately not participate in this meeting.
   - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. Possible solution:
        remove the "remaining" attribute from the Balance type and rename the current "unit" attribut (of type "AbstractConsumptionUnit) to "remaining".
 
+> Separate TravelAccountUnit and TravelAccountConsumption, also TravelAccountConsumption separate for indication in Offer, and history of TravelAccount.
+
   - By Ralf: SupportingDocument.content should also be mandatory. Doesn't make sense to send a title and a format but no content
+
+> Provide download link and expire to have same functionality as for fulfillment documents
 
   - By Ralf: Reimbursement&Complaint UpdatedStatus (Type "BackOfficeStatus") should have a value "UPDATED" to indicate that additional 
        documents have been filed (endpoint PATCH /bookings/{bookingid}/reimbursements/{reimbursementid}
