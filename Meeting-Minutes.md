@@ -49,23 +49,43 @@ Turnit can unfortunately not participate in this meeting.
   - By Ralf: Reimbursement&Complaint UpdatedStatus (Type "BackOfficeStatus") should have a value "UPDATED" to indicate that additional 
        documents have been filed (endpoint PATCH /bookings/{bookingid}/reimbursements/{reimbursementid}
 
+> Add to BackOfficeStatus enum
+
   - By Ralf: Almost all offer requests to change a booking or fulfillment are of the form POST /bookings/{bookingId}/xxxOffer
        (with xxx = exchange, release, cancelFulfillment), with the exception of exchange, which has a straight POST /exchange-offers.
        This should be changed to POST /bookings/{bookingId}/exchangeOffers (also removing one of the last few remaining dashes (-) in an endpoint URL)
 
+> Remove dash from API URLs
+>
+> Change to POST /bookings/{bookingId}/exchangeOffers
+>
+> Add Booking reference to Fulfillment
+
   - By Ralf: (cosmetic) In the Passenger type, age should be next to dateOfBirth to make it more visible that these two are related
+
+> Yes
 
   - By Ralf: BookingSearchResult should have no other attributes but id as mandatory. Reason: booking search can potentially return a many bookings,
        and if the mandatory results contain too many details, this can lead to large scale data extraction which is a security risk.
 
+> Keep it that way
+
   - By Ralf: (cosmetic) change POST /trips-collection to POST /tripsCollection in order to have consistent use of camelCase throughout the API
 
+> Yes
+
   - By Ralf: (in "OfferSearch") CardTypeReference.id should become "type" or "cardType"
+
+> As discussed above
 
   - By Ralf: (in GET /availabilities/placeMap) Coach has layoutId, layoutIdUpperDeck and layoutIdLowerDeck, and the layoutId is manadatory. 
        Which layout should be in the (mandatory) layoutId when this is a coach with upper and lower deck, or should layoutId become optional?
 
-     
+> layoutId is combined plan for both floors avaiable in master data, layoutIdUpperDeck  and layoutIdLowerDeck duplicate the plans for single floor only.
+
+Additional Remarks on the call
+
+> Offer and OfferParts miss validFrom
 
 ## 2023-02-24 Meeting
 
