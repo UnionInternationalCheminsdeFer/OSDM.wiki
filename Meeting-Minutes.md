@@ -10,10 +10,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - startTime and endTime is suddenly missing in a TripLeg 
 
 - Klaus Kovar
+  - AccommodationSuptypes Review
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
   - offers[]/products[]/code is a tariff id that should not be changed?
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer? 
+  - Improvement parallel trains in OJP
 
 ## 2023-03-03 Meeting
 
