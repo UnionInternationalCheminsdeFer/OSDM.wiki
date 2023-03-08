@@ -6,6 +6,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
   - externalRefs are mandatory and not nullable: why is this so ? 
 
+- Linus Johansson:
+  - startTime and endTime is suddenly missing in a TripLeg 
+
 ## 2023-03-03 Meeting
 
 Turnit can unfortunately not participate in this meeting.
