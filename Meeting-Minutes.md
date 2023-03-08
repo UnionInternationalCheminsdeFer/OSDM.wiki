@@ -1,5 +1,11 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTQwNmQ4YTItYmJmZi00ZjRjLTg3MTctZjM5NDBmNDYzOTA0%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+## 2023-03-10 Meeting
+
+- Nicolas Selleslagh: 
+  - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
+  - externalRefs are mandatory and not nullable: why is this so ? 
+
 ## 2023-03-03 Meeting
 
 Turnit can unfortunately not participate in this meeting.
