@@ -7,19 +7,19 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - externalRefs are mandatory and not nullable: why is this so ? 
 
 - Klaus Kovar
-  - for each reservation reference in an admission it is possible to add a summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary), but under reservationOfferParts[] there ia also a summary 
-reservationOfferParts[]/summary. Seems redundant
   - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
       - "COMPLETE" should be a place_property
       - there should be an accommodationsubtype like "SEATS_6"
       - the following place properties should also be subtypes (WHEELCHAIR_AND_SEAT, WHEELCHAIR_NO_SEAT, CHILDREN_AREA, NEAR_WHEELCHAIR, OPEN_SPACE, FAMILY, NEAR_BICYCLE_AREA, EASY_ACCESS, COMPARTMENT?
       - place location "middle" is missing for seat compartments
-  - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
-  - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
+  - for each reservation reference in an admission it is possible to add a summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary), but under reservationOfferParts[] there ia also a summary 
+reservationOfferParts[]/summary. Which one should be filled in which case - reservation only?
+    - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer?
     ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
   - which price element should be filled in case of an IRT offer? should the admission or the res.offerpart price element be 0? Which product-reference should be filled?
+  - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
   - Improvement "parallel trains in OJP"
 
 - Linus Johansson:
