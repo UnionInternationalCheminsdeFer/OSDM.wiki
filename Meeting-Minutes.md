@@ -7,13 +7,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - externalRefs are mandatory and not nullable: why is this so ? 
 
 - Klaus Kovar
-  - AccommodationSuptypes Review
-  - place location "middle" is missing for seat compartments
+  - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
+      - "COMPLETE" should be a place_property
+      - there should be an accommodationsubtype like "SEATS_6"
+      - the following place properties should also be subtypes (WHEELCHAIR_AND_SEAT, WHEELCHAIR_NO_SEAT, CHILDREN_AREA, NEAR_WHEELCHAIR, OPEN_SPACE, FAMILY, NEAR_BICYCLE_AREA, EASY_ACCESS, COMPARTMENT?
+      - place location "middle" is missing for seat compartments
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
-  - offers[]/products[]/code is a tariff id that should not be changed?
+  - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
   - offers[]/products[]/owner is the RICS code of the tariff owner
-  - is this the structure for an IRT offer? 
-  - Improvement parallel trains in OJP
+  - is this the structure for an IRT offer? picture tbd 
+  - Improvement "parallel trains in OJP"
 
 - Linus Johansson:
   - We need the service attributes with the leg in the tripSpecification in offerSearch, since all provides doesn't have the trip defined and can't deliver them in the respons. For me the attributes are service related, so the proposal is to add the attributes into the DatedJourney together with the vehicle number, mode and other service related attributes. If we do like this, the attributes can be expressed in both directions.
