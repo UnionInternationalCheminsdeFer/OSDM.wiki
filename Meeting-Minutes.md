@@ -19,6 +19,7 @@ reservationOfferParts[]/summary. Seems redundant
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer?
     ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
+  - which price element should be filled in case of an IRT offer? should the admission or the res.offerpart price element be 0?
   - Improvement "parallel trains in OJP"
 
 - Linus Johansson:
