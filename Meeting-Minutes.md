@@ -5,6 +5,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 - Nicolas Selleslagh: 
   - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
   - externalRefs are mandatory and not nullable: why is this so ? 
+  - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefor ?
 
 - Klaus Kovar
   - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
