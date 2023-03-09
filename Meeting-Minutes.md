@@ -8,6 +8,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 - Klaus Kovar
   - AccommodationSuptypes Review
+  - place location "middle" is missing for seat compartments
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
   - offers[]/products[]/code is a tariff id that should not be changed?
   - offers[]/products[]/owner is the RICS code of the tariff owner
