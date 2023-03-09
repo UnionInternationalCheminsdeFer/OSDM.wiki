@@ -6,9 +6,6 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
   - externalRefs are mandatory and not nullable: why is this so ? 
 
-- Linus Johansson:
-  - startTime and endTime is suddenly missing in a TripLeg 
-
 - Klaus Kovar
   - AccommodationSuptypes Review
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
@@ -16,6 +13,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer? 
   - Improvement parallel trains in OJP
+
+- Linus Johansson:
+  - We need the service attributes with the leg in the tripSpecification in offerSearch, since all provides doesn't have the trip defined and can't deliver them in the respons. For me it feels good to put the attributes into the DatedJourney together with the vehicle number and other service related attributes. If we do like this the attributes can be expressed in both directions.
+![image](https://user-images.githubusercontent.com/122451962/223961183-b3716e0c-f655-4ee0-95ee-fd22449f9c7d.png)
 
 ## 2023-03-03 Meeting
 
