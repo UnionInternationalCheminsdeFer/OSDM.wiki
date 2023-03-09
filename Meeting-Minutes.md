@@ -18,7 +18,9 @@ reservationOfferParts[]/summary. Which one should be filled in which case - e.g.
     - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer?
-    ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
+
+  ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
+
   - which price element should be filled in case of an IRT offer? should the admission or the res.offerpart price element be 0? Which product-reference should be filled?
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences?
   - Improvement "parallel trains in OJP"
