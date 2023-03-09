@@ -7,6 +7,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - externalRefs are mandatory and not nullable: why is this so ? 
 
 - Klaus Kovar
+  - for each reservation reference in an admission it is possible to add a summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary), but under reservationOfferParts[] there ia also a summary 
+reservationOfferParts[]/summary. Seems redundant
   - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
       - "COMPLETE" should be a place_property
       - there should be an accommodationsubtype like "SEATS_6"
