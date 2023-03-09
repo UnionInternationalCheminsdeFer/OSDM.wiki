@@ -17,7 +17,8 @@ reservationOfferParts[]/summary. Seems redundant
   - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences
   - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
   - offers[]/products[]/owner is the RICS code of the tariff owner
-  - is this the structure for an IRT offer? picture tbd 
+  - is this the structure for an IRT offer?
+    ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
   - Improvement "parallel trains in OJP"
 
 - Linus Johansson:
