@@ -1,5 +1,44 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
 
+## 2023-03-07 Meeting
+
+**1)	1st test scenario prototype delivery :**
+
+Some adaptation must be done on the scenario to manage fir API parameter, the Oauth version, and also in the request parameters like for exemple the station type parameter and try to make this configurable.
+Sqills and Bileto will work to continue the valiodation of the prototype on the Sqills environment.
+**Decision :** Sqills / Bileto to plan a dedicated  meeting to review the scenario.
+
+**2)	Sqills demonstration about a scenario running in postman console :**
+
+Based on the Sqill Sandbox demo scenarios, Sqills developp a proof of concept allowing to run a postman scenario chaining different request in sequence, testing their resuls and deliverying a report.
+Very promosing demo.
+
+**3)	Catalogue of scenarios :**
+
+Discussion about the number of scenarios to be developped. Two ideas to ficus on the most important one's
+1) Focus on mandatory elements
+2) Focus on Pareto law (20% of the functions representing 80% of the volume)
+
+Clemens proposed to start a doc on the scenario scope on the WIKI.
+
+**4)	OSDM schema validation :**
+
+A first discussion on possible way to integrate in the scenario the validation of the OSDM schema.
+At least schema validation has 2 sides
+1) The format
+2) The content
+
+A link to a psotamn page explaining how to do a schema validation with postman was shared https://postman-quick-reference-guide.readthedocs.io/en/latest/schema-validation.html# 
+
+Few ideas shared like Converting the YML file in JSON and use it in postman, Using a Java script library. 
+To be continued
+
+**4)	Scenario solution architecture :**
+
+Return of experience from Turnit (Martin) who used in the past a library (https://unpkg.com/node-forge@1.0.0/dist/forge.min.js) as an environment variable. it dropped the performance significantly. Sadly no comparison available right now.
+
+Discussion on the subject to be continued
+
 ## 2023-02-28 Meeting
 **1)	1st test scenario prototype delivery :**
 
