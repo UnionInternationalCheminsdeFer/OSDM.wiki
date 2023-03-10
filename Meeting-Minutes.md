@@ -5,7 +5,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 - Nicolas Selleslagh: 
   - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
   - externalRefs are mandatory and not nullable: why is this so ? 
-  - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefor ?
+  - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefore ?
+
+- Ralf & Josef:
+  - First, on the specification of either a reduction card type or travel account when requesting an offer. My comment was actually a bit quick, we could also go with Josef’s suggestions, as long as we can either specifiy an anonymous card type (by card type id and optional card number) or an account (specified by number and issuer). I don’t care very much whether we have three optional attributes or two different structures, we should just make sure that it is clear what the intent is and that both users and implementors of the API can easily understand what we mean.
+
+   - Regarding the MoneyAccountUnit:
+
+     - It shouldn’t have VAT. VAT comes into play when the money is spent, money itself doesn’t have it (haven’t seen a VAT statement on my EURO or CHF banknotes). The offer generated will have VAT, but this is independent of the way it is paid. Which means that the implementing system needs to know what id does taxwise. There are rules, but like everything in the tax world they are complex, and cannot sensibly be expressed at API level.
+     - But it should have the scale field, because a monetary amount is made up of the three attributes value (in cents or similar), currency, and scale. With the value present in the “total” and “remaining” fields of the account, we need the other two in the type, i.e. it must have currency and scale.
+
 
 - Klaus Kovar
   - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
