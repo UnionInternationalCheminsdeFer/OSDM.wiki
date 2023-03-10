@@ -16,6 +16,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefore ?
 
 > There is only a PoC at the moment. When it is delivered, it will be shared with the group.
+>
+> See OSTS Meeting Minutes.
 
 - Ralf & Josef:
   - First, on the specification of either a reduction card type or travel account when requesting an offer. My comment was actually a bit quick, we could also go with Josef’s suggestions, as long as we can either specifiy an anonymous card type (by card type id and optional card number) or an account (specified by number and issuer). I don’t care very much whether we have three optional attributes or two different structures, we should just make sure that it is clear what the intent is and that both users and implementors of the API can easily understand what we mean.
