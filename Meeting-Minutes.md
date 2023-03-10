@@ -38,7 +38,13 @@ reservationOfferParts[]/summary. Which one should be filled in which case - e.g.
 - Linus Johansson:
   - We need the service attributes with the leg in the tripSpecification in offerSearch, since all provides doesn't have the trip defined and can't deliver them in the respons. For me the attributes are service related, so the proposal is to add the attributes into the DatedJourney together with the vehicle number, mode and other service related attributes. If we do like this, the attributes can be expressed in both directions.
 ![image](https://user-images.githubusercontent.com/122451962/223961183-b3716e0c-f655-4ee0-95ee-fd22449f9c7d.png)
+
+> OJP allows attributes both on LegStructure and DatedJourney. Adding to DatedJourney.
+
   - AppliedOverruleCode and refundFee in refundOffer is required, change to optional
+
+> Fixed
+
 ## 2023-03-03 Meeting
 
 Turnit can unfortunately not participate in this meeting.
