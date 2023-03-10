@@ -38,9 +38,17 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
       - there should be an accommodationsubtype like "SEATS_6"
       - the following place properties should also be subtypes (WHEELCHAIR_AND_SEAT, WHEELCHAIR_NO_SEAT, CHILDREN_AREA, NEAR_WHEELCHAIR, OPEN_SPACE, FAMILY, NEAR_BICYCLE_AREA, EASY_ACCESS, COMPARTMENT?
       - place location "middle" is missing for seat compartments
+
+> Clemenc will review and include to code list.
+
   - offers[]/offerSummary{}/minimalUnit{} is mandatory now
   - for each reservation reference in an admission it is possible to add a summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary), but under reservationOfferParts[] there ia also a summary 
 reservationOfferParts[]/summary. Which one should be filled in which case - e.g. reservation only?
+
+> IRT is indicated only by required reservation flag. Price is reservation is used when there are multiple reservation options with diff. prices, otherwise price on admission is sufficient.
+>
+> Documentation must be updated on different cases - IRT, compulsory reservation, etc.
+
     - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
   - offers[]/products[]/owner is the RICS code of the tariff owner
   - is this the structure for an IRT offer?
