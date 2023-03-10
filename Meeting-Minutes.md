@@ -3,7 +3,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-03-10 Meeting
 
 - Nicolas Selleslagh: 
-  - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonylmousPassengerSpecification
+  - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonymousPassengerSpecification
+
+> 
+
   - externalRefs are mandatory and not nullable: why is this so ? 
   - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefore ?
 
@@ -44,6 +47,10 @@ reservationOfferParts[]/summary. Which one should be filled in which case - e.g.
   - AppliedOverruleCode and refundFee in refundOffer is required, change to optional
 
 > Fixed
+
+Patrick: There is an OSDM group at UIC LinkedIn page. (It's private and access must be validated and granted.) Good to share monthly progress of each stakeholder in the community.
+
+https://www.linkedin.com/groups/12793224/
 
 ## 2023-03-03 Meeting
 
