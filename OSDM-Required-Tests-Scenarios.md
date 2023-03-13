@@ -7,7 +7,7 @@
 | Topic | Feature | Mandatory / Conditional |
 | ----- | ------- | ----------------------- |
 | general | language support | mandatory | 
-| general | TAP-TSI station code support | conditional |
+| general | TAP-TSI station code support | conditional (mandatory in case of rail services) |
 | trips | place Search | optional |
 | trips | places masterdata | optional |
 | trips | trip search | optional |
