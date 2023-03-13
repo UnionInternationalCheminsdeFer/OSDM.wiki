@@ -5,6 +5,7 @@
 #### Feature list
 
 | Feature | Mandatory / Conditional |
+| ------- | ----------------------- |
 | language support | mandatory | 
 | TAP-TSI station code support | conditional |
 | place Search | optional |
@@ -67,6 +68,7 @@
 
 
 | Feature | Scenario | Mandatory |
+| ------- | -------- | --------- |
 | | | |
 
 
