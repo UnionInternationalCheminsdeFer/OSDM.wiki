@@ -46,7 +46,7 @@
 | booking | send booking notifications | optional |
 | after sales | replacement of lost tickets | optional |
 | booking | apply reduction cards | conditional |
-| request personal passenger data | conditional |
+| booking | request personal passenger data | conditional |
 | booking | get additional offers for a booking | optional |
 | reservation | add reservation on a prebooked offer | optional |
 | ancillaries | add ancillaries on a prebooked offer | optional |
