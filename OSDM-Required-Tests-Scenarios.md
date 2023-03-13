@@ -56,8 +56,8 @@
 | booking | update purchaser | optional |
 | booking | search booking | optional |
 | booking | on-hold offers | optional |
-| release (two-step refund) | optional |
-| cancel fulfillment (re-issue) | optional |
+| after sales | release (two-step refund) | optional |
+| after sales | cancel fulfillment (re-issue) | optional |
 | booking | travel account info | conditional |
 | reservation | bicycle reservation | conditional |
 | | |
