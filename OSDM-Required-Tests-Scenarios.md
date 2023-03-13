@@ -4,67 +4,68 @@
 
 #### Feature list
 
-| Feature | Mandatory / Conditional |
-| ------- | ----------------------- |
-| language support | mandatory | 
-| TAP-TSI station code support | conditional |
-| place Search | optional |
-| trip search | optional |
-| search trip based offers | conditional |
-| search non trip based offers | conditional |
-| search for return trip offers | conditional |
-| search for multi journey offers | condtitional |
-| individual offer mode | conditional |
-| collective offer mode | conditional |
-| re-usable offers	| optional |
-| optional reservations | conditional |
-| mandatory reservations | conditional |
-| stand alone reservation | optional |
-| graphical place selection | optional |
-| place property selection| conditional |
-| adjacent reservation | optional |
-| seats reservation | conditional |
-| sleeper reservation | conditional |
-| parking reservations | optional |
-| reservation fees | conditional |
-| luggage offers | optional |
-| ancillaries for meals | optional |
-| multi provider through ticketing | conditional |
-| company schemes | optional |
-| multi provider offer combination | conditional |
-| price change after prebooking | conditional |
-| VAT | conditional |
-| payment by payment vouchers | optional |
-| complaints | optional |
-| reemboursement | optional |
-| secure paper support | optional |
-| personal data update | optional |
-| refund | mandatory |
-| refund overrule codes	| conditional |
-| exchange | optional |
-| partial exchange | optional |
-| send booking notifications | optional |
-| replacement of lost tickets | optional |
-| apply reduction cards | conditional |
+| Topic | Feature | Mandatory / Conditional |
+| ----- | ------- | ----------------------- |
+| general | language support | mandatory | 
+| general | TAP-TSI station code support | conditional |
+| trips | place Search | optional |
+| general| trip search | optional |
+| booking | search trip based offers | conditional |
+| booking | search non trip based offers | conditional |
+| booking | search for return trip offers | conditional |
+| booking | search for multi journey offers | condtitional |
+| booking | individual offer mode | conditional |
+| booking | collective offer mode | conditional |
+| booking | re-usable offers	| optional |
+| reservation | optional reservations | conditional |
+| reservation | mandatory reservations | conditional |
+| reservation | stand alone reservation | optional |
+| reservation | graphical place selection | optional |
+| reservation | place property selection| conditional |
+| reservation | adjacent reservation | optional |
+| reservation | seats reservation | conditional |
+| reservation | sleeper reservation | conditional |
+| reservation | parking reservations | optional |
+| reservation | reservation fees | conditional |
+| booking | luggage offers | optional |
+| ancillaries | ancillaries for meals | optional |
+| booking | multi provider through ticketing | conditional |
+| booking | company schemes | optional |
+| booking | multi provider offer combination | conditional |
+| booking | price change after prebooking | conditional |
+| booking | VAT | conditional |
+| booking | payment by payment vouchers | optional |
+| after sales | complaints | optional |
+| after sales | reemboursement | optional |
+| booking | secure paper support | optional |
+| booking | personal data update | optional |
+| after sales | refund | mandatory |
+| after sales | refund overrule codes	| conditional |
+| after sales | exchange | optional |
+| after sales | partial exchange | optional |
+| booking | send booking notifications | optional |
+| after sales | replacement of lost tickets | optional |
+| booking | apply reduction cards | conditional |
 | request personal passenger data | conditional |
-| get additional offers for a booking | optional |
-| add reservation on a prebooked offer | optional |
-| add ancillaries on a prebooked offer | optional |
-| confirm applied promotion codes | conditional |
-| confirm applied reductions | conditional |
-| add booked offers to a booking | optional |
-| update purchaser | optional |
-| search booking | optional |
-| on-hold offers | optional |
+| booking | get additional offers for a booking | optional |
+| reservation | add reservation on a prebooked offer | optional |
+| ancillaries | add ancillaries on a prebooked offer | optional |
+| booking | confirm applied promotion codes | conditional |
+| booking | confirm applied reductions | conditional |
+| booking | add booked offers to a booking | optional |
+| booking | update purchaser | optional |
+| booking | search booking | optional |
+| booking | on-hold offers | optional |
 | release (two-step refund) | optional |
 | cancel fulfillment (re-issue) | optional |
-| travel account info | conditional |
+| booking | travel account info | conditional |
+| reservation | bicycle reservation | conditional |
 | | |
-| zone master data | optional |
-| reduction card master data | optional |
-| coach layout master data | conditional |
-| places masterdata | optional |
-| products masterdata | optional |
+| booking | zone master data | optional |
+| booking | reduction card master data | optional |
+| reservation | coach layout master data | conditional |
+| trips | places masterdata | optional |
+| booking | products masterdata | optional |
 
 
 | Feature | Scenario | Mandatory |
