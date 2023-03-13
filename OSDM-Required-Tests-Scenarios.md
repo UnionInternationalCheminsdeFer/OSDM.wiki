@@ -11,8 +11,10 @@
 | trips | place Search | optional |
 | trips | places masterdata | optional |
 | trips | trip search | optional |
+| trips | pageing in trip search | optional |
 | booking | search trip based offers | conditional |
 | booking | search non trip based offers | conditional |
+| booking | pageing on offers | conditional (in case of more than one offer) |
 | booking | search for return trip offers | conditional |
 | booking | search for multi journey offers | conditional |
 | booking | individual offer mode | conditional |
