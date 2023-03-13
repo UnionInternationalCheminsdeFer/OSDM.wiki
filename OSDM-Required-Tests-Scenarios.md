@@ -13,7 +13,7 @@
 | booking | search trip based offers | conditional |
 | booking | search non trip based offers | conditional |
 | booking | search for return trip offers | conditional |
-| booking | search for multi journey offers | condtitional |
+| booking | search for multi journey offers | conditional |
 | booking | individual offer mode | conditional |
 | booking | collective offer mode | conditional |
 | booking | re-usable offers	| optional |
