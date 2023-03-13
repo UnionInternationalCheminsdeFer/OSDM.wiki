@@ -53,6 +53,7 @@
 | reservation | parking reservations | optional |
 | reservation | reservation fees | conditional |
 | reservation | add reservation on a prebooked offer | optional |
+| reservation | coach layout master data | conditional |
 | ancillaries | ancillaries for meals | optional |
 | ancillaries | add ancillaries on a prebooked offer | optional |
 | after sales | complaints | optional |
@@ -65,7 +66,7 @@
 | after sales | release (two-step refund) | optional |
 | after sales | cancel fulfillment (re-issue) | optional |
 | | |
-| reservation | coach layout master data | conditional |
+
 
 
 
