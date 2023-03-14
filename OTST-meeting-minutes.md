@@ -3,12 +3,44 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 
 **1)	Scenarios catalogue :**
 
+Clemens created a new page listing the OSDM features and their type Mandatory, Conditional or Optional.
+Offer is not included as anyway a prerequite for a booking. Hidden feature in booking.
+Next step is to have the OTST team reveiwing the list and updating it if necessary.
+
+2 questions addressed: 
+[1- Should the first scenario should include conditional features ?
+[2- Should we integrate offer search as forst scenario is a direct booking use case ? 
+Those 2 will be further discussed in the way the prototype is developped.
+
+Clemens also cretaed a JSON reference file on github for the V3.0.0. This file can be used to test JSON schema in OTST scenario.
+Clemens will start a draft proposal to define the content of the first scenario. 
+This content will be updated based on the evolution of the prototype under development.
+
+**Action :** OTST team to review the propose feature list and update it if necessary to have a final version
+**Action :** Clemens to propose a first draft version of the first scenario with its features.
+
 **2)	Scenario configuration :**
+
+Josef started to test but had issues due to version differences.
+**Decision :** OTST focus on V3.0.0. No investment to be done to retrofit the V3 scenario for V2 version. As Skills has a local V3 version platform Josef will upload its last version of the scenario, and Sqills will test it on its local environment providing feedback on issues, and proosing also enhancements.
+
+Autentification process. Difficult to make it configurable.
+**Decision :**The Autentification process is out of scope of OTST scenarios.  The tester will have to provide as an input a valid token to run its OTST scenarios. It is recommended to have a token valid at least for more than 10mm to avoid issue.
+
+Josef will focus on "domain" configuration URL end point, Station Code / Operator code type etc...)
 
 **3)	Scenario validation : Schema :**
 
+AJV is a potential solution to test the schema.
+Sqills propose to integrate schema validation on its scenario, and to propose this enhancement for the prototype.
+
+
 **4)	Scenario validation : Content :**
 
+For the content validation, we should take in account also process type of OSDM tech team recommandation (like the recommendation on NRT with mandatory reservation with price  only in acco price or reservation price). OTST will implement a test to check the implementation is compliant with the OSDM expert team reco, and will report a warning with proposed alternate solution compliante with OSDM.
+Once the first prototype scenario will be ready, it is propose to share it with all team mebers allowing them to run it on their own environment and check if with the test they run on their side they can propose enhancements
+
+Next OTST weekly meeting will then focuss on finalising this first proto scenarios.
 
 ## 2023-03-07 Meeting
 
@@ -38,7 +70,7 @@ At least schema validation has 2 sides
 1) The format
 2) The content
 
-A link to a psotamn page explaining how to do a schema validation with postman was shared https://postman-quick-reference-guide.readthedocs.io/en/latest/schema-validation.html# 
+A link to a postamn page explaining how to do a schema validation with postman was shared https://postman-quick-reference-guide.readthedocs.io/en/latest/schema-validation.html# 
 
 Few ideas shared like Converting the YML file in JSON and use it in postman, Using a Java script library. 
 To be continued
