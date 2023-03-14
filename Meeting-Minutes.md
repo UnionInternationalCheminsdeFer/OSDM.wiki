@@ -4,6 +4,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
 - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
+- Linus Johansson
+
+   - In POST /bookings-search the companyName is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
+
 
 ## 2023-03-10 Meeting
 
