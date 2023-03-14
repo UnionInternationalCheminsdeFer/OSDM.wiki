@@ -8,8 +8,11 @@ Offer is not included as anyway a prerequite for a booking. Hidden feature in bo
 Next step is to have the OTST team reveiwing the list and updating it if necessary.
 
 2 questions addressed: 
+
   1- Should the first scenario should include conditional features ?
+
   2- Should we integrate offer search as forst scenario is a direct booking use case ? 
+
 Those 2 will be further discussed in the way the prototype is developped.
 
 Clemens also cretaed a JSON reference file on github for the V3.0.0. This file can be used to test JSON schema in OTST scenario.
