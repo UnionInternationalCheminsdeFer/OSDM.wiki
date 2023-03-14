@@ -1,5 +1,10 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTQwNmQ4YTItYmJmZi00ZjRjLTg3MTctZjM5NDBmNDYzOTA0%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+## 2023-03-17 Meeting
+
+- OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
+- The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
+
 ## 2023-03-10 Meeting
 
 - Nicolas Selleslagh: 
