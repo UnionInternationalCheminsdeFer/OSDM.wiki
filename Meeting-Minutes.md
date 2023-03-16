@@ -5,6 +5,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
 - Official logo is here: https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/logo/OSDM-logo.png
 
+- OSDM 3.0.1 prepared
+  - Addresses issues found by Sqills, Turnit and DB.
+
 - Let's be more professional in our work:
   - Tim: Breaking changes early in the PI, only cosmetic changes towards the end.
   - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
