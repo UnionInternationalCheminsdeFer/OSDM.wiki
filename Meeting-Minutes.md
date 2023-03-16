@@ -14,14 +14,18 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
   - Please report issues using the github issues feature so that they can triaged and tracked:
     - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
 
+- Tim:
+   - Issue with local time on Alight/Board --> addressed in 3.0.1.
+
 - Linus Johansson
-   - In POST /bookings-search the companyName is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
+   - In POST /bookings-search the `companyName` is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
+     --> addressed in 3.0.1.
 
    - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
 
 - Clemens
   
-   - the yml file contains a format error on exclusiveMinimum, format and interpretation has changed with openApi 3.0
+   - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
 
 
 
