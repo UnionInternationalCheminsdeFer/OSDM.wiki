@@ -9,6 +9,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
    - In POST /bookings-search the companyName is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
 
+   - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
+
 
 ## 2023-03-10 Meeting
 
