@@ -18,7 +18,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 - Clemens
   
-   - the yml file contains a format error on exclusiceMinimum, format has changed since openApi 3.0
+   - the yml file contains a format error on exclusiveMinimum, format has changed since openApi 3.0
 
 
 
