@@ -3,10 +3,15 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 ## 2023-03-17 Meeting
 
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
-- The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
 - Official logo is here: https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/logo/OSDM-logo.png
-- Linus Johansson
 
+- We most be more professional in our work:
+  - 
+  - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
+  - Please report issues using the github issues feature so that they can triaged and tracked:
+    - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
+
+- Linus Johansson
    - In POST /bookings-search the companyName is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
 
    - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
