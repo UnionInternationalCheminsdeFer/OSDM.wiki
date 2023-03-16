@@ -16,6 +16,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
    - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
 
+- Clemens
+  
+   - the yml file contains a format error on exclusiceMinimum, format has changed since openApi 3.0
+
+
 
 ## 2023-03-10 Meeting
 
