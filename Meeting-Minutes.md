@@ -29,6 +29,19 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   
    - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
 
+- Local Time in arrival and departure is not jet in 3.0.1 
+   
+   proposal: have time zones in replys, no time zones in requests (local time)
+             --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
+             --> solution: 
+                     in requests: local time
+                     - add a mandatory time zone to the place in the master data
+                     - allow local time in request and reply?
+                     - UTC without time zone is not allowed. (indicated as comment, not via pattern)
+                     - should be consistent wherever the date-time is linked to a place  
+                     - is it possible for converters to add the correct time zone? If yes the time zone can be made mandatory.
+                     - check with OJP 
+                     - should be in 3.0.1
 
 
 ## 2023-03-10 Meeting
