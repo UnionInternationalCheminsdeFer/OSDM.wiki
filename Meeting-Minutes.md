@@ -32,7 +32,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   
    - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
 
-- Gender is missing in anonymousPassengerSpecification and passengerSpecification (optional). This is required for specific offers (female compartments,..).
+- Gender is missing in anonymousPassengerSpecification and passengerSpecification (optional, extensible enum). This is required for specific offers (female compartments,..).
   - should be in 3.0.1
 
 - Local Time in arrival and departure is not jet in 3.0.1 
