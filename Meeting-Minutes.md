@@ -32,8 +32,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Local Time in arrival and departure is not jet in 3.0.1 
    
    proposal: have time zones in replys, no time zones in requests (local time)
-             --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
-             --> solution: 
+             - --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
+             - --> solution: 
                      in requests: local time
                      - add a mandatory time zone to the place in the master data
                      - allow local time in request and reply?
