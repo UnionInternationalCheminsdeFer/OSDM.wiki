@@ -2,6 +2,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
 
 ## 2023-03-17 Meeting
 
+- replacement Meeting: https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTQwNmQ4YTItYmJmZi00ZjRjLTg3MTctZjM5NDBmNDYzOTA0%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d
+
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
 - Official logo is here: https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/logo/OSDM-logo.png
 
