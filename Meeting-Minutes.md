@@ -22,7 +22,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YT
      --> addressed in 3.0.1.
 
    - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
-
+   - Check the local time format on departure and arrivaltimes all over the specification
 - Clemens
   
    - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
