@@ -23,17 +23,20 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
    - In POST /bookings-search the `companyName` is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
      --> addressed in 3.0.1.
 
-   - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh.
+   - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh. Link parameter is missing, page parameter is included, but should be the same mechanism as everywhere.
+
+
    - Check the local time format on departure and arrivaltimes all over the specification
+
 - Clemens
   
    - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
 
 - Local Time in arrival and departure is not jet in 3.0.1 
    
-   proposal: have time zones in replys, no time zones in requests (local time)
-             - --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
-             - --> solution: 
+   - proposal: have time zones in replys, no time zones in requests (local time)
+   - --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
+   - --> solution: 
                      in requests: local time
                      - add a mandatory time zone to the place in the master data
                      - allow local time in request and reply?
