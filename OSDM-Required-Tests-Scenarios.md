@@ -14,6 +14,7 @@
 | trips | pageing in trip search | optional |
 | booking | search trip based offers | conditional |
 | booking | search non trip based offers | conditional |
+| booking | search offers based on a trip | conditional |
 | booking | pageing on offers | conditional (in case of more than one offer) |
 | booking | search for return trip offers | conditional |
 | booking | search for multi journey offers | conditional |
@@ -72,8 +73,8 @@
 
 
 
-| Feature | Scenario | Mandatory |
-| ------- | -------- | --------- |
-| | | |
+| Scenario | covered features | variants |
+| -------- | ---------------- | -------------------------------- |
+| reservation based on a trip | search offers based on a trip ,  | single person, multiple persons , groups of persons , stand alone reservation |
 
 
