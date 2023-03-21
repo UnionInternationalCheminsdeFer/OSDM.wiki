@@ -77,6 +77,6 @@
 
 | Scenario | covered features | variants |
 | -------- | ---------------- | -------------------------------- |
-| reservation based on a trip | search offers based on a trip  , stand alone reservation , refund | single person, multiple persons , groups of persons, trips with one train, trips with multiple trains, trips with multiple trains but not all reservable |
+| reservation based on a trip | - search offers based on a trip  - stand alone reservation , refund | single person, multiple persons , groups of persons, trips with one train, trips with multiple trains, trips with multiple trains but not all reservable |
 
 
