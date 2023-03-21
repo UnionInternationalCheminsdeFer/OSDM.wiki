@@ -68,13 +68,15 @@
 | after sales | replacement of lost tickets | optional |
 | after sales | release (two-step refund) | optional |
 | after sales | cancel fulfillment (re-issue) | optional |
-| | |
+| after sales | notify on changed booking | optional |
+| master data | reduction cards | conditional |
+| master data | coach layouts | conditional |
 
 
 
 
 | Scenario | covered features | variants |
 | -------- | ---------------- | -------------------------------- |
-| reservation based on a trip | search offers based on a trip ,  | single person, multiple persons , groups of persons , stand alone reservation |
+| reservation based on a trip | search offers based on a trip  , stand alone reservation , refund | single person, multiple persons , groups of persons |
 
 
