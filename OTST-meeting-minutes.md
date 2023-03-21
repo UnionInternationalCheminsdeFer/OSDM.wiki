@@ -1,4 +1,45 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-03-21 Meeting
+
+**1)	Scenarios catalogue :**
+
+No update done by the team this week, participants will try to find spare time to propose updates for next week.
+
+The scenarios will try to be generic and flexible enough to check differents features in one scenarion. For example a sles scenarion includes offer/booking / fullfilment verbs and will be in capcity to validate different type of booking NRT   with or without mandatory reservation / IRT 
+
+But some dedicated scenario will have to be done if in the middle of the process a new verb is used like a sale scenarion including a seat graphical reservation.
+
+Same about after sale, as we have 2 different type of aftersales, full or partial refund.
+
+Clemens will enhanced the document adding an excel file allowing that all OSDM verbs / features are covered by defined scenarios
+
+**2)	Scenario configuration :**
+
+Josef updtaded github with the folowing updates:
+
+1) Support OSDM V3
+
+2) Decoupling the authentication process scenario which is out of OSDM scope from the OSDM scenario which only need the certification token
+
+3) Removing all steps dedicated to BILETO specific elements
+
+4) Environment include the setup of station code type, station code, carrier code
+
+The scenario is a direct reservation, booking only the seat reservation.
+
+Tim will test this week this version of the prototype and privide his feed back
+
+**3)	Scenario validation : Schema :**
+
+TIM did a scenario testing the schema based on the GITHUB OSDM JSON schema reference file.  WOrking fine.
+Before integrating it in the proto, Tim is willing to validate an "invalid" schema and check how the rport is done.
+
+Once done the code will be shared with Josef to be integrated in the proto scenario.
+
+**4)	Scenario validation : Content :**
+
+In standby until point 2 and 3 above will be finalised.
+
 ## 2023-03-14 Meeting
 
 **1)	Scenarios catalogue :**
