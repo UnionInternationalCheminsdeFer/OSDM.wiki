@@ -79,6 +79,6 @@
 
 | scenario | covered features | variants |
 | -------- | ---------------- | -------------------------------- |
-| stand alone reservation based on a trip | <ul><li>search offers based on a trip</li></ul> <ul><li>stand alone reservation</li></ul> <ul><li>refund</li></ul> | <ul><li>single person</li></ul> <ul><li>multiple persons</li></ul> <ul><li>including non-reservable persons</li></ul> <ul><li>groups of persons</li></ul> <ul><li>trips with one train</li></ul> <ul><li>trips with multiple trains</li></ul> <ul><li>trips with multiple trains but not all reservable</li></ul> |
+| stand alone reservation based on a provided trip | <ul><li>search offers based on a trip</li></ul> <ul><li>stand alone reservation</li></ul> <ul><li>refund</li></ul> | <ul><li>single person</li></ul> <ul><li>multiple persons</li></ul> <ul><li>including non-reservable persons</li></ul> <ul><li>groups of persons</li></ul> <ul><li>trips with one train</li></ul> <ul><li>trips with multiple trains</li></ul> <ul><li>trips with multiple trains but not all reservable</li></ul> |
 
 
