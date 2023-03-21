@@ -42,7 +42,8 @@
 | booking | on-hold offers | optional |
 | booking | zone master data | optional |
 | booking | reduction card master data | optional |
-| booking | products masterdata | optional |
+| booking | products master data | optional |
+| booking | reduction cards master data| conditional |
 | booking | travel account info | conditional |
 | reservation | bicycle reservation | conditional |
 | reservation | optional reservations | conditional |
@@ -69,14 +70,15 @@
 | after sales | release (two-step refund) | optional |
 | after sales | cancel fulfillment (re-issue) | optional |
 | after sales | notify on changed booking | optional |
-| master data | reduction cards | conditional |
-| master data | coach layouts | conditional |
 
 
 
 
-| Scenario | covered features | variants |
+
+
+
+| scenario | covered features | variants |
 | -------- | ---------------- | -------------------------------- |
-| reservation based on a trip | search offers based on a trip, stand alone reservation , refund | single person, multiple persons , groups of persons, trips with one train, trips with multiple trains, trips with multiple trains but not all reservable |
+| reservation based on a trip | search offers based on a trip, stand alone reservation , refund | single person, multiple persons, groups of persons, trips with one train, trips with multiple trains, trips with multiple trains but not all reservable |
 
 
