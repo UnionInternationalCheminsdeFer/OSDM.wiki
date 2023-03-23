@@ -42,3 +42,7 @@ E.g.
 
 There is no place to deliver this in the current fulfillment resource. Suggested
 place is an array of descriptive strings in the fulfillmentPart-object
+
+- Security feature type format
+Only graphical types available today. We need a nongraphical alternative
+
