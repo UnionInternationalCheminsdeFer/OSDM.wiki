@@ -15,6 +15,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Stina (SJ)
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
 
+- Klaus (öBB): 
+  - How to model IRT's?
+
 
 ## 2023-03-17 Meeting
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
