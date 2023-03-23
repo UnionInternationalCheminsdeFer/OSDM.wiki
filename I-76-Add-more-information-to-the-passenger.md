@@ -33,7 +33,7 @@ E.g.
 This is information on admission-level on the same level as appliedReductions.
 Can we add a list of appliedPassengerCategories?
 
-**Fullfillment descriptions**
+**Descriptions (ticket texts) in FulfillmentPart**
 
 E.g.
 
