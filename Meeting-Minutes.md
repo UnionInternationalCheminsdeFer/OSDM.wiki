@@ -1,12 +1,8 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-## 2023-03-24 Meeting
+## 2023-03-30 Meeting
 
-- Update on date-format
-  - OpenAPI's `date-format`supports time offset
-  - The example's in `ServiceTime` has been updated
-  - We can thinking about enforcing `OffsetDateTime` by using a reg-exp `.+[^Z]` 
-  - Hitrail is now aware of the time zone topic and will address that on the H2O converter
+- Feedback on öBB's proposal 
 
 - Linus Johansson (Turnit)
   - number is missing in the CardTypeReference in booking response
@@ -14,6 +10,18 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 - Stina (SJ)
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
+
+- Koffi (Amadeus)
+  - Seat Map
+
+
+## 2023-03-24 Meeting
+
+- Update on date-format
+  - OpenAPI's `date-format`supports time offset
+  - The example's in `ServiceTime` has been updated
+  - We can thinking about enforcing `OffsetDateTime` by using a reg-exp `.+[^Z]` 
+  - Hitrail is now aware of the time zone topic and will address that on the H2O converter
 
 - Klaus (öBB): 
   - How to model IRT's?
