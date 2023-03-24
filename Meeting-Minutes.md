@@ -9,7 +9,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
     - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
 
 - Linus Johansson (Turnit)
-  - number is missing in the CardTypeReference in booking response
+  - number is missing in the CardTypeReference in booking response. Used booth in passengerSpec and appliedRedictions
 ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
 
 - Stina (SJ)
