@@ -2,14 +2,14 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-03-24 Meeting
 
-- Let's be more professional in our work:
-  - Tim: Breaking changes early in the PI, only cosmetic changes towards the end.
-  - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
-  - Please report issues using the github issues feature so that they can triaged and tracked:
-    - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
+- Update on date-format
+  - OpenAPI's `date-format`supports time offset
+  - The example's in `ServiceTime` has been updated
+  - We can thinking about enforcing `OffsetDateTime` by using a reg-exp `.+[^Z]` 
+  - Hitrail is now aware of the time zone topic and will address that on the H2O converter
 
 - Linus Johansson (Turnit)
-  - number is missing in the CardTypeReference in booking response. Used booth in passenger and appliedRedictions
+  - number is missing in the CardTypeReference in booking response
 ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
 
 - Stina (SJ)
@@ -18,6 +18,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Klaus (öBB): 
   - How to model IRT's?
 
+- Let's be more professional in our work:
+  - Tim: Breaking changes early in the PI, only cosmetic changes towards the end.
+  - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
+  - Please report issues using the github issues feature so that they can triaged and tracked:
+    - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
 
 ## 2023-03-17 Meeting
 - OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
