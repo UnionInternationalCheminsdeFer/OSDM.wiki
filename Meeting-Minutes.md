@@ -5,9 +5,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Feedback on öBB's proposal 
 
 - Linus Johansson (Turnit)
+  - Handle I-76
   - number is missing in the CardTypeReference in booking response
 ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
-
+  - Description of a fee is missing
 - Stina (SJ)
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
 
