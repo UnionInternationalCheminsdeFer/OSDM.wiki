@@ -1,11 +1,31 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
 ## 2023-03-28 Meeting
 
+Before teh start of the meeting, welcoming Patrick Ludwing representing SBB who is starting its OSDM implementation. Patrick coordinatings the teams working on the subject in SBB.
+
 **1)	Scenarios catalogue :**
+Not addressed this week
 
 **2)	Scenario configuration :**
+Tim provided feed back on testing the scenario in his test environment.
+Main issue is about "request"  in which potentially a railway could ask an optional field (as if it was mandatory). in the scenario tested the example was :  productCategory in the offer request:
+
+"service": {
+                            "productCategory": {
+                                "name": "{{service_type_name}}",
+                                "shortName": "{{service_type_name}}",
+                                "productCategoryRef": "urn:{{namespace_stations}}:sbc:{{service_type_brand_code}}"
+                            },
+Discussions on different solution:
+1) Force anyone implementing to be in a positon to send response with request using only mandatory fields : Easiest way to solve the PB, not not sure it is posisble to impose this rule. To be discussed with the OSDM expert team on Friday morning. Patrick will raise the point to Andreas and Clemens.
+2) Analyse the error message to check that an optional field is missing to have the carrier managing the request: Not sure there qre OSDM rules defined to have such error message response. More chance to have a response "no offer available" rather than Mandatory field missing...
+3) Analyse all potential optional fields that should be used, and include them in the configuration capabilities to adapt the scenario depending on the Railway behaviour: Possible but adding more complexity in the scenario architecture.
+
+Next steps : Tim will continue to test to check the scenario behaviour will propose some evolution to solve issues found and share its results with Josef to push on github e new version of the scenario that could be then enhanced by OSTST members to enrich its validation capability.
+
 
 **3)	Scenario validation : Schema :**
+Tim integreted it in the scenario prototype and will finalise its tests to validate and push the enhancement to Josef
 
 **4)	Scenario validation : Content :**
 
