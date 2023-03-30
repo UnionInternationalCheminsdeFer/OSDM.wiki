@@ -1,7 +1,7 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
 ## 2023-03-28 Meeting
 
-Before teh start of the meeting, welcoming Patrick Ludwing representing SBB who is starting its OSDM implementation. Patrick coordinatings the teams working on the subject in SBB.
+Before teh start of the meeting, welcoming Patrick Ludwing representing SBB who is starting its OSDM implementation. Patrick coordinating SBB teams working on the subject.
 
 **1)	Scenarios catalogue :**
 Not addressed this week
