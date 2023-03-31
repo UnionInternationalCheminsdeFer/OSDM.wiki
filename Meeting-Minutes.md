@@ -23,7 +23,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
    - I think the attributes[] list in the trips or offers response is redundant. There is one under timedLeg{} and one within timedLeg{}/service{}
      - Solution: removal of the attributes[]-list that is located directly under the timedLeg{}. The attributes[]-list within the timedLeg{}/service{} should remain, extended with fromStopSeqNumber and toStopSeqNumber. Affected: tripSpecification and trips[].
    - number of private compartments in the offers[] response in the case that there are variants of private compartment offers (eg. offers for 3 passengers in an couchette private compartment: one offer with 1 private compartment for all passengers, a second one with two compartments...). See suggestion from Stina
-  -Solution: new optional attribute "numberCompleteCompartments" directly under the reservationOfferPart. If this attribute is set then it is a completeCompartment-Offer together with the information how many compartments are offered within the reservationOfferPart.
+  - Solution: new optional attribute "numberCompleteCompartments" directly under the reservationOfferPart. If this attribute is set then it is a completeCompartment-Offer together with the information how many compartments are offered within the reservationOfferPart.
 
 - unclear on how to use the get bookings/{bookingId} - Nicolas
   - we do not have a get get bookings/{PNRRef} on the reason that it may be flawed GDPR-Wise. This in itself culd be challenged as the call is performed on a secured  network by an authenticated user.
