@@ -21,6 +21,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
  - The date-time issue has been resolved.
  - Klaus (ÖBB)
    - I think the attributes[] list in the trips or offers response is redundant. There is one under timedLeg{} and one within timedLeg{}/service{}
+     - Solution: removal of the attributes[]-list that is located directly under the timedLeg{}. The attributes[]-list within the timedLeg{}/service{} should remain, extended with fromStopSeqNumber and toStopSeqNumber. Affected: tripSpecification and trips[].
    - number of private compartments in the offers[] response in the case that there are variants of private compartment offers (eg. offers for 3 passengers in an couchette private compartment: one offer with 1 private compartment for all passengers, a second one with two compartments...). See suggestion from Stina
 
 - unclear on how to use the get bookings/{bookingId} - Nicolas
