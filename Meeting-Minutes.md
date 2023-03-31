@@ -7,13 +7,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Handle I-76
   - number is missing in the CardTypeReference in booking response
     -  ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
-    - *resolution*: Use `CardReference` instead of `CardTypeReference` which has a `number` field.
+    - *resolution*:  Use `CardReference` instead of `CardTypeReference` which has a `number` field.
  - Description of a fee is missing
    - *resolution*: add a `description` to fee
 - Stina (SJ)
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
-  - *discussion*: we need a means to return a `voucher` in the booking, refund or exchange process
-  - *resolution*:
+  - *discussion*: we need a means to return a `voucher` in the booking
+  - *resolution*: add a list of `issuedVouchers` a `VoucherInformation` to `Booking` and `RefundOffer` -> 
  - Tim (Sqills) 
    - errors and warnings
  - Koffi (Amadeus)
