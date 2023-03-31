@@ -14,6 +14,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
    - errors and warnings
  - Koffi (Amadeus)
    - Seat Map
+ - The date-time issue has been resolved.
 
 
 ## 2023-03-24 Meeting
