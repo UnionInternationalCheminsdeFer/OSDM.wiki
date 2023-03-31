@@ -28,6 +28,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - furthermore, if the bookingId is fixed over time, then it is just a longer version of a PNR, which IMO is not really more secure
   - if it is not fixed over time, it forces the consumre to go through the search booking feature, which is cumbersome, not more secure as you still could get to a booking with just one parameter and where it is not possible to give the PNR as search criteria atm, while it is the most common criteria to open up an existing booking
   - I would propose to add a get bookings based on parameters where the consumer can retrieve a booking based on the PNR  + one other information of the dossier if needed for GDPR
+Discussion
+- Consensus going towards a get /booking/{id}?idtype=[id|extRef]. Default would be id so that is a non-breaking-change.
+=> Nicolas to deliver a patch with the update and Andrreas will do the modelling via UML tool.
+- security/privacy rules are managed by the authentication of user and user access rights management in the backend
 
 ## 2023-03-24 Meeting
 
