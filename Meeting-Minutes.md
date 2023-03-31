@@ -1,10 +1,20 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2023-04-14 Meeting
+
+- All
+  - Feedback on öBB's proposal on modelling IRT offers
+- Tim (Sqills) 
+  - errors and warnings
+-Linus (Turnit)
+ - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
+- Koffi (Amadeus)
+ - Documentation on how to use the seat maps
+
 ## 2023-03-31 Meeting
 - short communication (Nicolas): after giving it second thought, I agree local time is needed in our messages regarding departure and arrival times :)
-- Feedback on öBB's proposal 
+ 
 - Linus Johansson (Turnit)
-  - Handle I-76
   - number is missing in the CardTypeReference in booking response
     -  ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
     - *resolution*:  Use `CardReference` instead of `CardTypeReference` which has a `number` field.
@@ -14,16 +24,15 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
   - *discussion*: we need a means to return a `voucher` in the booking
   - *resolution*: add a list of `issuedVouchers` a `VoucherInformation` to `Booking` and `RefundOffer` -> 
- - Tim (Sqills) 
-   - errors and warnings
+
  - Koffi (Amadeus)
    - Seat Map
+   -  *resolution*: Process is sound however not properly supported.
  - The date-time issue has been resolved.
  - Klaus (ÖBB)
    - I think the attributes[] list in the trips or offers response is redundant. There is one under timedLeg{} and one within timedLeg{}/service{}
      - Solution: removal of the attributes[]-list that is located directly under the timedLeg{}. The attributes[]-list within the timedLeg{}/service{} should remain, extended with fromStopSeqNumber and toStopSeqNumber. Affected: tripSpecification and trips[].
    - number of private compartments in the offers[] response in the case that there are variants of private compartment offers (eg. offers for 3 passengers in an couchette private compartment: one offer with 1 private compartment for all passengers, a second one with two compartments...). See suggestion from Stina
-  - Solution: new optional attribute "numberCompleteCompartments" directly under the reservationOfferPart. If this attribute is set then it is a completeCompartment-Offer together with the information how many compartments are offered within the reservationOfferPart.
 
 - unclear on how to use the get bookings/{bookingId} - Nicolas
   - we do not have a get get bookings/{PNRRef} on the reason that it may be flawed GDPR-Wise. This in itself culd be challenged as the call is performed on a secured  network by an authenticated user.
