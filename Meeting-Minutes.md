@@ -3,7 +3,6 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-03-31 Meeting
 
 - Feedback on öBB's proposal 
-
 - Linus Johansson (Turnit)
   - Handle I-76
   - number is missing in the CardTypeReference in booking response
@@ -11,9 +10,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Description of a fee is missing
 - Stina (SJ)
   - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
-
-- Koffi (Amadeus)
-  - Seat Map
+ - Tim (Sqills) 
+   - errors and warnings
+ - Koffi (Amadeus)
+   - Seat Map
 
 
 ## 2023-03-24 Meeting
@@ -26,6 +26,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 - Klaus (öBB): 
   - How to model IRT's?
+    [ÖBB-Reservation-Scenarios.xlsx](https://github.com/UnionInternationalCheminsdeFer/OSDM/files/11118770/OBB-Reservation-Scenarios.xlsx)
+
 
 - Let's be more professional in our work:
   - Tim: Breaking changes early in the PI, only cosmetic changes towards the end.
