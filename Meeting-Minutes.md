@@ -1,7 +1,7 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
 ## 2023-03-31 Meeting
-
+- short communication (Nicolas): after giving it second thought, I agree local time is needed in our messages regarding departure and arrival times :)
 - Feedback on öBB's proposal 
 - Linus Johansson (Turnit)
   - Handle I-76
@@ -18,6 +18,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
  - Klaus (ÖBB)
    - I think the attributes[] list in the trips or offers response is redundant. There is one under timedLeg{} and one within timedLeg{}/service{}
    - number of private compartments in the offers[] response in the case that there are variants of private compartment offers (eg. offers for 3 passengers in an couchette private compartment: one offer with 1 private compartment for all passengers, a second one with two compartments...). See suggestion from Stina
+
+- unclear on how to use the get bookings/{bookingId} - Nicolas
+  - we do not have a get get bookings/{PNRRef} on the reason that it may be flawed GDPR-Wise. This in itself culd be challenged as the call is performed on a secured  network by an authenticated user.
+  - furthermore, if the bookingId is fixed over time, then it is just a longer version of a PNR, which IMO is not really more secure
+  - if it is not fixed over time, it forces the consumre to go through the search booking feature, which is cumbersome, not more secure as you still could get to a booking with just one parameter and where it is not possible to give the PNR as search criteria atm, while it is the most common criteria to open up an existing booking
+  - I would propose to add a get bookings based on parameters where the consumer can retrieve a booking based on the PNR  + one other information of the dossier if needed for GDPR
 
 ## 2023-03-24 Meeting
 
