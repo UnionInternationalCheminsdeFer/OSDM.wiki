@@ -14,6 +14,13 @@ E.g.
 The product-object has conditions, but this is not really conditions it is more
 extended descriptions.
 
+**Name in appliedReductions**
+
+E.g.
+
+- Eurail pass
+
+
 **Descriptive texts for the Service on the leg**
 
 E.g.
