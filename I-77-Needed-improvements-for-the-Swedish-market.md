@@ -3,3 +3,11 @@
 - Possibility to add a payment reference to the booking
 
 Add the possibility to store a reference between external payment and the booking Is it in PATCH /bookings/{bookingId} usedPaymentMethods the reference can be added?
+
+
+- Modeling of private compartment for night trains (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart)
+- Modeling of issued vouchers (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Booking)
+- Re-instating of card type in "cards" element of passengerSpecification (change element from cardtypereference to cardreference)
+- Applied passenger types as separate field
+- Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
++ Changes listed in I-76.
