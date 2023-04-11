@@ -10,4 +10,6 @@ Add the possibility to store a reference between external payment and the bookin
 - Re-instating of card type in "cards" element of passengerSpecification (change element from cardtypereference to cardreference)
 - Applied passenger types as separate field
 - Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
+- Indication of mandatory vs optional ancillaries in offer response (to be modelled)
+
 + Changes listed in I-76.
