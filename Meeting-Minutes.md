@@ -6,7 +6,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Feedback on öBB's proposal on modelling IRT offers
 - Tim (Sqills) 
   - errors and warnings
--Linus (Turnit)
+- Linus (Turnit)
  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
@@ -17,7 +17,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Linus Johansson (Turnit)
   - number is missing in the CardTypeReference in booking response
     -  ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
-    - *resolution*:  Use `CardReference` instead of `CardTypeReference` which has a `number` field.
+    - *resolution*:  Use `CardReference` instead of `CardTypeReference` which has a `number` field. (__fix for 3.0.1__)
  - Description of a fee is missing
    - *resolution*: add a `description` to fee
 - Stina (SJ)
@@ -40,8 +40,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - if it is not fixed over time, it forces the consumre to go through the search booking feature, which is cumbersome, not more secure as you still could get to a booking with just one parameter and where it is not possible to give the PNR as search criteria atm, while it is the most common criteria to open up an existing booking
   - I would propose to add a get bookings based on parameters where the consumer can retrieve a booking based on the PNR  + one other information of the dossier if needed for GDPR
 Discussion
-- Consensus going towards a get /booking/{id}?idtype=[id|extRef]. Default would be id so that is a non-breaking-change.
-=> Nicolas to deliver a patch with the update and Andrreas will do the modelling via UML tool.
+- Consensus going towards a get `/bookings/{id}?idtype=[id|extRef]`. Default would be id so that is a non-breaking-change.
+=> Nicolas to deliver a patch with the update and Andreas will do the modelling via UML tool.
 - security/privacy rules are managed by the authentication of user and user access rights management in the backend
 
 ## 2023-03-24 Meeting
