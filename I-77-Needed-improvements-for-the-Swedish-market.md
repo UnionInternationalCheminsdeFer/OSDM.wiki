@@ -20,4 +20,4 @@
   + MEDICAL_CERTIFICATE
   + TRAVEL_NOT_FEASIBLE
 
-& Changes listed in I-76.
+& Changes listed in [I-76](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger).
