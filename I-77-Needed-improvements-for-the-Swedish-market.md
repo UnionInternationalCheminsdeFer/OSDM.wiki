@@ -2,8 +2,9 @@
 
 - Possibility to add a payment reference to the booking
 
-Add the possibility to store a reference between external payment and the booking Is it in PATCH /bookings/{bookingId} usedPaymentMethods the reference can be added?
+    - Add the possibility to store a reference between external payment and the booking Is it in PATCH /bookings/{bookingId} usedPaymentMethods the reference can be added?
 
+- Add the possibility to mark a bookedOffer as not refundalbe when a compensation is done. (to be modelled. Could it be a reason code at release?)
 
 - Modeling of private compartment for night trains (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart)
 - Modeling of issued vouchers (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Booking)
