@@ -11,6 +11,12 @@ Add the possibility to store a reference between external payment and the bookin
 - Applied passenger types as separate field (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Admission)
 - Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
 - Indication of mandatory vs optional ancillaries in offer response (to be modelled)
-- List of override codes (extend enum or make enum extendible)
+- List of override codes (extend enum or make enum extendible):
+  + DELAY_COMPENSATION
+  + DISRUPTION
+  + DISRUPTION_REBOOK
+  + DISRUPTION_REFUND
+  + MEDICAL_CERTIFICATE
+  + TRAVEL_NOT_FEASIBLE
 
-+ Changes listed in I-76.
+& Changes listed in I-76.
