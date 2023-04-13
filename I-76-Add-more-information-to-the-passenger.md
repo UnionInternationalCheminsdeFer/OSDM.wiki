@@ -14,14 +14,8 @@ E.g.
 The product-object has conditions, but this is not really conditions it is more
 extended descriptions.
 
-**Name in appliedReductions**
 
-E.g.
-
-- Eurail pass
-
-
-**Descriptive texts for the Service on the leg**
+**Descriptive text (serviceNote) for the Service of a leg**
 
 E.g.
 
@@ -35,9 +29,9 @@ current OSDM-version
 
 E.g.
 
-- PERSON with age 17 -> Youth
+- PERSON with age 17 -> YOUTH
 
-This is information on admission-level on the same level as appliedReductions.
+This is information on admission-level similar to appliedReductions.
 Can we add a list of appliedPassengerCategories?
 
 **Descriptions (ticket texts) in FulfillmentPart**
@@ -50,6 +44,14 @@ E.g.
 There is no place to deliver this in the current fulfillment resource. Suggested
 place is an array of descriptive strings in the fulfillmentPart-object
 
-- Security feature type format
+**Security feature type format**
+
 Only graphical types available today. We need a nongraphical alternative
 
+**Name in appliedReductions**
+
+E.g.
+
+- Eurail pass
+
+The national distribution service will probably not have all discount cards (from all IMS's) available in Meat Data GET /reduction-cards. Good if the provider returns the name of the reduction together with the code
