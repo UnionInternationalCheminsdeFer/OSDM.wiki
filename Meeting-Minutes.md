@@ -2,6 +2,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-04-14 Meeting
 
+- Bug in 3.0.1?
+  - A cyclic reference in FareConnectionPoint
 - Final version of OSDM 3.0.1 has been released
   - `Passenger` and `PassengerSpecification` use `CardReference` instead of `CardTypeReference`
   - added `validFrom` to different types of offers 
@@ -11,7 +13,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Tim (Sqills) 
   - errors and warnings
 - Linus (Turnit)
- - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
+  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
 
