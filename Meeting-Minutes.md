@@ -16,6 +16,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
+- Linus
+  - A walk through of nonTravelOffers flow (TravelPass and MultiRidePass)
 
 ## 2023-03-31 Meeting
 - short communication (Nicolas): after giving it second thought, I agree local time is needed in our messages regarding departure and arrival times :)
