@@ -8,7 +8,7 @@ Add the possibility to store a reference between external payment and the bookin
 - Modeling of private compartment for night trains (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart)
 - Modeling of issued vouchers (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Booking)
 - Re-instating of card type in "cards" element of passengerSpecification (change element from cardtypereference to cardreference)
-- Applied passenger types as separate field
+- Applied passenger types as separate field (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Admission)
 - Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
 - Indication of mandatory vs optional ancillaries in offer response (to be modelled)
 - List of override codes (extend enum or make enum extendible)
