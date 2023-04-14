@@ -42,6 +42,8 @@ E.g.
 This is information on admission-level similar to appliedReductions.
 Can we add a list of appliedPassengerCategories?
 
+Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
+
 **Descriptions (ticket texts) in FulfillmentPart**
 
 E.g.
