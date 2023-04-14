@@ -7,7 +7,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
   - bookingParts is not always possible to set => can it be not mandatory ? 
 
-
+- Tim (Sqills) 
+  - errors and warnings
+- Koffi (Amadeus)
+ - Documentation on how to use the seat maps
+- Linus
+  - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
 
 ## 2023-04-14 Meeting
 
@@ -19,18 +24,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 - All
   - Feedback on öBB's proposal on modelling IRT offers -> Consensus is not to use the reservation grouping for different accomodationtypes
-- Tim (Sqills) 
-  - errors and warnings
+
 - Linus (Turnit)
   - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger) 
      - --> change for product will be prepared: TODO Josef, Ralf, Linus
      - --> change wth an additional priority element in the trip attributes will be prepared: TODO Josef, Ralf, Linus
      - --> change for applied passenger types will be prepared: TODO Ralf
 
-- Koffi (Amadeus)
- - Documentation on how to use the seat maps
-- Linus
-  - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
 
 
 ## 2023-03-31 Meeting
