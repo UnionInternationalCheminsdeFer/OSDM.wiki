@@ -12,8 +12,8 @@
 - List of override codes (extend enum or make enum extendible):
   + DELAY_COMPENSATION
   + DISRUPTION
-  + DISRUPTION_REBOOK
-  + DISRUPTION_REFUND
+  + (DISRUPTION_REBOOK)
+  + (DISRUPTION_REFUND)
   + MEDICAL_CERTIFICATE
   + TRAVEL_NOT_FEASIBLE
 
