@@ -13,7 +13,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Tim (Sqills) 
   - errors and warnings
 - Linus (Turnit)
-  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger)
+  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger) --> change request for product will be prepared TODO Josef, Ralf, Linus
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
 - Linus
