@@ -17,4 +17,6 @@
   + MEDICAL_CERTIFICATE
   + TRAVEL_NOT_FEASIBLE
 
+- Warning/notification for sales restrictions/exceptions and sold out (coordinate with Tim from Sqills)
+
 & Changes listed in [I-76](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger).
