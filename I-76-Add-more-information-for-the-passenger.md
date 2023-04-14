@@ -69,4 +69,9 @@ E.g.
 
 - Eurail pass
 
-The national distribution service will probably not have all discount cards (from all IMS's) available in Meat Data GET /reduction-cards. Good if the provider returns the name of the reduction together with the code
+The national distribution service will probably not have all discount cards (from all IMS's) available in Meta Data GET /reduction-cards. Good if the provider returns the name of the reduction together with the code
+
+Suggested modelling, name is added as mandatory in CardTypeReference:
+
+![image](https://user-images.githubusercontent.com/122451962/232067914-0c763685-528e-4b4b-b176-b545bba16892.png)
+
