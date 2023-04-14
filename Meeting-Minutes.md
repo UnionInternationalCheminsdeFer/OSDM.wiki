@@ -22,7 +22,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Tim (Sqills) 
   - errors and warnings
 - Linus (Turnit)
-  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger) --> change request for product will be prepared TODO Josef, Ralf, Linus
+  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger) --> change for product will be prepared: TODO Josef, Ralf, Linus
+--> change wth an additional priority element in the trip attributes will be prepared: TODO Josef, Ralf, Linus
+--> change for applied passenger types will be prepared: TODO Ralf
+
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
 - Linus
