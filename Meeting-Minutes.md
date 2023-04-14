@@ -18,6 +18,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
  - Documentation on how to use the seat maps
 - Linus
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
+- Nicolas
+  - Asynchronous post fulfillments does not actually return ids (as mentioned in endpoint description). IMO it also shouldn't (point of the 202 is the resource is not created yet => it does not have an id yet).  Consequence is that if a 202 is received, one acutall needs to reload the whole booking to get the fulfillment ids
+  - in fulfillment definition,  fulfillment type seems to largely overlap with medium & type of document => confusing, risk for inconsistencies, needlessly complex to read. Can  we not get rid of one of these ?
+
+  - bookingParts is not always possible to set => can it be not mandatory ? 
+
 
 ## 2023-03-31 Meeting
 - short communication (Nicolas): after giving it second thought, I agree local time is needed in our messages regarding departure and arrival times :)
