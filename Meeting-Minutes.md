@@ -9,7 +9,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - added `validFrom` to different types of offers 
 
 - All
-  - Feedback on öBB's proposal on modelling IRT offers
+  - Feedback on öBB's proposal on modelling IRT offers -> Consensus is not to use the reservation grouping for different accomodationtypes
 - Tim (Sqills) 
   - errors and warnings
 - Linus (Turnit)
