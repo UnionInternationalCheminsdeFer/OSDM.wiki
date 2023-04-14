@@ -7,8 +7,6 @@ response from the provider .
 **Descriptive texts of the product**
 
 E.g.
-
-- Breakfast package is collected in the Bistro
 - Reservation is only valid together with a complementary travel pass
 
 The product-object has conditions, but this is not really conditions it is more
