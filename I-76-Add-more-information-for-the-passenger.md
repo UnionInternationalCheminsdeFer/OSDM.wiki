@@ -58,6 +58,11 @@ place is an array of descriptive strings in the fulfillmentPart-object
 
 Only graphical types available today. We need a nongraphical alternative
 
+Suggested modelling:
+
+![image](https://user-images.githubusercontent.com/122451962/232061683-681729c7-4278-4467-b73f-e05c8e55169e.png)
+
+
 **Name in appliedReductions**
 
 E.g.
