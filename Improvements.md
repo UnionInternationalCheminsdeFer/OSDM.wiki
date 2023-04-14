@@ -4,7 +4,7 @@
 
 ### Epics PI-8
 
-- [I-76 Add more information to the passenger](I-76-Add-more-information-to-the-passenger)
+- [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
   (Samtrafiken, Turnit)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
   (Bileto, DB) -- work ongoing, split to 3 separate improvements
