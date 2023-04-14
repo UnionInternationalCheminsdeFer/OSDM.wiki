@@ -3,7 +3,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-04-14 Meeting
 
 - Bug in 3.0.1?
-  - A cyclic reference in FareConnectionPoint
+  - A cyclic reference in FareConnectionPoint   --> TODO delete FareConnectionPointReference 
 - Final version of OSDM 3.0.1 has been released
   - `Passenger` and `PassengerSpecification` use `CardReference` instead of `CardTypeReference`
   - added `validFrom` to different types of offers 
