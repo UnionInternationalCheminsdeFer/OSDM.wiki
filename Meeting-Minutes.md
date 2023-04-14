@@ -26,7 +26,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Feedback on öBB's proposal on modelling IRT offers -> Consensus is not to use the reservation grouping for different accomodationtypes
 
 - Linus (Turnit)
-  - [I-76 Add more information on the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-for-the-passenger) 
+  - [I-76 Add more information for the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-for-the-passenger) 
      - --> change for product will be prepared: TODO Josef, Ralf, Linus
      - --> change wth an additional priority element in the trip attributes will be prepared: TODO Josef, Ralf, Linus
      - --> change for applied passenger types will be prepared: TODO Ralf
