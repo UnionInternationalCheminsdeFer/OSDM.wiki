@@ -23,7 +23,7 @@ We started modelling this earlier this winter:
          ...
 
 
-**Descriptive text (serviceNote) for the Service of a leg**
+**Descriptive text (serviceText) for the Service of a leg**
 
 E.g.
 
@@ -32,6 +32,8 @@ E.g.
 
 This is information in DatedJourney on leg-level has no place to be delivered in
 current OSDM-version
+
+Solution: Use DatedJourney.attributes.text with the code SERVICE_TEXT
 
 **Applied Passenger Categories**
 
