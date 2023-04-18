@@ -22,6 +22,10 @@ We started modelling this earlier this winter:
          MANDATORY - mandatory to be displayed (e.g. for legal reasons)
          ...
 
+*Suggeted modelling:*
+
+![image](https://user-images.githubusercontent.com/122451962/232787561-69df9a31-2fac-45fc-9bd1-3c803db89c39.png)
+
 
 **Descriptive text (serviceText) for the Service of a leg**
 
@@ -44,7 +48,12 @@ E.g.
 This is information on admission-level similar to appliedReductions.
 Can we add a list of appliedPassengerCategories?
 
-Updates to allow "PERSON" in offer/booking response as well as request (code list update only)
+*Suggested modelling:*
+
+![image](https://user-images.githubusercontent.com/122451962/232782853-994404a6-3c81-458d-b8b8-2a3a4b3409c4.png)
+
+
+Updates to allow "PERSON" in offer/booking response as well as request (code list update in documentation only)
 
 **Descriptions (ticket texts) in FulfillmentPart**
 
@@ -60,7 +69,7 @@ place is an array of descriptive strings in the fulfillmentPart-object
 
 Only graphical types available today. We need a nongraphical alternative
 
-Suggested modelling:
+*Suggested modelling:*
 
 ![image](https://user-images.githubusercontent.com/122451962/232061683-681729c7-4278-4467-b73f-e05c8e55169e.png)
 
@@ -73,7 +82,7 @@ E.g.
 
 The national distribution service will probably not have all discount cards (from all IMS's) available in Meta Data GET /reduction-cards. Good if the provider returns the name of the reduction together with the code
 
-Suggested modelling, name is added as mandatory in CardTypeReference:
+*Suggested modelling, name is added as mandatory in CardTypeReference:*
 
 ![image](https://user-images.githubusercontent.com/122451962/232067914-0c763685-528e-4b4b-b176-b545bba16892.png)
 
