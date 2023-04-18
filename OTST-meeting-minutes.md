@@ -4,7 +4,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 
 The first test case identified a bug in the specification. 
 
-The first test case of SJ will be ready next week.
+The first test case of Turnit will be ready next week.
 
 
 ## 2023-03-28 Meeting
