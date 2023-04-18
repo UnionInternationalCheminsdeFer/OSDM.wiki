@@ -2,9 +2,11 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 
 ## 2023-04-18 Meeting
 
-The first test case identified a bug in the specification. 
+The first test case identified a small bug in the specification. 
 
 The first test case of Turnit will be ready next week.
+
+ÖBB will provide additional test scearios in a few weeks.
 
 
 ## 2023-03-28 Meeting
