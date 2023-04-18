@@ -33,7 +33,7 @@ E.g.
 This is information in DatedJourney on leg-level has no place to be delivered in
 current OSDM-version
 
-*Solution: Use DatedJourney.attributes.text with the code SERVICE_TEXT*
+*Solution: No change needed, we use DatedJourney.attributes.text with the code set to SERVICE_TEXT*
 
 **Applied Passenger Categories**
 
