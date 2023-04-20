@@ -71,7 +71,8 @@ Only graphical types available today. We need a nongraphical alternative
 
 *Suggested modelling:*
 
-![image](https://user-images.githubusercontent.com/122451962/232061683-681729c7-4278-4467-b73f-e05c8e55169e.png)
+![image](https://user-images.githubusercontent.com/122451962/233406598-5a7c365a-5c71-4416-abfc-2a5c177654ca.png)
+
 
 
 **Name in appliedReductions**
