@@ -22,8 +22,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - `Passenger` and `PassengerSpecification` use `CardReference` instead of `CardTypeReference`
   - added `validFrom` to different types of offers 
 
-- All
-  - Feedback on öBB's proposal on modelling IRT offers -> Consensus is not to use the reservation grouping for different accomodationtypes
+- Feedback on öBB's proposal on modelling IRT offers:
+  - Consensus is to use individual offers and not to use the reservation grouping for different accomodationtypes within one offer
 
 - Linus (Turnit)
   - [I-76 Add more information for the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-for-the-passenger) 
