@@ -12,6 +12,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
 - Linus
+  - Review of modelling suggestions for I-76
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
 
 ## 2023-04-14 Meeting
