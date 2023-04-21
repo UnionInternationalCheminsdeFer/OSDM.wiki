@@ -6,6 +6,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-04-21 Meeting
 - Nicolas
   - Asynchronous post fulfillments does not actually return ids (as mentioned in endpoint description). IMO it also shouldn't (point of the 202 is the resource is not created yet => it does not have an id yet).  Consequence is that if a 202 is received, one acutall needs to reload the whole booking to get the fulfillment ids
+
+Curently: If the fulfillments are created asynchronously the service starts the creation of the fulfillments. Only fulfillmentIds are returned. The fulfillments are in stage CONFIRMED.
+Should be changed to: If the fulfillments are created asynchronously the service starts the creation of the fulfillments. No fulfillmentIds are returned. The fulfillments are in stage CONFIRMED. The booking needs to be retrieved later to obtain the fulfillments.
+
+
   - in fulfillment definition,  fulfillment type seems to largely overlap with medium & type of document => confusing, risk for inconsistencies, needlessly complex to read. Can  we not get rid of one of these ?
 
   - bookingParts is not always possible to set => can it be not mandatory ? 
