@@ -36,6 +36,8 @@ Should be changed to: If the fulfillments are created asynchronously the service
 
 - Linus
   - Review of modelling suggestions for I-76
+     - passengerId --> passengerRef
+
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
 - Josef: Code generation and different return types for success and failure status. `createOffers` returns `OfferCollectionResponse` on success or warning but `Problem` on invalid input. But at least Java can't define union return type.
 
