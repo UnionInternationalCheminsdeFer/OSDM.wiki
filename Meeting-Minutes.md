@@ -32,7 +32,8 @@ Should be changed to: If the fulfillments are created asynchronously the service
    TODO Tim: update documentation 
 
 - Koffi (Amadeus)
- - Documentation on how to use the seat maps
+  - Documentation on how to use the seat maps
+
 - Linus
   - Review of modelling suggestions for I-76
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
