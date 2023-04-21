@@ -4,7 +4,7 @@
 
 ### Epics PI-8
 
-- [77-OSDM-offline---indication-of-technical-viaStations](77 OSDM-offline indication of technical viaStations)
+- [I-77 OSDM-offline indication of technical viaStations](I-77-OSDM-offline---indication-of-technical-viaStations) (SBB, ÖBB, DB)
 - [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
   (Samtrafiken, Turnit)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
