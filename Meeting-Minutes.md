@@ -3,7 +3,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-04-28 Meeting
 
-- CardType and CardTypeReference to be checked, there seems to be an error in 30.1 in the usage of the two objects
+- CardType and CardTypeReference to be checked, there seems to be an error in 3.0.1 in the usage of the two objects
 
 ## 2023-04-21 Meeting
 - Nicolas
