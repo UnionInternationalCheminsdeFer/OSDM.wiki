@@ -12,6 +12,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 - Tim (Sqills) 
   - errors and warnings
+  - generic codes given, more process specific codes will come in the next few weeks.
 
   - new codes:   
     - INVALID_INPUT_PARAMETER  (invalid url parameters) http 40*
