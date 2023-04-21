@@ -37,7 +37,7 @@ Should be changed to: If the fulfillments are created asynchronously the service
   - Documentation on how to use the seat maps
 
 - Josef:
-  -  there is a bug in ServiceTime as estiamted and actual time must not be mandatory.
+  -  there is a bug in ServiceTime as estimated and actual time must not be mandatory.
 
 - Linus
   - Review of modelling suggestions for I-76: approved with renamings:
