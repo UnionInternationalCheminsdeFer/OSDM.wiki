@@ -51,6 +51,12 @@ Should be changed to: If the fulfillments are created asynchronously the service
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/146057/233565759-062957e7-5787-4ba5-80cb-7d1e9223ee81.png">
 
 
+ - add new values in FulfillmentDocumentType
+    - TRAVEL_ACCOUNT_REDUCTION , TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE
+    - Fulfillment ControlNumber is the number of the travel account
+    - Fulfillment should provide an issuer explicitely (company reference)
+
+
 ## 2023-04-14 Meeting
 
 - Bug in 3.0.1?
