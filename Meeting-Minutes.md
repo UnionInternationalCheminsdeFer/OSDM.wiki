@@ -55,6 +55,8 @@ Should be changed to: If the fulfillments are created asynchronously the service
        - TRAVEL_ACCOUNT_REDUCTION , TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE
     - Fulfillment ControlNumber is the number of the travel account
     - Fulfillment should provide an issuer explicitely (company reference)
+    - optional stockControlNumber is again lost in 3.0.1
+
 
 
 ## 2023-04-14 Meeting
