@@ -35,7 +35,7 @@ Should be changed to: If the fulfillments are created asynchronously the service
   - Documentation on how to use the seat maps
 
 - Linus
-  - Review of modelling suggestions for I-76
+  - Review of modelling suggestions for I-76: approved with renamings:
      - passengerId --> passengerRef
      - section --> tripCoverage
 
