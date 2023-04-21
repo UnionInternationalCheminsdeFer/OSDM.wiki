@@ -14,12 +14,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - errors and warnings
 
   - new codes:   
- -- INVALID_INPUT_PARAMETER  (invalid url parameters) http 400
- -- INVALID_REQUEST (invalid json) http 400
- -- NOT_IMPLEMENTED http 501
- -- UNKNOWN_ERROR http 500
- -- MISSING_PROVIDER_SPECIFIC_INFORMATION (violation of a bilaterally agreed usage) http 400    
-
+    - INVALID_INPUT_PARAMETER  (invalid url parameters) http 400
+    - INVALID_REQUEST (invalid json) http 400
+    - NOT_IMPLEMENTED http 501
+    - UNKNOWN_ERROR http 500
+    - MISSING_PROVIDER_SPECIFIC_INFORMATION (violation of a bilaterally agreed usage) http 400    
+    
+   TODO TIM: update documentation 
 
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
