@@ -14,6 +14,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Linus
   - Review of modelling suggestions for I-76
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
+- Josef
+  - Code generation and different return types for success and failure status
 
 ## 2023-04-14 Meeting
 
