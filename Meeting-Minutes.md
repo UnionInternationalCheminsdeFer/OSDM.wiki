@@ -20,7 +20,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
     - UNKNOWN_ERROR http 500
     - MISSING_PROVIDER_SPECIFIC_INFORMATION (violation of a bilaterally agreed usage) http 40*    
     
-   TODO TIM: update documentation 
+   TODO Tim: update documentation 
 
 - Koffi (Amadeus)
  - Documentation on how to use the seat maps
