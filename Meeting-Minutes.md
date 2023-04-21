@@ -9,6 +9,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - in fulfillment definition,  fulfillment type seems to largely overlap with medium & type of document => confusing, risk for inconsistencies, needlessly complex to read. Can  we not get rid of one of these ?
 
   - bookingParts is not always possible to set => can it be not mandatory ? 
+       Decission: the links to the bookingParts in fulfillment should be optional.
+        
+       
 
 - Tim (Sqills) 
   - errors and warnings
