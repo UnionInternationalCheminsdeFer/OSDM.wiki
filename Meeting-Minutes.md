@@ -17,8 +17,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Linus
   - Review of modelling suggestions for I-76
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
-- Josef
-  - Code generation and different return types for success and failure status
+- Josef: Code generation and different return types for success and failure status. `createOffers` returns `OfferCollectionResponse` on success or warning but `Problem` on invalid input. But at least Java can't define union return type.
+
+<img width="429" alt="image" src="https://user-images.githubusercontent.com/146057/233565759-062957e7-5787-4ba5-80cb-7d1e9223ee81.png">
+
 
 ## 2023-04-14 Meeting
 
