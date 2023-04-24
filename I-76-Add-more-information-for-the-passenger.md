@@ -12,19 +12,10 @@ E.g.
 The product-object has conditions, but this is not really conditions it is more
 extended descriptions.
 
-We started modelling this earlier this winter:
-
-   - product features
-   - display priority
-   - text (for web sites)
-   - short text  (for mobile devices)
-   - category:  
-         MANDATORY - mandatory to be displayed (e.g. for legal reasons)
-         ...
-
 *Suggeted modelling:*
 
-![image](https://user-images.githubusercontent.com/122451962/232787561-69df9a31-2fac-45fc-9bd1-3c803db89c39.png)
+![image](https://user-images.githubusercontent.com/122451962/233913009-ee415325-0564-4300-905f-299e68891174.png)
+
 
 
 **Descriptive text (serviceText) for the Service of a leg**
