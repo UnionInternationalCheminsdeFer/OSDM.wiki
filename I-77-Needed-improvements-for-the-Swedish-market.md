@@ -19,4 +19,10 @@
 
 - Warning/notification for sales restrictions/exceptions and sold out (coordinate with Tim from Sqills)
 
+- Add optional reason code to release request (To prevent the possibility to refund the fulfillment when passenger is already compensated)
+  + DELAY_COMPENSATION
+  + DISRUPTION
+     
+ 
+
 & Changes listed in [I-76](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger).
