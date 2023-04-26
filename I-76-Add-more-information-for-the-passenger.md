@@ -6,6 +6,8 @@ response from the provider .
 
 **Descriptive texts of the product**
 
+See Issue #331 in Git.
+
 E.g.
 - Reservation is only valid together with a complementary travel pass
 
@@ -43,6 +45,8 @@ Can we add a list of appliedPassengerCategories?
 
 ![image](https://user-images.githubusercontent.com/122451962/232782853-994404a6-3c81-458d-b8b8-2a3a4b3409c4.png)
 
+See issue #332 in Git.
+
 
 Updates to allow "PERSON" in offer/booking response as well as request (code list update in documentation only)
 
@@ -55,6 +59,8 @@ E.g.
 
 There is no place to deliver this in the current fulfillment resource. Suggested
 place is an array of descriptive strings in the fulfillmentPart-object
+
+See issue #331 in Git.
 
 **Security feature type format**
 
