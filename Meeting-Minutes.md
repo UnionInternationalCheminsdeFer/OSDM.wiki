@@ -46,6 +46,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
      - passengerId --> passengerRef
      - section --> tripCoverage
      - to be included in common offer parts as well
+  - see issue #332 in Git.
 
   - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
 - Josef: Code generation and different return types for success and failure status. `createOffers` returns `OfferCollectionResponse` on success or warning but `Problem` on invalid input. But at least Java can't define union return type.
