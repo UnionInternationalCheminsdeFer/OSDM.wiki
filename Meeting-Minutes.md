@@ -2,8 +2,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 
 ## 2023-04-28 Meeting
-
+- OSDM 3.0.2: 
+  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
 - `CardType` and `CardTypeReference` to be checked, there seems to be an error in 3.0.1 in the usage of the two objects
+- Final decide on modelling of IRT offers
 - I-77 to be discussed
 
 ## 2023-04-21 Meeting
