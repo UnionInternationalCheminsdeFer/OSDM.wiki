@@ -11,9 +11,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
     - add TRAVEL_ACCOUNT_REDUCTION, TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE 
     - add optional issuer
     - make BookingPartReference optional
-  - Add AppliedPassenger and ActualPassengerType
+  - Add `AppliedPassenger` and `ActualPassengerType`
   - `Product` and `FulfilmmentPart`: add `TextElement`
-  - ` ` and `Symbiology`
+  - `CardTypeReference` and `Symbiology`
   - add `name` to `CardTypeRerference` optional
 
   - see: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
