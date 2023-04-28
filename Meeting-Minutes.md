@@ -16,7 +16,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - ` ` and `Symbiology`
   - add `name` to `CardTypeRerference` optional
 
-- See: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
+  - see: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
 
 - `CardType` and `CardTypeReference` to be checked, there seems to be an error in 3.0.1 in the usage of the two objects
 - Final decide on modelling of IRT offers
