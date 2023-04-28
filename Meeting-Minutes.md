@@ -3,18 +3,18 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-04-28 Meeting
 - OSDM 3.0.2: 
-  - FareConnectionPointRef:
-    - remove relation to FareConnectionPoint
-  - ServiceTime
-    - make estimatedTime  and actualTime optional
+  - `FareConnectionPointRef`:
+    - remove relation to `FareConnectionPoint`
+  - `ServiceTime`
+    - make `estimatedTime` and `actualTime` optional
   - `FulfillmentDocumentType`:
     - add TRAVEL_ACCOUNT_REDUCTION, TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE 
     - add optional issuer
-    - make BookingPartReference optional
+    - make `BookingPartReference` optional
   - Add `AppliedPassenger` and `ActualPassengerType`
   - `Product` and `FulfilmmentPart`: add `TextElement`
-  - `CardTypeReference` and `Symbiology`
-  - add `name` to `CardTypeRerference` optional
+  - `CardTypeReference` add `Symbiology`
+  - add `name` to `CardTypeReference` optional
 
   - see: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
 
