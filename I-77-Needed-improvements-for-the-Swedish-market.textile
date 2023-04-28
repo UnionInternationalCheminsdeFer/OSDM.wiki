@@ -1,10 +1,10 @@
-**Improvment needed to be added to 1:st of June for the Swedish market**
+**Improvement needed to be added to 1:st of June for the Swedish market**
 
-* Possibility to add a payment reference to the booking
+* Possibility to add a payment reference to the booking - **modeled**
 
-* Add the possibility to store a reference between external payment and the booking Is it in PATCH /bookings/{bookingId} usedPaymentMethods the reference can be added?
+* Add the possibility to store a reference between external payment and the booking Is it in PATCH /bookings/{bookingId} usedPaymentMethods the reference can be added?  **modeled**
 
-* Add the possibility to mark a bookedOffer as not refundalbe when a compensation is done. (to be modelled. Could it be a reason code at release?)
+* Add the possibility to mark a bookedOffer as not refundalbe when a compensation is done. **modeled**
 
 * Modeling of private compartment for night trains (modelled here: "https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart":https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart)
 * Modeling of issued vouchers (modelled here: "https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Bookings":https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Bookings)
@@ -15,7 +15,7 @@ Appears in:
 •	ExchangeOperationResponse (result of PATCH booking/exchangeOperation)
 
 * -Indication of mandatory vs optional ancillaries in offer response (to be modelled)- Not needed as the ancillaryGroups meets needs.
-* List of override codes (extend enum or make enum extendible):
+* List of override codes (extend enum or make enum extendible):  **modeled**
 •	DELAY_COMPENSATION
 •	DISRUPTION
 •	(DISRUPTION_REBOOK)
@@ -25,11 +25,11 @@ Appears in:
 
 * Warning/notification for sales restrictions/exceptions and sold out (coordinate with Tim from Sqills)
 
-* Add optional reason code to release request (To prevent the possibility to refund the fulfillment when passenger is already compensated)
+* Add optional reason code to release request (To prevent the possibility to refund the fulfillment when passenger is already compensated) - **modeled**
 •	DELAY_COMPENSATION
 •	DISRUPTION
      
 * Add space for through-ticket tag on BookingRequest level - needed for RESPLUS
 Modelled here: "https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/BookingRequest":https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/BookingRequest 
 
-& Changes listed in "I-76":https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger.
+& Changes listed in "I-76":https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger.  **modelled**
