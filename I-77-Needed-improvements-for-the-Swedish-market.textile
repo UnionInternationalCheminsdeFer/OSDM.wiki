@@ -29,6 +29,7 @@ Appears in:
 •	DELAY_COMPENSATION
 •	DISRUPTION
      
- 
+* Add space for through-ticket tag on BookingRequest level - needed for RESPLUS
+Modelled here: "https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/BookingRequest":https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/BookingRequest 
 
 & Changes listed in "I-76":https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-to-the-passenger.
