@@ -7,8 +7,14 @@
 - Add the possibility to mark a bookedOffer as not refundalbe when a compensation is done. (to be modelled. Could it be a reason code at release?)
 
 - Modeling of private compartment for night trains (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/ReservationOfferPart)
-- Modeling of issued vouchers (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Booking)
-- Indication of mandatory vs optional ancillaries in offer response (to be modelled)
+- Modeling of issued vouchers (modelled here: https://app.swaggerhub.com/apis/SE-OSDM/I.57.updates/3.0.1#/Bookings)
+Appears in:
+•	FulfillmentCollectionResponse (both PATCH and POST bookings/fulfillment )
+•	BookingResponse (result of PATCH booking and to have it available at a GET)
+•	RefundOfferResponse (result of PATCH booking/refundOffer)
+•	ExchangeOperationResponse (result of PATCH booking/exchangeOperation)
+
+- -Indication of mandatory vs optional ancillaries in offer response (to be modelled)- Not needed as the ancillaryGroups meets needs.
 - List of override codes (extend enum or make enum extendible):
   + DELAY_COMPENSATION
   + DISRUPTION
