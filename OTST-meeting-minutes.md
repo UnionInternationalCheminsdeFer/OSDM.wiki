@@ -7,15 +7,15 @@ For the trip, should we use trip specification or trip search
 
 How to use/manage  variable naming convention and inventiory to be sure someone will not duplicate an existing variable.
 
-`You can create variable at different level, Matthias Rainer had the issue as postman manage variable or at global level or at collection level. One way to solve is to have one scenario per collection.`
-`In this case, could we run the same collection multiple time in parallele ?`
-`Need to check with Sqills who is developping the Test apps using those scenarios.`
-`P.Heuguet asked if a postman expert could be helpfully fastracking the definition of the postman scenario architecture ?`
-`P.Ludwig propose to provide SBB dedicated apps developped in JAVA to developp the scenarios avoiding postman limitation on variable handling.`
-`Bileto proposed HTTPPIE must not at the same level than postman running scenarios in parallel. Missing features.
-`Postman is widly use , thus securing support`
-'Could it be better in the paid version of Postman, from Mathias perspective, not really'
-'Mathias found a postman function 'random' taht could be used to have consistant testing. We can also import mibrary. Mathais will investigate'
+* You can create variable at different level, Matthias Rainer had the issue as postman manage variable or at global level or at collection level. One way to solve is to have one scenario per collection.
+* In this case, could we run the same collection multiple time in parallele ?
+* Need to check with Sqills who is developping the Test apps using those scenarios.
+* P.Heuguet asked if a postman expert could be helpfully fastracking the definition of the postman scenario architecture ?
+* P.Ludwig propose to provide SBB dedicated apps developped in JAVA to developp the scenarios avoiding postman limitation on variable handling.
+* Bileto proposed HTTPPIE must not at the same level than postman running scenarios in parallel. Missing features.
+* Postman is widly use , thus securing support
+* Could it be better in the paid version of Postman, from Mathias perspective, not really
+* Mathias found a postman function 'random' taht could be used to have consistant testing. We can also import mibrary. Mathais will investigate
 
 ## 2023-04-25 Meeting
 
