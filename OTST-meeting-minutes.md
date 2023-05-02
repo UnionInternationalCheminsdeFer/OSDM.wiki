@@ -1,4 +1,20 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-05-02 Meeting
+
+Turnit created a new scenario based on the initial scenario. The poll request is created Some issues to be solved . Some on the Turnit test environement and some other on the scenario improvment to be done with Josef / Tim.
+In Turnit scenario refund was changed adding the release seat step first.
+For the trip, should we use trip specification or trip search
+How to use/manage  variable naming convention and inventiory to be sure someone will not duplicate an existing variable.
+``You can create variable at different level, Matthias Rainer had the issue as postman manage variable or at global level or at collection level. One way to solve is to have one scenario per collection.`
+``In this case, could we run the same collection multiple time in parallele ?
+``Need to check with Sqills who is developping the Test apps using those scenarios.
+``P.Heuguet asked if a postman expert could be helpfully fastracking the definition of the postman scenario architecture ?
+``P.Ludwig propose to provide SBB dedicated apps developped in JAVA to developp the scenarios avoiding postman limitation on variable handling.
+``Bileto proposed HTTPPIE must not at the same level than postman running scenarios in parallel. Missing features.
+`Postman is widly use , thus securing support`
+'Could it be better in the paid version of Postman, from Mathias perspective, not really'
+'Mathias found a postman function 'random' taht could be used to have consistant testing. We can also import mibrary. Mathais will investigate'
+
 ## 2023-04-25 Meeting
 
 The first test case finalisation is pending ressource availability that are on cvacation. In standby for the moment. 
@@ -7,6 +23,7 @@ Turnit could not deliver their test case this week due to workload. Will replan 
 
 ÖBB will provide additional test scearios in a few weeks, exact target not yet finalised.
 
+Due to ressources availability, there are delays in the targeted deliveries.
 
 ## 2023-04-18 Meeting
 
