@@ -1,1 +1,1 @@
-At the moment there is no possibility in a timedLeg (trips[]/legs[]/timedLeg) to express a parallel train ("Flügelzug").
+At the moment there is no possibility in a timedLeg (trips[]/legs[]/timedLeg) to express a parallel train ("Flügelzug"). Therefore there should be an extension within the trip-object. The extension should be OJP-compliant. 
