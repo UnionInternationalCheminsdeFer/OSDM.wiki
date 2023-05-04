@@ -2,16 +2,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-05-05 Meeting
 - Roland Klapwijk
-  * YAML seems to be untouched in that part, I guess it's yet to be done  **fixed**
+  * YAML seems to be untouched in that part, I guess it's yet to be done -- **fixed**
   * The card does need the "type", without it there is implicit logic (if there is a code it is a reduction card, otherwise a travel account). What about loyalty cards or reduction cards which require validation by the system where the customer needs to enter the number? Tim has sent several emails on this topic. 
-  * numberOfPrivateCompartments was indeed the suggested name   **fixed**
+  * numberOfPrivateCompartments was indeed the suggested name -- **fixed**
   * an address now contains a mandatory ID. Will anyone actually be checking the unique address ID of each country and provide that in the request? If so, and if every address in each country has a unique ID, would we then still need the address details? 😉 I guess it came as a side effect from the Place inheritance
 
 
 - Ralf Bayer
-   * The changelog says „remove relation from FareConnectionPointRef to FareConnectionPoint”. As far as I can see, the relevant part of the yaml looks exactly like in 3.0.1, and the connection (and circular reference) is still there.   **fixed**
+   * The changelog says „remove relation from FareConnectionPointRef to FareConnectionPoint”. As far as I can see, the relevant part of the yaml looks exactly like in 3.0.1, and the connection (and circular reference) is still there.  -- **fixed**
    * For AppliedPassengerType: the attribute “appliedReductionCardTypes” is of type “ReductionCardType”. Wouldn’t “CardTypeReference”  be sufficient for this context (it contains the issuer, the code for the card as well as the human readable name for the card type)?
-   * Is the attribute name “numericAvailabilityPrivateCompartments” sensible? “numericAvailability”, at least for me, points to something like how much stock is remaining. However, I thought we were discussing a concept of “if you book this reservation offer, there will be n private compartments included. So shouldn’t this be named “numberOfPrivateCompartments” or even more simple “privateCompartments” (type is numeric)?  **fixed**
+   * Is the attribute name “numericAvailabilityPrivateCompartments” sensible? “numericAvailability”, at least for me, points to something like how much stock is remaining. However, I thought we were discussing a concept of “if you book this reservation offer, there will be n private compartments included. So shouldn’t this be named “numberOfPrivateCompartments” or even more simple “privateCompartments” (type is numeric)? --  **fixed**
 
 - Linus Turnit
    * Is status EXCHANGED missing in fulfillment? For me the old fulfillment must be marked as not valid any more. 
