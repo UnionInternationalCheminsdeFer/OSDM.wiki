@@ -18,6 +18,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
    * One more topic exists in I-77.
      * Add space for through-ticket tag on BookingRequest level – needed for RESPLUS
    * Can we fix that and then close both I-76 and I-77 and make version 3.0.2 official?
+   * List of offerIds can be posted but only one offer in response for POST /bookings/{bookingId}/booked-offers
 
 - Klaus K.
   - I would suggest to take over the change from the IRS 918.1 graphical availability regarding the direction change into the placemap. Is therefore an improvement needed?
