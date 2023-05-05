@@ -11,7 +11,7 @@
 - [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
   (Samtrafiken, Turnit)
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
-  (öBB, CH)
+  (öBB, SBB, DB)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
   (Bileto, DB) -- work ongoing, split to 3 separate improvements
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
