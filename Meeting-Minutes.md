@@ -33,7 +33,7 @@ Improvements to address:
    * List of offerIds can be posted but only one offer in response for POST `/bookings/{bookingId}/booked-offers`
 
 - Klaus K.
-  - I would suggest to take over the change from the IRS 918.1 graphical availability regarding the direction change into the placemap. Is therefore an improvement needed?
+  - I would suggest to take over the change from the IRS 918.1 graphical availability regarding the direction change into the place map. Is therefore an improvement needed? -- please shortly define 
 
 ## 2023-04-28 Meeting
 - OSDM 3.0.2: 
