@@ -6,6 +6,10 @@ Discuss IRT modelling
 
 ## 2023-05-12 Meeting
 
+Improvements to address:
+- [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
+- [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger)
 
 
 ## 2023-05-05 Meeting
@@ -64,7 +68,7 @@ Discuss IRT modelling
   - in fulfillment definition,  fulfillment type seems to largely overlap with medium & type of document => confusing, risk for inconsistencies, needlessly complex to read. Can  we not get rid of one of these ? TODO: more documentation is needed on the use of media, format and type 
 
   - bookingParts is not always possible to set => can it be not mandatory ? 
-       Decission: the links to the bookingParts in fulfillment should be optional.
+       Decision: the links to the bookingParts in fulfillment should be optional.
         
        
 
