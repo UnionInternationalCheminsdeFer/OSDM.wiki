@@ -2,7 +2,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 ## 2023-05-09 Meeting
 Agenda proposal:
 1) Direct Booking test scenario : Next steps (Tim / Josef)
-2) Admisson Resa scenario : Updated by Martin on the script loaded on Github
+2) Admission Resa scenario : Updated by Martin on the script loaded on Github
 3) Insomia test collection : Presentation from Mattias
 
 ## 2023-05-02 Meeting
