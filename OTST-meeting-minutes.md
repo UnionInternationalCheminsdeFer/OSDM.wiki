@@ -1,4 +1,10 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-05-09 Meeting
+Agenda proposal:
+1) Direct Booking test scenario : Next steps (Tim / Josef)
+2) Admisson Resa scenario : Updated by Martin on the script loaded on Github
+3) Insomia test collection : Presentation from Mattias
+
 ## 2023-05-02 Meeting
 
 Turnit created a new scenario based on the initial scenario. The poll request is created Some issues to be solved . Some on the Turnit test environement and some other on the scenario improvment to be done with Josef / Tim.
