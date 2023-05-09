@@ -6,6 +6,11 @@ Discuss IRT modelling
 
 ## 2023-05-12 Meeting
 
+Address Optional Properties in Patch Operations
+- https://opensource.zalando.com/restful-api-guidelines/#123
+
+Refine [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
+
 Improvements to address:
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
