@@ -3,8 +3,7 @@ It is far to risky to use exchange, since the trip is the same. The risk is to n
 
 A suggested change is to create a new specification area in POST /release-offers and POST /refund-offers where it is possible to specify offerParts to release/refund in the fulfillment.
 
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/0c8cf0cf-8230-4770-b4ab-13b7b62a0e25)
-
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/e4138d47-ace4-44e5-8a1e-5b99cb6b6247)
 
 
 
