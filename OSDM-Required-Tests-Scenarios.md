@@ -13,6 +13,7 @@
 | trips | trip search | optional |
 | trips | pageing in trip search | optional |
 | booking | search trip based offers | conditional |
+| booking | search trip based offers for part of the trip only | conditional (mandatory if trip based search is provided) |
 | booking | search non trip based offers | conditional |
 | booking | search offers based on a trip | conditional |
 | booking | pageing on offers | conditional (in case of more than one offer) |
