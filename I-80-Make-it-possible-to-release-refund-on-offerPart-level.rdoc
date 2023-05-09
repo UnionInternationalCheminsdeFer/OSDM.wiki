@@ -1,0 +1,21 @@
+Today we release/refund on fulfillmentId. But how to refund a optional ancillary to an admission?
+It is far to risky to use exchange, since the trip is the same. The risk is to not be able to find a new offer for the same price with the same reservations.
+
+A suggested change is to create a new specification area in POST /release-offers and POST /refund-offers where it is possible to specify offerParts to release/refund in the fulfillment.
+
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/4e1e3876-5605-4975-b7bb-3adb0c4fa126)
+
+
+To refund the ancillary with a refund amount of 129 SEK on leg two for the admission:
+
+{
+  "fulfillments": [
+    {
+      "id": "FUL1",
+      "offerPartIds": [
+        "ANC21"
+      ]
+    }
+  ],
+  "refundDate": "2023-05-09T13:17:02.159Z"
+}
