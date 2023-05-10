@@ -2,8 +2,17 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 ## 2023-05-09 Meeting
 Agenda proposal:
 1) Direct Booking test scenario : Next steps (Tim / Josef)
+Tim is back from vacation.
+He did a demonstration on how it is developped to support different type of test scenarios like shopping with reduction card or without.
+and will try to deliver a first clean version of the scenario end of the week
 2) Admission Resa scenario : Updated by Martin on the script loaded on Github
+MArtin is working in paralell on its set of scenario,  he will continue to invest on them and progress.
+The team agreed on the value at this stage to work in parallel on different way of developping , we will converge at a later stage.
 3) Insomia test collection : Presentation from Mattias
+Matthias tested Imsomia, but found it less mature, less stable than Postam
+Also he looked at the Postman JSON export capability allowing to manage the dev of OST scenarios in github. He confirmed after some test it is working well and it is stable.
+4) Exchange with Postman experts: Amadeus who is using extensively POstman propose to ahave an exchange with one of its expert next week. To better prepare the exchange OST team will share its first scenario in advance.
+
 
 ## 2023-05-02 Meeting
 
