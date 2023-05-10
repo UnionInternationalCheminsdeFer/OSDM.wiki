@@ -6,6 +6,7 @@ A suggested change is to create a new specification area in POST /release-offers
 
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/bf7a9f68-b89a-49d8-a6c0-4fa54c659a8d)
 
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/75189e2c-5eb7-4ee3-a09f-82085501267d)
 
 
 To refund the ancillary with a refund amount of 129 SEK on leg two for the admission:
