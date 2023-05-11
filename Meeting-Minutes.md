@@ -11,6 +11,8 @@ Address Optional Properties in Patch Operations
 
 Refine [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
 
+Klaus K.: how to use availablePlacePreferences and placeProperties in the booking request
+
 Improvements to address:
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
