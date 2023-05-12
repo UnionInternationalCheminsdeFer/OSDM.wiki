@@ -20,7 +20,7 @@ Sqills:
 ResSys:
 -Semantic of offer request
  - In the dimension `PassengerType`:
-   - 4 `Person` are requested buy only 3 places are available: Do we return an "incomplete" offer or nothing?
+   - 4 `Person` are requested but only 3 places are available: Do we return an "incomplete" offer or nothing?
      > If reservation is optional, do return 3 places. If reservation is mandatory, do not return an offer.
    - 1 `Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
      > If bike reservation is optional, do return offer. If bike reservation is mandatory, do not return an offer
@@ -30,13 +30,13 @@ ResSys:
     > Provide as much coverage as possible.
  - Are there other relevant dimensions?
     > No.
- > Open: How to communicate to customer if 3 out of 4 places would be avialble? Do we want to support a 'non-strict mode' where ?
+ > Open: How to communicate to customer if 3 out of 4 places would be available? Do we want to support a 'non-strict mode'?
 
 
 öBB: 
-- in case of a first class offer for a connection with multiple legs it is possible to have "mixed" reservations of first and second class if first class reservations are not available on all legs 
+- in case of a first class offer for a connection with multiple legs it is possible to have "mixed" reservations of first and second class if first class reservations are not available on all legs.
 - how to use `availablePlacePreferences` and `placeProperties` in the booking request
-  > an entry in reservatrionOfferPart/availablePlacePreferences[]/preferences in an offer transforms into a placeSelection[]/accommodations[]/placeProperties entry in a booking request.
+  > an entry in `reservationOfferPart/availablePlacePreferences[]/preferences` in an offer transforms into a `placeSelection[]/accommodations[]/placeProperties` entry in a booking request.
 
 Improvements to address:
 - [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
