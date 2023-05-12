@@ -9,7 +9,7 @@ Discuss IRT modelling
 All:
 - Feedback regarding OSDM 3.0.2 - pre 2
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2.pre-2023-05-05
-  - add status code EXCHANGED on fulfillment 
+  - add status code EXCHANGED on fulfillment -- *accepted* - update the state model
 
 Sqills:
 - Address optional Properties in Patch operations
@@ -18,8 +18,8 @@ Sqills:
 ResSys:
 -Semantic of offer request
  - In the dimension `PassengerType`:
-   - 4 'Person` are requested buy only 3 places are available: Do we return an "incomplete" offer or nothing?
-   - 1 'Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
+   - 4 `Person` are requested buy only 3 places are available: Do we return an "incomplete" offer or nothing?
+   - 1 `Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
    - Dealing with up-selling: Do we return up-selling offer like bike or luggage only if requested?
  - In the dimension trip: If not the complete trip can be priced how to behave?
  - Are there other relevant dimensions?
