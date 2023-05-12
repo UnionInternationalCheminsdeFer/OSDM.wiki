@@ -6,15 +6,29 @@ Discuss IRT modelling
 
 ## 2023-05-12 Meeting
 
-Address Optional Properties in Patch Operations
-- https://opensource.zalando.com/restful-api-guidelines/#123
+All:
+- Feedback regarding OSDM 3.0.2 - pre 2
+  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2.pre-2023-05-05
+  - add status code EXCHANGED on fulfillment 
 
-Refine [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
+Sqills:
+- Address optional Properties in Patch operations
+  - https://opensource.zalando.com/restful-api-guidelines/#123
+
+ResSys:
+-Semantic of offer request
+ - In the dimension `PassengerType`:
+   - 4 'Person` are requested buy only 3 places are available: Do we return an "incomplete" offer or nothing?
+   - 1 'Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
+   - Dealing with up-selling: Do we return up-selling offer like bike or luggage only if requested?
+ - In the dimension trip: If not the complete trip can be priced how to behave?
+ - Are there other relevant dimensions?
 
 Klaus K.: 
 - how to use availablePlacePreferences and placeProperties in the booking request
 
 Improvements to address:
+- [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger)
