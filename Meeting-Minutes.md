@@ -9,23 +9,32 @@ Discuss IRT modelling
 All:
 - Feedback regarding OSDM 3.0.2 - pre 2
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2.pre-2023-05-05
-  - add status code EXCHANGED on fulfillment -- *accepted* - update the state model
+  - add status code EXCHANGED on fulfillment 
+    > *Accepted* - update the state model
 
 Sqills:
 - Address optional Properties in Patch operations
   - https://opensource.zalando.com/restful-api-guidelines/#123
+    > *Accepted* - Meeting on Monday
 
 ResSys:
 -Semantic of offer request
  - In the dimension `PassengerType`:
    - 4 `Person` are requested buy only 3 places are available: Do we return an "incomplete" offer or nothing?
+     > If reservation is optional, do return 3 places. If reservation is mandatory, do not return an offer.
    - 1 `Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
+     > If bike reservation is optional, do return offer. If bike reservation is mandatory, do not return an offer
    - Dealing with up-selling: Do we return up-selling offer like bike or luggage only if requested?
+     > Upselling should not be modeled with "artificalPassengerType" but with `AncillaryOfferPart`
  - In the dimension trip: If not the complete trip can be priced how to behave?
+    > Provide as much coverage as possible.
  - Are there other relevant dimensions?
+    > No.
+ > Open: How to communicate to passenger? Do we support 'non-strict mode'?
 
-Klaus K.: 
-- how to use availablePlacePreferences and placeProperties in the booking request
+
+öBB: 
+- how to use `availablePlacePreferences` and `placeProperties` in the booking request
 
 Improvements to address:
 - [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
