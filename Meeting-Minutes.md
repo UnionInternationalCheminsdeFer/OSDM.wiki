@@ -34,9 +34,9 @@ ResSys:
 
 
 öBB: 
-- mix of first and  
+- in case of a first class offer for a connection with multiple legs it is possible to have "mixed" reservations of first and second class if first class reservations are not available on all legs 
 - how to use `availablePlacePreferences` and `placeProperties` in the booking request
-  > Klaus
+  > an entry in reservatrionOfferPart/availablePlacePreferences[]/preferences in an offer transforms into a placeSelection[]/accommodations[]/placeProperties entry in a booking request.
 
 Improvements to address:
 - [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
