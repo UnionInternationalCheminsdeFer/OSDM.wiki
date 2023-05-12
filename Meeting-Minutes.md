@@ -34,7 +34,9 @@ ResSys:
 
 
 öBB: 
+- mix of first and  
 - how to use `availablePlacePreferences` and `placeProperties` in the booking request
+  > Klaus
 
 Improvements to address:
 - [I-80 Make it possible to release refund on offerPart level](I-80-Make-it-possible-to-release-refund-on-offerPart-level)
