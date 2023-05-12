@@ -25,6 +25,7 @@ A suggested change is to create a new specification area in POST /release-offers
 
 To refund the ancillary with a refund amount of 129 SEK on leg two for the admission:
 
+```
 {
   "fulfillments": [
     {
@@ -36,3 +37,4 @@ To refund the ancillary with a refund amount of 129 SEK on leg two for the admis
   ],
   "refundDate": "2023-05-09T13:17:02.159Z"
 }
+```
