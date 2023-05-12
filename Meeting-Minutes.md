@@ -30,7 +30,7 @@ ResSys:
     > Provide as much coverage as possible.
  - Are there other relevant dimensions?
     > No.
- > Open: How to communicate to passenger? Do we support 'non-strict mode'?
+ > Open: How to communicate to customer if 3 out of 4 places would be avialble? Do we want to support a 'non-strict mode' where ?
 
 
 öBB: 
