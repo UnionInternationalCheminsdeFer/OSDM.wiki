@@ -2,6 +2,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-05-26 Meeting
 
+* Bileto: what is purpose of `Booking.ticketTimeLimit`? No documentation is provided in openapi.
+
 Discuss IRT modelling
 
 ## 2023-05-12 Meeting
