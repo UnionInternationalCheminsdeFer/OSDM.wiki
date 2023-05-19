@@ -7,8 +7,8 @@ Due to Murphy law, Tim could not deliver the final version of the forst scenario
 Martin did not progress. No updates.
 4) Exchange with Postman experts 5Sayantan Roy from Amadeus) : 
 Sayantan explained few solution he is using to managed Amadeus test scenarion  collection in a configurable / maintenable manner. To progress on the subject, P.Heuguet will produce a document summarizing OTST team objective allowing Sayantan to better understand what we are willing to achieve, and Tim will try to send befor next session his first scenario.
-Tim scenario is built on V3 version, and cannot run as such on the Sqills sandbox which is on V2 version. Potentially he will try to deliver a V2 version of the scenarion
-5) Meeting hiour change: To facilitate the access to the session it was decided to move it a 1:30 PM.
+Tim scenario is built on V3 version, and cannot run as such on the Sqills sandbox which is on V2 version. Potentially he will try to deliver a V2 version of the scenario
+5) Meeting hour change: To facilitate the access to the session it was decided to move it a 1:30 PM.
 
 ## 2023-05-09 Meeting
 Agenda proposal:
