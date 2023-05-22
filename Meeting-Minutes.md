@@ -4,7 +4,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 * Bileto: what is purpose of `Booking.ticketTimeLimit`? No documentation is provided in openapi.
 
-Discuss IRT modelling
+* Turnit: createdOn is required in `POST /release-offers` response. Nothing is confirmed before PATCH
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/4dbe5231-bc26-4fd7-8b09-b4f1a29af8c7)
+
+
+* Discuss IRT modelling
 
 ## 2023-05-12 Meeting
 
