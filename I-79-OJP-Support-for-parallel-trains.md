@@ -43,6 +43,10 @@ Parallel trains are sellable using OSDM.
 
 Implementation in accordance with the OJP standard.
 
-### Specification Effort
+### Initial Analysis
 
-Small
+Needed by öBB, SNCF. Billeto
+
+Not yet modelable in OJP 1.1. CR sent to OJP group, adds functionality to OJP 2.0.
+
+This implies OSDM switching to OJP 2.0 with version 3.2.
