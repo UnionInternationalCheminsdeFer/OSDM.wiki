@@ -15,6 +15,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 * Splitting 
 
+* Announcements
+  - Sqills will release a 3.0.1 version next Tuesday.
+  - Billeto release a sandbox version.
+
 ## 2023-05-12 Meeting
 
 All:
