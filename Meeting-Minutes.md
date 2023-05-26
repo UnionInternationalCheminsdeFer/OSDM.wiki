@@ -9,7 +9,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-05-03 Meeting
 
 - Fulfillments and partial after sales (refund, exchanges, ...)
-  - [I-80 Make-it-possible-to-refund-booking-parts-of-a-fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
+  - [I-80 Make it possible to refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
 
 
