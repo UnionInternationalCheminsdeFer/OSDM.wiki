@@ -3,11 +3,13 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-05-26 Meeting
 
 * Blocker on 3.0.2
-  * Turnit: `ReleaseOffer.confirmedOn` must be optional -> fix needed for 3.0.2
+  * Turnit: `ReleaseOffer.confirmedOn` must be optional 
   ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/4dbe5231-bc26-4fd7-8b09-b4f1a29af8c7)
-
-  * Bileto: Code generation problems with `nullable: true` 
+    > fix needed for 3.0.2
+  * Bileto: Code generation problems with `nullable: true`
+    > set some attributes to `nullable: false` so that openapi generator bugs are ommitted
   * Bileto: What is purpose of `Booking.ticketTimeLimit`? No documentation is provided in openapi.
+    > add `confirmationTimeLimit` with comment and deprecate `ticketTimeLimit`.
 
 * Discuss IRT modelling
 
