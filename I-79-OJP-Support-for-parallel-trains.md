@@ -47,6 +47,7 @@ Implementation in accordance with the OJP standard.
 
 Needed by öBB, SNCF. Billeto & Sqills.
 
-Not yet modelable in OJP 1.1. CR sent to OJP group, adds functionality to OJP 2.0.
+Not yet modelabel in OJP 1.1. CR sent to OJP group, adds functionality to OJP
+2.0.
 
 This implies OSDM switching to OJP 2.0 with version 3.2.
