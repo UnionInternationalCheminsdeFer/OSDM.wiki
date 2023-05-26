@@ -1,5 +1,15 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2023-06-09 Meeting
+
+- Sqills: Update on errors & warnings
+- Amadeus: Update on Splitting
+- Discuss IRT modelling
+
+## 2023-05-03 Meeting
+
+
+
 ## 2023-05-26 Meeting
 
 * Blocker on 3.0.2
@@ -10,10 +20,6 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
     > set some attributes to `nullable: false` so that openapi generator bugs are ommitted
   * Bileto: What is purpose of `Booking.ticketTimeLimit`? No documentation is provided in openapi.
     > add `confirmationTimeLimit` with comment and deprecate `ticketTimeLimit`.
-
-* Discuss IRT modelling
-
-* Splitting 
 
 * Announcements
   - Sqills will release a 3.0.1 version next Wednesday, May 31st.
