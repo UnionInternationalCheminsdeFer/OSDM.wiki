@@ -45,7 +45,7 @@ Implementation in accordance with the OJP standard.
 
 ### Initial Analysis
 
-Needed by öBB, SNCF. Billeto
+Needed by öBB, SNCF. Billeto & Sqills.
 
 Not yet modelable in OJP 1.1. CR sent to OJP group, adds functionality to OJP 2.0.
 
