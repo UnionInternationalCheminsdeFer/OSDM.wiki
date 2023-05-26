@@ -8,7 +8,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-05-03 Meeting
 
-- Fulfillments and partial aftersales (refund, exchanges, ...)
+- Fulfillments and partial after sales (refund, exchanges, ...)
+
+  - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
 
 
 ## 2023-05-26 Meeting
