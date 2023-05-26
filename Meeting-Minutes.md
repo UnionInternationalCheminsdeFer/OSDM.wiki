@@ -9,7 +9,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-05-03 Meeting
 
 - Fulfillments and partial after sales (refund, exchanges, ...)
-
+  - [I-80 Make-it-possible-to-refund-booking-parts-of-a-fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
 
 
@@ -63,7 +63,7 @@ ResSys:
   > an entry in `reservationOfferPart/availablePlacePreferences[]/preferences` in an offer transforms into a `placeSelection[]/accommodations[]/placeProperties` entry in a booking request.
 
 Improvements to address:
-- [I-80 Make-it-possible-to-refund-booking-parts-of-a-fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
+
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger)
