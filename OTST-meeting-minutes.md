@@ -1,12 +1,26 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-05-1623 Meeting
+Meeting Minutes:
+1) Direct booking scenario: Tim presented the scenario, and announced that mid next week, Sqills will have its sand box supporting OSDM V3.
+The scanario will be loaded on GITHIB during the week.
+2) Architecture of scenarios: Based on this first scenario, it is agreed it will be easier to managed a list of scenarios per function to validate rather than a unique scenario polymorphique.
+
 ## 2023-05-16 Meeting
-Agenda proposal:
+Meeting Minutes:
 1) Direct Booking test scenario : Next steps (Tim / Josef)
 Due to Murphy law, Tim could not deliver the final version of the forst scenario. Hopefully next week.
 2) Admission Resa scenario : Updated by Martin on the script loaded on Github
 Martin did not progress. No updates.
-4) Exchange with Postman experts 5Sayantan Roy from Amadeus) : 
-Sayantan explained few solution he is using to managed Amadeus test scenarion  collection in a configurable / maintenable manner. To progress on the subject, P.Heuguet will produce a document summarizing OTST team objective allowing Sayantan to better understand what we are willing to achieve, and Tim will try to send befor next session his first scenario.
+4) Exchange with Postman experts : Sayantan Roy from Amadeus) : 
+Sayantan explained few solution he is using to managed Amadeus test scenario  collection in a configurable / maintenable manner. Here are his top recommendations
+a) Handling Strict Variables via environment variables
+b) For all test related variables utilize only global variables
+c) For framework one can create it and utilize it via git repo and eval the code in each test
+d) Using htmlextra for reporting while running through newman.
+e) Using base tests to run different data sets.
+
+
+To progress on the subject, P.Heuguet will produce a document summarizing OTST team objective allowing Sayantan to better understand what we are willing to achieve, and Tim will try to send befor next session his first scenario.
 Tim scenario is built on V3 version, and cannot run as such on the Sqills sandbox which is on V2 version. Potentially he will try to deliver a V2 version of the scenario
 5) Meeting hour change: To facilitate the access to the session it was decided to move it a 1:30 PM.
 
