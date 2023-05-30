@@ -20,10 +20,12 @@ b) For all test related variables utilize only global variables
 c) For framework one can create it and utilize it via git repo and eval the code in each test
 
 d) Using htmlextra for reporting while running through newman.
+
 e) Using base tests to run different data sets.
 
 To progress on the subject, P.Heuguet will produce a document summarizing OTST team objective allowing Sayantan to better understand what we are willing to achieve, and Tim will try to send befor next session his first scenario.
 Tim scenario is built on V3 version, and cannot run as such on the Sqills sandbox which is on V2 version. Potentially he will try to deliver a V2 version of the scenario
+
 5) Meeting hour change: To facilitate the access to the session it was decided to move it a 1:30 PM.
 
 ## 2023-05-09 Meeting
