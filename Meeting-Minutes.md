@@ -6,11 +6,14 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
 
-## 2023-05-03 Meeting
+## 2023-06-02 Meeting
 
+- [OSDM 3.0.2 released](https://osdm.io/osdm/update/2023/05/30/OSDM-V3.0.2-released/) 
 - Fulfillments and partial after sales (refund, exchanges, ...)
   - [I-80 Make it possible to refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
+- Turnit:
+  - Questions on Coach Layout
 
 
 ## 2023-05-26 Meeting
