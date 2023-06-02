@@ -18,6 +18,11 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Fulfillments and partial after sales (refund, exchanges, ...)
   - [I-80 Make it possible to refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
+  
+> Model resource as described in I-80.
+>
+> Refund and Exchange are triggered by fulfillment ids currently, partial refund will be triggered by booking parts. While there is potential for alignement this is not in scope of 3.1.
+  
 - Turnit:
   - Questions on Coach Layout
 
