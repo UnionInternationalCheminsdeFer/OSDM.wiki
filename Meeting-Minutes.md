@@ -3,6 +3,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-06-16 Meeting
 
 - Sqills: Update on errors & warnings
+- DB: Carrier on `DatedJourney`, why mandatory? 
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
 
