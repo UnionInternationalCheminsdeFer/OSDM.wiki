@@ -10,6 +10,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 ## 2023-06-02 Meeting
 
 - [OSDM 3.0.2 released](https://osdm.io/osdm/update/2023/05/30/OSDM-V3.0.2-released/) 
+- Sqills: 
+  -  Sqills OSDM Demo environment to support OSDM 3.0
 - Webhooks:
   - Up to date?
   - Any implementations or plans? 
