@@ -2,7 +2,6 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-06-09 Meeting
 
-
 - Sqills: Update on errors & warnings
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
@@ -15,7 +14,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Webhooks:
   - Up to date?
   - Any implementations or plans? 
-- Fulfillments and partial after sales (refund, exchanges, ...)
+
+> Some events are missing and are added, leading to a 3.0.1 version.
+
+- Fullfilments and partial after sales (refund, exchanges, ...)
   - [I-80 Make it possible to refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
   
@@ -25,6 +27,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   
 - Turnit:
   - Questions on Coach Layout
+
+> Bug: icons are missing on coach layout and places. Add optional with default seat.
+>
+> Description: Grid size: boundary rectangle size of the coach.
+
+
 
 
 ## 2023-05-26 Meeting
