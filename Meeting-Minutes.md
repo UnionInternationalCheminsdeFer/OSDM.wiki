@@ -2,7 +2,35 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-06-16 Meeting
 
-- Sqills: Update on errors & warnings
+- SBB: 
+  - We have a requirement, that it must be possible to travel anonymously. The change is needed for 2.* 
+
+  - Version 1:
+
+    ```
+    Passenger:
+	…
+	detail: PersonDetail
+	personDetail: PersonDetail
+	contactDetail: ContactDetail
+	…
+
+     PersonDetail:
+	summary
+	firstName*
+	lastName*
+	contactDetail: ContactDetail
+
+     ContactDetail:
+	summary
+	email
+	phoneNumber
+	address
+	preferredLanguage
+     ```
+
+  - Version 2. use firstName = "N/A" and lastName = "N/A"
+
 - DB: Carrier on `DatedJourney`, why mandatory? 
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
