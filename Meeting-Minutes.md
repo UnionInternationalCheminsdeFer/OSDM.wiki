@@ -34,6 +34,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - DB: Carrier on `DatedJourney`, why mandatory? 
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
+- DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC 918.9?
 
 ## 2023-06-02 Meeting
 
