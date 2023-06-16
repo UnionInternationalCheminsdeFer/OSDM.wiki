@@ -41,6 +41,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Discuss IRT modelling
 - DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC 918.9?
 
+> The fulfillment ID is not the ticket ID. The ticket ID is the `controlNumber` within the `fulfillment`.
+
 ## 2023-06-02 Meeting
 
 - [OSDM 3.0.2 released](https://osdm.io/osdm/update/2023/05/30/OSDM-V3.0.2-released/) 
