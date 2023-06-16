@@ -8,30 +8,35 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Version 1:
 
     ```
-    Passenger:
-	…
-	detail: PersonDetail
-	personDetail: PersonDetail
-	contactDetail: ContactDetail
-	…
+	Passenger:
+	  …
+	  detail: PersonDetail
+	  personDetail: PersonDetail
+	  contactDetail: ContactDetail
+	  …
 
-     PersonDetail:
-	summary
-	firstName*
-	lastName*
-	contactDetail: ContactDetail
+	PersonDetail:
+	  summary
+	  firstName*
+	  lastName*
+	  contactDetail: ContactDetail
 
-     ContactDetail:
-	summary
-	email
-	phoneNumber
-	address
-	preferredLanguage
+	ContactDetail:
+	  summary
+	  email
+	  phoneNumber
+	  address
+	  preferredLanguage
      ```
 
-  - Version 2. use firstName = "N/A" and lastName = "N/A"
-
+  - Version 2. use `firstName` = "N/A" and `lastName` = "N/A"
+  
+  > Version 1 is cleaner, it's important to do it non-breaking
+  
 - DB: Carrier on `DatedJourney`, why mandatory? 
+
+> Some implementation require it to be mandatory, derive rics code from HAFAS administration code.
+
 - Amadeus: Update on Splitting
 - Discuss IRT modelling
 - DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC 918.9?
