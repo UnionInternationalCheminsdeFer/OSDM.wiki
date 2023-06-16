@@ -20,6 +20,12 @@ Real station codes must be assigned by the national authorities. However this pr
 Do we need to extend the place master data to include a link between temporary and final station codes?
 What can happen with bookings containing temporary codes when the final code becomes active?
 
+## Decisions
+
+- URN template for meta stations is added.
+- Temporary station codes are potentially a problem nevertheless very unprobable. Thus we address it at later at stage 
+
+
 
 
 
