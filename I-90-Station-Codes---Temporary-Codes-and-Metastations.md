@@ -9,7 +9,9 @@ To allow a retailer to access two providers in a search using a metastation thes
 
 As metastations are not stations they are not part of the regulated station code list maintained by the natiopnal agency.
 
-Proposal would be to use PointOfInterest for metastations and to define a specific urn for metastations urn:uic:metastn:8512345
+Proposal would be to use PointOfInterest for metastations and to define a specific urn for metastations 
+
+E.g: `urn:uic:metastn:198` for Paris
 
 ### Temporary Station Codes
 
