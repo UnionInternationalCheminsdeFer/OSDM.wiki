@@ -18,7 +18,7 @@
   samtrafiken, Sqills,Amadeus)  **work in progress**
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) **Ask Linus about state**
 - [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)  **done**
-- [I-91-Add-support-for-partial-refund](I-91-Add-support-for-partial-refund)
+- [I-80](I-80)
 
 ### Enabler PI-8
 
