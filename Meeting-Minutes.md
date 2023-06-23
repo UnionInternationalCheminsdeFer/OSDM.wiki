@@ -1,15 +1,18 @@
 Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## In July
+- Discuss IRT modelling
+- Discuss how to request bike and luggage
 
-## 2023-06-30 Meeting
+## 2023-06-30 Meeting 
 
+- Finalize OSDM 3.1.0
 - SBB:
    - SEAT, COUCHETTE, BERTH are confusing to a newcomer
 
 ## 2023-06-23 Meeting
 
 - OSDM v.2.0.6 is ready to be released
-
 
 ## 2023-06-16 Meeting
 
@@ -49,7 +52,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 > Some implementation require it to be mandatory, derive rics code from HAFAS administration code.
 
 - Amadeus: Update on Splitting
-- Discuss IRT modelling
+
 - DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC 918.9?
 
 > The fulfillment ID is not the ticket ID. The ticket ID is the `controlNumber` within the `fulfillment`.
