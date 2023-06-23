@@ -5,23 +5,19 @@
 ### Epics PI-8
 
 - [I-78 OSDM-offline indication of technical viaStations](I-78-OSDM-offline---indication-of-technical-viaStations)
-  (SBB, ÖBB, DB)
+  (SBB, ÖBB, DB)  **modelled**
 - [I-77 Needed improvements for the Swedish market](I-77-Needed-improvements-for-the-Swedish-market)
-  (SJ)
+  (SJ)  **modelled**
 - [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
-  (Samtrafiken, Turnit)
+  (Samtrafiken, Turnit)  **modelled (tbc)**
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
-  (öBB, SBB, DB)
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
-  (Bileto, DB) -- work ongoing, split to 3 separate improvements
+  (öBB, SBB, DB) **update from OJP needed, talk to OJP expert** 
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
+  (Bileto, DB)  **1/3 part can go in**
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
-  samtrafiken, Sqills,Amadeus)
-- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
-- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
-  (UIC Door2Door Project) - for account based ticketing, enable
-  offer&booking&fulfillment with multiple trip specifications in the past and
-  indicated post-paid point of sale
-- [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)
+  samtrafiken, Sqills,Amadeus)  **work in progress**
+- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) **Ask Linus about state**
+- [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)  **done**
 
 ### Enabler PI-8
 
@@ -38,6 +34,10 @@ Patrick Heuget.
 
 ### Epics
 
+- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
+  (UIC Door2Door Project) - for account based ticketing, enable
+  offer&booking&fulfillment with multiple trip specifications in the past and
+  indicated post-paid point of sale
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
 - [I-64 Add support for a Shopping Cart](I-64-Cart-Functionality) (?)
