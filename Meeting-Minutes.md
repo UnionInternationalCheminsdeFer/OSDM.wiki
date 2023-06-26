@@ -9,6 +9,10 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Finalize OSDM 3.1.0
 - SBB:
    - SEAT, COUCHETTE, BERTH are confusing to a newcomer
+- Turnit: New version 3.0.3
+   - Add Place icon in CoachLayoutCollection
+   - New end point to remove a passenger and her admissions from a preBooked offer
+     - DELETE/bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}
 
 ## 2023-06-23 Meeting
 
