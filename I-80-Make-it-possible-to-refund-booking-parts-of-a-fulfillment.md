@@ -9,11 +9,11 @@ Example:
 
 ### Initial Analysis
 
-Approach: Perform an exchange by indicating which booking parts should be
+Approach: Perform an partial refund  by indicating which booking parts should be
 refunded.
 
-Thus the systems needs to reprice the remaining booking parts and generate a new
-fulfillment and invalidate the old one.
+Thus, the system needs to price the remaining booking parts and generate a new
+fulfillment and invalidate invalidate the existing ones.
 
 ### Initial Design
 
@@ -24,7 +24,7 @@ Part of a booking that can be refunded are:
 1. Passenger(s)
 2. Optional reservation(s) or ancillarie(s)
 
-Returned will be `PartialRefundOffer` exactly like a `ExchangeRefundOffer`
+Returned will be `PartialRefundOffer` exactly like a `ExchangeOffer`
 
 ```
 POST /bookings/{bookingId}/partial-refund-offers
