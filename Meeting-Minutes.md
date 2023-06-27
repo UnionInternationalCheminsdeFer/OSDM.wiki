@@ -2,10 +2,16 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## In July
 - Discuss IRT modelling
-- Discuss how to request bike and luggage
+
+## 2023-07-07 Meeting
+
+- Patrick:
+  - Discuss how to request bike and luggage 
 
 ## 2023-06-30 Meeting 
 
+- OSDM 2.0.6 released:
+  - 
 - Finalize OSDM 3.1.0
 - SBB:
    - SEAT, COUCHETTE, BERTH are confusing to a newcomer
