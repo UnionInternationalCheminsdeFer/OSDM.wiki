@@ -25,16 +25,15 @@
 ### Epics PI-8
 
 - [I-78 OSDM-offline indication of technical viaStations](I-78-OSDM-offline---indication-of-technical-viaStations)
-  (SBB, ÖBB, DB)  **modelled**
+  (SBB, ÖBB, DB)  **modeled**
 - [I-77 Needed improvements for the Swedish market](I-77-Needed-improvements-for-the-Swedish-market)
-  (SJ)  **modelled**
+  (SJ)  **modeled**
 - [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
   (Samtrafiken, Turnit)  **modelled (tbc)**
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
   samtrafiken, Sqills,Amadeus)  **work in progress**
-
-- [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Meta Stations) (UIC)  **moddelled**
-- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **modelled**
+- [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Meta Stations) (UIC)  **modeled**
+- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **modeled**
 
 ### Enabler PI-8
 
