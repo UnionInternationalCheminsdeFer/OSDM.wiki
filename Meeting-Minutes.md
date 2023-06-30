@@ -10,17 +10,24 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-06-30 Meeting 
 
+- SBB:
+   - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
+> Rename `BERTH` to `COUCHETTE`
+
+- Sqills / BeNe:
+   - usage of a version in the response header 
+> Rely on Zalando Approach
+
 - OSDM 2.0.6 released:
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6 
 - Finalize OSDM 3.1.0
-- SBB:
-   - SEAT, COUCHETTE, BERTH are confusing to a newcomer
+
 - Turnit: New version 3.0.3
    - Add Place icon in CoachLayoutCollection
    - New end point to remove a passenger and her admissions from a preBooked offer
      - DELETE/bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}
-- Sqills:
-   - usage of a version in the response header 
+
+
 
 ## 2023-06-23 Meeting
 
