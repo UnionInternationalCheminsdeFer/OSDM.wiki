@@ -32,7 +32,7 @@
   (Samtrafiken, Turnit)  **modelled (tbc)**
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
   samtrafiken, Sqills,Amadeus)  **work in progress**
-- [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Meta Stations) (UIC)  **modeled**
+- [I-90 Station Codes, Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)  **modeled**
 - [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **modeled**
 
 ### Enabler PI-8
