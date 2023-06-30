@@ -14,6 +14,12 @@
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert** 
 
+### Enablers
+
+- [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
+- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
+  (SBB)
+
 ## Scope of PI-8 (July 2023)
 
 ### Epics PI-8
@@ -48,18 +54,11 @@ Patrick Heuget.
 
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
-- [I-64 Add support for a Shopping Cart](I-64-Cart-Functionality) (?)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
 
-
-### Enablers
-
-- [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
-- [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
-  (SBB)
 
 ---
 
