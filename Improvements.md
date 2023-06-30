@@ -2,6 +2,14 @@
 
 ## Scope of PI-9  (October 2023) - Proposed
 
+- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
+  (UIC Door2Door Project) - for account based ticketing, enable
+  offer&booking&fulfillment with multiple trip specifications in the past and
+  indicated post-paid point of sale
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
+  (Bileto, DB)
+- [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
+  (DB)
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) **Ask Linus about state**
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert** 
@@ -37,10 +45,7 @@ Patrick Heuget.
 
 ### Epics
 
-- [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
-  (UIC Door2Door Project) - for account based ticketing, enable
-  offer&booking&fulfillment with multiple trip specifications in the past and
-  indicated post-paid point of sale
+
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
 - [I-64 Add support for a Shopping Cart](I-64-Cart-Functionality) (?)
@@ -48,10 +53,7 @@ Patrick Heuget.
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
-- [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
-  (DB)
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
-  (Bileto, DB)
+
 
 ### Enablers
 
