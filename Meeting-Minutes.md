@@ -19,6 +19,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
    - Add Place icon in CoachLayoutCollection
    - New end point to remove a passenger and her admissions from a preBooked offer
      - DELETE/bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}
+- Sqills:
+   - usage of a version in the response header 
 
 ## 2023-06-23 Meeting
 
