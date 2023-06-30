@@ -36,7 +36,8 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 > Will be part of 3.1.0
 
 - Finalize OSDM 3.1.0
-
+  - Split Booking 
+> Accepted, will be part of version 3.1
 
 
 ## 2023-06-23 Meeting
