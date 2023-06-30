@@ -38,7 +38,6 @@
 ### Enabler PI-8
 
 - [I-63 Modularize OSDM standard](I-63-Modularize-OSDM-standard) (SBB, BeNe)
-
 - Documentation update
 
 Building the test/validation test set is addressed by a dedicated team led by
