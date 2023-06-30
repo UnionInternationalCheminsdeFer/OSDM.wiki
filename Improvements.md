@@ -20,7 +20,7 @@
   samtrafiken, Sqills,Amadeus)  **work in progress**
 
 - [I-90 Station Codes - Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)  **done**
-- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **to be modeled**
+- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **modelled**
 
 ### Enabler PI-8
 
