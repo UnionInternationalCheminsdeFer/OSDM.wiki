@@ -9,23 +9,30 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Discuss how to request bike and luggage 
 
 ## 2023-06-30 Meeting 
-
+- OSDM 2.0.6 released:
+  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6 
 - SBB:
    - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
 > Rename `BERTH` to `COUCHETTE`
 
 - Sqills / BeNe:
    - usage of a version in the response header 
-> Rely on Zalando Approach
 
-- OSDM 2.0.6 released:
-  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6 
-- Finalize OSDM 3.1.0
+> Consensus reached, Tim will document it for the group
+>
+> https://osdm.io/spec/technical-principles/
 
 - Turnit: New version 3.0.3
    - Add Place icon in CoachLayoutCollection
    - New end point to remove a passenger and her admissions from a preBooked offer
      - DELETE/bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}
+> Semantic: Look up offer parts linked to this passengerId and remove them if valid from a tarif point of view. 
+>
+> I.e., only possible if offers are partitioned enough and no repricing is needed.
+>
+
+
+- Finalize OSDM 3.1.0
 
 
 
