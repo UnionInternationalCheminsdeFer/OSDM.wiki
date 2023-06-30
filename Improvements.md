@@ -12,8 +12,7 @@
   (Samtrafiken, Turnit)  **modelled (tbc)**
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert** 
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
-  (Bileto, DB)  **1/3 part can go in**
+
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
   samtrafiken, Sqills,Amadeus)  **work in progress**
 - [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) **Ask Linus about state**
@@ -48,6 +47,8 @@ Patrick Heuget.
   (SBB, PKP, Avira)
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
+  (Bileto, DB)
 
 ### Enablers
 
