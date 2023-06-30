@@ -20,6 +20,23 @@
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
 
+---
+
+## Backlog
+
+### Epics
+
+
+- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
+  samtrafiken, Sqills)
+- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
+  (DB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
+  (SBB, PKP, Avira)
+
+
+---
+
 ## Scope of PI-8 (July 2023)
 
 ### Epics PI-8
@@ -42,23 +59,6 @@
 
 Building the test/validation test set is addressed by a dedicated team led by
 Patrick Heuget.
-
----
-
-## Backlog
-
-### Epics
-
-
-- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
-  samtrafiken, Sqills)
-- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
-  (DB)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
-  (SBB, PKP, Avira)
-
-
----
 
 ## Scope of PI-7 - Approved 09.02.2023
 
