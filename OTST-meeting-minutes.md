@@ -1,9 +1,9 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
 ## 2023-06-27 Meeting
 
-* Postman scenario coding : Sayantan from Amadeus did a presentation on how he rerganised the Postman scenario using Javascript libraries and data definition at collection / scenario level. He could not finish coding the offer part but will continue for the next meeting.
+* Postman scenario coding : Sayantan from Amadeus did a presentation on how he reorganised the Postman scenario using Javascript libraries and data definition at collection / scenario level. He could not finish coding the offer part but will continue for the next meeting.
 On their side OTST members will look at Sayantan proposal to discuss next week how it could be reused.
-* Nuber of scenarios: Restart the discussion on the necessity to deplicate or not scenarios as all complexity is mainly in the offer response to be handled. Discussion postponed as priority done on the Scenario coding for the moment.
+* Number of scenarios: Restart the discussion on the necessity to deplicate or not scenarios as all complexity is mainly in the offer response to be handled. Discussion postponed as priority done on the Scenario coding for the moment.
 
 ## 2023-06-20 Meeting
 
