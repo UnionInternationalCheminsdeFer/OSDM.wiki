@@ -31,7 +31,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 > Will be fixed with 3.0.3.
 
    - New end point to remove a passenger and her admissions from a preBooked offer
-     - DELETE/bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}
+     - `DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}`
 > Semantic: Look up offer parts linked to this passengerId and remove them if valid from a tarif point of view. 
 >
 > I.e., only possible if offers are partitioned enough and no repricing is needed.
