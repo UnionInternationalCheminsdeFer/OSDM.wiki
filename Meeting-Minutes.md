@@ -23,7 +23,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 > https://osdm.io/spec/technical-principles/
 
 - Turnit: New version 3.0.3
-   - Add Place icon in CoachLayoutCollection
+   - Add Place icon in `CoachLayoutPlace`
 
 > Will be fixed with 3.0.3.
 
