@@ -10,6 +10,9 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Patrick:
   - Discuss how to request bike and luggage 
 
+- Linus:
+  - Unify error and warning handling
+
 ## 2023-06-30 Meeting 
 - OSDM 2.0.6 released:
   - Change: factor out `CompanyDetail` from `PassengerDetail` to allow passengers without name.
