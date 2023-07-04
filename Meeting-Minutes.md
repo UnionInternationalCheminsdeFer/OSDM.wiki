@@ -11,7 +11,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
   - Discuss how to request bike and luggage 
 
 - Linus:
-  - Unify error and warning handling
+  - Unify error and warning handling. To make it easy to integrate with different providers. It would be probably be a part of the certification process as well.
 
 ## 2023-06-30 Meeting 
 - OSDM 2.0.6 released:
