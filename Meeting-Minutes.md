@@ -4,12 +4,15 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Discuss IRT modelling
 
 ## 2023-07-07 Meeting
+- OSDM 2.0.7 released
+  - Change: back porting local date time to 2.0.*
 
 - Patrick:
   - Discuss how to request bike and luggage 
 
 ## 2023-06-30 Meeting 
 - OSDM 2.0.6 released:
+  - Change: factor out `CompanyDetail` from `PassengerDetail` to allow passengers without name.
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6 
 - SBB:
    - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
