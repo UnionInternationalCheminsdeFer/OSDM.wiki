@@ -11,6 +11,14 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Linus:
   - Unify error and warning handling. To make it easy to integrate with different providers. It would be probably be a part of the certification process as well.
 
+> _Consensus_
+> - problem type: `<host>/problems/<problem-code>`
+> - warning type: `<host>/warnings/<warning-code>`
+> - for standardized problems/errors the host: `osdm.io/problems` or `osdm.io/warnings`, respectively.
+> - for provider specific every party is allowed to have it's own host
+> - Problem should have an optional `code`in OSDM 3.1 and a mandatory `code` ind OSDM 4.0
+> - A customer facing party (i.e. retailer) is allowed to map codes to its own codes and translate them into the customer's languages. 
+
 ## 2023-06-30 Meeting 
 - OSDM 2.0.6 released:
   - Change: factor out `CompanyDetail` from `PassengerDetail` to allow passengers without name.
