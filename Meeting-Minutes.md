@@ -4,6 +4,7 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 - Discuss IRT modelling
 - Patrick / Angelo:
   - Discuss how to request bike and luggage 
+  > Add an improvement to officialize the discussion
 
 ## 2023-07-07 Meeting
 - OSDM 2.0.7 released
