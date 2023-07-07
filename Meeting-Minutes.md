@@ -2,14 +2,12 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## In July
 - Discuss IRT modelling
+- Patrick / Angelo:
+  - Discuss how to request bike and luggage 
 
 ## 2023-07-07 Meeting
 - OSDM 2.0.7 released
   - Change: back porting local date time to 2.0.*
-
-- Patrick:
-  - Discuss how to request bike and luggage 
-
 - Linus:
   - Unify error and warning handling. To make it easy to integrate with different providers. It would be probably be a part of the certification process as well.
 
