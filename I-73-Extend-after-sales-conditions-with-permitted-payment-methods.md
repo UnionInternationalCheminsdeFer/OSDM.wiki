@@ -2,12 +2,12 @@
 
 ### Description
 
-Show, in a structured way, whether a reimbursement resulting from a refund or exchange should be payed out to the original payment device or handled via voucher.
+Show, in a structured way, whether a reimbursement resulting from a refund or exchange should be payed out to the original payment device or handled via voucher. This information should be provided on the fare as well as on the product layer.
 
 ### Owner
 
- - Ralf Bayer (DB)
-
+ - Ralf Bayer / Clemens Gantert (DB)
+ 
 ### Business Value
 
 For distributors who want to aggregate after sales conditions from several offers to show to their customers, exposing the 
