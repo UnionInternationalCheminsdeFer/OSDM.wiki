@@ -1,59 +1,75 @@
-Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
+Link to
+[Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
 ## In July
+
 - Discuss IRT modelling
-- Patrick / Angelo:
-  - Discuss how to request bike and luggage 
-  > Add an improvement to officialize the discussion
+- Discuss how to
+  [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
 
 ## 2023-07-07 Meeting
+
 - OSDM 2.0.7 released
-  - Change: back porting local date time to 2.0.*
+  - Change: back porting local date time to 2.0.\*
 - Linus:
-  - Unify error and warning handling. To make it easy to integrate with different providers. It would be probably be a part of the certification process as well.
+  - Unify error and warning handling. To make it easy to integrate with
+    different providers. It would be probably be a part of the certification
+    process as well.
 
 > _Consensus_
+>
 > - problem type: `<host>/problems/<problem-code>`
 > - warning type: `<host>/warnings/<warning-code>`
-> - for standardized problems/errors the host: `osdm.io/problems` or `osdm.io/warnings`, respectively.
+> - for standardized problems/errors the host: `osdm.io/problems` or
+>   `osdm.io/warnings`, respectively.
 > - for provider specific every party is allowed to have it's own host
-> - Problem should have an optional `code` in OSDM 3.1 and a mandatory `code` in OSDM 4.0
-> - A customer facing party (i.e. retailer) is allowed to map codes to its own codes and translate them into the customer's languages. 
-> - An error returns an HTTP status code 400-599 and a `Problem` structure detailing the cause of the error.
-> - An warning returns an HTTP status code 200-299 and a `Warning` structure detailing the cause of the warning.
+> - Problem should have an optional `code` in OSDM 3.1 and a mandatory `code` in
+>   OSDM 4.0
+> - A customer facing party (i.e. retailer) is allowed to map codes to its own
+>   codes and translate them into the customer's languages.
+> - An error returns an HTTP status code 400-599 and a `Problem` structure
+>   detailing the cause of the error.
+> - An warning returns an HTTP status code 200-299 and a `Warning` structure
+>   detailing the cause of the warning.
 
-## 2023-06-30 Meeting 
+## 2023-06-30 Meeting
+
 - OSDM 2.0.6 released:
-  - Change: factor out `CompanyDetail` from `PassengerDetail` to allow passengers without name.
-  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6 
+  - Change: factor out `CompanyDetail` from `PassengerDetail` to allow
+    passengers without name.
+  - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.0.6
 - SBB:
-   - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
-> Rename `BERTH` to `COUCHETTE`
+
+  - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
+    > Rename `BERTH` to `COUCHETTE`
 
 - Sqills / BeNe:
-   - usage of a version in the response header 
+  - usage of a version in the response header
 
 > Consensus reached, Tim will document it for the group
 >
 > https://osdm.io/spec/technical-principles/
 
 - Turnit: New version 3.0.3
-   - Add Place icon in `CoachLayoutPlace`
+  - Add Place icon in `CoachLayoutPlace`
 
 > Will be fixed with 3.0.3.
 
-   - New end point to remove a passenger and her admissions from a preBooked offer
-     - `DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}`
-> Semantic: Look up offer parts linked to this passengerId and remove them if valid from a tarif point of view. 
->
-> I.e., only possible if offers are partitioned enough and no repricing is needed.
->
-> Will be part of 3.1.0
+- New end point to remove a passenger and her admissions from a preBooked
+  offer -
+  `DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/passengers/{passengerId}`
+
+  > Semantic: Look up offer parts linked to this passengerId and remove them if
+  > valid from a tarif point of view.
+  >
+  > I.e., only possible if offers are partitioned enough and no repricing is
+  > needed.
+  >
+  > Will be part of 3.1.0
 
 - Finalize OSDM 3.1.0
-  - Split Booking 
-> Accepted, will be part of version 3.1
-
+  - Split Booking
+    > Accepted, will be part of version 3.1
 
 ## 2023-06-23 Meeting
 
@@ -61,124 +77,141 @@ Link to [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MT
 
 ## 2023-06-16 Meeting
 
-- SBB: 
-  - We have a requirement, that it must be possible to travel anonymously. The change is needed for 2.* 
+- SBB:
+
+  - We have a requirement, that it must be possible to travel anonymously. The
+    change is needed for 2.\*
 
   - Version 1:
 
     ```
-	Passenger:
-	  …
-	  detail: PersonDetail
-	  personDetail: PersonDetail
-	  contactDetail: ContactDetail
-	  …
+    Passenger:
+    …
+    detail: PersonDetail
+    personDetail: PersonDetail
+    contactDetail: ContactDetail
+    …
+    ```
 
-	PersonDetail:
-	  summary
-	  firstName*
-	  lastName*
-	  contactDetail: ContactDetail
+  PersonDetail: summary firstName* lastName* contactDetail: ContactDetail
 
-	ContactDetail:
-	  summary
-	  email
-	  phoneNumber
-	  address
-	  preferredLanguage
-     ```
+  ContactDetail: summary email phoneNumber address preferredLanguage
+
+  ```
 
   - Version 2. use `firstName` = "N/A" and `lastName` = "N/A"
-  
-  > Version 1 is cleaner, it's important to do it non-breaking
-  
-- DB: Carrier on `DatedJourney`, why mandatory? 
 
-> Some implementation require it to be mandatory, derive rics code from HAFAS administration code.
+  > Version 1 is cleaner, it's important to do it non-breaking
+
+  ```
+
+- DB: Carrier on `DatedJourney`, why mandatory?
+
+> Some implementation require it to be mandatory, derive rics code from HAFAS
+> administration code.
 
 - Amadeus: Update on Splitting
 
-- DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC 918.9?
+- DB: Question: what is the fulfillment ID? Is it the ticket-ID according to UIC
+  918.9?
 
-> The fulfillment ID is not the ticket ID. The ticket ID is the `controlNumber` within the `fulfillment`.
+> The fulfillment ID is not the ticket ID. The ticket ID is the `controlNumber`
+> within the `fulfillment`.
 
 ## 2023-06-02 Meeting
 
-- [OSDM 3.0.2 released](https://osdm.io/osdm/update/2023/05/30/OSDM-V3.0.2-released/) 
-- Sqills: 
-  -  Sqills OSDM Demo environment to support OSDM 3.0
+- [OSDM 3.0.2 released](https://osdm.io/osdm/update/2023/05/30/OSDM-V3.0.2-released/)
+- Sqills:
+  - Sqills OSDM Demo environment to support OSDM 3.0
 - Webhooks:
   - Up to date?
-  - Any implementations or plans? 
+  - Any implementations or plans?
 
 > Some events are missing and are added, leading to a 3.0.1 version.
 
 - Fullfilments and partial after sales (refund, exchanges, ...)
   - [I-80 Make it possible to refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
   - Needs updates to [Requirements](https://osdm.io/spec/requirements/)
-  
+
 > Model resource as described in I-80.
 >
-> Refund and Exchange are triggered by fulfillment ids currently, partial refund will be triggered by booking parts. While there is potential for alignement this is not in scope of 3.1.
-  
+> Refund and Exchange are triggered by fulfillment ids currently, partial refund
+> will be triggered by booking parts. While there is potential for alignement
+> this is not in scope of 3.1.
+
 - Turnit:
   - Questions on Coach Layout
 
-> Bug: icons are missing on coach layout and places. Add optional with default seat.
+> Bug: icons are missing on coach layout and places. Add optional with default
+> seat.
 >
 > Description: Grid size: boundary rectangle size of the coach.
 
-
-
-
 ## 2023-05-26 Meeting
 
-* Blocker on 3.0.2
-  * Turnit: `ReleaseOffer.confirmedOn` must be optional 
-  ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/4dbe5231-bc26-4fd7-8b09-b4f1a29af8c7)
+- Blocker on 3.0.2
+
+  - Turnit: `ReleaseOffer.confirmedOn` must be optional
+    ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/4dbe5231-bc26-4fd7-8b09-b4f1a29af8c7)
     > fix needed for 3.0.2
-  * Bileto: Code generation problems with `nullable: true`
-    > set some attributes to `nullable: false` so that openapi generator bugs are ommitted
-  * Bileto: What is purpose of `Booking.ticketTimeLimit`? No documentation is provided in openapi.
+  - Bileto: Code generation problems with `nullable: true`
+    > set some attributes to `nullable: false` so that openapi generator bugs
+    > are ommitted
+  - Bileto: What is purpose of `Booking.ticketTimeLimit`? No documentation is
+    provided in openapi.
     > add `confirmationTimeLimit` with comment and deprecate `ticketTimeLimit`.
 
-* Announcements
+- Announcements
   - Sqills will release a 3.0.1 version next Wednesday, May 31st.
   - Billeto will release an updated sandbox version middle of June.
 
 ## 2023-05-12 Meeting
 
 All:
+
 - Feedback regarding OSDM 3.0.2 - pre 2
   - https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2.pre-2023-05-05
-  - add status code EXCHANGED on fulfillment 
-    > *Accepted* - update the state model
+  - add status code EXCHANGED on fulfillment
+    > _Accepted_ - update the state model
 
 Sqills:
+
 - Address optional Properties in Patch operations
   - https://opensource.zalando.com/restful-api-guidelines/#123
-    > *Accepted* - Meeting on Monday
+    > _Accepted_ - Meeting on Monday
 
-ResSys:
--Semantic of offer request
- - In the dimension `PassengerType`:
-   - 4 `Person` are requested but only 3 places are available: Do we return an "incomplete" offer or nothing?
-     > If reservation is optional, do return 3 places. If reservation is mandatory, do not return an offer.
-   - 1 `Person` and 1 `Bike` are available but it's impossible to transport bikes: What do we return?
-     > If bike reservation is optional, do return offer. If bike reservation is mandatory, do not return an offer
-   - Dealing with up-selling: Do we return up-selling offer like bike or luggage only if requested?
-     > Upselling should not be modeled with "artificalPassengerType" but with `AncillaryOfferPart`
- - In the dimension trip: If not the complete trip can be priced how to behave?
-    > Provide as much coverage as possible.
- - Are there other relevant dimensions?
-    > No.
- > Open: How to communicate to customer if 3 out of 4 places would be available? Do we want to support a 'non-strict mode'?
+ResSys: -Semantic of offer request
 
+- In the dimension `PassengerType`:
+  - 4 `Person` are requested but only 3 places are available: Do we return an
+    "incomplete" offer or nothing?
+    > If reservation is optional, do return 3 places. If reservation is
+    > mandatory, do not return an offer.
+  - 1 `Person` and 1 `Bike` are available but it's impossible to transport
+    bikes: What do we return?
+    > If bike reservation is optional, do return offer. If bike reservation is
+    > mandatory, do not return an offer
+  - Dealing with up-selling: Do we return up-selling offer like bike or luggage
+    only if requested?
+    > Upselling should not be modeled with "artificalPassengerType" but with
+    > `AncillaryOfferPart`
+- In the dimension trip: If not the complete trip can be priced how to behave?
+  > Provide as much coverage as possible.
+- Are there other relevant dimensions?
+  > No. Open: How to communicate to customer if 3 out of 4 places would be
+  > available? Do we want to support a 'non-strict mode'?
 
-öBB: 
-- in case of a first class offer for a connection with multiple legs it is possible to have "mixed" reservations of first and second class if first class reservations are not available on all legs.
-- how to use `availablePlacePreferences` and `placeProperties` in the booking request
-  > an entry in `reservationOfferPart/availablePlacePreferences[]/preferences` in an offer transforms into a `placeSelection[]/accommodations[]/placeProperties` entry in a booking request.
+öBB:
+
+- in case of a first class offer for a connection with multiple legs it is
+  possible to have "mixed" reservations of first and second class if first class
+  reservations are not available on all legs.
+- how to use `availablePlacePreferences` and `placeProperties` in the booking
+  request
+  > an entry in `reservationOfferPart/availablePlacePreferences[]/preferences`
+  > in an offer transforms into a
+  > `placeSelection[]/accommodations[]/placeProperties` entry in a booking
+  > request.
 
 Improvements to address:
 
@@ -186,38 +219,72 @@ Improvements to address:
 - [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger)
 
-
 ## 2023-05-05 Meeting
-- Roland Klapwijk
-  * YAML seems to be untouched in that part, I guess it's yet to be done -- **fixed**
-  * The card does need the "type", without it there is implicit logic (if there is a code it is a reduction card, otherwise a travel account). What about loyalty cards or reduction cards which require validation by the system where the customer needs to enter the number? Tim has sent several emails on this topic. 
-  * numberOfPrivateCompartments was indeed the suggested name -- **fixed**
-  * an address now contains a mandatory ID. Will anyone actually be checking the unique address ID of each country and provide that in the request? If so, and if every address in each country has a unique ID, would we then still need the address details? 😉 I guess it came as a side effect from the Place inheritance  -- **won't fix** Breaks the fundamental concept of every place to be uniquely identified. If not present, an id can be generated using   longitude and latitude instead.
 
+- Roland Klapwijk
+
+  - YAML seems to be untouched in that part, I guess it's yet to be done --
+    **fixed**
+  - The card does need the "type", without it there is implicit logic (if there
+    is a code it is a reduction card, otherwise a travel account). What about
+    loyalty cards or reduction cards which require validation by the system
+    where the customer needs to enter the number? Tim has sent several emails on
+    this topic.
+  - numberOfPrivateCompartments was indeed the suggested name -- **fixed**
+  - an address now contains a mandatory ID. Will anyone actually be checking the
+    unique address ID of each country and provide that in the request? If so,
+    and if every address in each country has a unique ID, would we then still
+    need the address details? 😉 I guess it came as a side effect from the Place
+    inheritance -- **won't fix** Breaks the fundamental concept of every place
+    to be uniquely identified. If not present, an id can be generated using
+    longitude and latitude instead.
 
 - Ralf Bayer
-   * The changelog says „remove relation from FareConnectionPointRef to FareConnectionPoint”. As far as I can see, the relevant part of the yaml looks exactly like in 3.0.1, and the connection (and circular reference) is still there.  -- **fixed**
-   * For AppliedPassengerType: the attribute “appliedReductionCardTypes” is of type “ReductionCardType”. Wouldn’t “CardTypeReference”  be sufficient for this context (it contains the issuer, the code for the card as well as the human readable name for the card type)?  -- **addressed**
-   * Is the attribute name “numericAvailabilityPrivateCompartments” sensible? “numericAvailability”, at least for me, points to something like how much stock is remaining. However, I thought we were discussing a concept of “if you book this reservation offer, there will be n private compartments included. So shouldn’t this be named “numberOfPrivateCompartments” or even more simple “privateCompartments” (type is numeric)? --  **fixed**
+
+  - The changelog says „remove relation from FareConnectionPointRef to
+    FareConnectionPoint”. As far as I can see, the relevant part of the yaml
+    looks exactly like in 3.0.1, and the connection (and circular reference) is
+    still there. -- **fixed**
+  - For AppliedPassengerType: the attribute “appliedReductionCardTypes” is of
+    type “ReductionCardType”. Wouldn’t “CardTypeReference” be sufficient for
+    this context (it contains the issuer, the code for the card as well as the
+    human readable name for the card type)? -- **addressed**
+  - Is the attribute name “numericAvailabilityPrivateCompartments” sensible?
+    “numericAvailability”, at least for me, points to something like how much
+    stock is remaining. However, I thought we were discussing a concept of “if
+    you book this reservation offer, there will be n private compartments
+    included. So shouldn’t this be named “numberOfPrivateCompartments” or even
+    more simple “privateCompartments” (type is numeric)? -- **fixed**
 
 - Linus Turnit
-   * Is status EXCHANGED missing in fulfillment? For me the old fulfillment must be marked as not valid any more.  **fixed**
-   * One more topic exists in I-77.
-     * Add space for through-ticket tag on BookingRequest level – needed for RESPLUS  **post poned** various solution approaches have been discussed and will be evaluated by Swedish experts.
-   * Can we fix that and then close both I-76 and I-77 and make version 3.0.2 official?
-   * List of offerIds can be posted but only one offer in response for POST `/bookings/{bookingId}/booked-offers`
+
+  - Is status EXCHANGED missing in fulfillment? For me the old fulfillment must
+    be marked as not valid any more. **fixed**
+  - One more topic exists in I-77.
+    - Add space for through-ticket tag on BookingRequest level – needed for
+      RESPLUS **post poned** various solution approaches have been discussed and
+      will be evaluated by Swedish experts.
+  - Can we fix that and then close both I-76 and I-77 and make version 3.0.2
+    official?
+  - List of offerIds can be posted but only one offer in response for POST
+    `/bookings/{bookingId}/booked-offers`
 
 - Klaus K.
-  - I would suggest to take over the change from the IRS 918.1 graphical availability regarding the direction change into the place map. Is therefore an improvement needed? -- please shortly define 
+  - I would suggest to take over the change from the IRS 918.1 graphical
+    availability regarding the direction change into the place map. Is therefore
+    an improvement needed? -- please shortly define
 
 ## 2023-04-28 Meeting
-- OSDM 3.0.2: 
+
+- OSDM 3.0.2:
+
   - `FareConnectionPointRef`:
     - remove relation to `FareConnectionPoint`
   - `ServiceTime`
     - make `estimatedTime` and `actualTime` optional
   - `FulfillmentDocumentType`:
-    - add TRAVEL_ACCOUNT_REDUCTION, TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE 
+    - add TRAVEL_ACCOUNT_REDUCTION, TRAVEL_ACCOUNT_PASS,
+      TRAVEL_ACCOUNT_MULTI_RIDE
     - add optional issuer
     - make `BookingPartReference` optional
   - Add `AppliedPassenger` and `ActualPassengerType`
@@ -225,208 +292,293 @@ Improvements to address:
   - `CardTypeReference` add `Symbiology`
   - add `name` to `CardTypeReference` optional
 
-  - see: https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
+  - see:
+    https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2-2023-04-27
 
-- `CardType` and `CardTypeReference` to be checked, there seems to be an error in 3.0.1 in the usage of the two objects
+- `CardType` and `CardTypeReference` to be checked, there seems to be an error
+  in 3.0.1 in the usage of the two objects
 - Final decide on modelling of IRT offers
 - I-77 to be discussed
 
 ## 2023-04-21 Meeting
+
 - Nicolas
-  - Asynchronous post fulfillments does not actually return ids (as mentioned in endpoint description). IMO it also shouldn't (point of the 202 is the resource is not created yet => it does not have an id yet).  Consequence is that if a 202 is received, one acutall needs to reload the whole booking to get the fulfillment ids
 
-    Currently: If the fulfillments are created asynchronously the service starts the creation of the fulfillments. Only fulfillmentIds are returned. The fulfillments are in stage CONFIRMED.
+  - Asynchronous post fulfillments does not actually return ids (as mentioned in
+    endpoint description). IMO it also shouldn't (point of the 202 is the
+    resource is not created yet => it does not have an id yet). Consequence is
+    that if a 202 is received, one acutall needs to reload the whole booking to
+    get the fulfillment ids
 
-    Should be changed to: If the fulfillments are created asynchronously the service starts the creation of the fulfillments. No fulfillmentIds are returned. The fulfillments are in stage CONFIRMED. The booking needs to be retrieved later to obtain the fulfillments.
+    Currently: If the fulfillments are created asynchronously the service starts
+    the creation of the fulfillments. Only fulfillmentIds are returned. The
+    fulfillments are in stage CONFIRMED.
 
--
-  - in fulfillment definition,  fulfillment type seems to largely overlap with medium & type of document => confusing, risk for inconsistencies, needlessly complex to read. Can  we not get rid of one of these ? TODO: more documentation is needed on the use of media, format and type 
+    Should be changed to: If the fulfillments are created asynchronously the
+    service starts the creation of the fulfillments. No fulfillmentIds are
+    returned. The fulfillments are in stage CONFIRMED. The booking needs to be
+    retrieved later to obtain the fulfillments.
 
-  - bookingParts is not always possible to set => can it be not mandatory ? 
-       Decision: the links to the bookingParts in fulfillment should be optional.
-        
-       
+- - in fulfillment definition, fulfillment type seems to largely overlap with
+    medium & type of document => confusing, risk for inconsistencies, needlessly
+    complex to read. Can we not get rid of one of these ? TODO: more
+    documentation is needed on the use of media, format and type
 
-- Tim (Sqills) 
+  - bookingParts is not always possible to set => can it be not mandatory ?
+    Decision: the links to the bookingParts in fulfillment should be optional.
+
+- Tim (Sqills)
+
   - errors and warnings
-  - generic codes given, more process specific codes will come in the next few weeks.
+  - generic codes given, more process specific codes will come in the next few
+    weeks.
 
-  - new codes:   
-    - INVALID_INPUT_PARAMETER  (invalid url parameters) http 40*
-    - INVALID_REQUEST (invalid json) http 40*
+  - new codes:
+    - INVALID_INPUT_PARAMETER (invalid url parameters) http 40\*
+    - INVALID_REQUEST (invalid json) http 40\*
     - NOT_IMPLEMENTED http 501
     - UNKNOWN_ERROR http 500
-    - MISSING_PROVIDER_SPECIFIC_INFORMATION (violation of a bilaterally agreed usage) http 40*    
-    
-   TODO Tim: update documentation 
+    - MISSING_PROVIDER_SPECIFIC_INFORMATION (violation of a bilaterally agreed
+      usage) http 40\*
+
+  TODO Tim: update documentation
 
 - Koffi (Amadeus)
+
   - Documentation on how to use the seat maps
 
 - Josef:
-  -  there is a bug in ServiceTime as estimated and actual time must not be mandatory.
+
+  - there is a bug in ServiceTime as estimated and actual time must not be
+    mandatory.
 
 - Linus
+
   - Review of modelling suggestions for I-76: approved with renamings:
-     - passengerId --> passengerRef
-     - section --> tripCoverage
-     - to be included in common offer parts as well
+    - passengerId --> passengerRef
+    - section --> tripCoverage
+    - to be included in common offer parts as well
   - see issue #332 in Git.
 
-  - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass). Where is the id returned for the travel-account?
-- Josef: Code generation and different return types for success and failure status. `createOffers` returns `OfferCollectionResponse` on success or warning but `Problem` on invalid input. But at least Java can't define union return type.
+  - A walk through of nonTravelOffers sales flow (TravelPass and MultiRidePass).
+    Where is the id returned for the travel-account?
+
+- Josef: Code generation and different return types for success and failure
+  status. `createOffers` returns `OfferCollectionResponse` on success or warning
+  but `Problem` on invalid input. But at least Java can't define union return
+  type.
 
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/146057/233565759-062957e7-5787-4ba5-80cb-7d1e9223ee81.png">
 
 - changes on fulfillment:
-    - add new values in FulfillmentDocumentType
-       - TRAVEL_ACCOUNT_REDUCTION , TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE
-    - Fulfillment ControlNumber is the number of the travel account
-    - Fulfillment should provide an issuer explicitely (company reference)
-
-
+  - add new values in FulfillmentDocumentType
+    - TRAVEL_ACCOUNT_REDUCTION , TRAVEL_ACCOUNT_PASS, TRAVEL_ACCOUNT_MULTI_RIDE
+  - Fulfillment ControlNumber is the number of the travel account
+  - Fulfillment should provide an issuer explicitely (company reference)
 
 ## 2023-04-14 Meeting
 
 - Bug in 3.0.1?
-  - A cyclic reference in FareConnectionPoint   --> TODO delete FareConnectionPointReference 
+  - A cyclic reference in FareConnectionPoint --> TODO delete
+    FareConnectionPointReference
 - Final version of OSDM 3.0.1 has been released
-  - `Passenger` and `PassengerSpecification` use `CardReference` instead of `CardTypeReference`
-  - added `validFrom` to different types of offers 
+
+  - `Passenger` and `PassengerSpecification` use `CardReference` instead of
+    `CardTypeReference`
+  - added `validFrom` to different types of offers
 
 - Feedback on öBB's proposal on modelling IRT offers:
-  - Consensus is to use individual offers and not to use the reservation grouping for different accomodationtypes within one offer
+
+  - Consensus is to use individual offers and not to use the reservation
+    grouping for different accomodationtypes within one offer
 
 - Linus (Turnit)
-  - [I-76 Add more information for the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-for-the-passenger) 
-     - --> change for product will be prepared: TODO Josef, Ralf, Linus
-     - --> change wth an additional priority element in the trip attributes will be prepared: TODO Josef, Ralf, Linus
-     - --> change for applied passenger types will be prepared: TODO Ralf
-
-
+  - [I-76 Add more information for the Passenger](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-76-Add-more-information-for-the-passenger)
+    - --> change for product will be prepared: TODO Josef, Ralf, Linus
+    - --> change wth an additional priority element in the trip attributes will
+      be prepared: TODO Josef, Ralf, Linus
+    - --> change for applied passenger types will be prepared: TODO Ralf
 
 ## 2023-03-31 Meeting
-- short communication (Nicolas): after giving it second thought, I agree local time is needed in our messages regarding departure and arrival times :)
- 
+
+- short communication (Nicolas): after giving it second thought, I agree local
+  time is needed in our messages regarding departure and arrival times :)
+
 - Linus Johansson (Turnit)
   - number is missing in the CardTypeReference in booking response
-    -  ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
-    - *resolution*:  Use `CardReference` instead of `CardTypeReference` which has a `number` field. (__fix for 3.0.1__)
- - Description of a fee is missing
-   - *resolution*: add a `description` to fee
+    - ![image](https://user-images.githubusercontent.com/122451962/226946803-3fa83abd-7958-49b5-a609-ca3461872d72.png)
+    - _resolution_: Use `CardReference` instead of `CardTypeReference` which has
+      a `number` field. (**fix for 3.0.1**)
+- Description of a fee is missing
+  - _resolution_: add a `description` to fee
 - Stina (SJ)
-  - Modelling of issued vouchers during rebook or compensation. There is a way to model this within the standard, but I want to ensure we are in agreement this is the correct way to work.
-  - *discussion*: we need a means to return a `voucher` in the booking
-  - *resolution*: add a list of `issuedVouchers` a `VoucherInformation` to `Booking` and `RefundOffer` -> 
 
- - Koffi (Amadeus)
-   - Seat Map
-   -  *resolution*: Process is sound however not properly supported.
- - The date-time issue has been resolved.
- - Klaus (ÖBB)
-   - I think the attributes[] list in the trips or offers response is redundant. There is one under timedLeg{} and one within timedLeg{}/service{}
-     - Solution: removal of the attributes[]-list that is located directly under the timedLeg{}. The attributes[]-list within the timedLeg{}/service{} should remain, extended with fromStopSeqNumber and toStopSeqNumber. Affected: tripSpecification and trips[].
-   - number of private compartments in the offers[] response in the case that there are variants of private compartment offers (eg. offers for 3 passengers in an couchette private compartment: one offer with 1 private compartment for all passengers, a second one with two compartments...). See suggestion from Stina
+  - Modelling of issued vouchers during rebook or compensation. There is a way
+    to model this within the standard, but I want to ensure we are in agreement
+    this is the correct way to work.
+  - _discussion_: we need a means to return a `voucher` in the booking
+  - _resolution_: add a list of `issuedVouchers` a `VoucherInformation` to
+    `Booking` and `RefundOffer` ->
+
+- Koffi (Amadeus)
+  - Seat Map
+  - _resolution_: Process is sound however not properly supported.
+- The date-time issue has been resolved.
+- Klaus (ÖBB)
+
+  - I think the attributes[] list in the trips or offers response is redundant.
+    There is one under timedLeg{} and one within timedLeg{}/service{}
+    - Solution: removal of the attributes[]-list that is located directly under
+      the timedLeg{}. The attributes[]-list within the timedLeg{}/service{}
+      should remain, extended with fromStopSeqNumber and toStopSeqNumber.
+      Affected: tripSpecification and trips[].
+  - number of private compartments in the offers[] response in the case that
+    there are variants of private compartment offers (eg. offers for 3
+    passengers in an couchette private compartment: one offer with 1 private
+    compartment for all passengers, a second one with two compartments...). See
+    suggestion from Stina
 
 - unclear on how to use the get bookings/{bookingId} - Nicolas
-  - we do not have a get get bookings/{PNRRef} on the reason that it may be flawed GDPR-Wise. This in itself culd be challenged as the call is performed on a secured  network by an authenticated user.
-  - furthermore, if the bookingId is fixed over time, then it is just a longer version of a PNR, which IMO is not really more secure
-  - if it is not fixed over time, it forces the consumre to go through the search booking feature, which is cumbersome, not more secure as you still could get to a booking with just one parameter and where it is not possible to give the PNR as search criteria atm, while it is the most common criteria to open up an existing booking
-  - I would propose to add a get bookings based on parameters where the consumer can retrieve a booking based on the PNR  + one other information of the dossier if needed for GDPR
-Discussion
-- Consensus going towards a get `/bookings/{id}?idtype=[id|extRef]`. Default would be id so that is a non-breaking-change.
-=> Nicolas to deliver a patch with the update and Andreas will do the modelling via UML tool.
-- security/privacy rules are managed by the authentication of user and user access rights management in the backend
+  - we do not have a get get bookings/{PNRRef} on the reason that it may be
+    flawed GDPR-Wise. This in itself culd be challenged as the call is performed
+    on a secured network by an authenticated user.
+  - furthermore, if the bookingId is fixed over time, then it is just a longer
+    version of a PNR, which IMO is not really more secure
+  - if it is not fixed over time, it forces the consumre to go through the
+    search booking feature, which is cumbersome, not more secure as you still
+    could get to a booking with just one parameter and where it is not possible
+    to give the PNR as search criteria atm, while it is the most common criteria
+    to open up an existing booking
+  - I would propose to add a get bookings based on parameters where the consumer
+    can retrieve a booking based on the PNR + one other information of the
+    dossier if needed for GDPR Discussion
+- Consensus going towards a get `/bookings/{id}?idtype=[id|extRef]`. Default
+  would be id so that is a non-breaking-change. => Nicolas to deliver a patch
+  with the update and Andreas will do the modelling via UML tool.
+- security/privacy rules are managed by the authentication of user and user
+  access rights management in the backend
 
 ## 2023-03-24 Meeting
 
 - Update on date-format
+
   - OpenAPI's `date-format`supports time offset
   - The example's in `ServiceTime` has been updated
-  - We can thinking about enforcing `OffsetDateTime` by using a reg-exp `.+[^Z]` 
-  - Hitrail is now aware of the time zone topic and will address that on the H2O converter
+  - We can thinking about enforcing `OffsetDateTime` by using a reg-exp `.+[^Z]`
+  - Hitrail is now aware of the time zone topic and will address that on the H2O
+    converter
 
-- Klaus (öBB): 
+- Klaus (öBB):
+
   - How to model IRT's?
     [ÖBB-Reservation-Scenarios.xlsx](https://github.com/UnionInternationalCheminsdeFer/OSDM/files/11118770/OBB-Reservation-Scenarios.xlsx)
 
-
 - Let's be more professional in our work:
-  - Tim: Breaking changes early in the PI, only cosmetic changes towards the end.
-  - The next version must be non-breaking, thus let's model accordingly using the `deprecated` keyword. 
-  - Please report issues using the github issues feature so that they can triaged and tracked:
+  - Tim: Breaking changes early in the PI, only cosmetic changes towards the
+    end.
+  - The next version must be non-breaking, thus let's model accordingly using
+    the `deprecated` keyword.
+  - Please report issues using the github issues feature so that they can
+    triaged and tracked:
     - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues
 
 ## 2023-03-17 Meeting
-- OSDM 3.0 is released: https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
-- Official logo is here: https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/logo/OSDM-logo.png
+
+- OSDM 3.0 is released:
+  https://osdm.io/osdm/update/2023/03/10/OSDM-V3.0-released/
+- Official logo is here:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/logo/OSDM-logo.png
 
 - OSDM 3.0.1 prepared
+
   - Addresses issues found by Sqills, Turnit and DB.
 
-
-
 - Tim:
-   - Issue with local time on Alight/Board --> addressed in 3.0.1.
+
+  - Issue with local time on Alight/Board --> addressed in 3.0.1.
 
 - Linus Johansson
-   - In POST /bookings-search the `companyName` is mandatory in the purchaser object, but a purchaser doesn't have to be a company. Actually the companySearchResuest is wrong, it should be purchaserSearchRequest or something, but that is a breaking change. Easiest is to make companyName optional.
-     --> addressed in 3.0.1.
 
-   - Pagination on booking-search response is missing. Depending on the search criteria the response can probably be quite hugh. Link parameter is missing, page parameter is included, but should be the same mechanism as everywhere.
+  - In POST /bookings-search the `companyName` is mandatory in the purchaser
+    object, but a purchaser doesn't have to be a company. Actually the
+    companySearchResuest is wrong, it should be purchaserSearchRequest or
+    something, but that is a breaking change. Easiest is to make companyName
+    optional. --> addressed in 3.0.1.
 
+  - Pagination on booking-search response is missing. Depending on the search
+    criteria the response can probably be quite hugh. Link parameter is missing,
+    page parameter is included, but should be the same mechanism as everywhere.
 
-   - Check the local time format on departure and arrivaltimes all over the specification
+  - Check the local time format on departure and arrivaltimes all over the
+    specification
 
 - Clemens
-  
-   - the YML file contains a format error on `exclusiveMinimum`, format and interpretation has changed with openApi 3.0 --> addressed in 3.0.1
 
-- Gender is missing in anonymousPassengerSpecification and passengerSpecification (optional, extensible enum). This is required for specific offers (female compartments,..).
+  - the YML file contains a format error on `exclusiveMinimum`, format and
+    interpretation has changed with openApi 3.0 --> addressed in 3.0.1
+
+- Gender is missing in anonymousPassengerSpecification and
+  passengerSpecification (optional, extensible enum). This is required for
+  specific offers (female compartments,..).
+
   - should be in 3.0.1
 
-- Local Time in arrival and departure is not jet in 3.0.1 
-   
-   - proposal: have time zones in replys, no time zones in requests (local time)
-   - --> a mandatory time zone would make it more difficult to have conversion between OSDM and existing TAP-TSI specs
-   - --> solution: 
-                     in requests: local time
-                     - add a mandatory time zone to the place in the master data
-                     - allow local time in request and reply?
-                     - UTC without time zone is not allowed. (indicated as comment, not via pattern)
-                     - should be consistent wherever the date-time is linked to a place  
-                     - is it possible for converters to add the correct time zone? If yes the time zone can be made mandatory.
-                     - check with OJP 
-                     - should be in 3.0.1
-
+- Local Time in arrival and departure is not jet in 3.0.1
+  - proposal: have time zones in replys, no time zones in requests (local time)
+  - --> a mandatory time zone would make it more difficult to have conversion
+    between OSDM and existing TAP-TSI specs
+  - --> solution: in requests: local time - add a mandatory time zone to the
+    place in the master data - allow local time in request and reply? - UTC
+    without time zone is not allowed. (indicated as comment, not via pattern) -
+    should be consistent wherever the date-time is linked to a place
+    - is it possible for converters to add the correct time zone? If yes the
+      time zone can be made mandatory. - check with OJP - should be in 3.0.1
 
 ## 2023-03-10 Meeting
 
-- Nicolas Selleslagh: 
-  - there are still some places where we have attributes that are both mandatory and with a default value, which in my book does not make much sense and is confusing actually. Example: passenger type in anonymousPassengerSpecification
+- Nicolas Selleslagh:
+  - there are still some places where we have attributes that are both mandatory
+    and with a default value, which in my book does not make much sense and is
+    confusing actually. Example: passenger type in
+    anonymousPassengerSpecification
 
 > Keeping as is.
 >
 > Discussion on later - is OSDM really stateless?
 
-  - externalRefs are mandatory and not nullable: why is this so ? 
+- externalRefs are mandatory and not nullable: why is this so ?
 
 > 3.0 is breaking, will review those 70+ occurences
 
-  - Question to Sqills: is there a way we could get access to the OSDM validator ? What is the process herefore ?
+- Question to Sqills: is there a way we could get access to the OSDM validator ?
+  What is the process herefore ?
 
-> There is only a PoC at the moment. When it is delivered, it will be shared with the group.
+> There is only a PoC at the moment. When it is delivered, it will be shared
+> with the group.
 >
 > See OSTS Meeting Minutes.
 
 - Ralf & Josef:
-  - First, on the specification of either a reduction card type or travel account when requesting an offer. My comment was actually a bit quick, we could also go with Josef’s suggestions, as long as we can either specify an anonymous card type (by card type id and optional card number) or an account (specified by number and issuer). I don’t care very much whether we have three optional attributes or two different structures, we should just make sure that it is clear what the intent is and that both users and implementors of the API can easily understand what we mean.
+  - First, on the specification of either a reduction card type or travel
+    account when requesting an offer. My comment was actually a bit quick, we
+    could also go with Josef’s suggestions, as long as we can either specify an
+    anonymous card type (by card type id and optional card number) or an account
+    (specified by number and issuer). I don’t care very much whether we have
+    three optional attributes or two different structures, we should just make
+    sure that it is clear what the intent is and that both users and
+    implementors of the API can easily understand what we mean.
 
-> CardTypeReference will be used both for ReductionCards and TravelAccounts. Will have type (ReductionCardType link), issuer and number optional.
+> CardTypeReference will be used both for ReductionCards and TravelAccounts.
+> Will have type (ReductionCardType link), issuer and number optional.
 
-   - Regarding the MoneyAccountUnit:
+- Regarding the MoneyAccountUnit:
 
-     - It shouldn’t have VAT. VAT comes into play when the money is spent, money itself doesn’t have it (haven’t seen a VAT statement on my EURO or CHF banknotes). The offer generated will have VAT, but this is independent of the way it is paid. Which means that the implementing system needs to know what id does taxwise. There are rules, but like everything in the tax world they are complex, and cannot sensibly be expressed at API level.
+  - It shouldn’t have VAT. VAT comes into play when the money is spent, money
+    itself doesn’t have it (haven’t seen a VAT statement on my EURO or CHF
+    banknotes). The offer generated will have VAT, but this is independent of
+    the way it is paid. Which means that the implementing system needs to know
+    what id does taxwise. There are rules, but like everything in the tax world
+    they are complex, and cannot sensibly be expressed at API level.
 
 > VAT is on product, not on balance. Scale retained, vat removed.
 
@@ -434,52 +586,73 @@ Discussion
 
 - Klaus Kovar
   - AccommodationSuptypes Review (https://osdm.io/spec/catalog-of-code-lists/)
-      - "COMPLETE" should be a place_property
-      - there should be an accommodationsubtype like "SEATS_6"
-      - the following place properties should also be subtypes (WHEELCHAIR_AND_SEAT, WHEELCHAIR_NO_SEAT, CHILDREN_AREA, NEAR_WHEELCHAIR, OPEN_SPACE, FAMILY, NEAR_BICYCLE_AREA, EASY_ACCESS, COMPARTMENT?
-      - place location "middle" is missing for seat compartments
+    - "COMPLETE" should be a place_property
+    - there should be an accommodationsubtype like "SEATS_6"
+    - the following place properties should also be subtypes
+      (WHEELCHAIR_AND_SEAT, WHEELCHAIR_NO_SEAT, CHILDREN_AREA, NEAR_WHEELCHAIR,
+      OPEN_SPACE, FAMILY, NEAR_BICYCLE_AREA, EASY_ACCESS, COMPARTMENT?
+    - place location "middle" is missing for seat compartments
 
 > Clemenc will review and include to code list.
 
-  - offers[]/offerSummary{}/minimalUnit{} is mandatory now
-  - for each reservation reference in an admission it is possible to add a summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary), but under reservationOfferParts[] there ia also a summary 
-reservationOfferParts[]/summary. Which one should be filled in which case - e.g. reservation only?
+- offers[]/offerSummary{}/minimalUnit{} is mandatory now
+- for each reservation reference in an admission it is possible to add a
+  summary(admisstionOfferParts[]/reservations[]/reservationGroup{}/reservationRefs[]/summary),
+  but under reservationOfferParts[] there ia also a summary
+  reservationOfferParts[]/summary. Which one should be filled in which case -
+  e.g. reservation only?
 
-> IRT is indicated only by required reservation flag. Price is reservation is used when there are multiple reservation options with diff. prices, otherwise price on admission is sufficient.
+> IRT is indicated only by required reservation flag. Price is reservation is
+> used when there are multiple reservation options with diff. prices, otherwise
+> price on admission is sufficient.
 >
-> Documentation must be updated on different cases - IRT, compulsory reservation, etc.
+> Documentation must be updated on different cases - IRT, compulsory
+> reservation, etc.
 
-  - offers[]/products[]/code is some sort of tariff id that should not be changed over time?
+- offers[]/products[]/code is some sort of tariff id that should not be changed
+  over time?
 
 > Product.code doesn't change over time, Product.id may for the same product.
 
-  - offers[]/products[]/owner is the RICS code of the tariff owner
+- offers[]/products[]/owner is the RICS code of the tariff owner
 
 > It is a CompanyRef of the company printed on the fulfillment.
 
-  - Product.condition[].description vs shortDescription
+- Product.condition[].description vs shortDescription
 
-> should be short to be displayable on small screens, shortDescription to be removed.
+> should be short to be displayable on small screens, shortDescription to be
+> removed.
 
-  - is this the structure for an IRT offer?
+- is this the structure for an IRT offer?
 
-  ![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
+![IRT_structure](https://user-images.githubusercontent.com/18540761/224034053-49125a58-566b-404d-abf0-f2cb42e15a4f.PNG)
 
-  - which price element should be filled in case of an IRT offer? should the admission or the res.offerpart price element be 0? Which product-reference should be filled?
-  - tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences?
-  - Improvement "parallel trains in OJP"
+- which price element should be filled in case of an IRT offer? should the
+  admission or the res.offerpart price element be 0? Which product-reference
+  should be filled?
+- tripLegCoverage is missing in ReservationOfferParts/availablePlacePreferences?
+- Improvement "parallel trains in OJP"
 
 - Linus Johansson:
-  - We need the service attributes with the leg in the tripSpecification in offerSearch, since all provides doesn't have the trip defined and can't deliver them in the respons. For me the attributes are service related, so the proposal is to add the attributes into the DatedJourney together with the vehicle number, mode and other service related attributes. If we do like this, the attributes can be expressed in both directions.
-![image](https://user-images.githubusercontent.com/122451962/223961183-b3716e0c-f655-4ee0-95ee-fd22449f9c7d.png)
+  - We need the service attributes with the leg in the tripSpecification in
+    offerSearch, since all provides doesn't have the trip defined and can't
+    deliver them in the respons. For me the attributes are service related, so
+    the proposal is to add the attributes into the DatedJourney together with
+    the vehicle number, mode and other service related attributes. If we do like
+    this, the attributes can be expressed in both directions.
+    ![image](https://user-images.githubusercontent.com/122451962/223961183-b3716e0c-f655-4ee0-95ee-fd22449f9c7d.png)
 
-> OJP allows attributes both on LegStructure and DatedJourney. Adding to DatedJourney.
+> OJP allows attributes both on LegStructure and DatedJourney. Adding to
+> DatedJourney.
 
-  - AppliedOverruleCode and refundFee in refundOffer is required, change to optional
+- AppliedOverruleCode and refundFee in refundOffer is required, change to
+  optional
 
 > Fixed
 
-Patrick: There is an OSDM group at UIC LinkedIn page. (It's private and access must be validated and granted.) Good to share monthly progress of each stakeholder in the community.
+Patrick: There is an OSDM group at UIC LinkedIn page. (It's private and access
+must be validated and granted.) Good to share monthly progress of each
+stakeholder in the community.
 
 https://www.linkedin.com/groups/12793224/
 
@@ -488,55 +661,77 @@ https://www.linkedin.com/groups/12793224/
 Turnit can unfortunately not participate in this meeting.
 
 - Review OSDM v3 Pre 3 findings
-  - By Linus: The cardReference in anonymousPassengerSpecification will not work. I think the old one describes the need. 
-![image](https://user-images.githubusercontent.com/122451962/221561590-571600cb-f11e-4a80-a335-8d1ebd7ca94b.png)
+  - By Linus: The cardReference in anonymousPassengerSpecification will not
+    work. I think the old one describes the need.
+    ![image](https://user-images.githubusercontent.com/122451962/221561590-571600cb-f11e-4a80-a335-8d1ebd7ca94b.png)
 
 > Same as Josef, Ralf
 
-  - By Linus: Add TRAIN in ptMode enum-list
+- By Linus: Add TRAIN in ptMode enum-list
 
 > Add TRAIN to PTMode enum, it is contained in the code list on the osdm.io
 
-  - By Linus: What is the difference between offerParts and bookingParts in fulfillment?
-![image](https://user-images.githubusercontent.com/122451962/221786037-5ac8af9b-f2f6-4582-b7e2-b8affa0ccdc1.png)
+- By Linus: What is the difference between offerParts and bookingParts in
+  fulfillment?
+  ![image](https://user-images.githubusercontent.com/122451962/221786037-5ac8af9b-f2f6-4582-b7e2-b8affa0ccdc1.png)
 
 > Removing offerParts as marked deprecated in 2.0.4
 
-  - By öBB: There is an issue with names: They are defined on the general Place level and also in the Subtypes (StopPlace, PointOfInterest). 
+- By öBB: There is an issue with names: They are defined on the general Place
+  level and also in the Subtypes (StopPlace, PointOfInterest).
 
-  - By Josef: For using a TravelAccount in POST Offer request, the CardTypeReference is not sufficient at the moment. Needed changes:
+- By Josef: For using a TravelAccount in POST Offer request, the
+  CardTypeReference is not sufficient at the moment. Needed changes:
 
 > Same as Linus, Ralf
 >
-> Separate CardReference object for request and response, and create two request objects - ReductionCardReference where type links ReductionCardType (required) and number (optional) identifies the instance; TravelAccountReference has issuers and number both required.
+> Separate CardReference object for request and response, and create two request
+> objects - ReductionCardReference where type links ReductionCardType (required)
+> and number (optional) identifies the instance; TravelAccountReference has
+> issuers and number both required.
 >
-> Alternative solution was have type, issuer and number all optional and validate in the implementation.
+> Alternative solution was have type, issuer and number all optional and
+> validate in the implementation.
 >
-> TravelAccount doesn't have an ID, 
+> TravelAccount doesn't have an ID,
 
-  - By Ralf: The master data endpoints have different ways to express cache control instructions (4 have an "Expires" header: 
-        Coach Layouts, Coach Layout Reduction Card Types, Zone, 3 have a "CacheControl" header: Places, Products, Product). In addition, 
-        "Reduction Card Types", "Zones" has "deliveryDate" in the payload.
+- By Ralf: The master data endpoints have different ways to express cache
+  control instructions (4 have an "Expires" header: Coach Layouts, Coach Layout
+  Reduction Card Types, Zone, 3 have a "CacheControl" header: Places, Products,
+  Product). In addition, "Reduction Card Types", "Zones" has "deliveryDate" in
+  the payload.
 
-> Expires (HTTP/1.0) can be expressed by Cache-Control (HTTP/1.1), not vica versa. Use Cache-Control everywhere and remove deliveryDate from the master data responses.
+> Expires (HTTP/1.0) can be expressed by Cache-Control (HTTP/1.1), not vica
+> versa. Use Cache-Control everywhere and remove deliveryDate from the master
+> data responses.
 
-  - By Ralf: in the travel account balance, the "remaining" amount is both in the Balance object and in the amount of the units. Possible solution:
-       remove the "remaining" attribute from the Balance type and rename the current "unit" attribut (of type "AbstractConsumptionUnit) to "remaining".
+- By Ralf: in the travel account balance, the "remaining" amount is both in the
+  Balance object and in the amount of the units. Possible solution: remove the
+  "remaining" attribute from the Balance type and rename the current "unit"
+  attribut (of type "AbstractConsumptionUnit) to "remaining".
 
-> Separate TravelAccountUnit and TravelAccountConsumption, also TravelAccountConsumption separate for indication in Offer, and history of TravelAccount.
+> Separate TravelAccountUnit and TravelAccountConsumption, also
+> TravelAccountConsumption separate for indication in Offer, and history of
+> TravelAccount.
 
-  - By Ralf: SupportingDocument.content should also be mandatory. Doesn't make sense to send a title and a format but no content
+- By Ralf: SupportingDocument.content should also be mandatory. Doesn't make
+  sense to send a title and a format but no content
 
-> Provide download link and expire to have same functionality as for fulfillment documents
+> Provide download link and expire to have same functionality as for fulfillment
+> documents
 
-  - By Ralf: Reimbursement&Complaint UpdatedStatus (Type "BackOfficeStatus") should have a value "UPDATED" to indicate that additional 
-       documents have been filed (endpoint PATCH /bookings/{bookingid}/reimbursements/{reimbursementid}
+- By Ralf: Reimbursement&Complaint UpdatedStatus (Type "BackOfficeStatus")
+  should have a value "UPDATED" to indicate that additional documents have been
+  filed (endpoint PATCH /bookings/{bookingid}/reimbursements/{reimbursementid}
 
 > Add to BackOfficeStatus enum
 
-  - By Ralf: Almost all offer requests to change a booking or fulfillment are of the form POST /bookings/{bookingId}/xxxOffer
-       (with xxx = exchange, release, cancelFulfillment), with the exception of exchange, which has a straight POST /exchange-offers.
-       This should be changed to POST /bookings/{bookingId}/exchangeOffers (also removing one of the last few remaining dashes (-) in an endpoint URL)
+- By Ralf: Almost all offer requests to change a booking or fulfillment are of
+  the form POST /bookings/{bookingId}/xxxOffer (with xxx = exchange, release,
+  cancelFulfillment), with the exception of exchange, which has a straight POST
+  /exchange-offers. This should be changed to POST
+  /bookings/{bookingId}/exchangeOffers (also removing one of the last few
+  remaining dashes (-) in an endpoint URL)
 
 > Remove dash from API URLs
 >
@@ -544,131 +739,169 @@ Turnit can unfortunately not participate in this meeting.
 >
 > Add Booking reference to Fulfillment
 
-  - By Ralf: (cosmetic) In the Passenger type, age should be next to dateOfBirth to make it more visible that these two are related
+- By Ralf: (cosmetic) In the Passenger type, age should be next to dateOfBirth
+  to make it more visible that these two are related
 
 > Yes
 
-  - By Ralf: BookingSearchResult should have no other attributes but id as mandatory. Reason: booking search can potentially return a many bookings,
-       and if the mandatory results contain too many details, this can lead to large scale data extraction which is a security risk.
+- By Ralf: BookingSearchResult should have no other attributes but id as
+  mandatory. Reason: booking search can potentially return a many bookings, and
+  if the mandatory results contain too many details, this can lead to large
+  scale data extraction which is a security risk.
 
 > Keep it that way
 
-  - By Ralf: (cosmetic) change POST /trips-collection to POST /tripsCollection in order to have consistent use of camelCase throughout the API
+- By Ralf: (cosmetic) change POST /trips-collection to POST /tripsCollection in
+  order to have consistent use of camelCase throughout the API
 
 > Yes
 
-  - By Ralf: (in "OfferSearch") CardTypeReference.id should become "type" or "cardType"
+- By Ralf: (in "OfferSearch") CardTypeReference.id should become "type" or
+  "cardType"
 
 > As discussed above
 
-  - By Ralf: (in GET /availabilities/placeMap) Coach has layoutId, layoutIdUpperDeck and layoutIdLowerDeck, and the layoutId is manadatory. 
-       Which layout should be in the (mandatory) layoutId when this is a coach with upper and lower deck, or should layoutId become optional?
+- By Ralf: (in GET /availabilities/placeMap) Coach has layoutId,
+  layoutIdUpperDeck and layoutIdLowerDeck, and the layoutId is manadatory. Which
+  layout should be in the (mandatory) layoutId when this is a coach with upper
+  and lower deck, or should layoutId become optional?
 
-> layoutId is combined plan for both floors avaiable in master data, layoutIdUpperDeck  and layoutIdLowerDeck duplicate the plans for single floor only.
+> layoutId is combined plan for both floors avaiable in master data,
+> layoutIdUpperDeck and layoutIdLowerDeck duplicate the plans for single floor
+> only.
 
 Additional Remarks on the call
 
-> OfferPart objects miss validFrom as it represents validity of the product (timeframe of travel/usage rights), Offer.validUntil should be renamed to bookableUntil
+> OfferPart objects miss validFrom as it represents validity of the product
+> (timeframe of travel/usage rights), Offer.validUntil should be renamed to
+> bookableUntil
 
 ## 2023-02-24 Meeting
 
-* Simplify fulfillment state diagram as we no longer need activation thanks to travel account
+- Simplify fulfillment state diagram as we no longer need activation thanks to
+  travel account
 
 > No, leave it in and check whether it's been used by anybody
 
-* fix `providerRef`/`allocatorBookingRef`/`bookingRef`/`bookingProviderRef`
-  * align with TAP-TSI 
-    * **Allocator** --> **Distributor**
-    * **Ticker Vendor** / **Distributor** --> **Retailer**
+- fix `providerRef`/`allocatorBookingRef`/`bookingRef`/`bookingProviderRef`
 
-* Discuss **exchange refactoring** --> two ways to book an `ExchangeOffer`
+  - align with TAP-TSI
+    - **Allocator** --> **Distributor**
+    - **Ticker Vendor** / **Distributor** --> **Retailer**
 
-> Remove `exchangeOffer` from *PATCH* `/bookings/{bookingId}`
-* Update **error codes** as well as **warning codes**
-  * The list of functional warning code is missing on https://osdm.io/spec/errors-warning/.
-  * Clarify: code or url (as requested by RFC 7807 (https://www.rfc-editor.org/rfc/rfc7807)
-  * Area: Code Title-Code ohne Prozess/Funktion
-    * `REFUND`:	`CONFIRMATION_REFUNDOFFER_ALREADY_CONFIRMED` RefundOffer already confirmed	REFUNDOFFER_ALREADY_CONFIRMED
-    * `REFUND`: `CONFIRMATION_REFUNDOFFER_EXPIRED` RefundOffer is no longer valid (expired) (*)	REFUNDOFFER_EXPIRED 
-    * `REFUND`:	`CONFIRMATION_REFUNDOFFER_NOT_FOUND` RefundOffer does not exist or was deleted	REFUNDOFFER_NOT_FOUND
-    * `BOOKING`: `BOOKING_BOOKING_NOT_FOUND` Booking does not exist or was deleted	BOOKING_NOT_FOUND
+- Discuss **exchange refactoring** --> two ways to book an `ExchangeOffer`
+
+> Remove `exchangeOffer` from _PATCH_ `/bookings/{bookingId}`
+
+- Update **error codes** as well as **warning codes**
+  - The list of functional warning code is missing on
+    https://osdm.io/spec/errors-warning/.
+  - Clarify: code or url (as requested by RFC 7807
+    (https://www.rfc-editor.org/rfc/rfc7807)
+  - Area: Code Title-Code ohne Prozess/Funktion
+    - `REFUND`: `CONFIRMATION_REFUNDOFFER_ALREADY_CONFIRMED` RefundOffer already
+      confirmed REFUNDOFFER_ALREADY_CONFIRMED
+    - `REFUND`: `CONFIRMATION_REFUNDOFFER_EXPIRED` RefundOffer is no longer
+      valid (expired) (\*) REFUNDOFFER_EXPIRED
+    - `REFUND`: `CONFIRMATION_REFUNDOFFER_NOT_FOUND` RefundOffer does not exist
+      or was deleted REFUNDOFFER_NOT_FOUND
+    - `BOOKING`: `BOOKING_BOOKING_NOT_FOUND` Booking does not exist or was
+      deleted BOOKING_NOT_FOUND
 
 > To be added
 
-* Ralf:
-  4. **POST** `/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}` is also still there. We agreed to
-      a.	Add a **POST** `/bookings/{bookingId}/exchangeOperations`, which takes the `exchangeOffer` as a parameter
-      b.	Remove the `exchangeOffer` parameter from the **PATCH** `/bookings/{bookingId}`
-      c.	If we still need to update an exchange Operation, we would have a **PATCH** (instead of **POST**) `/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}`
+- Ralf: 4. **POST**
+  `/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}` is also still
+  there. We agreed to a. Add a **POST**
+  `/bookings/{bookingId}/exchangeOperations`, which takes the `exchangeOffer` as
+  a parameter b. Remove the `exchangeOffer` parameter from the **PATCH**
+  `/bookings/{bookingId}` c. If we still need to update an exchange Operation,
+  we would have a **PATCH** (instead of **POST**)
+  `/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}`
 
 > To be addressed in OSDM v3 pre3
 
-* Shopping Cart
-  * Need for a cart functionality from a distributor point of view.
-  * Release OSDM 3.0 within the next days as it otherwise blocks other parties.
-  * Start to work on a true cart functionality after the release on a dedicated resource. 
-  * We probably have to increase the pace, so I imagine we build a small sub group to work on it. Koffi has already indicated to me that he is willing to support such an initiative. 
-  * Focus should be on fully understanding the business requirements and business rules before diving into the API modelling.
-  * Have a discussion whether such a cart functionality is part of OSDM core or an extension to the OSDM standard for distributors.
-
-
+- Shopping Cart
+  - Need for a cart functionality from a distributor point of view.
+  - Release OSDM 3.0 within the next days as it otherwise blocks other parties.
+  - Start to work on a true cart functionality after the release on a dedicated
+    resource.
+  - We probably have to increase the pace, so I imagine we build a small sub
+    group to work on it. Koffi has already indicated to me that he is willing to
+    support such an initiative.
+  - Focus should be on fully understanding the business requirements and
+    business rules before diving into the API modelling.
+  - Have a discussion whether such a cart functionality is part of OSDM core or
+    an extension to the OSDM standard for distributors.
 
 ## 2023-02-17 Meeting
 
-* Short update from OSDM@PES.
-* Finalize open points and the modeling
-* Nicolas (looking at 2.1): On offer: As far as I can see, the removal of the get offer-collection (or get offers) killed the scrolling capability. Are we ok with this (I think it is quite a loss) ?
+- Short update from OSDM@PES.
+- Finalize open points and the modeling
+- Nicolas (looking at 2.1): On offer: As far as I can see, the removal of the
+  get offer-collection (or get offers) killed the scrolling capability. Are we
+  ok with this (I think it is quite a loss) ?
 
-> Scrolling on trips is supported, however no scrolling on offers. Thus if you want to scroll, do it based on trips which are nicely ordered by the way.
+> Scrolling on trips is supported, however no scrolling on offers. Thus if you
+> want to scroll, do it based on trips which are nicely ordered by the way.
 
-* Nicolas (looking at 2.1): Why do we still have an objectType in post offer ? I see no oneOf or other kind of structure requiring a discriminator ?
+- Nicolas (looking at 2.1): Why do we still have an objectType in post offer ? I
+  see no oneOf or other kind of structure requiring a discriminator ?
 
-> `ExchangeOfferCollectionRequest` and `ExchangeOfferCollectionResponse` should not inherit as it produces strange OpenAPi code.
+> `ExchangeOfferCollectionRequest` and `ExchangeOfferCollectionResponse` should
+> not inherit as it produces strange OpenAPi code.
 
-
-
-* Nicolas: same remark on stopPlaceRef in trips. Alos, if it s meant to indicate the kind of places, the discriminant should be in place not in the ref.
-* Nicolas: the whole stopPlace construction is sketchy IMO: in trips they make sense, only I would call them PlaceRefs (optional), but in places we again have stopPlaceRef and that one is confusing. I would not know what to put in there: you are already in the place itself ??
+- Nicolas: same remark on stopPlaceRef in trips. Alos, if it s meant to indicate
+  the kind of places, the discriminant should be in place not in the ref.
+- Nicolas: the whole stopPlace construction is sketchy IMO: in trips they make
+  sense, only I would call them PlaceRefs (optional), but in places we again
+  have stopPlaceRef and that one is confusing. I would not know what to put in
+  there: you are already in the place itself ??
 
 ## 2023-02-10 Meeting
 
-* Ralf: Change `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to `PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be more RESTful (for 3.0)
+- Ralf: Change
+  `POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to
+  `PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId}` to be
+  more RESTful (for 3.0)
 
 from Meeting 2022-12-09 the change got lost but needs to be in 3.0:
 
-          PATCH /bookings/{bookingId} -> POST /bookings/{bookingId}/exchangeOperations with exchangeOffer in body is missing 
+          PATCH /bookings/{bookingId} -> POST /bookings/{bookingId}/exchangeOperations with exchangeOffer in body is missing
 
           The change of the POST is already included:
           POST /bookings/{bookingId}/exchangeOperations/{exchangeOperationsId} -> PATCH /bookings/{bookingId}/exchangeOperations/{exchangeOperationId}
 
-
-* Josef: Finalize modelling of **travel account** in (for 3.0) 
+- Josef: Finalize modelling of **travel account** in (for 3.0)
   - Agree on business use cases to support:
     1. Initial creation of account by buying an offer
     2. Using the travel account to pay for/discount another offer/product
-    3. Charging ("topping up") units to a travel account. Idea: Buy an offer and charge it to the account in the PATCH /booking/ step
-    4. Dissolving a travel account (not in self service, only point-of-sale/back office)
+    3. Charging ("topping up") units to a travel account. Idea: Buy an offer and
+       charge it to the account in the PATCH /booking/ step
+    4. Dissolving a travel account (not in self service, only point-of-sale/back
+       office)
   - Clarify relationship between passenger and travel account
-  - Design: How to model the resources. 
+  - Design: How to model the resources.
 
-needed changes:  
-  - default for included objects is ALL
-  - anyOf on the different cards/passes should be a oneOff
-  - scale and vat is needed for MONEY --> use Price object
-  - add tripSummary in TravelAccountConsumption and bookingId only 
+needed changes:
 
+- default for included objects is ALL
+- anyOf on the different cards/passes should be a oneOff
+- scale and vat is needed for MONEY --> use Price object
+- add tripSummary in TravelAccountConsumption and bookingId only
 
-Service attributes are at Board an not at the service. Is that OJP style? or can we improve that? 
+Service attributes are at Board an not at the service. Is that OJP style? or can
+we improve that?
 
 ------------------ next version ------------------------------------------
 
-* Koffi: Split of bookings
+- Koffi: Split of bookings
 
           One booking will be split into individual bookings per passenger before booking confirmation.
 
           Koffi will make a draft
 
-* Tim: Error codes and Warnings
+- Tim: Error codes and Warnings
 
           there are more error and wrning codes than in:
 
@@ -678,82 +911,95 @@ Service attributes are at Board an not at the service. Is that OJP style? or can
 
 I-76:
 
-   additional texts in Product:
+additional texts in Product:
 
        - product features
        - display priority
        - text (for web sites)
        - short text  (for mobile devices)
-       - category:  
+       - category:
              MANDATORY - mandatory to be displayed (e.g. for legal reasons)
              ...
 
-  additional texts in TripLeg: 
-       - display priority
-       - text (for web sites)
-       - short text  (for mobile devices)
-       - category:  
+additional texts in TripLeg: - display priority - text (for web sites) - short
+text (for mobile devices) - category:
 
-  additional structure in offerpart to include the applied passenger types
-
-
+additional structure in offerpart to include the applied passenger types
 
 ## 2023-02-03 Meeting
 
-* Roland: Clarify time zones for destination
+- Roland: Clarify time zones for destination
 
-> *Decision*: Use local time at the arrival or destination, respectively. Most be enforced by using a string with a pattern. 
+> _Decision_: Use local time at the arrival or destination, respectively. Most
+> be enforced by using a string with a pattern.
 
-> Datetime in the form '2017-02-17T13:35:08'. Interpreted as localtime. The seconds are mandatory.
+> Datetime in the form '2017-02-17T13:35:08'. Interpreted as localtime. The
+> seconds are mandatory.
 
 > pattern: '(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d)'
 
-* Stina: Identifying the settlement
+- Stina: Identifying the settlement
 
-> Every booking is finalized by creating fulfillment id(s). A fulfillment id most be unique, e.g. as a uuid or nanoid. The fulfillment id shall be used for settlement process. 
+> Every booking is finalized by creating fulfillment id(s). A fulfillment id
+> most be unique, e.g. as a uuid or nanoid. The fulfillment id shall be used for
+> settlement process.
 
-> A new settlement specification IRS-30301 will replace the existing 301.G4/G5 as the latter can not deal with online transfer. Planned for release by middle of 2023.  (see https://github.com/UnionInternationalCheminsdeFer/UIC-Accounting-File-Viewer)
+> A new settlement specification IRS-30301 will replace the existing 301.G4/G5
+> as the latter can not deal with online transfer. Planned for release by middle
+> of 2023. (see
+> https://github.com/UnionInternationalCheminsdeFer/UIC-Accounting-File-Viewer)
 
 > See github for more information.
 
-* Josef/Ralf: Finalize account feature
+- Josef/Ralf: Finalize account feature
 
 > Todo Ralf.
 
-* Koffi: Finalize history feature
+- Koffi: Finalize history feature
 
-* Andreas: Hardening Product
-
+- Andreas: Hardening Product
 
 ## 2023-01-27 Meeting
 
-* Patrick - OSDM Test Scenarios Team - Organisation and Kick-Off
-* Josef from Bileto: `BookingRequest.externalRef` is required, but `Booking.externalRef` in `POST /bookings` response is optional. Bileto question: optional or required?
+- Patrick - OSDM Test Scenarios Team - Organisation and Kick-Off
+- Josef from Bileto: `BookingRequest.externalRef` is required, but
+  `Booking.externalRef` in `POST /bookings` response is optional. Bileto
+  question: optional or required?
 
->  - make externalRef optional in the bookingRequest
->  - change the comment in the booking as the externalRef is a reference from the requestor. The element has to be provided in the reply in case it was provided in the request.
->  - add a providerRef in the booking to include an optional provider reference
+> - make externalRef optional in the bookingRequest
+> - change the comment in the booking as the externalRef is a reference from the
+>   requestor. The element has to be provided in the reply in case it was
+>   provided in the request.
+> - add a providerRef in the booking to include an optional provider reference
 
+- Lookup for multi-ride ticket/account/pass balance API proposal:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/317
+- Andreas from SBB: Hardening `Product`:
+  ![image](https://user-images.githubusercontent.com/18540761/213741612-c1a10e79-6558-44c9-a58a-e9bf312bba3a.png)
 
-* Lookup for multi-ride ticket/account/pass balance API proposal: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/317
-* Andreas from SBB: Hardening `Product`:
-![image](https://user-images.githubusercontent.com/18540761/213741612-c1a10e79-6558-44c9-a58a-e9bf312bba3a.png)
+--> Example errors owith http reply codes should be improved to show valid
+reasons.
 
---> Example errors owith http reply codes should be improved to show valid reasons.
+- Linus from Turnit: Passenger and trips are missing in response for POST
+  /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
+  ![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
 
+> - Include the complete booking in the reply and a list of the new
+>   bookedOfferIds created by the Post request.
+> - Do the same for adding a reservation or ancillary
 
-* Linus from Turnit: Passenger and trips are missing in response for POST /bookings/{bookingId}/bookedOffers and GET /bookings/{bookingId}/bookedOffers
-![image](https://user-images.githubusercontent.com/122451962/214046702-1077b7e4-357d-4e4a-b83e-46bfbe3518d5.png)
-
-> - Include the complete booking in the reply and a list of the new bookedOfferIds created by the Post request.
-> - Do the same for adding a reservation or ancillary 
-
-* Linus from Turnit: CarrierRef is currently represented as RICS-codes. For the namespace UIC this is probably good, but we must introduce a x_swe name space in Sweden since we have a lot of PTA's and Express bus carriers not members of UIC in the system. 
-> Suggested is to replace RICS to carrier. urn:x_swe:carrier:74
+- Linus from Turnit: CarrierRef is currently represented as RICS-codes. For the
+  namespace UIC this is probably good, but we must introduce a x_swe name space
+  in Sweden since we have a lot of PTA's and Express bus carriers not members of
+  UIC in the system.
+  > Suggested is to replace RICS to carrier. urn:x_swe:carrier:74
 
 ![image](https://user-images.githubusercontent.com/122451962/215032257-945e5a91-e492-4fa0-8d9a-8af24ccb13c4.png)
- 
-* Stina from SJ: Hopefully this can be handled within the standard, but we would like to reason about the sale of the full compartment (primarily for night trains) - where would the accomodationSubType be set for in the offer search to get the right response?
+
+- Stina from SJ: Hopefully this can be handled within the standard, but we would
+  like to reason about the sale of the full compartment (primarily for night
+  trains) - where would the accomodationSubType be set for in the offer search
+  to get the right response?
 
 TODO : improve error message examples
 
@@ -763,7 +1009,7 @@ TODO : improve error message examples
 
 > Check
 
-Decide on *API Versioning*
+Decide on _API Versioning_
 
 > Decision Tree
 >
@@ -772,32 +1018,43 @@ Decide on *API Versioning*
 > 2. How/where do we version (path, header,...)?`
 >
 > 3. Which kind of header versioning
+>
 >    1. HTTP version (RFC 4229): `version: 2.0`
->    2. Media Type Profile (RFC 6906) `Accept: application/json; profile="https://osdm.io/2.0"`
->    3. Media Type Version `Accept: application/vnd.example+json;version=2.0` 
+>    2. Media Type Profile (RFC 6906)
+>       `Accept: application/json; profile="https://osdm.io/2.0"`
+>    3. Media Type Version `Accept: application/vnd.example+json;version=2.0`
 >
 > 4. Backward compatibility and semantic versions
 >
 > Many questions: Form a small group of experts
 >
-> __Decisions__: 
+> **Decisions**:
+>
 > - We must adhere to semantic versioning
 > - OSDM 2.1 will be OSDM 3.0 as we have breaking changes
 
 **From Linus at Turnit**
 
-POST [/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre-2023-01-16#/Exchange/createBookingExchangeOperations)
+POST
+[/bookings/{bookingId}/exchangeOperations/{exchangeOperationId}](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/2.1.pre-2023-01-16#/Exchange/createBookingExchangeOperations)
 
-The operation is meant to return the prebooked offers in the response: 
-* the trips are missing. 
-* Fulfillment for the new offer is not in scope since the offers are in PREBOOKED state. 
-* exchangeOffer shall have the same definition as a bookedOffer with the extension of exchangeFee and exchangePrice. 
+The operation is meant to return the prebooked offers in the response:
 
-The booking on the distributor side will be updated with new bookedOffers in the same way as for a normal booking. Probably it would be good for the distributor to get the replaced offer as well to update e.g. offerPartStatus to EXCHANGE_ONGOING
+- the trips are missing.
+- Fulfillment for the new offer is not in scope since the offers are in
+  PREBOOKED state.
+- exchangeOffer shall have the same definition as a bookedOffer with the
+  extension of exchangeFee and exchangePrice.
+
+The booking on the distributor side will be updated with new bookedOffers in the
+same way as for a normal booking. Probably it would be good for the distributor
+to get the replaced offer as well to update e.g. offerPartStatus to
+EXCHANGE_ONGOING
 
 ![image](https://user-images.githubusercontent.com/122451962/212886008-d5dc090e-cebf-4a08-849c-253d7cededba.png)
 
-> The exchange offer should only reference the fulfillment(s) that the exchange offers are created for.
+> The exchange offer should only reference the fulfillment(s) that the exchange
+> offers are created for.
 >
 > To do: rename to `exchangedFulfillmentIds`
 
@@ -826,65 +1083,76 @@ Points raised by Sqills
 
 - **Different types of non-trip tickets**
 
-  * **Season Pass**
-  
+  - **Season Pass**
+
     Travel unlimited within a date range with a carrier
 
     Example: SJ, Yearly card
 
     Parameters needed:
-      * Start date
-      * Passenger category
 
-    Can need a seat-reservation on some services. Book a 100% discount ticket with the Season Pass as a REDUCTION_CARD. 
+    - Start date
+    - Passenger category
 
-  * **Season ticket**
-  
-    Travel unlimited between two locations in both directions within a date range
-  
-    Example: 
-     * 30 days travel between Stockholm and Uppsala with Mälartåg.
-     * 30 days travel in Stockholm area.
+    Can need a seat-reservation on some services. Book a 100% discount ticket
+    with the Season Pass as a REDUCTION_CARD.
+
+  - **Season ticket**
+
+    Travel unlimited between two locations in both directions within a date
+    range
+
+    Example:
+
+    - 30 days travel between Stockholm and Uppsala with Mälartåg.
+    - 30 days travel in Stockholm area.
 
     Parameters needed:
-     * Start date
-     * StopPlace relation or an area
-     * Passenger category
 
-  * **Multi ride ticket**
+    - Start date
+    - StopPlace relation or an area
+    - Passenger category
+
+  - **Multi ride ticket**
 
     Travel n-times between two locations in both directions within a date range
-    
+
     Example: 10-trip between Stockholm and Uppsala with SJ
-  
+
     Parameters needed:
-     * Start date
-     * StopPlace relation or an area
-     * Passenger category
 
-    Need a call off functionality to register each travel. Book a 100% discount ticket with the multi ride ticket as a REDUCTION_CARD
+    - Start date
+    - StopPlace relation or an area
+    - Passenger category
 
-  * **Changes in OSDM**
+    Need a call off functionality to register each travel. Book a 100% discount
+    ticket with the multi ride ticket as a REDUCTION_CARD
 
-    When searching for non-trip offers, parameters for start date and StopPlace relation is missing. Passenger category works as it is specified.
+  - **Changes in OSDM**
 
-    With a stopPlaceCoverage array it is possible to ask for products for one stopPlace and stopPlace-relations like Stockholm C to Uppsala C, or even 
-    more stopPlaces involved in the offer if that is needed.  
+    When searching for non-trip offers, parameters for start date and StopPlace
+    relation is missing. Passenger category works as it is specified.
 
-    It is also possible for the provider to return alternative valid stopplaces for a Multi-Ride ticket.
+    With a stopPlaceCoverage array it is possible to ask for products for one
+    stopPlace and stopPlace-relations like Stockholm C to Uppsala C, or even
+    more stopPlaces involved in the offer if that is needed.
 
-    Example: You have a 10-trip multi ride ticket between A and C. Then it is possible to make a call-off between A and B since B is located between A and C. StopPlace coverage is then StopPlace A,B,C
+    It is also possible for the provider to return alternative valid stopplaces
+    for a Multi-Ride ticket.
 
-   Change suggestions:
+    Example: You have a 10-trip multi ride ticket between A and C. Then it is
+    possible to make a call-off between A and B since B is located between A and
+    C. StopPlace coverage is then StopPlace A,B,C
 
-   ![image](https://user-images.githubusercontent.com/18540761/211789741-601c7c09-859b-49d4-9823-926de63d6429.png)
+  Change suggestions:
 
+  ![image](https://user-images.githubusercontent.com/18540761/211789741-601c7c09-859b-49d4-9823-926de63d6429.png)
 
 Alternative change agreed in the meeting:
 
-1. add a "nonTripSearchCriteria" to the OfferCollectionRequest, with the understanding
-   that exactly one of tripSpecification, tripSearchCriteria, tripIds or nonTripSearchCriteria 
-   will be specified
+1. add a "nonTripSearchCriteria" to the OfferCollectionRequest, with the
+   understanding that exactly one of tripSpecification, tripSearchCriteria,
+   tripIds or nonTripSearchCriteria will be specified
 2. define the NonTripSearchCriteria as follows:
 
 ```
@@ -894,9 +1162,9 @@ Alternative change agreed in the meeting:
         This defines the requested validity when searching specifically for a non-trip Offer.
         The geographical validity can either be specified by a list of nutsCodes, by a list
         of places (i.e. stations) with the semantics that trips between either of any of
-        the listed stations are covered (e.g. Frankfurt (Main)Hbf, Friedberg(Hess) 
+        the listed stations are covered (e.g. Frankfurt (Main)Hbf, Friedberg(Hess)
         and Hanau Hbf, which would imply that any travel between these stations is to
-        be covered), or a list of zones (e.g. with carrier urn:vdv:rmv, the zones with the 
+        be covered), or a list of zones (e.g. with carrier urn:vdv:rmv, the zones with the
         ids 50, 2501 and 3001 would cover the same area as the list of stations above)
       additionalProperties: false
       properties:
@@ -911,7 +1179,7 @@ Alternative change agreed in the meeting:
             type: string
         places:
           type: array
-          items: 
+          items:
             $ref: '#/components/schemas/PlaceRef'
         zones:
           type: array
@@ -919,46 +1187,52 @@ Alternative change agreed in the meeting:
             $ref: '#/components/schemas/ZoneDefinition'
 ```
 
-
-
-
-3. remove the nutsCode and place attributes from OfferSearchCriteria structure, making the 
-  OfferSearchCriteria a pure filter specification
+3. remove the nutsCode and place attributes from OfferSearchCriteria structure,
+   making the OfferSearchCriteria a pure filter specification
 
 - GET /booking/{bookingId}
 
-  The response of a booked non-trip offer is not complete. Missing elements in the admissionPart are:
+  The response of a booked non-trip offer is not complete. Missing elements in
+  the admissionPart are:
+
   - ValidFrom (date-time)
-   - StopPlaceCoverage. What places are the admission valid for. 
-   - Mult-ride ticket balance. Used 5 of 10.
+  - StopPlaceCoverage. What places are the admission valid for.
+  - Mult-ride ticket balance. Used 5 of 10.
 
   ![image](https://user-images.githubusercontent.com/18540761/211800079-6f4f6788-813f-4607-b36c-069b44107981.png)
 
 - API versioning (ASC)
 
   We discussed the topic a while ago.
- 
-  https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/deployment/deployment-best-practice.png
- 
-  So far we have deliberately avoided versioning in the URL and have been thinking in the direction of content negotiation. From a migration point of 
- view, versioning with content negotiation is charming (e.g.: https://apisyouwonthate.com/blog/api-versioning-has-no-right-way or https://opensource.zalando.com/restful-api-guidelines/#114)
 
-  If we decide to go that way, we would need to improve the Accept-Header and Content-Header. E.g.: `Accept: application/osdm-json, version=2`
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/blob/gh-pages/images/deployment/deployment-best-practice.png
+
+  So far we have deliberately avoided versioning in the URL and have been
+  thinking in the direction of content negotiation. From a migration point of
+  view, versioning with content negotiation is charming (e.g.:
+  https://apisyouwonthate.com/blog/api-versioning-has-no-right-way or
+  https://opensource.zalando.com/restful-api-guidelines/#114)
+
+  If we decide to go that way, we would need to improve the Accept-Header and
+  Content-Header. E.g.: `Accept: application/osdm-json, version=2`
 
 - Address "Question 2" by turnit
 - Modeling of support for account based travel
-- Modeling of Support of On-Demand Services 
+- Modeling of Support of On-Demand Services
 
 ## 2023-01-06 Meeting
+
 - Hardening the modelling of Refund, too many attributes are optional (ASC).
 
 ![image](https://user-images.githubusercontent.com/18540761/210530351-a3eee591-617e-4643-9e88-e5cf21f9b185.png)
 
-> `validUntil`: time until the offer can be used, however its availability is not guaranteed
+> `validUntil`: time until the offer can be used, however its availability is
+> not guaranteed
 
 - Fix BookingPart state model
 
 - Finalize history feature from Koffi
+
   ```
   Offer
     createdOn
@@ -994,7 +1268,6 @@ Alternative change agreed in the meeting:
     createdOn
   ```
 
-
 - 1.4.2 contained `Offer.reservations[].optionality=INCLUDED` to express that
   putting the Offer into Bookings means automatically add the Reservation. This
   field is not present in 2.0/2.1. How to express an Offer with Reservation
@@ -1002,48 +1275,58 @@ Alternative change agreed in the meeting:
 
 ![image](https://user-images.githubusercontent.com/18540761/210578301-ac6b7988-9c37-44b4-87b3-fb3e97959d37.png)
 
-> Reservation.optionality was intended to design IRT products, not to provide relation of optionality of Reservation within an Offer. If the Offer is reservation-only, system should indeed validate if Reservation was selected in the prebooking request.
-
+> Reservation.optionality was intended to design IRT products, not to provide
+> relation of optionality of Reservation within an Offer. If the Offer is
+> reservation-only, system should indeed validate if Reservation was selected in
+> the prebooking request.
 
 - Questions by Turnit
 
   (1) Primarily we support three types of non-trip products.
-  - Carrier pass, where you can travel on all trains for the carrier during a certain period
-  - Season-passes (period cards), where you travel between two locations for free during a certain period. E.g. Stockholm C – Uppsala C, 30 days
-  - Multi ride passes where you travel between two locations 10-times during a certain period.
-    - This product uses a call off functionality, where you book a normal ticket to 100% discount with a reference to the multiride ticket to reduce the remaining amount of trips.
 
-   Identified missing parts in OSDM
-   - In Offer search there is no possibility to specify the relation ( from and to places) when searching for non-trip offers
-   - Valid from date (Start date), is not possible to specify either
+  - Carrier pass, where you can travel on all trains for the carrier during a
+    certain period
+  - Season-passes (period cards), where you travel between two locations for
+    free during a certain period. E.g. Stockholm C – Uppsala C, 30 days
+  - Multi ride passes where you travel between two locations 10-times during a
+    certain period.
+    - This product uses a call off functionality, where you book a normal ticket
+      to 100% discount with a reference to the multiride ticket to reduce the
+      remaining amount of trips.
 
+  Identified missing parts in OSDM
+
+  - In Offer search there is no possibility to specify the relation ( from and
+    to places) when searching for non-trip offers
+  - Valid from date (Start date), is not possible to specify either
+
+> This should be already expressible by now: Either filter using `productTags`
+> or using `nutsCodes`.
 >
-> This should be already expressible by now: Either filter using `productTags` or using `nutsCodes`.
-> 
 > We probably need to standardize on productTags slightly.
 >
 > ![image](https://user-images.githubusercontent.com/18540761/210973131-b675c64d-2e6a-480a-84a0-b9fd865e719c.png)
->
 
-  (2) **GET /bookings/{bookingId}**
+(2) **GET /bookings/{bookingId}**
 
-  The current balance of a multi ride ticket is not presented in `GET /bookings/{bookingId}`. Also, a call of history is good to have, 
+The current balance of a multi ride ticket is not presented in
+`GET /bookings/{bookingId}`. Also, a call of history is good to have,
 
-  Can we add something like this to the admissionPart?
-  
-  ```
-  "multiRideUsage":
-    {
-      "used": "integer",
-      "total": "integer",
-      "callOffHistory": [
-         {
-           "fulfillmentid": "string",
-           "travelDateTime": "string"
-         }
-      ]
-     }
-   ```
->
-> We need more information on the use case, i.e., a better distinction between multi-ride and abo 
->
+Can we add something like this to the admissionPart?
+
+```
+"multiRideUsage":
+  {
+    "used": "integer",
+    "total": "integer",
+    "callOffHistory": [
+       {
+         "fulfillmentid": "string",
+         "travelDateTime": "string"
+       }
+    ]
+   }
+```
+
+> We need more information on the use case, i.e., a better distinction between
+> multi-ride and abo

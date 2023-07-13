@@ -1,21 +1,23 @@
 # Work in progress
 
-## Scope of PI-9  (October 2023) - Proposed
+## Scope of PI-9 (October 2023) - Proposed
 
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project) - for account based ticketing, enable
   offer&booking&fulfillment with multiple trip specifications in the past and
   indicated post-paid point of sale
-- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part) 
+- [I-72 Fulfillment Type/Media override and named value list on Fulfillment Part](I-72-Fulfillment-Type-Media-override-and-named-value-list-on-Fulfillment-Part)
   (Bileto, DB)
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
-- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) **Ask Linus about state**
+- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
+  **Ask Linus about state**
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
-  (öBB, SBB, DB) **update from OJP needed, talk to OJP expert** 
+  (öBB, SBB, DB) **update from OJP needed, talk to OJP expert**
 
 ### Enablers
 
+- [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
@@ -26,14 +28,12 @@
 
 ### Epics
 
-
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
   (DB)
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
-
 
 ---
 
@@ -42,15 +42,17 @@
 ### Epics PI-8
 
 - [I-78 OSDM-offline indication of technical viaStations](I-78-OSDM-offline---indication-of-technical-viaStations)
-  (SBB, ÖBB, DB)  **modeled**
+  (SBB, ÖBB, DB) **modeled**
 - [I-77 Needed improvements for the Swedish market](I-77-Needed-improvements-for-the-Swedish-market)
-  (SJ)  **modeled**
+  (SJ) **modeled**
 - [I-76 Add more information for the passenger](I-76-Add-more-information-for-the-passenger)
-  (Samtrafiken, Turnit)  **modelled (tbc)**
+  (Samtrafiken, Turnit) **modelled (tbc)**
 - [I-67 Split a Booking per Passenger](I-67-Split-a-Booking-per-Passenger) (SJ,
-  samtrafiken, Sqills,Amadeus)  **work in progress**
-- [I-90 Station Codes, Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations) (UIC)  **modeled**
-- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)  **modeled**
+  samtrafiken, Sqills,Amadeus) **work in progress**
+- [I-90 Station Codes, Temporary Codes and Metastations](I-90-Station-Codes---Temporary-Codes-and-Metastations)
+  (UIC) **modeled**
+- [I-80 Refund booking parts of a fulfillment](I-80-Make-it-possible-to-refund-booking-parts-of-a-fulfillment)
+  **modeled**
 
 ### Enabler PI-8
 
