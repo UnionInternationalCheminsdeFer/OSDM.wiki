@@ -53,9 +53,17 @@ MIDDLE
 
 ### Initial Analysis
 
+#### Amadeus Vision
+
+- [Ancillaries in OSDM – Amadeus vision](AncillaryOSDM_AmadeusVision_20230713.pdf)
+
 #### Approach via Passenger Type
 
+- see [Passenger Type](https://osdm.io/spec/catalog-of-code-lists/)
+
 #### Approach via Product Type
+
+- todo
 
 #### Approach of the Airline World
 
