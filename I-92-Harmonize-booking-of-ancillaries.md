@@ -68,3 +68,38 @@ MIDDLE
 #### Approach of the Airline World
 
 - [List of Service SSRs](https://guides.developer.iata.org/archive/docs/list-of-service-ssrs)
+
+
+### Scenarios
+
+- Scenario 1 Passenger 1 Bike
+
+  Existing Mode
+  - 1 PassengerType Adult + 1 PassengerType Bike
+
+  New Mode  
+  - 1 PassengerType Adult + 1 Ancillary Product of type Bike 
+
+- Scenario 1 Bike
+
+  Existing Mode
+  - 1 PassengerType Bike
+
+  New Mode  
+  - 1 PassengerType Adult + 1 Ancillary Product of type Bike 
+    Question who owns the Bike?
+
+- Scenario Bike is distance Bike
+
+- Topics to Solve
+  1. How to request?
+     - Define Passengers: PERSON, PERSON_WITH_WHEELCHAIR
+     - Map Non Passenger Types to Product Categories (see Airline Taxonomy)
+     - Add possibility to request more than one ancillary, needs improvement on `OfferSearchCriteria`
+     - Cluster products --> improve products to have this meta information (add `ProductTag`,...)    
+  2. How does the offer look like?
+     - BIKE/DOG/PET/PRAM: Mandatory Ancillary with optional/required reservation
+     - MEAL/...: Ancillary only
+  3. How does the booking look like?
+     - On open systems we can have two bookings.
+
