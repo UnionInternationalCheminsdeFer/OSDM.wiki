@@ -93,13 +93,14 @@ MIDDLE
 
 - Topics to Solve
   1. How to request?
-     - Define Passengers: PERSON, PERSON_WITH_WHEELCHAIR
+     - Define Passengers: `PERSON`, `PERSON_WITH_WHEELCHAIR`
      - Map Non Passenger Types to Product Categories (see Airline Taxonomy)
      - Add possibility to request more than one ancillary, needs improvement on `OfferSearchCriteria`
      - Cluster products --> improve products to have this meta information (add `ProductTag`,...)    
   2. How does the offer look like?
-     - BIKE/DOG/PET/PRAM: Mandatory Ancillary with optional/required reservation
-     - MEAL/...: Ancillary only
+     - `BIKE`/`DOG`/`PET`/`PRAM`: Mandatory Ancillary with optional/required reservation
+     - `MEAL`/...: Ancillary only
+     - `WHEELCHAIR`: modelling needed
   3. How does the booking look like?
      - On open systems we can have two bookings.
 
