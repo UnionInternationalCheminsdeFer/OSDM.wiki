@@ -45,7 +45,8 @@ Implementations are based on the harmonized approach.
 
 ### Nonfunctional Requirements
 
-The reservation flow of the underlying H/H system needs to be supported.
+- The reservation flow of the underlying H/H system needs to be supported.
+- Compatibility with OSDM Offline Model
 
 ### Specification Effort
 
@@ -93,14 +94,34 @@ MIDDLE
 
 - Topics to Solve
   1. How to request?
-     - Define Passengers: `PERSON`, `PERSON_WITH_WHEELCHAIR`
+     - Define Passengers: `PERSON`
      - Map Non Passenger Types to Product Categories (see Airline Taxonomy)
      - Add possibility to request more than one ancillary, needs improvement on `OfferSearchCriteria`
      - Cluster products --> improve products to have this meta information (add `ProductTag`,...)    
   2. How does the offer look like?
-     - `BIKE`/`DOG`/`PET`/`PRAM`: Mandatory Ancillary with optional/required reservation
-     - `MEAL`/...: Ancillary only
-     - `WHEELCHAIR`: modelling needed
+     - `BIKE`/`DOG`/`PET`/`PRAM`: Mandatory Ancillary with non/optional/required reservation
+     - `CAR`/`MOTOCYCLE`/`TRAILER`: Mandatory Ancillary with required reservation. Modeled as `Transportable`, needs thinking.
+     - `LUGGAGE`, Meal, ...: Ancillary only
+     - `WHEELCHAIR`, `PRM`, `ACCOMP_PRM`, `ACCOMP_DOG`: modelling needed, overlaps with `Passenger.prmNeeds`.
+     - `FAMILY_CHILD`
   3. How does the booking look like?
-     - On open systems we can have two bookings.
+     - On open systems we can have two independent bookings.
 
+- Input from Roland
+```
+{
+  "offerSearchCriteria": {
+    "ancillaries": [
+      {
+        "type": "BIKE",
+        "passenger": "abc",
+        "amount": 2
+      }
+    ]
+  },
+  "passengers": [
+    "externalRef": "abc",
+    "type": "PERSON"
+  ]
+}
+```
