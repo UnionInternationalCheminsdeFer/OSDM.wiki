@@ -4,7 +4,7 @@ To make it possible to create descriptive booking confirmations, itineraries ,
 app-tickets and Resplus-tickets, more information is needed in the booking
 response from the provider .
 
-**Descriptive texts of the product**
+### Descriptive texts of the product
 
 See Issue #331 in Git.
 
@@ -20,7 +20,7 @@ extended descriptions.
 
 
 
-**Descriptive text (serviceText) for the Service of a leg**
+### Descriptive text (serviceText) for the Service of a leg
 
 E.g.
 
@@ -34,9 +34,7 @@ current OSDM-version
 
 **Applied Passenger Categories**
 
-E.g.
-
-- PERSON with age 17 -> YOUTH
+E.g.: PERSON with age 17 -> YOUTH
 
 This is information on admission-level similar to appliedReductions.
 Can we add a list of appliedPassengerCategories?
@@ -50,12 +48,9 @@ See issue #332 in Git.
 
 Updates to allow "PERSON" in offer/booking response as well as request (code list update in documentation only)
 
-**Descriptions (ticket texts) in FulfillmentPart**
+### Descriptions (ticket texts) in FulfillmentPart
 
-E.g.
-
-- The ticket is personal. You need to be able to prove your identity onboard the
-  train.
+E.g.: The ticket is personal. You need to be able to prove your identity onboard the train.
 
 There is no place to deliver this in the current fulfillment resource. Suggested
 place is an array of descriptive strings in the fulfillmentPart-object
@@ -70,13 +65,11 @@ Only graphical types available today. We need a nongraphical alternative
 
 ![image](https://user-images.githubusercontent.com/122451962/233406598-5a7c365a-5c71-4416-abfc-2a5c177654ca.png)
 
+*Solution*: 
 
+### Name in `appliedReductions`
 
-**Name in appliedReductions**
-
-E.g.
-
-- Eurail pass
+E.g.,: Eurail pass
 
 The national distribution service will probably not have all discount cards (from all IMS's) available in Meta Data GET /reduction-cards. Good if the provider returns the name of the reduction together with the code
 
@@ -84,3 +77,4 @@ The national distribution service will probably not have all discount cards (fro
 
 ![image](https://user-images.githubusercontent.com/122451962/232067914-0c763685-528e-4b4b-b176-b545bba16892.png)
 
+*Solution*: Modeled as `CardTypeReference.cardName`.
