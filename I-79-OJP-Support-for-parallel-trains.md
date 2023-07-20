@@ -48,6 +48,9 @@ Implementation in accordance with the OJP standard.
 Needed by öBB, SNCF. Billeto & Sqills.
 
 Not yet modelabel in OJP 1.1. CR sent to OJP group, adds functionality to OJP
-2.0.
+2.0. This implies OSDM switching to OJP 2.0 with version 3.2.
 
-This implies OSDM switching to OJP 2.0 with version 3.2.
+#### Proposal from OJP Group (Matthias Günter)
+
+In `TimedLeg/Service` there is a new `ServiceSection`. There the attributes of parallel trains can be modelled.
+
