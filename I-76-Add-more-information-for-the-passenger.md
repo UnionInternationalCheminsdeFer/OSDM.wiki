@@ -8,17 +8,16 @@ response from the provider .
 
 See Issue #331 in Git.
 
-E.g.
-- Reservation is only valid together with a complementary travel pass
+E.g.: Reservation is only valid together with a complementary travel pass
 
 The product-object has conditions, but this is not really conditions it is more
 extended descriptions.
 
-*Suggeted modelling:*
+*Suggested modelling:*
 
 ![image](https://user-images.githubusercontent.com/122451962/233913009-ee415325-0564-4300-905f-299e68891174.png)
 
-
+*Solution*: Added `TextElement` with attributes `description` and `shortDescription`
 
 ### Descriptive text (serviceText) for the Service of a leg
 
@@ -37,7 +36,7 @@ current OSDM-version
 E.g.: PERSON with age 17 -> YOUTH
 
 This is information on admission-level similar to appliedReductions.
-Can we add a list of appliedPassengerCategories?
+Can we add a list of appliedPassengerTypes?
 
 *Suggested modelling:*
 
@@ -45,8 +44,9 @@ Can we add a list of appliedPassengerCategories?
 
 See issue #332 in Git.
 
-
 Updates to allow "PERSON" in offer/booking response as well as request (code list update in documentation only)
+
+*Solution*: Added `AppliedPassengerType`
 
 ### Descriptions (ticket texts) in FulfillmentPart
 
@@ -65,7 +65,7 @@ Only graphical types available today. We need a nongraphical alternative
 
 ![image](https://user-images.githubusercontent.com/122451962/233406598-5a7c365a-5c71-4416-abfc-2a5c177654ca.png)
 
-*Solution*: 
+*Solution*: Added `SecurityFeatureType.symbology` 
 
 ### Name in `appliedReductions`
 
