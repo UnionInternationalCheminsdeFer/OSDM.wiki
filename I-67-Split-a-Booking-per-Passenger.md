@@ -1,13 +1,14 @@
-## I-67: Split a Booking per passenger (On hold)
+## I-67: Split a Booking per Passenger
 
 ### Description
+
 This is an improvement related to the way travel agencies are working in SilverRails current sales application. Samtrafiken and Silverrail had some meetings and agreed that we probably not need this improvement in the OSDM standard. We put this improvement on hold for now and it is not necessary for PI-7.
 
 ### Owner
 
 - Silverrail
 - Samtrafiken (Sverker Östman)
-- Amadeus 
+- Amadeus (Koffi )
 
 ### Business Value
 
@@ -48,3 +49,7 @@ Medium
 
 To implement to split at pre booking time we can have a flag in the pre booking request that a booking per passenger should be created.
 The explicit request in a granular after sales scenario need a new endpoint that will take in input the parent booking reference and the references of the passenger the agent want to add to a new booking. In a explicit split scenario the parent booking reference is added to the child booking and vice versa. 
+
+### Implementation
+
+New end point `POST bookings-split` has been added.
