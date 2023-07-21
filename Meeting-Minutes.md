@@ -41,7 +41,7 @@ Link to
 - SBB:
 
   - `SEAT`, `COUCHETTE`, `BERTH` are confusing to a newcomer
-    > Rename `BERTH` to `COUCHETTE`
+    > Rename `BERTH` to `SLEEPER_BERTH`
 
 - Sqills / BeNe:
   - usage of a version in the response header
