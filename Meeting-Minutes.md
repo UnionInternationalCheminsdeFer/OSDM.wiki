@@ -7,6 +7,14 @@ Link to
 - Discuss how to
   [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
 
+## 2023-07-21 No Meeting
+- First Release Candidate for OSDM 3.1.0 is available including Change Log.
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/master/specification/v3.1
+
+## 2023-07-14 Meeting
+- Initial discussion on how to
+  [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
+
 ## 2023-07-07 Meeting
 
 - OSDM 2.0.7 released
