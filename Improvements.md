@@ -22,6 +22,8 @@
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
 
+Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
+
 ---
 
 ## Backlog
