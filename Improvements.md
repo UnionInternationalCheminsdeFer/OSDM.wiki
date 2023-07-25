@@ -35,6 +35,7 @@
 - [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
   (SBB, PKP, Avira)
 
+Template [I-xx-improvement-template](I-xx-improvement-template)
 ---
 
 ## Scope of PI-8 (July 2023)
