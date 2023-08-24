@@ -4,6 +4,7 @@ Link to
 ## 2023-08-25 Meeting
 - Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer
 - Turnit: Add icon to places in coach-layouts for version 3.0.3
+- Turnit: We would like to have the possibility to return a compartment number in GET /availabilities/place-map 
 
 ## In July
 
