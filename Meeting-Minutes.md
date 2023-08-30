@@ -5,6 +5,20 @@ Link to
 - Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer
 - Turnit: Add icon to places in coach-layouts for version 3.0.3
 - Turnit: We would like to have the possibility to return a compartment number in GET /availabilities/place-map 
+- Turnit: We need a possibility to break down refundableAmount and refundFee between nested fulfillments in a refundOffer to get settlement correct.
+  We have the same problem with exchangeOffer
+
+  Suggested implementation:
+
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/fe7a3122-7f40-4e09-9e9b-39a531def4fd)
+
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/9fb149d6-f6fe-4686-96fc-ee45e0e79f42)
+
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/e52af78a-56f8-4690-82d0-a7e1b4969ff8)
+
+
+
+ 
 
 ## In July
 
