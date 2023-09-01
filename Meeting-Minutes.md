@@ -38,7 +38,8 @@ Link to
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/e52af78a-56f8-4690-82d0-a7e1b4969ff8)
 
 
-
+- fees  on place selection
+  Add a new value "PLACE_SELECTION" on conditionType to indicate different fees for different types of place selection (as specific seat of only via preferences,..)
  
 
 ## In July
