@@ -7,6 +7,10 @@ Link to
 - Turnit: Add icon to places in coach-layouts for version 3.0.3 --> TODO add the same fix as in 3.1 also in 3.0 
 
 - Turnit: We would like to have the possibility to return a compartment number in GET /availabilities/place-map 
+
+  -- TODO: Add an optional string "number" in the Compartment object. Compartment.number is an identifier for compartments which have their own identifier shown at the door.  in 3.1 also in 3.0
+
+
 - Turnit: We need a possibility to break down refundableAmount and refundFee between nested fulfillments in a refundOffer to get settlement correct.
   We have the same problem with exchangeOffer
 
