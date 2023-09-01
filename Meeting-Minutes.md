@@ -31,6 +31,8 @@ Link to
 
 
 - fees  on place selection --> TODO: Add a new value "PLACE_SELECTION" on conditionType to indicate different fees for different types of place selection (as specific seat of only via preferences,..)
+
+- Product: TODO summary should be the name of the product. Better: additional name element in 3.1/0
  
 
 ## In July
