@@ -13,6 +13,12 @@ Link to
 
 - Turnit: We need a possibility to break down refundableAmount and refundFee between nested fulfillments in a refundOffer to get settlement correct.
   We have the same problem with exchangeOffer
+ 
+  Options:
+       - separate end point for settlement details       Get settlementDetails (booked/refunded/exchanged OfferPartIds)
+       - settlement details optional in refund offers?   --> clear separation of settlement amounts and customer visible amounts
+
+  Solution: draft a settlementDetails end point --> TODO Linus
 
   Suggested implementation:
 
