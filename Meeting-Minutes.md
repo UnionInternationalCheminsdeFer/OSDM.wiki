@@ -29,17 +29,8 @@ Link to
 
   Solution: draft a settlementDetails end point --> TODO Linus
 
-  Suggested implementation:
 
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/fe7a3122-7f40-4e09-9e9b-39a531def4fd)
-
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/9fb149d6-f6fe-4686-96fc-ee45e0e79f42)
-
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/e52af78a-56f8-4690-82d0-a7e1b4969ff8)
-
-
-- fees  on place selection
-  Add a new value "PLACE_SELECTION" on conditionType to indicate different fees for different types of place selection (as specific seat of only via preferences,..)
+- fees  on place selection --> TODO: Add a new value "PLACE_SELECTION" on conditionType to indicate different fees for different types of place selection (as specific seat of only via preferences,..)
  
 
 ## In July
