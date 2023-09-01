@@ -4,7 +4,7 @@ Link to
 ## 2023-09-01 Meeting
 - Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer  --> TODO add clarification in RefundOffer. refundAmount = amount to be returned to the customer, refundFee = amount kept by carrier(s) and / or distributors
 
-- Turnit: Add icon to places in coach-layouts for version 3.0.3 TODO add the same fix as in 3.1 also in 3.0 
+- Turnit: Add icon to places in coach-layouts for version 3.0.3 --> TODO add the same fix as in 3.1 also in 3.0 
 
 - Turnit: We would like to have the possibility to return a compartment number in GET /availabilities/place-map 
 - Turnit: We need a possibility to break down refundableAmount and refundFee between nested fulfillments in a refundOffer to get settlement correct.
