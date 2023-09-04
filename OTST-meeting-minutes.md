@@ -3,6 +3,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 
 * Postman scenario coding : Josef from Bileto with the support of Martion from Turnit implemented the Postman scenario using Javascript libraries based on Sayantan from Amadeus recommendations. They have running scenarios, but need more time to finalised. They expect to deliver a final version mid september. Hosting the library in github is not the most performant solution. They recommend to have a dedicated library hosting solution. 
 Action : Check in which environment the OTST libraries should be hosted.
+
 * Postman scenarion enhancement : Once the code framework is ready, we could enhance the scenario content adding more validation tests in the scenarios.
 Action: Identify volonteers willing to work on validation tests integration.
 
