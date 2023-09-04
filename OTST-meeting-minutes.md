@@ -7,6 +7,10 @@ Action : Check in which environment the OTST libraries should be hosted.
 * Postman scenarion enhancement : Once the code framework is ready, we could enhance the scenario content adding more validation tests in the scenarios.
 Action: Identify volonteers willing to work on validation tests integration.
 
+## 2023-07-31 Meeting
+
+* Postman scenario coding : Josef from Bileto started to work on coding based on Sayantan recommendation. He will work during the summer break to deliver a first version in september. Sayantan propose his support on request, by mail exchange or meeting if required.
+
 ## 2023-06-27 Meeting
 
 * Postman scenario coding : Sayantan from Amadeus did a presentation on how he reorganised the Postman scenario using Javascript libraries and data definition at collection / scenario level. He could not finish coding the offer part but will continue for the next meeting.
