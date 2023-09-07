@@ -12,7 +12,9 @@ Link to
 [/bookings/{bookingId}/booked-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2#/BookedOffers/postBookingBookedOffers) 
   - Replace Passenger with PassengerSpecification in request (Same as in POST /offers). 
   - Respond with a booking or an empty response. Current response (bookedOffer) is incomplete.
-
+- Turnit: Add name and owner to the fee object. Alternatively refer to a product.
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
+  
 
 ## 2023-09-01 Meeting
 - Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer  --> TODO add clarification in RefundOffer. refundAmount = amount to be returned to the customer, refundFee = amount kept by carrier(s) and / or distributors
