@@ -14,6 +14,7 @@ Link to
   - Respond with a booking or an empty response. Current response (bookedOffer) is incomplete.
 - Turnit: Add name and owner to the fee object. Alternatively refer to a product.
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
+- ÖBB: errorcode 422 is missing
   
 
 ## 2023-09-01 Meeting
