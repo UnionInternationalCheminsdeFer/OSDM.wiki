@@ -6,6 +6,10 @@ Link to
  - Direction in Trip should be optional or even removed and without default:
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
 
+ - TODO adding rules on usage
+
+   -- a booking returned must always be returned complete including current refund or exchange offers.
+
 
 ## 2023-09-08 Meeting
 
