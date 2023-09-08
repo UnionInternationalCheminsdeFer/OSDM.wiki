@@ -25,6 +25,11 @@ Link to
 [/bookings/{bookingId}/booked-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2#/BookedOffers/postBookingBookedOffers) 
   - Replace Passenger with PassengerSpecification in request (Same as in POST /offers). 
   - Respond with a booking or an empty response. Current response (bookedOffer) is incomplete.
+
+   --> use optional additionalPassengers ( PassengerSpecifcation) and provide only the new passengers. existing passengers are already known and don't need to be send. Remove/deprecate passengers list. in 3.1 and as patch in 3.0
+
+
+
 - Turnit: Add name and owner to the fee object. Alternatively refer to a product.
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
 - OEBB: errorcode 422 is missing
