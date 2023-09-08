@@ -11,6 +11,13 @@ Link to
    -- a booking returned must always be returned complete including current refund or exchange offers.
 
 
+- Turnit: Add name and owner to the fee object. Alternatively refer to a product.
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
+
+  --> change productCode to productRef including an id
+
+- OEBB: errorcode 422 is missing --> semantic problems in interpreting a request.
+
 ## 2023-09-08 Meeting
 
 - Samtrafiken: Introducing refundOfferParts and exchangeOfferParts to make it possible to break down refundableAmount and exchangePrice to the customer
@@ -36,9 +43,6 @@ Link to
 
 
 
-- Turnit: Add name and owner to the fee object. Alternatively refer to a product.
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
-- OEBB: errorcode 422 is missing
   
 
 ## 2023-09-01 Meeting
