@@ -27,6 +27,8 @@ Link to
   - Respond with a booking or an empty response. Current response (bookedOffer) is incomplete.
 
    --> use optional additionalPassengers ( PassengerSpecifcation) and provide only the new passengers. existing passengers are already known and don't need to be send. Remove/deprecate passengers list. in 3.1 and as patch in 3.0
+   --> the response should return a list of the new bookedOfferIds only. Create a new return message in 3.1 and as patch in 3.0.
+   --> TODO prepare patch Clemens until Thursday, Ralf to review it.
 
 
 
