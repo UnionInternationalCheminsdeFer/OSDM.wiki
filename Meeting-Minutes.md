@@ -10,6 +10,10 @@ Link to
 
    -- a booking returned must always be returned complete including current refund or exchange offers.
 
+- Handling on bicycle / prams / luggage ...
+- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange)
+- when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)?
+- TODO: sequence diagram to document adding a reservation and selecting a place
 
 - Turnit: Add name and owner to the fee object. Alternatively refer to a product.
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
@@ -28,10 +32,7 @@ Link to
 --> Solution: optional refundBookingBreakdown and exchangeRefundOfferBreakdown as optional elements including fee, refund amount and an array of BookingPartReferences in 3.1 and as patch in 3.0.  
 
 
-- Handling on bicycle / prams / luggage ...
-- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange)
-- when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)?
-- TODO: sequence diagram to document adding a reservation and selecting a place
+
 - Turnit: POST
 [/bookings/{bookingId}/booked-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2#/BookedOffers/postBookingBookedOffers) 
   - Replace Passenger with PassengerSpecification in request (Same as in POST /offers). 
