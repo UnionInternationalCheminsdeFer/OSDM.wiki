@@ -20,7 +20,9 @@ Link to
 
   --> change productCode to productRef including an id
 
-- OEBB: errorcode 422 is missing --> semantic problems in interpreting a request.
+- OEBB: http errorcode 422 is missing (semantic problems in interpreting a request).
+
+    The recommended Zalando http error codes https://opensource.zalando.com/restful-api-guidelines/. They suggest using the 400 also for valid input failing due to business logic. I guess it's based on the updated HTTP semantics in https://www.rfc-editor.org/rfc/rfc7231
 
 ## 2023-09-08 Meeting
 
