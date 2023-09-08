@@ -6,6 +6,9 @@ Link to
 - Samtrafiken: Introducing refundOfferParts and exchangeOfferParts to make it possible to break down refundableAmount and exchangePrice to the customer
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/f5cc999c-a02e-45c1-b7fc-b0739c177cca)
 
+--> Solution: optional refundBookingBreakdown and exchangeRefundOfferBreakdown as optional elements including fee, refund amount and an array of BookingPartReferences in 3.1 and as patch in 3.0.  
+
+
 - Handling on bicycle / prams / luggage ...
 - release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange)
 - when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)?
