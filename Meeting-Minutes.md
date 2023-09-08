@@ -6,6 +6,8 @@ Link to
 - Samtrafiken: Introducing refundOfferParts and exchangeOfferParts to make it possible to break down refundableAmount and exchangePrice to the customer
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/f5cc999c-a02e-45c1-b7fc-b0739c177cca)
 
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/004333c7-7dfd-4fae-97b0-7785a4a569dc)
+
 --> Solution: optional refundBookingBreakdown and exchangeRefundOfferBreakdown as optional elements including fee, refund amount and an array of BookingPartReferences in 3.1 and as patch in 3.0.  
 
 
