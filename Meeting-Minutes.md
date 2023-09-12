@@ -17,7 +17,12 @@ Link to
 
 - release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange)
 - when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)?
+
 - TODO: sequence diagram to document adding a reservation and selecting a place
+
+![seq-graphical-reservation](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/6b24cd64-d9d7-4c43-9bdc-f5e0f823e4a3)
+![seq-graphical-reservation-after-booking](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/68e5e774-bf95-4995-bfce-49ce58865b4b)
+
 
 - Turnit: Add name and owner to the fee object. Alternatively refer to a product.
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
