@@ -1,4 +1,19 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-09-12 Meeting
+
+* Postman scenario coding : Josef finalise its coding, and has now a separet "non OSDM" collection to request the Bileto token. This collection could be different for another environment (like Sqills sand box). This "Non OSDM" TOken collection must be run prior starting the OSDM collection.
+
+Discussion on how to mange the input variables required to  run the collection. For offer request using as input a trip description, the nummber pof legs, stops can be different from on provider to another. To ease the config set up Josef will have an external CSV file with generic variables defined that can be extended for example depending on the number of legs, etc... His objective is to deliver it next week.
+
+* Next steps : Setup of the "OSDM standard" environment is not urgent, ^Subject to be tacklle when the fistscenario will be finalised.
+Once Josef will have deliver its final version of the scenario (using the trip as search criteria), the team will focuss on this one to enrich it with validation tests. Teh goal is to finalise this first scenario with all necessary validations tests before starting duplicating it for another type of Offer request scenario (based of O&D search) or based a a trip id.
+
+## 2023-09-05 Meeting
+
+* Postman scenario coding : Josef continue to improve his code. For the dev environnent, the proposal is to have it on Josef private environnent for the moment (Josef can give access to anyboduy willing to contribute)until we have a stabilised version which will be then loaded on the "OSDM stanadr OTST github" environnent that we need to define.
+
+For the static javascript files, for the moment Josef use Digital Ocean and its automation to publish those JS files continuously upon each commit. We will have to define later one how to store them in an OSDM "standard" environement.
+
 ## 2023-08-29 Meeting
 
 * Postman scenario coding : Josef from Bileto with the support of Martion from Turnit implemented the Postman scenario using Javascript libraries based on Sayantan from Amadeus recommendations. They have running scenarios, but need more time to finalised. They expect to deliver a final version mid september. Hosting the library in github is not the most performant solution. They recommend to have a dedicated library hosting solution. 
