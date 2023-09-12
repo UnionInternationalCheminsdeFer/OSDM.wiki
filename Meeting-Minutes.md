@@ -15,8 +15,7 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
-- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange)
-- when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)?
+- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
 
 - TODO: sequence diagram to document adding a reservation and selecting a place
 
