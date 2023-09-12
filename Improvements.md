@@ -18,6 +18,7 @@
 ### Enablers
 
 - [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
+- [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types)
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
