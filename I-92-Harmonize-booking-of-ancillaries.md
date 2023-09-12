@@ -64,7 +64,7 @@ MIDDLE
 
 #### Approach via Product Type
 
-- todo
+- Product type does not exist in the OSDM; proposed by I-93.
 
 #### Approach of the Airline World
 
