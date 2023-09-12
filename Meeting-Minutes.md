@@ -25,7 +25,8 @@ Link to
   --> change productCode to productRef including an id
 
 - Turnit: Add an indicator in the product what type of travel-account is used for the product.
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121)
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121) At later stage should be changed to Product.type https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types
+
 
 - OEBB: http errorcode 422 is missing (semantic problems in interpreting a request).
 
