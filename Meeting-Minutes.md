@@ -24,6 +24,9 @@ Link to
 
   --> change productCode to productRef including an id
 
+- Turnit: Add an indicator in the product what type of travel-account is used for the product.
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121)
+
 - OEBB: http errorcode 422 is missing (semantic problems in interpreting a request).
 
     The recommended Zalando http error codes https://opensource.zalando.com/restful-api-guidelines/. They suggest using the 400 also for valid input failing due to business logic. I guess it's based on the updated HTTP semantics in https://www.rfc-editor.org/rfc/rfc7231
