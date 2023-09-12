@@ -3,7 +3,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 
 * Postman scenario coding : Josef finalise its coding, and has now a separet "non OSDM" collection to request the Bileto token. This collection could be different for another environment (like Sqills sand box). This "Non OSDM" TOken collection must be run prior starting the OSDM collection.
 
-Discussion on how to mange the input variables required to  run the collection. For offer request using as input a trip description, the nummber pof legs, stops can be different from on provider to another. To ease the config set up Josef will have an external CSV file with generic variables defined that can be extended for example depending on the number of legs, etc... His objective is to deliver it next week.
+* Scenario input variables setting :Discussion on how to mange the input variables required to  run the collection. For offer request using as input a trip description, the nummber pof legs, stops can be different from on provider to another. To ease the config set up Josef will have an external CSV file with generic variables defined that can be extended for example depending on the number of legs, etc... His objective is to deliver it next week.
 
 * Next steps : Setup of the "OSDM standard" environment is not urgent, ^Subject to be tacklle when the fistscenario will be finalised.
 Once Josef will have deliver its final version of the scenario (using the trip as search criteria), the team will focuss on this one to enrich it with validation tests. Teh goal is to finalise this first scenario with all necessary validations tests before starting duplicating it for another type of Offer request scenario (based of O&D search) or based a a trip id.
