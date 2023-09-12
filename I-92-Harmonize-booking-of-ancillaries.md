@@ -64,7 +64,7 @@ MIDDLE
 
 #### Approach via Product Type
 
-- Product type does not exist in the OSDM; proposed by I-93.
+- Product type does not exist in the OSDM; proposed by [I-93: Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types).
 
 #### Approach of the Airline World
 
