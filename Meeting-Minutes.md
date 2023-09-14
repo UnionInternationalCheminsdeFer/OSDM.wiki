@@ -3,6 +3,8 @@ Link to
 
 ## 2023-09-15 Meeting
 
+ - Clarification on booking/booking part references https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/341
+
  - Direction in Trip should be optional or even removed and without default:
 
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
