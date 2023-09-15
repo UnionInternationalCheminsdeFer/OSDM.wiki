@@ -23,6 +23,23 @@ Link to
 ## 2023-09-22 Meeting
 
 
+- Turnit: Add an indicator in the product what type of travel-account is used for the product.
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121) At later stage should be changed to Product.type when the enum items are agreed in the technical group - the improvements intents to gather proposals from different vendors and then provide a draft of the enum for OSDM. https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types
+
+
+Code list for product type:
+
+          TRAVEL_ACCOUNT  - travel account (not an admission using a travel account)
+          TRAVEL_PASS
+          CARD
+          POINT_TO_POINT
+          MULTI_TRIP
+          MERCHANDISE_ITEM
+          SERVICE_ITEM
+          ....         
+
+  - TODO prepare a proposal (branch) for next week (Joseph, Linus)
+
 ## 2023-09-15 Meeting
 
  - Clarification on booking/booking part references https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/341
@@ -51,14 +68,15 @@ Link to
 ![seq-graphical-reservation](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/6b24cd64-d9d7-4c43-9bdc-f5e0f823e4a3)
 ![seq-graphical-reservation-after-booking](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/68e5e774-bf95-4995-bfce-49ce58865b4b)
 
+ - TODO review (Ralf)
 
 - Turnit: Add name and owner to the fee object. Alternatively refer to a product.
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
 
-  --> change productCode to productRef including an id
-
-- Turnit: Add an indicator in the product what type of travel-account is used for the product.
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121) At later stage should be changed to Product.type when the enum items are agreed in the technical group - the improvements intents to gather proposals from different vendors and then provide a draft of the enum for OSDM. https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types
+  - change productCode to productRef including an id
+  - TODO (Joseph review by Ralf) Create a patch (3.0 and 3.1) to change the Fee object:
+       - deprecated productCode
+       - add optional productRef as sring with comment: includes productId           
 
 
 - OEBB: http errorcode 422 is missing (semantic problems in interpreting a request).
@@ -66,12 +84,20 @@ Link to
     The recommended Zalando http error codes https://opensource.zalando.com/restful-api-guidelines/. They suggest using the 400 also for valid input failing due to business logic. I guess it's based on the updated HTTP semantics in https://www.rfc-editor.org/rfc/rfc7231
 
 - DB: when can "validUntil" be empty, and should it become mandatory?
+ 
+  travel account might have no end date
 
 - DB: we see that the sandbox environment uses the same product id for admissionOfferParts and reservationOfferParts, is this a valid case? Shouldn't there be different products for different types of offerParts?
 
+  this is the case for classic IRTs
+
 - DB: Enum values like "YES" and "NO" confuse some code generators. They create a binary element, even if there are three options (e.g. ExchangeableType has the options YES, NO, WITH_CONDITIONS). The solution is to have the values quoted, i.e. "YES", "NO", "WITH_CONDITIONS".
 
+  to be discussed with Andreas for the generator
+
 - DB: can trip based offers lack trip references completely? In our opinion this should not be allowed, i.e. if the OfferCollectionResponse contains the trips element, for each offer there must be either a tripCoverage element at the offer level, or within each offerPart.
+
+  TODO: add a comment that for offers requested for a trip the trip coverage must be provided.
 
 ## 2023-09-08 Meeting
 
