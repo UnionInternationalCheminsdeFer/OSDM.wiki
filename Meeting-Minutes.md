@@ -7,6 +7,25 @@ Link to
 
  - Clarification on booking/booking part references https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/341
 
+     in Booking:
+        -  externalRef:  reference provided by the requestor and returned in booking  
+        -  bookingRef: reference of a booking which is used by human usable given by the provider of the booking.
+        -  id: unique id of a booking
+
+     in BookingPart:
+        -  bookingPartRef: reference of a booking part which is used by human usable given by the provider of the booking part.
+        -  id: unique id of a booking part
+
+        deprecate:
+        distributorBookingRef |reference to the booking in the downstream distributor system
+        retailerBookingRef | reference to the booking in the downstream distributor system
+
+     TODO: 
+        - create a table with all ids used including a coherent description.
+        - Create a PATCH with the changes described abouve.
+
+
+
  - Direction in Trip should be optional or even removed and without default:
 
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
