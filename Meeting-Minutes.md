@@ -5,6 +5,21 @@ Link to
 
  -   create a table with all ids used including a coherent description. - to be discussed in October
 
+
+ - Direction in Trip should be optional or even removed and without default:
+
+![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
+
+ - TODO adding rules on usage
+
+   -- a booking returned must always be returned complete including current refund or exchange offers.
+
+- Handling on bicycle / prams / luggage ...
+
+> * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
+
+- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
+
 ## 2023-09-22 Meeting
 
 
@@ -30,19 +45,6 @@ Link to
         create a table with all ids used including a coherent description. - to be discussed in October
 
 
- - Direction in Trip should be optional or even removed and without default:
-
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
-
- - TODO adding rules on usage
-
-   -- a booking returned must always be returned complete including current refund or exchange offers.
-
-- Handling on bicycle / prams / luggage ...
-
-> * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
-
-- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
 
 - TODO: sequence diagram to document adding a reservation and selecting a place
 
