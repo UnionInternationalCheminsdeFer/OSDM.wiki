@@ -1,4 +1,11 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-09-19 Meeting
+
+* Scenario input variables setting : Josef upadted the OSDM collection to use a CSV input file pour setting the variable. He could not use the "legacy" POSTMAN way of integrate it, but got a way to do it. He could not finalise to do a demo during the meeting but should achieve it in next hours / day.
+As soons as finalised Josef will share it with Tim who will integrate it in Sqills validation tool to plan a demo as soon as possible.
+
+* OSDM starter collection : Josef created a dedicated collection in which he manage the authorisation (out side OSDM scope but required) and the OSDM collection setup up (like loading the necessary libraries). DIsucssion on the best way to structure the "starter" collection is not a structuring prioirity and is postponed
+
 ## 2023-09-12 Meeting
 
 * Postman scenario coding : Josef finalise its coding, and has now a separet "non OSDM" collection to request the Bileto token. This collection could be different for another environment (like Sqills sand box). This "Non OSDM" TOken collection must be run prior starting the OSDM collection.
