@@ -38,7 +38,35 @@ Code list for product type:
           SERVICE_ITEM
           ....         
 
-  - TODO prepare a proposal (branch) for next week (Joseph, Linus)
+  - TODO prepare a proposal (branch) for next week (Joseph, Linus) (Done)
+
+Proposal has been created for 3.0.x, just for the immediate needs of Sweden.
+  - Cleanup of references in Booking and Booking Parts, according to last weeks minutes: 
+    
+         - bookingRef added, externalRef correctly described
+         - deprecate retailerBookingRef and distributorBookingRef from BookingPart
+         - add bookingPartRef to BookingPart
+  - changes to BoookingPart to be reverted - this is just a patch version
+  - in Fee, add productRef and deprecate productCode
+  - in BookingParts, add "refundAmount" as new optional attribute
+  - in CoachLayoutPlace, add "icon" attribute, which refers to the icon code in the Catalog of Code Lists (Graphical Item)
+  - in Compartment, add "number" attribute
+  - add breakdown on refund offers and exchange offers
+        - refund/exhangeFee, refundAmout/exchangePrice, bookingParts 
+  - Revert changes to Structure Name (AddBookedOfferRequest --> BookedOfferRequest)
+  - Revert changes in the structure: passengerRefs goes back to passengers
+  - Rename new attribute additionalPassengers to additionaPassengerSpecifications
+  - Instead of the new AddBookedOfferResponse, the BookedOfferRespose will be extended by the optional list of bookedOfferIds
+  - new attribute "productType" in product (enum) with the two values "ADMISSION_PASS" and "ADMISSION_MULTI_RIDE" - change this to extensible enum.
+
+TODO Josef: clean up according to this list, review by Ralf and Tim, then release 3.0.x
+
+We will back port these changes to 3.1.0, but need to discuss with Clemens and Andreas on how to do this with the least work (e.g. go through UML generation for 3.1.0 - tbd)
+
+
+Notes for further discussion: 
+* need to discuss availability status on Coaches and Compartments - discussion for another day.
+* do we really need GET /bookings/{bookingId}/booked-offers/{booked-offer-id}
 
 ## 2023-09-15 Meeting
 
