@@ -1,4 +1,12 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-09-26 Meeting
+
+* Demo environement : Sqill is migrating its demo environment to use its last aoolication version. The end poinbt  to be used is changing. Tim will send communication to all Demo environement users. BILETO is finalising its Biletto demo environment delivery. As soon as ready, they will communicate.
+
+* First OTST scenario delivery : Josef delivered to Tim the first "workable" version of the scenario. Tim and Josef plan a commun test session next Monday. Status will be done next week.
+
+* OSDM Validation Tool : Tim is planning to do a demo potentially next week.
+
 ## 2023-09-19 Meeting
 
 * Scenario input variables setting : Josef upadted the OSDM collection to use a CSV input file pour setting the variable. He could not use the "legacy" POSTMAN way of integrate it, but got a way to do it. He could not finalise to do a demo during the meeting but should achieve it in next hours / day.
