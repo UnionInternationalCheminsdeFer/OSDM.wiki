@@ -22,6 +22,11 @@ Link to
 
 - SJ: Addition of a DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/admissions/{admissionId} to be able to remove individual passengers for a npn-confirmed booking
 
+
+## 2023-09-29 Meeting
+
+- Samtrafiken: Rename BookingRef in Booking to BookingCode in 3.0.3 to avoid confusion with BookingRef in Fulfillment
+
 ## 2023-09-22 Meeting
 
 
