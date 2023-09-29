@@ -3,6 +3,13 @@ Link to
 
 ## Upcoming
 
+- Second last name in passengerDetails
+> Proposal:
+> - Adding an optional second last name to have multiple last names in separate fields
+>  
+> * Most systems will send the names in one field (concatenated) - Is this a problem for systes using two fields?
+> * Some systems will send two last names - would it be ok to print only one?
+
  -   create a table with all ids used including a coherent description. - to be discussed in October
 
 
@@ -20,16 +27,36 @@ Link to
 
 - release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
 
-- SJ: Addition of a DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/admissions/{admissionId} to be able to remove individual passengers for a npn-confirmed booking
-
-
 ## 2023-09-29 Meeting
 
+- SJ: Addition of a DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/admissions/{admissionId} to be able to remove individual passengers for a npn-confirmed booking
+
+> remove an admission before the booking confirmation. It is up to the provider to change or remove dependent bookedOfferParts. A repricing might occure. This function is optional. Similat as for reservations and ancillaries. TODO in 3.1 and in 3.0.3 (Change: Clemens)
+
+
 - Samtrafiken: Rename BookingRef in Booking to BookingCode in 3.0.3 to avoid confusion with BookingRef in Fulfillment
+
+> (TODO change by Josef) 
+Booking:
+> * rename bookingRef to bookingCode in Booking and bookingPartRef in AbstractBookingPart to bookingPartCode 
+BookingSearch:  
+> * add bookingCode , bookingPartCode
+> * deprecate distributorBookingRef, retailerBookingRef
+> * add externalRef  The unique booking reference in the distributor/retailer system. Usually refers to an order number or PNR.
+
 - Turnit: How to enter a new home address to a prurchaser? Currently a known addressId with URN is needed.
+> Temporary solution is to provide some id. (address is definedcompliant with OJP and unfortunately three an id is mandatory. We allow any kind of id).
+
 - Turnit: How to update a purchaser
 1. Always send in all information and replace with that. A PUT approach
 2. Only update given elements. How in that case can a companyDetail be removed? Alignments is needed.
+> Only update the given elements 
+TODO: 
+* make Address nullable to be able to delete the address
+* make CompanyDetails nullable
+* make PersonDetails nullable
+
+
 
 ## 2023-09-22 Meeting
 
