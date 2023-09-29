@@ -26,6 +26,10 @@ Link to
 ## 2023-09-29 Meeting
 
 - Samtrafiken: Rename BookingRef in Booking to BookingCode in 3.0.3 to avoid confusion with BookingRef in Fulfillment
+- Turnit: How to enter a new home address to a prurchaser? Currently a known addressId with URN is needed.
+- Turnit: How to update a purchaser
+1. Always send in all information and replace with that
+2. Only update given elements. How in that case, can a companyDetail be removed?
 
 ## 2023-09-22 Meeting
 
