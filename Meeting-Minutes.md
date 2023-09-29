@@ -51,11 +51,13 @@ BookingSearch:
 1. Always send in all information and replace with that. A PUT approach
 2. Only update given elements. How in that case can a companyDetail be removed? Alignments is needed.
 > Only update the given elements 
-TODO: 
+TODO:   (Change Joseph in 3.0.3 and 3.1) 
 * make Address nullable to be able to delete the address
 * make CompanyDetails nullable
 * make PersonDetails nullable
 
+- TaxId for persons  - Billing in Poland requires the printing of the personal taxId of a Purchaser
+TODO: add taxId as optional element in the PassengerDetails  (Change Joseph in 3.1) 
 
 
 ## 2023-09-22 Meeting
