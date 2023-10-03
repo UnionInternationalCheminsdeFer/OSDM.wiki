@@ -29,6 +29,9 @@ Link to
 
 ## 2023-10-06
 
+
+- review of code list for product type
+
 - benerail/Sqills: requestedSection element needs some rework:
 > * are legIds relevant here ? the tripspecifications do not provide any id for the legs so not possible to refer them using ids. Might be usable in conjunction with providing a tripId but not sure anyone wants this  => remove ? 
 > * if multiple trips or tripspecifications are provided, no link can be indicated between the trip/tripspecification and the related requested section => we believe requestedSection should be either a subelement of tripspecifications or contain a reference to the tripspecification (externalref ?). Ifproviding tripIds remain, then the reference should aloso be possible on tripId 
