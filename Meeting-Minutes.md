@@ -27,6 +27,8 @@ Link to
 
 - release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
 
+> This is a no longer valid. OpenAPI Generator 7.0.1 fixed the issue.
+
 ## 2023-10-06
 
 
