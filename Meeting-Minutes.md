@@ -33,17 +33,38 @@ Link to
 > * are legIds relevant here ? the tripspecifications do not provide any id for the legs so not possible to refer them using ids. Might be usable in conjunction with providing a tripId but not sure anyone wants this  => remove ? 
 > * if multiple trips or tripspecifications are provided, no link can be indicated between the trip/tripspecification and the related requested section => we believe requestedSection should be either a subelement of tripspecifications or contain a reference to the tripspecification (externalref ?). Ifproviding tripIds remain, then the reference should aloso be possible on tripId 
 
+> TODO add optional in Section externalTripRef referencing the externalRef of the Trip Object in 3.0.3 and 3.1
+
 - publish Releases 3.0.3 and 3.1
 
 - benerail: carrier as optional info ? 
 > we atm provide operating carriers as offers attributes,not schedule attributes. Is there a reason for making this a mandatory element on schedule-only endpoints(trips and tripCollections)
 
+> benerail will check to solve this internally
+
 - Second last name in passengerDetails
 > Proposal:
 > - Adding an optional second last name to have multiple last names in separate fields
 >  
-> * Most systems will send the names in one field (concatenated) - Is this a problem for systes using two fields?
+> * Most systems will send the names in one field (concatenated) - Is this a problem for systems using two fields?
 > * Some systems will send two last names - would it be ok to print only one?
+
+> Option 1: one optional second last name
+          - a retailer is allowed to ignore the second optional name and not provide the name separately
+          - a distributor is allowed to ignore the second optional name and use only the first last name
+
+          alternative logic:
+          use lastName to hold all last names and an optional element to hold the second last name separately
+          
+> TODO: discussion on use cases in 2 weeks          
+  
+
+
+          
+
+
+
+
 
 ## 2023-09-29 Meeting
 
