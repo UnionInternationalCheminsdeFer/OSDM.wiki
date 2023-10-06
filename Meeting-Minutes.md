@@ -20,12 +20,12 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
-- release 3.1 (offline 3.1 ready in production, will be ued for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
-
-> This is a no longer valid. OpenAPI Generator 7.0.1 fixed the issue.
 
 ## 2023-10-06
 
+- release 3.1 (offline 3.1 ready in production, will be used for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
+
+> This is a no longer valid. OpenAPI Generator 7.0.1 fixed the issue.
 
 - review of code list for product type
 
@@ -56,6 +56,11 @@ Link to
           alternative logic:
           use lastName to hold all last names and an optional element to hold the second last name separately
           
+> Option 2: lastName hold all last names as today and is mandatory
+          -  optional element firstLastName holds the first last name and can be ignored
+          -  optional element secondLastName holds the second last name and can be ignored
+
+
 > TODO: discussion on use cases in 2 weeks          
   
 
