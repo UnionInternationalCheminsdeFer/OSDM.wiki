@@ -50,26 +50,15 @@ Link to
 > * Some systems will send two last names - would it be ok to print only one?
 
 > Option 1: one optional second last name
-          - a retailer is allowed to ignore the second optional name and not provide the name separately
-          - a distributor is allowed to ignore the second optional name and use only the first last name
-
-          alternative logic:
-          use lastName to hold all last names and an optional element to hold the second last name separately
+> *  a retailer is allowed to ignore the second optional name and not provide the name separately
+> *  a distributor is allowed to ignore the second optional name and use only the first last name
           
 > Option 2: lastName hold all last names as today and is mandatory
-          -  optional element firstLastName holds the first last name and can be ignored
-          -  optional element secondLastName holds the second last name and can be ignored
-
+> * optional element firstLastName holds the first last name and can be ignored
+> * optional element secondLastName holds the second last name and can be ignored
 
 > TODO: discussion on use cases in 2 weeks          
-  
-
-
-          
-
-
-
-
+         
 
 ## 2023-09-29 Meeting
 
