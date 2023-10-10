@@ -1,4 +1,15 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-10-10 Meeting
+
+* Demo environement : Sqills sandbox migration finalised, new credential, new end points. Communication was sent too users.  Bileto delivered its sandbox. Can request access on osdm.cz for the moment. Josef will provide credentials this week.
+
+* First OTST scenario delivery : Tim run the first scenarion on Sqills Sandbox. Failiong on seat reservation request as supporting the selection with preference while Bileto support by seat number request. As a result to test both business logique, better to have a dedicated scenario per business function.
+Also Sqills identified that OSDM "collection" parameters were set in the Authentication" collection (not part of OSDM). Tim will propose changes to well split those 2 collections.
+Tim and Josef will work to fine tune the scenario in the next 2 weeks.
+
+* OSDM Validation Tool : Tim did a demo of the validation tool. It shown how to configre, run the scenario and what could be reported. Work in progress.
+
+* Next meeting : Due to member availability, next meeting is on the 24th of October
 ## 2023-09-26 Meeting
 
 * Demo environement : Sqill is migrating its demo environment to use its last aoolication version. The end poinbt  to be used is changing. Tim will send communication to all Demo environement users. BILETO is finalising its Biletto demo environment delivery. As soon as ready, they will communicate.
