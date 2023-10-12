@@ -27,4 +27,6 @@ The following increments are planned:
 - `PI-5` (26.06.2022): merged in V.2.0
 - `PI-6` (28.10.2022): delivered in V.2.0
 - `PI-7` (09.02.2023): delivered in V.3.0
-- `PI-8` (07.06.2023): scoped, specification work on going, see [improvements](improvements)
+- `PI-8` (07.06.2023): --
+- `PI-9` (12.10.2023): delivered in V3.0.1 and 3.1 [improvements](improvements)
+- `PI-10` (08.02.2024): scoped, specification work on going, see [improvements](improvements)
