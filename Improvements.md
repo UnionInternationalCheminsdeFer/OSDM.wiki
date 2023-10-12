@@ -1,6 +1,6 @@
 # Work in progress
 
-## Scope of PI-10 (February 2023)
+## Scope of PI-10 (February 2024)
 
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project) - for account based ticketing, enable
