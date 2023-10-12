@@ -30,7 +30,7 @@ Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 
 ## Scope of PI-9 (October 2023)
 
-- [I-74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer] (designed)
+- [I-74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer] (modeled)
 
 > * Deleting an admission in pre-booked offers
 > * Showing a breakdown of refund or exchange fees
@@ -40,7 +40,7 @@ Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 
 
 
-- [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types) (designed)
+- [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types) (modeled)
 
 ### Enablers
 
