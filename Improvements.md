@@ -1,6 +1,6 @@
 # Work in progress
 
-## Scope of PI-9 (October 2023) - Proposed
+## Scope of PI-10 (February 2023)
 
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
   (UIC Door2Door Project) - for account based ticketing, enable
@@ -10,15 +10,15 @@
   (Bileto, DB)
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
-- [I 74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer)
-  **Ask Linus about state**
+
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert**
+
 - [I-94 Add capability to handle split seat reservations on a leg](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9094-Capability-to-handle-split-seat-reservations-on-a-leg) **Linus, Turnit**
+
 ### Enablers
 
 - [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
-- [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types)
 - [I-666 Wishlist of breaking changes](I-666-Wishlist-of-breaking-changes)
 - [I-36 Update specification to OpenAPI 3.1](I-36-Update-specification-to-OpenAPI-3.1)
   (SBB)
@@ -26,6 +26,26 @@
 Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 
 ---
+
+
+## Scope of PI-9 (October 2023)
+
+- [I-74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer] (designed)
+
+> * Deleting an admission in pre-booked offers
+> * Showing a breakdown of refund or exchange fees
+> * Adding a new passenger to an existing booking
+> * Consolidating the options for additional booking-Refs
+> * Consolidated the use of passenger data
+
+
+
+- [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types) (designed)
+
+### Enablers
+
+
+
 
 ## Backlog
 
