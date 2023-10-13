@@ -35,6 +35,10 @@ Josef demonstrates GitHub features.
 
 - Agreed to convert the issues/improvements from the pure wiki pages to GitHub issues
 
+Nicolas asks what to use when a mobile app just needs the barcode from the fulfillment. Use type=ETICKET and mediaType=RETAILER_APP.
+
+"Ticketless" is supported. Some operators still send SMS (text) messages with ticket information.
+
 
 ## 2023-10-12
 
