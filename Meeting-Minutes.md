@@ -29,6 +29,8 @@ Discuss some issues with OSDM version 3.1
 
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - nobody really understands how this works, so remove it from 3.1 (for now)
 
+Everyone should do a review of 3.1 as it stands now.
+
 ## 2023-10-12
 
 - PR #353 contains all missing changes in 3.0.3 to be included in 3.1.0. Additionally, it provides fix to support data patch of Purchaser seeking by Nicolas and PersonDetail.taxId seeking by Josef for Polish market.
