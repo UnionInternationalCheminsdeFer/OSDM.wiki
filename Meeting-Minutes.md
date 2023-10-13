@@ -19,6 +19,15 @@ Link to
 - Handling on bicycle / prams / luggage ...
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
+## 2023-10-13
+
+Discuss some issues with OSDM version 3.1
+
+- Split Booking - this needs the ID of the booking to be split and should be aligned to endpoint structure (POST /bookings-split becomes POST /bookings/{bookingId}/split)
+
+- Passenger/PassengerSpecification - contact detail is here twice (both at the top level of Passenger/PassengerSpecification and within PersonDetail. Remove "contact" from the Passenger object and from the PassengerSpecification object (as they were new in 3.1 - no need to deprecate)
+
+- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - nobody really understands how this works, so remove it from 3.1 (for now)
 
 ## 2023-10-12
 
