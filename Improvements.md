@@ -13,8 +13,8 @@
 
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert**
+- [I‐94 Capability to handle split seat reservations on a leg](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356)
 
-- [I-94 Add capability to handle split seat reservations on a leg](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9094-Capability-to-handle-split-seat-reservations-on-a-leg) **Linus, Turnit**
 
 ### Enablers
 
