@@ -22,7 +22,7 @@ Link to
 
 ## 2023-10-20
 
-
+- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2
 
 
 ## 2023-10-13
