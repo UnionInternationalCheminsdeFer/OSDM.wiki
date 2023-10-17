@@ -5,7 +5,7 @@ Link to
 
 
 
- -   create a table with all ids used including a coherent description. - to be discussed in October
+ - create a table with all ids used including a coherent description. - to be discussed in October
 
 
  - Direction in Trip should be optional or even removed and without default:
@@ -19,6 +19,12 @@ Link to
 - Handling on bicycle / prams / luggage ...
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
+
+## 2023-10-20
+
+
+
+
 ## 2023-10-13
 
 Discuss some issues with OSDM version 3.1
