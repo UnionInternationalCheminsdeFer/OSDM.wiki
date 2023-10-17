@@ -24,6 +24,22 @@ Link to
 
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2
 
+- Second last name in passengerDetails
+> Proposal:
+> - Adding an optional second last name to have multiple last names in separate fields
+>  
+> * Most systems will send the names in one field (concatenated) - Is this a problem for systems using two fields?
+> * Some systems will send two last names - would it be ok to print only one?
+
+> Option 1: one optional second last name
+> *  a retailer is allowed to ignore the second optional name and not provide the name separately
+> *  a distributor is allowed to ignore the second optional name and use only the first last name
+          
+> Option 2: lastName hold all last names as today and is mandatory
+> * optional element firstLastName holds the first last name and can be ignored
+> * optional element secondLastName holds the second last name and can be ignored
+
+> TODO: discussion on use cases in 2 weeks        
 
 ## 2023-10-13
 
