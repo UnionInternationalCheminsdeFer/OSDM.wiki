@@ -22,7 +22,7 @@ Link to
 
 ## 2023-10-20
 
-- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2
+- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354
 
 - Second last name in passengerDetails  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357#issue-1946879952
 
