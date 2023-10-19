@@ -26,7 +26,7 @@ Link to
 
 - Second last name in passengerDetails  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357#issue-1946879952
 
-- Indicator for overriden aftersales conditions (during disruption for instance) [SJ/Sqills] - not critical for go-live
+- Indicator for overriden aftersales conditions https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not critical for SWE go-live
 
 ## 2023-10-13
 
