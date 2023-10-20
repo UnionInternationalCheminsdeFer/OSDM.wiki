@@ -28,6 +28,9 @@ Link to
 
 - Indicator for overriden aftersales conditions https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not critical for SWE go-live
 
+- Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
+
+
 ## 2023-10-13
 
 Discuss some issues with OSDM version 3.1
