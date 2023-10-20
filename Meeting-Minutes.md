@@ -25,7 +25,7 @@ Link to
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new proposal for next week
 
 - Second last name in passengerDetails  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357#issue-1946879952
-  RENFE to check Option 3 (optional itemized version of lastName)
+  RENFE to check Option 3 (optional itemized version of lastName which matches the full name(s) in the identity documents)
 
 - Indicator for overriden aftersales conditions https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not critical for SWE go-live
 
