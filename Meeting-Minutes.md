@@ -28,8 +28,10 @@ Link to
   RENFE to check Option 3 (optional itemized version of lastName which matches the full name(s) in the identity documents)
 
 - Indicator for overriden aftersales conditions https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not critical for SWE go-live
+  Discussion to be continued with second option
 
 - Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
+
 
 
 ## 2023-10-13
