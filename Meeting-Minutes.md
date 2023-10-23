@@ -20,6 +20,8 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
+- confirmableUntil (on AbstractBookingPart) should not be mandatory in schema as it is irrelevant after confirmation.
+
 ## 2023-10-20
 
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new proposal for next week
