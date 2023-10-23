@@ -21,6 +21,7 @@ Link to
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
 - confirmableUntil (on AbstractBookingPart) should not be mandatory in schema as it is irrelevant after confirmation.
+<img width="311" alt="image" src="https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/48951735/d5fd2b60-6449-4c25-be82-86bda77ed913">
 
 ## 2023-10-20
 
