@@ -23,6 +23,8 @@ Link to
 - confirmableUntil (on AbstractBookingPart) should not be mandatory in schema as it is irrelevant after confirmation.
 <img width="311" alt="image" src="https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/48951735/d5fd2b60-6449-4c25-be82-86bda77ed913">
 
+- Follow-up, remodelling of Aftersales override indicator
+
 ## 2023-10-20
 
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new proposal for next week
