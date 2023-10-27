@@ -29,8 +29,6 @@ Link to
 
 - Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
 
-
-
 See discussion in the issue.
 
 Should have multiple reservations with different covered sections, and tie them together in the provider system so they cannot be refunded separately. Price to be put on one (e.g. the first) of the reservations.
@@ -50,6 +48,10 @@ lastname1, lastname2: numbered field names are confusing - the API should be mor
 Option 3 (with additional condition: maxitems = 2) would be technically better.
 
 No decision possible today.
+
+- Overridden aftersales conditions: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362
+
+This would be a breaking change, but the feature is not urgently needed. We will retain this until version 4, but provide a nonbreaking (but more cluttered) change in case the feature is needed before we're ready for the next major version.
 
 ## 2023-10-20
 
