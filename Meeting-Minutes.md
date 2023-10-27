@@ -20,11 +20,6 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
-- confirmableUntil (on AbstractBookingPart) should not be mandatory in schema as it is irrelevant after confirmation.
-<img width="311" alt="image" src="https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/48951735/d5fd2b60-6449-4c25-be82-86bda77ed913">
-
-- Follow-up, remodelling of Aftersales override indicator
-
 ## 2023-10-27
 
 - Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
@@ -52,6 +47,16 @@ No decision possible today.
 - Overridden aftersales conditions: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362
 
 This would be a breaking change, but the feature is not urgently needed. We will retain this until version 4, but provide a nonbreaking (but more cluttered) change in case the feature is needed before we're ready for the next major version.
+
+- Inconsistent attribute name: the warnings attribute is called warning (singluar) in the reponses to POST trips-collection an GET trips-collection/{trips-collection-id}. Klaus will raise an issue to correct this, but this will be breaking and needs to be postponed to version 4.
+
+- Question about provisional/confirmed price in the booking. Can the price change when the booking is confirmed?
+
+Provisional booking is created, provisional prices is 100€, the booking is confirmed without any changes --> assumption would be that the confirmed price is then always 100€, and cannot change due to the confirmation process.
+
+- Question about "confirmableUntil" - this is not relevant in a confirmed booking. So semantically this should be made optional.
+
+Stina will raise an issue.
 
 ## 2023-10-20
 
