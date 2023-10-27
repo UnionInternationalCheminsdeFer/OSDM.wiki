@@ -27,7 +27,13 @@ Link to
 
 ## 2023-10-27
 
+- Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
 
+See discussion in the issue.
+
+Should have multiple reservations with different covered sections, and tie them together in the provider system so they cannot be refunded separately. Price to be put on one (e.g. the first) of the reservations.
+
+Linus will check whether this will fill the need.
 
 ## 2023-10-20
 
