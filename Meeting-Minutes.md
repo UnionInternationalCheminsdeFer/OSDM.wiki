@@ -25,6 +25,10 @@ Link to
 
 - Follow-up, remodelling of Aftersales override indicator
 
+## 2023-10-27
+
+
+
 ## 2023-10-20
 
 - Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new proposal for next week
@@ -36,7 +40,6 @@ Link to
   Discussion to be continued with second option
 
 - Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
-
 
 
 ## 2023-10-13
