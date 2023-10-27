@@ -29,11 +29,27 @@ Link to
 
 - Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
 
+
+
 See discussion in the issue.
 
 Should have multiple reservations with different covered sections, and tie them together in the provider system so they cannot be refunded separately. Price to be put on one (e.g. the first) of the reservations.
 
 Linus will check whether this will fill the need.
+
+- Partial refund: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354
+
+Discussion was to add the new attributes (bookingPartIds, passengerIds) to the message in the origional refund offers endpoint, so we don't need a new endpoint.
+
+- Second last name: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357
+
+RENFE prefers Option 2 (Mandatory last name field with all words in the last names), and optional fields for two individual last names.
+
+lastname1, lastname2: numbered field names are confusing - the API should be more self explanatory.
+
+Option 3 (with additional condition: maxitems = 2) would be technically better.
+
+No decision possible today.
 
 ## 2023-10-20
 
