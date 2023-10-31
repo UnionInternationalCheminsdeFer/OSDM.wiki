@@ -1,4 +1,18 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-10-31 Meeting
+
+* Demo environement : Sqills provided a vodeo based on the demo he did on the 24rd of October. This was presented to the PES UIC members on the 27th October during the PES.
+
+* First OTST scenario delivery : Tim sent its last updates to Josef. They will organise a meeting to progress this week. Tim also worked to see how the config file can be setup localy by the postman user for him to easly configure it. No obvious ways were found, He will send a mail to Sayantan from AMadeus to croos check with him. Otherwise, the configuration setup will be more complewx but still acjievable. with a detailed documentation to explain it.
+
+## 2023-10-24 Meeting
+
+* Demo environement : Sqills shown a demo of the tool configuring it for the Sqills sandbox running the scenarios and showing the reports, and them the same for Bileto environment showing we have an environment agnostic solution. A recorded demo will be done for the PES
+
+* First OTST scenario delivery : Patrick tested the Bileto scenario locally on its PC and was working fine. He couuld not find a way to change the CSV config file, and asked if it will be possible in the future, as tester would have teh choice to run it using the Sqills tool, or locally in standoanle on its postman. This functionalility was not planned to be deliver in the version Josef did, and Tim and Josef will look at the different way to achieve this goal, but do not see an obvious way.
+
+* Catalog of validation scenarios : As the first scenario is almost finished, The team proposed to start the work listing all the required scenarios that must be delivered for the first validation set based on mandatory fields. Patrick proposed to start this activity on the 7th of November. 
+
 ## 2023-10-10 Meeting
 
 * Demo environement : Sqills sandbox migration finalised, new credential, new end points. Communication was sent too users.  Bileto delivered its sandbox. Can request access on osdm.cz for the moment. Josef will provide credentials this week.
