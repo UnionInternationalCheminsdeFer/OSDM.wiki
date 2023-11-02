@@ -58,7 +58,7 @@ Provisional booking is created, provisional prices is 100€, the booking is con
 
 - Question about "confirmableUntil" - this is not relevant in a confirmed booking. So semantically this should be made optional.
 
-Stina will raise an issue.
+Stina will raise an issue. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/369
 
 ## 2023-10-20
 
