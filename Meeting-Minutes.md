@@ -4,7 +4,6 @@ Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
 
-
  - create a table with all ids used including a coherent description. - to be discussed in October
 
 
@@ -20,7 +19,15 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
-- Addition of STUDENT as a passenger type
+
+
+## 2023-11-03
+
+- Addition of STUDENT as a passenger type? https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/370
+
+
+
+
 
 ## 2023-10-27
 
