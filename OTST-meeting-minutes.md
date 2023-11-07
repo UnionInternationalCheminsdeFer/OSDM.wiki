@@ -1,4 +1,11 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-11-06 Meeting
+
+* First OTST scenario delivery : It modifuied the scenario to use the postman environment viariables in which he provided a data_config parameter with a list of config info in rest/json format...and a backup with a link to a cloud based file. After discussion the team agreed it is a good solution allowing to run on postamn in stand alone or on the Sqills validation tool. Tim will load the updated scenario on the Bileto github for final review with Josef.
+
+* Validation scenario catalog: After a long discussion, the team agreed to based the catalog on OSDM capabilities (like sales of adissions, sales of offers including admission and reservati or offer with stand alone reservation only.... Participants will propose some list of scenarios for next meeting.
+A secons item was adress, how to manage the different manner to build a request (like for example for the offer based on O&D, Train ID or trip ID. The team agreed it should be triggered buy the parameters configures in teh config file, the scenario adapting its self the request depending on the config file.
+
 ## 2023-10-31 Meeting
 
 * Demo environement : Sqills provided a vodeo based on the demo he did on the 24rd of October. This was presented to the PES UIC members on the 27th October during the PES.
