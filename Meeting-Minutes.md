@@ -25,9 +25,9 @@ Link to
 - multiple last names - agreed solution: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/adding-support-for-two-last-names
 
 - On Demand Service https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/372   
-* How to start? 
-* Separte Meeting?
-* What can we learn from TOMP (TOMP is an API between MaaSProvider and Transport Operator, not Between a MaaSProvider and a Retailer)?
+> * How to start? 
+> * Separte Meeting?
+> * What can we learn from TOMP (TOMP is an API between MaaSProvider and Transport Operator, not Between a MaaSProvider and a Retailer)?
 
 
 - finalizing partialRefund 
