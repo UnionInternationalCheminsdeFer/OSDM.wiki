@@ -32,6 +32,8 @@ Link to
 
 - finalizing partialRefund 
 
+- API versioning (recommended versioning approach, API to indicate version)
+
 ## 2023-11-03
 
 - Addition of STUDENT as a passenger type? https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/370
