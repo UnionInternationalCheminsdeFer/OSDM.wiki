@@ -1,5 +1,5 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
-## 2023-11-06 Meeting
+## 2023-11-14 Meeting
 
 * First OTST scenario delivery : Tim provided its proposed update, Josef and Tim will test it deiver a user guide to use it for someone to use it in its environment.
 Potentially it ciuld be fine tune  organising the code with ore stuff in the library, but already useable as such.
