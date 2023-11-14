@@ -9,7 +9,7 @@ Tim propose to work this week on the offer validation allowing to have a first s
 
 * Validation scenario catalog: The proposal to be focussed on first certification (SAMTRAFIKEN, SJ, Iryo, etc...) the best is to focus on what they are willing to certify as MVP.
 The OTST team propose to deliver the scenario in an agile mode, along the way, alowing to certifying step by step as soon as a scenario is ready rather to wait 3 month to deliver all at the same time.
-Odile proposed to look at IATA NDC and the way they organise the NDC capapility catalog  5airline Retailing Index) as a source of inspiration.
+Odile proposed to look at IATA NDC and the way they organise the NDC capapility catalog  5airline Retailing Index) as a source of inspiration. Link to IATA web page : https://retailing.iata.org/armi/
 
 * Next steps:
 Tim/Josef : Finalise the 1st scenario adding the user guide allowing someone to use it in ots own environment.
