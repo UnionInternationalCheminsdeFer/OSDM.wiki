@@ -18,6 +18,8 @@ Link to
 
 > * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
 
+- Best practice / experience of multi-inventory transaction handling (SJ)
+
 ## 2023-11-17
 
 On Demand Services to be discussed next Friday OSDM/TOMP/BOB
