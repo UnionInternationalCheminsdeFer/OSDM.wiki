@@ -20,6 +20,21 @@ Link to
 
 - Best practice / experience of multi-inventory transaction handling (SJ)
 
+## 2023-11-24
+
+Mediatype:    application/vnd.uic.osdm+json;version=3.0  parameter version is required.
+
+I-6:
+
+ TODO:
+ - Investigate the mapping OSDM - TOMP for a Use Case: Retailer via OSDM  to Distributor via TOMP to TO (selling the first/last mile)
+ - Check EU survey on MASS APIs
+ - ask EC for participants with interest in implementation
+
+
+
+
+
 ## 2023-11-17
 
 On Demand Services to be discussed next Friday OSDM/TOMP/BOB
