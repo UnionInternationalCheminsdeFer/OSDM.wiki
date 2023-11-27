@@ -20,6 +20,15 @@ Link to
 
 - Best practice / experience of multi-inventory transaction handling (SJ)
 
+- Questions regarding fulfillment (DB)
+
+  - with asynchronous fulfillment, will all providers return 202 Created to a POST /bookings/{bookingId}/fulfillments?
+
+     - what is the status of the fulfillment(s) after this? CONFIRMED? FULFILLED? Either?
+
+  - can PATCH /bookings/{bookingId}/fulfillments return 202 Created? A PATCH should not do this, but the YAML says so.  
+
+
 ## 2023-11-24
 
 Mediatype:    application/vnd.uic.osdm+json;version=3.0  parameter version is required.
