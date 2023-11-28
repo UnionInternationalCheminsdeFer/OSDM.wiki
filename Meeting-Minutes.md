@@ -29,7 +29,7 @@ Link to
   - can PATCH /bookings/{bookingId}/fulfillments return 202 Created? A PATCH should not do this, but the YAML says so.  
 
 - Questions regarding fulfillment (benerail)
-  - There is atm no expicit indication of the language to use for the fulfillments. Using the purchaser seems odd as he potentially not even travelling. Passengers preferred language does not really work as it is in most cases defined on booking file or even ticket level (collective ticketing) => proposal to add a fulfillment language
+  - There is atm no explicit indication of the language to use for the fulfillments. Using the purchaser seems odd as he potentially not even travelling. Passengers preferred language does not really work as it is in most cases defined on booking file or even ticket level (collective ticketing) => proposal to add a fulfillment language
 
 
 ## 2023-11-24
