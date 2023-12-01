@@ -29,7 +29,38 @@ Link to
   - can PATCH /bookings/{bookingId}/fulfillments return 202 Created? A PATCH should not do this, but the YAML says so.  
 
 - Questions regarding fulfillment (benerail)
-  - There is atm no explicit indication of the language to use for the fulfillments. Using the purchaser seems odd as he potentially not even travelling. Passengers preferred language does not really work as it is in most cases defined on booking file or even ticket level (collective ticketing) => proposal to add a fulfillment language
+  - There is atm no explicit indication of the language to use for the fulfillments. Using the purchaser seems odd as he potentially not even travelling. Passengers preferred language does not really work as it is in most cases defined on booking file or even ticket level (collective ticketing) => proposal to add a fulfillment language.
+
+- Product(s) associated to admissionOfferParts (DB)
+
+We base some mappings on the product Id returned in an (e.g. admission)offerPart. However, with through fares (e.g. High Speed Train + Local Train), some providers return a list of product IDs for one admission. 
+
+We would need a new attribute "soldProductId" on the CommonOfferPart, which refers to a product id which contains the relevant parameters from a selling point of view (e.g. refund options etc.).
+
+- Proposal to add alternative method for exporting all master data (DB)
+
+This refers especially to the complete list of places. The response might become really huge. Can we get an alternative to return a link to a download URL?
+
+- Clarification on TripCoverage (DB)
+
+   - We assume that, for trip based offers, tripCoverage is returned at Offer level or in all OfferParts. If it is present in neither, this is an error.
+   - The description says "If neither leg ids nor section ids are **not** defined, the complete trip is covered.". The "not" ist wrong.
+   - Can both "coveredLegIds" and "coveredSections" be filled? Does this make sense? Clarification is needed.
+   - What exactly is the semantics of "coveredSections"
+   - Can "coveredLegIds" contain a non-consecutive list (e.g. trip contains legs 1,2,3,4, coveredLegIds = 1,2,4?
+   - How would a transfer via local transport between stations (ticket must be purchased locally) be modelled (e.g. Metro in Paris, Tube in London etc.)?
+
+- Transfer Legs in S3 (DB)
+
+It seems, Sqills is not expecting transferLegs. If a transferLeg is part of a tripSpecification, no offers are returned.
+One the hand, it is clear that a transfer is not priced. On the other hand, it is part of a trip.
+That's why we have the following question:
+How should we handle transferLegs in the tripSpecification for a offer request?
+Should we include them, or not?
+
+- Indexes in trips (DB)
+
+For some journey planners the route index starts with "0", however, OSDM assumes that indexes in trips start with "1". Can this be changed to allow indexes to start either with 0 or 1?
 
 
 ## 2023-11-24
