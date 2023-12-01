@@ -43,7 +43,6 @@ This refers especially to the complete list of places. The response might become
 
 - Clarification on TripCoverage (DB)
 
-   - We assume that, for trip based offers, tripCoverage is returned at Offer level or in all OfferParts. If it is present in neither, this is an error.
    - The description says "If neither leg ids nor section ids are **not** defined, the complete trip is covered.". The "not" ist wrong.
    - Can both "coveredLegIds" and "coveredSections" be filled? Does this make sense? Clarification is needed.
    - What exactly is the semantics of "coveredSections"
