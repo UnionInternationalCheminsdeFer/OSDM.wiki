@@ -1,4 +1,14 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-11-28 Meeting
+
+* First OTST scenario delivery : Tim will finalise its modification and upload them on Bileto github for a final review with Josef
+Josef will work on the scenario documentation to finalise it.
+Tim is planning to do a dmo to the next meeting of the validation tool with this fist scenario.
+
+* Validation scenario catalog: Iryo asked to be cerified and agreed to pilot this activity. They will comme to the next week ot present what OSDM capabilities they want to certify and discuss with us on how to organise the delivery of required scenarios.
+
+SBB on is side would like to use the first sceanrio about Seat reservation to check SBB OSDM implementation for this feature. Patrick will exchange directly with Josef on this point.
+
 ## 2023-11-14 Meeting
 
 * First OTST scenario delivery : Tim provided its proposed update, Josef and Tim will test it deiver a user guide to use it for someone to use it in its environment.
