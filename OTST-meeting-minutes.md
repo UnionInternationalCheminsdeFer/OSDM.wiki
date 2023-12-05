@@ -2,7 +2,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 ## 2023-12-05 Meeting
 
 * Iryo validtation / cerification : Juanjo presentation on the scope of their certification request. Scope is IRT sale and refund all. Already the first scenario under finalisation cover the sale process. Need to developp the refund all afterwards. The 24 Feb 24 target is achievable.
-Aptrick reminded that scenario developped inside OTST are guaranted as being fair and impratila despite however member of OTST is delivering it, as all members can review its content and check its behaviour on their own OSDM implementation. OST members comfirmed the work is done in an open and fair manner. 
+Patrick reminded that scenario developped inside OTST are guaranted as being fair and impratila despite however member of OTST is delivering it, as all members can review its content and check its behaviour on their own OSDM implementation. OST members comfirmed the work is done in an open and fair manner. 
 
 * Validation tool demonstration: Tim did a demonstration of the solution, running locally the scenario in its postman environment (he downloaed the OTST postman libraries in its own environment). He also demonstrated the same scenario run from the validation tool. Aside the user firendly interface facilitating the tester work, the advantage of the Validation tool is its capability to always check the scenario version he is running and secure it is always using the latest version. While locally a user could forget to updated the scenarios he is using in the long term.
 
