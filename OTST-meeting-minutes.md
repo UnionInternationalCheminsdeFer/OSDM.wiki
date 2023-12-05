@@ -1,4 +1,17 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-12-05 Meeting
+
+* Iryo validtation / cerification : Juanjo presentation on the scope of their certification request. Scope is IRT sale and refund all. Already the first scenario under finalisation cover the sale process. Need to developp the refund all afterwards. The 24 Feb 24 target is achievable.
+
+* Validation tool demonstration: Tim did a demonstration of the solution, running locally the scenario in its postman environment (he downloaed the OTST postman libraries in its own environment). He also demonstrated the same scenario run from the validation tool. Aside the user firendly interface facilitating the tester work, the advantage of the Validation tool is its capability to always check the scenario version he is running and secure it is always using the latest version. While locally a user could forget to updated the scenarios he is using in the long term.
+
+* Postamn libary mgmt:To use the scenario in a local environment, we should provide a link to the library repositry. We have 2 choices
+1) We use the GITHUB library link (Patrick had in lind there were drawback discarding this solution. Need to be cross checked)
+2) Have in UIC a repository URL with a sync mechanism with github. In this case a mecanism should be put in place to secure this repository is fully in sync with github content.
+
+* Postman OSDM github environment : Patrick to check with clemens to have it available.
+
+
 ## 2023-11-28 Meeting
 
 * First OTST scenario delivery : Tim will finalise its modification and upload them on Bileto github for a final review with Josef
