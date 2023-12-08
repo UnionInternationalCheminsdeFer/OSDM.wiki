@@ -23,6 +23,7 @@ Link to
 ## 2023-12-15
 
 - Presentation by Hitrail on their plans/needs from OSDM.
+- SJ/Samtrafiken/SilverRail - providing fulfillments in pre-booking state. Review of state model.
 
 ## 2023-12-08
 
