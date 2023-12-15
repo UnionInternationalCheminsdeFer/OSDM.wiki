@@ -25,8 +25,7 @@ Link to
 - Presentation by Hitrail on their plans/needs from OSDM.
 - Swedish market - providing fulfillments in pre-booking state. Review of state model. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/414
 - Accounting Reference: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/393 (Josef: It is already merged. Sorry, I was trigger-happy in the code review.)
-
-
+- Review pull request by one participants.
 
 ## 2023-12-08
 
