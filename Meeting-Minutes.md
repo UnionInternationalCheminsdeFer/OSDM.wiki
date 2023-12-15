@@ -27,9 +27,11 @@ Link to
 > Discussion:
 > - Eurail is interested in providing its offers using the OSDM standard.
 > - Use cases identified are:
->   1. Sell Eurail/Interrail passes in a non-journey based flow
->   2. Upsell Eurail/Interrail passes a part of a journey based flow
-> - OSDM supports non-trip based searches, as well as the activation of days. OSDM has the notion of a *travel account*.
+>   1. Sell Eurail/Interrail passes in a non-journey based flow.
+>   2. Upsell Eurail/Interrail passes as part of a journey based flow. If its the cheapest offer we are legal obliged to present it to the customer (Personal Rights Regulation).
+>   3. Activation of travel day and journeys for a given pass.
+> - Eurail/Interrail passes change prices once a year, except for promotions
+> - OSDM supports non-trip based searches, as well as the activation of days. OSDM has the notion of a *travel account*. The reservation can be distributed using OSDM.
 
 - Swedish market - providing fulfillments in pre-booking state. Review of state model. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/414
 - Accounting Reference: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/393 (Josef: It is already merged. Sorry, I was trigger-happy in the code review.)
