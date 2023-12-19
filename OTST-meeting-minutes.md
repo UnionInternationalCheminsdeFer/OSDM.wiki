@@ -1,4 +1,11 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2023-12-19 Meeting
+
+* Validation scenario delivery : 2 scenrios were delivered. One allowing to tes admissiçon without or with reservation and another one to test Stand Alone seat reservation. Both were tested on a "stand alone" postmant PC (Patrick). Working perfectly. The one for Adission plus seat reservation was tested by Martin from Turnit succesfully.
+
+
+* Validation tool demonstration: xxxx
+
 ## 2023-12-05 Meeting
 
 * Iryo validtation / cerification : Juanjo presentation on the scope of their certification request. Scope is IRT sale and refund all. Already the first scenario under finalisation cover the sale process. Need to developp the refund all afterwards. The 24 Feb 24 target is achievable.
