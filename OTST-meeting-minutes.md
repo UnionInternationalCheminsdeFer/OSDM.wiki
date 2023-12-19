@@ -2,7 +2,7 @@ Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeti
 ## 2023-12-19 Meeting
 
 * Validation scenario delivery : 2 scenrios were delivered. One allowing to tes admissiçon without or with reservation and another one to test Stand Alone seat reservation. Both were tested on a "stand alone" postmant PC (Patrick). Working perfectly. The one for Adission plus seat reservation was tested by Martin from Turnit succesfully for an admission with manadtory reservation  
-Bothe scenario will be updated to support request by tripserach or trip seclection. For the trip search, filtering is necessary to garante that only offers linked with the tyoe of scenarios to be validated will be returned. Filtering used will be the train numbers. The user can put multiple trains numbers (if a train has multiple one's or if he wants to test a trip with multiple legs).  
+Both scenario will be updated to support request by tripserach or trip seclection. For the trip search, filtering is necessary to garante that only offers linked with the tyoe of scenarios to be validated will be returned. Filtering used will be the train numbers. The user can put multiple trains numbers (if a train has multiple one's or if he wants to test a trip with multiple legs).  
 All scenarios delivered by OTST does not allows to test a "ramdom" response.
 
 * Scenario validation reporting: Before increasing the number of scenarios the team propose to have a review on the way test are reporting.
