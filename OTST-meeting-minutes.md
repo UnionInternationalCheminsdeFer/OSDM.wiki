@@ -1,11 +1,11 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
 ## 2023-12-19 Meeting
 
-* Validation scenario delivery : 2 scenrios were delivered. One allowing to tes admissiçon without or with reservation and another one to test Stand Alone seat reservation. Both were tested on a "stand alone" postmant PC (Patrick). Working perfectly. The one for Adission plus seat reservation was tested by Martin from Turnit succesfully.
+* Validation scenario delivery : 2 scenrios were delivered. One allowing to tes admissiçon without or with reservation and another one to test Stand Alone seat reservation. Both were tested on a "stand alone" postmant PC (Patrick). Working perfectly. The one for Adission plus seat reservation was tested by Martin from Turnit succesfully for an admission with manadtory reservation  
+Bothe scenario will be updated to support request by tripserach or trip seclection. For the trip search, filtering is necessary to garante that only offers linked with the tyoe of scenarios to be validated will be returned. Filtering used will be the train numbers. The user can put multiple trains numbers (if a train has multiple one's or if he wants to test a trip with multiple legs).  
+All scenarios delivered by OTST does not allows to test a "ramdom" response.
 
-
-* Validation tool demonstration: xxxx
-
+* Scenario validation reporting: Before increasing the number of scenarios the team propose to have a review on the way test are reporting.
 ## 2023-12-05 Meeting
 
 * Iryo validtation / cerification : Juanjo presentation on the scope of their certification request. Scope is IRT sale and refund all. Already the first scenario under finalisation cover the sale process. Need to developp the refund all afterwards. The 24 Feb 24 target is achievable.
