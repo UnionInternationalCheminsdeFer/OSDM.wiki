@@ -11,3 +11,9 @@ Link to
 
 ## 2024-01-05
 - Questions by DB
+  - Mapping back from `BookingParts` to `OfferParts` (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/412)
+    > Resolution found by adding an `externalRef`
+  - Need single "soldProductId" on offer parts (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/408)
+    > Discussion: Adding as "master product" has potential big impact on OSDM.
+ 
+
