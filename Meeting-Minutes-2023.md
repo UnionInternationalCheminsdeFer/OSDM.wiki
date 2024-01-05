@@ -1,59 +1,49 @@
-## Upcoming
-
-Link to
-[Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
-
- - create a table with all ids used including a coherent description. - to be discussed in December
-
- - Direction in Trip should be optional or even removed and without default:
-
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/106dfc73-7665-4f13-88ea-5524fbdebde8)
-
- - TODO adding rules on usage
-
-   -- a booking returned must always be returned complete including current refund or exchange offers.
-
-> * https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/handling-of-transportables-(bicycles,-prams,-luggage,-cars,-trailers,...)
-
-- Best practice / experience of multi-inventory transaction handling (SJ)
-
-- Questions regarding fulfillment (benerail)
-  - There is atm no explicit indication of the language to use for the fulfillments. Using the purchaser seems odd as he potentially not even travelling. Passengers preferred language does not really work as it is in most cases defined on booking file or even ticket level (collective ticketing) => proposal to add a fulfillment language.
-
 ## 2023-12-15
 
 - Presentation by Eurail on their plans/needs from OSDM.
 
 > Discussion:
+>
 > - Eurail is interested in providing its offers using the OSDM standard.
 > - Use cases identified are:
 >   1. Sell Eurail/Interrail passes in a non-journey based flow.
->   2. Upsell Eurail/Interrail passes as part of a journey based flow. If its the cheapest offer we are legal obliged to present it to the customer (Personal Rights Regulation).
+>   2. Upsell Eurail/Interrail passes as part of a journey based flow. If its
+>      the cheapest offer we are legal obliged to present it to the customer
+>      (Personal Rights Regulation).
 >   3. Activation of travel day and journeys for a given pass.
 > - Eurail/Interrail passes change prices once a year, except for promotions
-> - OSDM supports non-trip based searches, as well as the activation of days. OSDM has the notion of a *travel account*. The reservation can be distributed using OSDM.
+> - OSDM supports non-trip based searches, as well as the activation of days.
+>   OSDM has the notion of a _travel account_. The reservation can be
+>   distributed using OSDM.
 
-- Swedish market - providing fulfillments in pre-booking state. Review of state model. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/414
-- Accounting Reference: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/393 (Josef: It is already merged. Sorry, I was trigger-happy in the code review.)
+- Swedish market - providing fulfillments in pre-booking state. Review of state
+  model. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/414
+- Accounting Reference:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/393 (Josef: It
+  is already merged. Sorry, I was trigger-happy in the code review.)
 - Review pull request by one participants.
 
 ## 2023-12-08
 
 - Improving error messages - finalize results
-- Single train number (SBB, Bileto): https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/411
+- Single train number (SBB, Bileto):
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/411
 - Questions by DB
 - Ancillaries
 
 ## 2023-11-24
 
-Mediatype:    application/vnd.uic.osdm+json;version=3.0  parameter version is required.
+Mediatype: application/vnd.uic.osdm+json;version=3.0 parameter version is
+required.
 
 I-6:
 
- TODO:
- - Investigate the mapping OSDM - TOMP for a Use Case: Retailer via OSDM  to Distributor via TOMP to TO (selling the first/last mile)
- - Check EU survey on MASS APIs
- - ask EC for participants with interest in implementation
+TODO:
+
+- Investigate the mapping OSDM - TOMP for a Use Case: Retailer via OSDM to
+  Distributor via TOMP to TO (selling the first/last mile)
+- Check EU survey on MASS APIs
+- ask EC for participants with interest in implementation
 
 ## 2023-11-17
 
@@ -61,177 +51,252 @@ On Demand Services to be discussed next Friday OSDM/TOMP/BOB
 
 ## 2023-11-10
 
-- multiple last names - agreed solution: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/adding-support-for-two-last-names
+- multiple last names - agreed solution:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/adding-support-for-two-last-names
 
-- On Demand Service https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/372   
-> * How to start? 
-> * Separte Meeting?
-> * What can we learn from TOMP (TOMP is an API between MaaSProvider and Transport Operator, not Between a MaaSProvider and a Retailer)?
+- On Demand Service
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/372
 
+  > - How to start?
+  > - Separte Meeting?
+  > - What can we learn from TOMP (TOMP is an API between MaaSProvider and
+  >   Transport Operator, not Between a MaaSProvider and a Retailer)?
 
-- finalizing partialRefund 
+- finalizing partialRefund
 
 - API versioning (recommended versioning approach, API to indicate version)
 
 ## 2023-11-03
 
-- Addition of STUDENT as a passenger type? https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/370
-
+- Addition of STUDENT as a passenger type?
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/370
 
 ## 2023-10-27
 
-- Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
+- Splitted reservations:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
 
 See discussion in the issue.
 
-Should have multiple reservations with different covered sections, and tie them together in the provider system so they cannot be refunded separately. Price to be put on one (e.g. the first) of the reservations.
+Should have multiple reservations with different covered sections, and tie them
+together in the provider system so they cannot be refunded separately. Price to
+be put on one (e.g. the first) of the reservations.
 
 Linus will check whether this will fill the need.
 
-- Partial refund: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354
+- Partial refund:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354
 
-Discussion was to add the new attributes (bookingPartIds, passengerIds) to the message in the origional refund offers endpoint, so we don't need a new endpoint.
+Discussion was to add the new attributes (bookingPartIds, passengerIds) to the
+message in the origional refund offers endpoint, so we don't need a new
+endpoint.
 
-- Second last name: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357
+- Second last name:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357
 
-RENFE prefers Option 2 (Mandatory last name field with all words in the last names), and optional fields for two individual last names.
+RENFE prefers Option 2 (Mandatory last name field with all words in the last
+names), and optional fields for two individual last names.
 
-lastname1, lastname2: numbered field names are confusing - the API should be more self explanatory.
+lastname1, lastname2: numbered field names are confusing - the API should be
+more self explanatory.
 
 Option 3 (with additional condition: maxitems = 2) would be technically better.
 
 No decision possible today.
 
-- Overridden aftersales conditions: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362
+- Overridden aftersales conditions:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362
 
-This would be a breaking change, but the feature is not urgently needed. We will retain this until version 4, but provide a nonbreaking (but more cluttered) change in case the feature is needed before we're ready for the next major version.
+This would be a breaking change, but the feature is not urgently needed. We will
+retain this until version 4, but provide a nonbreaking (but more cluttered)
+change in case the feature is needed before we're ready for the next major
+version.
 
-- Inconsistent attribute name: the warnings attribute is called warning (singluar) in the reponses to POST trips-collection an GET trips-collection/{trips-collection-id}. Klaus will raise an issue to correct this, but this will be breaking and needs to be postponed to version 4.
+- Inconsistent attribute name: the warnings attribute is called warning
+  (singluar) in the responses to POST trips-collection an GET
+  trips-collection/{trips-collection-id}. Klaus will raise an issue to correct
+  this, but this will be breaking and needs to be postponed to version 4.
 
-- Question about provisional/confirmed price in the booking. Can the price change when the booking is confirmed?
+- Question about provisional/confirmed price in the booking. Can the price
+  change when the booking is confirmed?
 
-Provisional booking is created, provisional prices is 100€, the booking is confirmed without any changes --> assumption would be that the confirmed price is then always 100€, and cannot change due to the confirmation process.
+Provisional booking is created, provisional prices is 100€, the booking is
+confirmed without any changes --> assumption would be that the confirmed price
+is then always 100€, and cannot change due to the confirmation process.
 
-- Question about "confirmableUntil" - this is not relevant in a confirmed booking. So semantically this should be made optional.
+- Question about "confirmableUntil" - this is not relevant in a confirmed
+  booking. So semantically this should be made optional.
 
-Stina will raise an issue. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/369
+Stina will raise an issue.
+https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/369
 
 ## 2023-10-20
 
-- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - documentation needed for 3.2 https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new proposal for next week
+- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers -
+  documentation needed for 3.2
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/354 --> new
+  proposal for next week
 
-- Second last name in passengerDetails  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357#issue-1946879952
-  RENFE to check Option 3 (optional itemized version of lastName which matches the full name(s) in the identity documents)
+- Second last name in passengerDetails
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/357#issue-1946879952
+  RENFE to check Option 3 (optional itemized version of lastName which matches
+  the full name(s) in the identity documents)
 
-- Indicator for overriden aftersales conditions https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not critical for SWE go-live
-  Discussion to be continued with second option
+- Indicator for overwritten after sales conditions
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/362 - not
+  critical for SWE go-live Discussion to be continued with second option
 
-- Splitted reservations: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
-
+- Splitted reservations:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356
 
 ## 2023-10-13
 
 Discuss some issues with OSDM version 3.1
 
-- Split Booking - this needs the ID of the booking to be split and should be aligned to endpoint structure (POST /bookings-split becomes POST /bookings/{bookingId}/split)
+- Split Booking - this needs the ID of the booking to be split and should be
+  aligned to endpoint structure (POST /bookings-split becomes POST
+  /bookings/{bookingId}/split)
 
-- Passenger/PassengerSpecification - contact detail is here twice (both at the top level of Passenger/PassengerSpecification and within PersonDetail. Remove "contact" from the Passenger object and from the PassengerSpecification object (as they were new in 3.1 - no need to deprecate)
+- Passenger/PassengerSpecification - contact detail is here twice (both at the
+  top level of Passenger/PassengerSpecification and within PersonDetail. Remove
+  "contact" from the Passenger object and from the PassengerSpecification object
+  (as they were new in 3.1 - no need to deprecate)
 
-- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - nobody really understands how this works, so remove it from 3.1 (for now)
+- Partial Refund (POST /bookings/{bookingId}/partial-refund-offers - nobody
+  really understands how this works, so remove it from 3.1 (for now)
 
 Everyone should do a review of 3.1 as it stands now.
 
 Josef demonstrates GitHub features.
 
-- Agreed to convert the issues/improvements from the pure wiki pages to GitHub issues
+- Agreed to convert the issues/improvements from the pure wiki pages to GitHub
+  issues
 
-Nicolas asks what to use when a mobile app just needs the barcode from the fulfillment. Use type=ETICKET and mediaType=RETAILER_APP.
+Nicolas asks what to use when a mobile app just needs the barcode from the
+fulfillment. Use type=ETICKET and mediaType=RETAILER_APP.
 
-"Ticketless" is supported. Some operators still send SMS (text) messages with ticket information.
-
+"Ticketless" is supported. Some operators still send SMS (text) messages with
+ticket information.
 
 ## 2023-10-12
 
-- PR #353 contains all missing changes in 3.0.3 to be included in 3.1.0. Additionally, it provides fix to support data patch of Purchaser seeking by Nicolas and PersonDetail.taxId seeking by Josef for Polish market.
+- PR #353 contains all missing changes in 3.0.3 to be included in 3.1.0.
+  Additionally, it provides fix to support data patch of Purchaser seeking by
+  Nicolas and PersonDetail.taxId seeking by Josef for Polish market.
 
 ## 2023-10-06
 
-- release 3.1 (offline 3.1 ready in production, will be used for the next data exchange) when will the generator be ready? or should we replace "nullable" feature in 3.1 (offerParts, places)? https://github.com/OpenAPITools/openapi-generator/issues/15640
+- release 3.1 (offline 3.1 ready in production, will be used for the next data
+  exchange) when will the generator be ready? or should we replace "nullable"
+  feature in 3.1 (offerParts, places)?
+  https://github.com/OpenAPITools/openapi-generator/issues/15640
 
 > This is a no longer valid. OpenAPI Generator 7.0.1 fixed the issue.
 
 - review of code list for product type
 
 - benerail/Sqills: requestedSection element needs some rework:
-> * are legIds relevant here ? the tripspecifications do not provide any id for the legs so not possible to refer them using ids. Might be usable in conjunction with providing a tripId but not sure anyone wants this  => remove ? 
-> * if multiple trips or tripspecifications are provided, no link can be indicated between the trip/tripspecification and the related requested section => we believe requestedSection should be either a subelement of tripspecifications or contain a reference to the tripspecification (externalref ?). Ifproviding tripIds remain, then the reference should aloso be possible on tripId 
+  > - are legIds relevant here ? the tripspecifications do not provide any id
+  >   for the legs so not possible to refer them using ids. Might be usable in
+  >   conjunction with providing a tripId but not sure anyone wants this =>
+  >   remove ?
+  > - if multiple trips or tripspecifications are provided, no link can be
+  >   indicated between the trip/tripspecification and the related requested
+  >   section => we believe requestedSection should be either a subelement of
+  >   tripspecifications or contain a reference to the tripspecification
+  >   (externalref ?). Ifproviding tripIds remain, then the reference should
+  >   aloso be possible on tripId
 
-> TODO add optional in Section externalTripRef referencing the externalRef of the Trip Object in 3.0.3 and 3.1
+> TODO add optional in Section externalTripRef referencing the externalRef of
+> the Trip Object in 3.0.3 and 3.1
 
 - publish Releases 3.0.3 and 3.1
 
-- benerail: carrier as optional info ? 
-> we atm provide operating carriers as offers attributes,not schedule attributes. Is there a reason for making this a mandatory element on schedule-only endpoints(trips and tripCollections)
+- benerail: carrier as optional info ?
+  > we atm provide operating carriers as offers attributes,not schedule
+  > attributes. Is there a reason for making this a mandatory element on
+  > schedule-only endpoints(trips and tripCollections)
 
 > benerail will check to solve this internally
 
 - Second last name in passengerDetails
-> Proposal:
-> - Adding an optional second last name to have multiple last names in separate fields
->  
-> * Most systems will send the names in one field (concatenated) - Is this a problem for systems using two fields?
-> * Some systems will send two last names - would it be ok to print only one?
+  > Proposal:
+  >
+  > - Adding an optional second last name to have multiple last names in
+  >   separate fields
+  >
+  > - Most systems will send the names in one field (concatenated) - Is this a
+  >   problem for systems using two fields?
+  > - Some systems will send two last names - would it be ok to print only one?
 
 > Option 1: one optional second last name
-> *  a retailer is allowed to ignore the second optional name and not provide the name separately
-> *  a distributor is allowed to ignore the second optional name and use only the first last name
-          
-> Option 2: lastName hold all last names as today and is mandatory
-> * optional element firstLastName holds the first last name and can be ignored
-> * optional element secondLastName holds the second last name and can be ignored
+>
+> - a retailer is allowed to ignore the second optional name and not provide the
+>   name separately
+> - a distributor is allowed to ignore the second optional name and use only the
+>   first last name
 
-> TODO: discussion on use cases in 2 weeks          
-         
+> Option 2: lastName hold all last names as today and is mandatory
+>
+> - optional element firstLastName holds the first last name and can be ignored
+> - optional element secondLastName holds the second last name and can be
+>   ignored
+
+> TODO: discussion on use cases in 2 weeks
 
 ## 2023-09-29 Meeting
 
-- SJ: Addition of a DELETE /bookings/{bookingId}/booked-offers/{bookedOfferId}/admissions/{admissionId} to be able to remove individual passengers for a npn-confirmed booking
+- SJ: Addition of a DELETE
+  /bookings/{bookingId}/booked-offers/{bookedOfferId}/admissions/{admissionId}
+  to be able to remove individual passengers for a npn-confirmed booking
 
-> remove an admission before the booking confirmation. It is up to the provider to change or remove dependent bookedOfferParts. A repricing might occure. This function is optional. Similat as for reservations and ancillaries. TODO in 3.1 and in 3.0.3 (Change: Clemens)
+> remove an admission before the booking confirmation. It is up to the provider
+> to change or remove dependent bookedOfferParts. A repricing might occure. This
+> function is optional. Similat as for reservations and ancillaries. TODO in 3.1
+> and in 3.0.3 (Change: Clemens)
 
+- Samtrafiken: Rename BookingRef in Booking to BookingCode in 3.0.3 to avoid
+  confusion with BookingRef in Fulfillment
 
-- Samtrafiken: Rename BookingRef in Booking to BookingCode in 3.0.3 to avoid confusion with BookingRef in Fulfillment
+> (TODO change by Josef) Booking:
+>
+> - rename bookingRef to bookingCode in Booking and bookingPartRef in
+>   AbstractBookingPart to bookingPartCode BookingSearch:
+> - add bookingCode , bookingPartCode
+> - deprecate distributorBookingRef, retailerBookingRef
+> - add externalRef The unique booking reference in the distributor/retailer
+>   system. Usually refers to an order number or PNR.
 
-> (TODO change by Josef) 
-Booking:
-> * rename bookingRef to bookingCode in Booking and bookingPartRef in AbstractBookingPart to bookingPartCode 
-BookingSearch:  
-> * add bookingCode , bookingPartCode
-> * deprecate distributorBookingRef, retailerBookingRef
-> * add externalRef  The unique booking reference in the distributor/retailer system. Usually refers to an order number or PNR.
+- Turnit: How to enter a new home address to a prurchaser? Currently a known
+  addressId with URN is needed.
 
-- Turnit: How to enter a new home address to a prurchaser? Currently a known addressId with URN is needed.
-> Temporary solution is to provide some id. (address is definedcompliant with OJP and unfortunately three an id is mandatory. We allow any kind of id).
+  > Temporary solution is to provide some id. (address is definedcompliant with
+  > OJP and unfortunately three an id is mandatory. We allow any kind of id).
 
 - Turnit: How to update a purchaser
+
 1. Always send in all information and replace with that. A PUT approach
-2. Only update given elements. How in that case can a companyDetail be removed? Alignments is needed.
-> Only update the given elements 
-TODO:   (Change Joseph in 3.0.3 and 3.1) 
-* make Address nullable to be able to delete the address
-* make CompanyDetails nullable
-* make PersonDetails nullable
+2. Only update given elements. How in that case can a companyDetail be removed?
+   Alignments is needed.
+   > Only update the given elements TODO: (Change Joseph in 3.0.3 and 3.1)
 
-- TaxId for persons  - Billing in Poland requires the printing of the personal taxId of a Purchaser
-TODO: add taxId as optional element in the PassengerDetails  (Change Joseph in 3.1) 
+- make Address nullable to be able to delete the address
+- make CompanyDetails nullable
+- make PersonDetails nullable
 
+* TaxId for persons - Billing in Poland requires the printing of the personal
+  taxId of a Purchaser TODO: add taxId as optional element in the
+  PassengerDetails (Change Joseph in 3.1)
 
 ## 2023-09-22 Meeting
 
-
-- Turnit: Add an indicator in the product what type of travel-account is used for the product.
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121) At later stage should be changed to Product.type when the enum items are agreed in the technical group - the improvements intents to gather proposals from different vendors and then provide a draft of the enum for OSDM. https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types
-
+- Turnit: Add an indicator in the product what type of travel-account is used
+  for the product.
+  ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/2a07b27a-4ce9-4fb0-a523-f876a990d121)
+  At later stage should be changed to Product.type when the enum items are
+  agreed in the technical group - the improvements intents to gather proposals
+  from different vendors and then provide a draft of the enum for OSDM.
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types
 
 Code list for product type:
 
@@ -242,145 +307,182 @@ Code list for product type:
           MULTI_TRIP
           MERCHANDISE_ITEM
           SERVICE_ITEM
-          ....         
+          ....
 
-  - TODO prepare a proposal (branch) for next week (Joseph, Linus) (Done)
+- TODO prepare a proposal (branch) for next week (Joseph, Linus) (Done)
 
 Proposal has been created for 3.0.x, just for the immediate needs of Sweden.
-  - Cleanup of references in Booking and Booking Parts, according to last weeks minutes: 
-    
-         - bookingRef added, externalRef correctly described
-         - deprecate retailerBookingRef and distributorBookingRef from BookingPart
-         - add bookingPartRef to BookingPart
-  - changes to BoookingPart to be reverted - this is just a patch version
-  - in Fee, add productRef and deprecate productCode
-  - in BookingParts, add "refundAmount" as new optional attribute
-  - in CoachLayoutPlace, add "icon" attribute, which refers to the icon code in the Catalog of Code Lists (Graphical Item)
-  - in Compartment, add "number" attribute
-  - add breakdown on refund offers and exchange offers
-        - refund/exhangeFee, refundAmout/exchangePrice, bookingParts 
-  - Revert changes to Structure Name (AddBookedOfferRequest --> BookedOfferRequest)
-  - Revert changes in the structure: passengerRefs goes back to passengers
-  - Rename new attribute additionalPassengers to additionaPassengerSpecifications
-  - Instead of the new AddBookedOfferResponse, the BookedOfferRespose will be extended by the optional list of bookedOfferIds
-  - new attribute "productType" in product (enum) with the two values "ADMISSION_PASS" and "ADMISSION_MULTI_RIDE" - change this to extensible enum.
 
-TODO Josef: clean up according to this list, review by Ralf and Tim, then release 3.0.x
+- Cleanup of references in Booking and Booking Parts, according to last weeks
+  minutes:
 
-We will back port these changes to 3.1.0, but need to discuss with Clemens and Andreas on how to do this with the least work (e.g. go through UML generation for 3.1.0 - tbd)
+       - bookingRef added, externalRef correctly described
+       - deprecate retailerBookingRef and distributorBookingRef from BookingPart
+       - add bookingPartRef to BookingPart
 
+- changes to BoookingPart to be reverted - this is just a patch version
+- in Fee, add productRef and deprecate productCode
+- in BookingParts, add "refundAmount" as new optional attribute
+- in CoachLayoutPlace, add "icon" attribute, which refers to the icon code in
+  the Catalog of Code Lists (Graphical Item)
+- in Compartment, add "number" attribute
+- add breakdown on refund offers and exchange offers - refund/exhangeFee,
+  refundAmout/exchangePrice, bookingParts
+- Revert changes to Structure Name (AddBookedOfferRequest -->
+  BookedOfferRequest)
+- Revert changes in the structure: passengerRefs goes back to passengers
+- Rename new attribute additionalPassengers to additionaPassengerSpecifications
+- Instead of the new AddBookedOfferResponse, the BookedOfferRespose will be
+  extended by the optional list of bookedOfferIds
+- new attribute "productType" in product (enum) with the two values
+  "ADMISSION_PASS" and "ADMISSION_MULTI_RIDE" - change this to extensible enum.
 
-Notes for further discussion: 
-* need to discuss availability status on Coaches and Compartments - discussion for another day.
-* do we really need GET /bookings/{bookingId}/booked-offers/{booked-offer-id}
+TODO Josef: clean up according to this list, review by Ralf and Tim, then
+release 3.0.x
+
+We will back port these changes to 3.1.0, but need to discuss with Clemens and
+Andreas on how to do this with the least work (e.g. go through UML generation
+for 3.1.0 - tbd)
+
+Notes for further discussion:
+
+- need to discuss availability status on Coaches and Compartments - discussion
+  for another day.
+- do we really need GET /bookings/{bookingId}/booked-offers/{booked-offer-id}
 
 ## 2023-09-15 Meeting
 
- - Clarification on booking/booking part references https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/341
+- Clarification on booking/booking part references
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/341
 
-     in Booking:
-        -  externalRef:  reference provided by the requestor and returned in booking  
-        -  bookingRef: reference of a booking which is used by human usable given by the provider of the booking.
-        -  id: unique id of a booking
+  in Booking: - externalRef: reference provided by the requestor and returned in
+  booking
 
-     in BookingPart:
-        -  bookingPartRef: reference of a booking part which is used by human usable given by the provider of the booking part.
-        -  id: unique id of a booking part
+  - bookingRef: reference of a booking which is used by human usable given by
+    the provider of the booking. - id: unique id of a booking
 
-        deprecate:
-        -  distributorBookingRef reference to the booking in the downstream distributor system
-        -  retailerBookingRef  reference to the booking in the downstream distributor system
+  in BookingPart: - bookingPartRef: reference of a booking part which is used by
+  human usable given by the provider of the booking part. - id: unique id of a
+  booking part
 
-     TODO: 
-        create a PATCH with the changes described above.                   - prepare a patch (Joseph, review by Ralf) for 9/22
-        create a table with all ids used including a coherent description. - to be discussed in October
+       deprecate:
+       -  distributorBookingRef reference to the booking in the downstream distributor system
+       -  retailerBookingRef  reference to the booking in the downstream distributor system
 
-
+  TODO: create a PATCH with the changes described above. - prepare a patch
+  (Joseph, review by Ralf) for 9/22 create a table with all ids used including a
+  coherent description. - to be discussed in October
 
 - TODO: sequence diagram to document adding a reservation and selecting a place
 
 ![seq-graphical-reservation](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/6b24cd64-d9d7-4c43-9bdc-f5e0f823e4a3)
 ![seq-graphical-reservation-after-booking](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/68e5e774-bf95-4995-bfce-49ce58865b4b)
 
- - TODO review (Ralf)
+- TODO review (Ralf)
 
-- Turnit: Add name and owner to the fee object. Alternatively refer to a product.
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
+- Turnit: Add name and owner to the fee object. Alternatively refer to a
+  product.
+  ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/d254af32-c0ad-43f8-ad96-69adaacf1e72)
 
   - change productCode to productRef including an id
-  - TODO (Joseph review by Ralf) Create a patch (3.0 and 3.1) to change the Fee object:
-       - deprecated productCode
-       - add optional productRef as sring with comment: includes productId           
+  - TODO (Joseph review by Ralf) Create a patch (3.0 and 3.1) to change the Fee
+    object:
+    - deprecated productCode
+    - add optional productRef as sring with comment: includes productId
 
+- OEBB: http errorcode 422 is missing (semantic problems in interpreting a
+  request).
 
-- OEBB: http errorcode 422 is missing (semantic problems in interpreting a request).
-
-    The recommended Zalando http error codes https://opensource.zalando.com/restful-api-guidelines/. They suggest using the 400 also for valid input failing due to business logic. I guess it's based on the updated HTTP semantics in https://www.rfc-editor.org/rfc/rfc7231
+  The recommended Zalando http error codes
+  https://opensource.zalando.com/restful-api-guidelines/. They suggest using the
+  400 also for valid input failing due to business logic. I guess it's based on
+  the updated HTTP semantics in https://www.rfc-editor.org/rfc/rfc7231
 
 - DB: when can "validUntil" be empty, and should it become mandatory?
- 
+
   travel account might have no end date
 
-- DB: we see that the sandbox environment uses the same product id for admissionOfferParts and reservationOfferParts, is this a valid case? Shouldn't there be different products for different types of offerParts?
+- DB: we see that the sandbox environment uses the same product id for
+  admissionOfferParts and reservationOfferParts, is this a valid case? Shouldn't
+  there be different products for different types of offerParts?
 
   this is the case for classic IRTs
 
-- DB: Enum values like "YES" and "NO" confuse some code generators. They create a binary element, even if there are three options (e.g. ExchangeableType has the options YES, NO, WITH_CONDITIONS). The solution is to have the values quoted, i.e. "YES", "NO", "WITH_CONDITIONS".
+- DB: Enum values like "YES" and "NO" confuse some code generators. They create
+  a binary element, even if there are three options (e.g. ExchangeableType has
+  the options YES, NO, WITH_CONDITIONS). The solution is to have the values
+  quoted, i.e. "YES", "NO", "WITH_CONDITIONS".
 
   to be discussed with Andreas for the generator
 
-- DB: can trip based offers lack trip references completely? In our opinion this should not be allowed, i.e. if the OfferCollectionResponse contains the trips element, for each offer there must be either a tripCoverage element at the offer level, or within each offerPart.
+- DB: can trip based offers lack trip references completely? In our opinion this
+  should not be allowed, i.e. if the OfferCollectionResponse contains the trips
+  element, for each offer there must be either a tripCoverage element at the
+  offer level, or within each offerPart.
 
-  TODO: add a comment that for offers requested for a trip the trip coverage must be provided.
+  TODO: add a comment that for offers requested for a trip the trip coverage
+  must be provided.
 
 ## 2023-09-08 Meeting
 
-- Samtrafiken: Introducing refundOfferParts and exchangeOfferParts to make it possible to break down refundableAmount and exchangePrice to the customer
-![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/f5cc999c-a02e-45c1-b7fc-b0739c177cca)
+- Samtrafiken: Introducing refundOfferParts and exchangeOfferParts to make it
+  possible to break down refundableAmount and exchangePrice to the customer
+  ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/122451962/f5cc999c-a02e-45c1-b7fc-b0739c177cca)
 
 ![image](https://github.com/UnionInternationalCheminsdeFer/OSDM/assets/57003061/004333c7-7dfd-4fae-97b0-7785a4a569dc)
 
---> Solution: optional refundBookingBreakdown and exchangeRefundOfferBreakdown as optional elements including fee, refund amount and an array of BookingPartReferences in 3.1 and as patch in 3.0.  
-
-
+--> Solution: optional refundBookingBreakdown and exchangeRefundOfferBreakdown
+as optional elements including fee, refund amount and an array of
+BookingPartReferences in 3.1 and as patch in 3.0.
 
 - Turnit: POST
-[/bookings/{bookingId}/booked-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2#/BookedOffers/postBookingBookedOffers) 
-  - Replace Passenger with PassengerSpecification in request (Same as in POST /offers). 
-  - Respond with a booking or an empty response. Current response (bookedOffer) is incomplete.
+  [/bookings/{bookingId}/booked-offers](https://app.swaggerhub.com/apis/schlpbch/uic-90918_10_osdm/3.0.2#/BookedOffers/postBookingBookedOffers)
 
-   --> use optional additionalPassengers ( PassengerSpecifcation) and provide only the new passengers. existing passengers are already known and don't need to be send. Remove/deprecate passengers list. in 3.1 and as patch in 3.0
-   --> the response should return a list of the new bookedOfferIds only. Create a new return message in 3.1 and as patch in 3.0.
-   --> TODO prepare patch Clemens until Thursday, Ralf to review it.
+  - Replace Passenger with PassengerSpecification in request (Same as in POST
+    /offers).
+  - Respond with a booking or an empty response. Current response (bookedOffer)
+    is incomplete.
 
-
-
-  
+    --> use optional additionalPassengers ( PassengerSpecifcation) and provide
+    only the new passengers. existing passengers are already known and don't
+    need to be send. Remove/deprecate passengers list. in 3.1 and as patch in
+    3.0 --> the response should return a list of the new bookedOfferIds only.
+    Create a new return message in 3.1 and as patch in 3.0. --> TODO prepare
+    patch Clemens until Thursday, Ralf to review it.
 
 ## 2023-09-01 Meeting
-- Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer  --> TODO add clarification in RefundOffer. refundAmount = amount to be returned to the customer, refundFee = amount kept by carrier(s) and / or distributors
 
-- Turnit: Add icon to places in coach-layouts for version 3.0.3 --> TODO add the same fix as in 3.1 also in 3.0 
+- Samtrafiken: Clarify how to use refundAmount and refundFee in refundOffer -->
+  TODO add clarification in RefundOffer. refundAmount = amount to be returned to
+  the customer, refundFee = amount kept by carrier(s) and / or distributors
 
-- Turnit: We would like to have the possibility to return a compartment number in GET /availabilities/place-map 
+- Turnit: Add icon to places in coach-layouts for version 3.0.3 --> TODO add the
+  same fix as in 3.1 also in 3.0
 
-  -- TODO: Add an optional string "number" in the Compartment object. Compartment.number is an identifier for compartments which have their own identifier shown at the door.  in 3.1 also in 3.0
+- Turnit: We would like to have the possibility to return a compartment number
+  in GET /availabilities/place-map
 
+  -- TODO: Add an optional string "number" in the Compartment object.
+  Compartment.number is an identifier for compartments which have their own
+  identifier shown at the door. in 3.1 also in 3.0
 
-- Turnit: We need a possibility to break down refundableAmount and refundFee between nested fulfillments in a refundOffer to get settlement correct.
-  We have the same problem with exchangeOffer
- 
-  Options:
-       - separate end point for settlement details       Get settlementDetails (booked/refunded/exchanged OfferPartIds)
-       - settlement details optional in refund offers?   --> clear separation of settlement amounts and customer visible amounts
+- Turnit: We need a possibility to break down refundableAmount and refundFee
+  between nested fulfillments in a refundOffer to get settlement correct. We
+  have the same problem with exchangeOffer
+
+  Options: - separate end point for settlement details Get settlementDetails
+  (booked/refunded/exchanged OfferPartIds) - settlement details optional in
+  refund offers? --> clear separation of settlement amounts and customer visible
+  amounts
 
   Solution: draft a settlementDetails end point --> TODO Linus
 
+- fees on place selection --> TODO: Add a new value "PLACE_SELECTION" on
+  conditionType to indicate different fees for different types of place
+  selection (as specific seat of only via preferences,..)
 
-- fees  on place selection --> TODO: Add a new value "PLACE_SELECTION" on conditionType to indicate different fees for different types of place selection (as specific seat of only via preferences,..)
-
-- Product: TODO summary should be the name of the product. Better: additional name element in 3.1/0
- 
+- Product: TODO summary should be the name of the product. Better: additional
+  name element in 3.1/0
 
 ## In July
 
@@ -389,10 +491,12 @@ Notes for further discussion:
   [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
 
 ## 2023-07-21 No Meeting
+
 - First Release Candidate for OSDM 3.1.0 is available including Change Log.
   - https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/master/specification/v3.1
 
 ## 2023-07-14 Meeting
+
 - Initial discussion on how to
   [I-92 Harmonize the Booking of Ancillaries](I-92-Harmonize-booking-of-ancillaries)
 
