@@ -18,7 +18,7 @@ Link to
   - Questions and fixes on TripCoverage (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/406)
     > Clarification on documentation needed, @ralfbayer-db provides a patch.
   - Transfer Legs and local transport (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/407)
-    > 
+    > Clarification on documentation needed, @ralfbayer-db provides a patch.
 
  
 
