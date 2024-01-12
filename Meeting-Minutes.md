@@ -5,9 +5,9 @@ Link to
 
 ## 2024-01-19
 - State of Certification Process
+- Best practice / experience of multi-inventory transaction handling (SJ)
 
 ## 2024-01-12
-- Best practice / experience of multi-inventory transaction handling (SJ)
 - ReductionCardType (appliedReductionCardTypes) doesn't hold information of cardNumber and cardType #420
 
 ## 2024-01-05
