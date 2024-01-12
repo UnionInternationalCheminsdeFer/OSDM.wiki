@@ -10,6 +10,15 @@ Link to
 ## 2024-01-12
 - ReductionCardType (appliedReductionCardTypes) doesn't hold information of cardNumber and cardType #420
 
+- Questions by DB 
+  - [Remove "houseNumber" from addresses](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/435) 
+    > Clarification needed that if street contains number, then the street number must not be set.
+  - [Third Party Accounting Reference](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/393)
+    > Will be added to spec with minor changes
+  - [Booking `provisionalPrice` and `confirmedPrice`](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/439)
+    > Improve description, @Rolan writes a patch
+
+
 ## 2024-01-05
 - Questions by DB
   - Mapping back from `BookingParts` to `OfferParts` (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/412)
