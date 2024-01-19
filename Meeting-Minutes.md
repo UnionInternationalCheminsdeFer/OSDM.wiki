@@ -7,6 +7,9 @@ Link to
 ## 2024-01-19
 - State of Certification Process
 - Experience feedback on average response time in non functional specifications (Benerail/Nicolas S)
+-- Outcome: rephrase the non functional documentation to clarify, that 
+--- it is not mandatory, rather guidelines
+--- should be considered for specific condition: 1 passenger 1 segment, own inventory, neglecting network latency, ...
 - Who should be in the purchaser entity (mentioned as mandatory) ? (Benerail/Nicolas S)
 - partial offers & clustering logic => which are the parties intending to use it ? and how (making sure there is still alignment there) ? (Benerail/Nicolas S)
 
