@@ -6,6 +6,9 @@ Link to
 
 ## 2024-01-19
 - State of Certification Process
+- Experience feedback on average response time in non functional specifications (Benerail/Nicolas S)
+- Who should be in the purchaser entity (mentioned as mandatory) ? (Benerail/Nicolas S)
+- partial offers & clustering logic => which are the parties intending to use it ? and how (making sure there is still alignment there) ? (Benerail/Nicolas S)
 
 ## 2024-01-12
 - ReductionCardType (appliedReductionCardTypes) doesn't hold information of cardNumber and cardType #420
