@@ -14,6 +14,9 @@ Link to
 - layout issues:
    * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/396
 
+- fares bug
+   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/432
+
 - [Bug in requested information grammar](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/443)
 
 ## 2024-01-19
