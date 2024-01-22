@@ -1,23 +1,8 @@
 ## Upcoming
 - Best practice / experience of multi-inventory transaction handling (SJ)
 
-
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
-
-## 2024-01-26
-
-- issues on seat maps 
-   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/384
-   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/397
-
-- layout issues:
-   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/396
-
-- fares bug
-   * https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/432
-
-- [Bug in requested information grammar](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/443)
 
 ## 2024-01-19
 - State of Certification Process
@@ -26,6 +11,8 @@ Link to
 --- it is not mandatory, rather guidelines
 --- should be considered for specific condition: 1 passenger 1 segment, own inventory, neglecting network latency, ...
 - Who should be in the purchaser entity (mentioned as mandatory) ? (Benerail/Nicolas S)
+-- expectation: would be the "most end-customer" actor of the story, not the distributor, not the agent, not the agent employee, rather the person sitting in front of him.
+-- it would be a company in case of a corporate booking for example (b2b booking site etc)
 - partial offers & clustering logic => which are the parties intending to use it ? and how (making sure there is still alignment there) ? (Benerail/Nicolas S)
 
 ## 2024-01-12
