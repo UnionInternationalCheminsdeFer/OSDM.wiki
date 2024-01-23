@@ -4,6 +4,8 @@
 
 ### Testing
 
+- Moved to https://github.com/UnionInternationalCheminsdeFer/OSDM-testing
+
 - [OSDM Test](./OSDM-test)
 
 ### Meeting Minutes
