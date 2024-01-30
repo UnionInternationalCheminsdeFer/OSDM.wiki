@@ -1,4 +1,16 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2024-01-30 Meeting
+
+* Validation scenario delivery : In 2023 the team delivered the 2 first scenarios and the development framework. To deliver all necessary scenario, OTST team is proposing to work with the test teams of each carriers implementing OSDM to work together and having them helping in developping the scenrios required for their internal validation using OTST framework.
+The first team that will be contacted is SNCF. A dedicated kick off meeting will be organised to define the way of workig together. P.Heuguet will organgise the pre kick off meeting with Tim, Josef and Pierre Watier from SNCF next week.
+
+* Scenario validation reporting: Before increasing the number of scenarios the team propose to have a review on the way test are reporting. It will be at the agenda of the next session.
+
+* Certification process : A first pilot will be run with Iryo based on the scenarios delivered in 2023, the kick off meeting planned fr tomorrow is postponed due to calendar constrains. OTST team is in support to provide the tools and scenarios. UIC PATRIC audit team will lead to define the certification process.
+OTST is invited in Bern during the next PATRIC team meeting to present all tools developped including the Sqills apps.
+
+* Official OTST repository framework : Josef worked with Andreas to setup the environment. It should be finalisied next week, and then Josef will migrate the OTST dedicated pages on this new environment.
+
 ## 2023-12-19 Meeting
 
 * Validation scenario delivery : 2 scenrios were delivered. One allowing to tes admissiçon without or with reservation and another one to test Stand Alone seat reservation. Both were tested on a "stand alone" postmant PC (Patrick). Working perfectly. The one for Adission plus seat reservation was tested by Martin from Turnit succesfully for an admission with manadtory reservation  
