@@ -7,7 +7,7 @@ The first team that will be contacted is SNCF. A dedicated kick off meeting will
 * Scenario validation reporting: Before increasing the number of scenarios the team propose to have a review on the way test are reporting. It will be at the agenda of the next session.
 
 * Certification process : A first pilot will be run with Iryo based on the scenarios delivered in 2023, the kick off meeting planned fr tomorrow is postponed due to calendar constrains. OTST team is in support to provide the tools and scenarios. UIC PATRIC audit team will lead to define the certification process.
-OTST is invited in Bern during the next PATRIC team meeting to present all tools developped including the Sqills apps.
+OTST is invited on the 21st of March in Bern during the next PATRIC team meeting to present all tools developped including the Sqills apps.
 
 * Official OTST repository framework : Josef worked with Andreas to setup the environment. It should be finalisied next week, and then Josef will migrate the OTST dedicated pages on this new environment.
 
