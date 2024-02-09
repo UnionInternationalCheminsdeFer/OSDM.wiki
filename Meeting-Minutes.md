@@ -7,6 +7,8 @@ Link to
 ## 2024-02-09
 - Update of UIC Meeting in Rome.
 - Life Cycle of Major Versions, including sun setting of versions < 3.*
+- Address Issues (#437) and (#446)
+- Address SBB issue
 
 
 ## 2024-02-02
