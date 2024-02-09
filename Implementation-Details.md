@@ -1,9 +1,9 @@
 ## Implementations
 
-| Party        | Description      | Version (targeted) |
-| ------------ | ---------------- | -------------------|
-| SBB          | Fare Provider    | 2.0.7              |
-| ..           |                  |                    |
+| Party        | Description      | Versions | State       |
+| ------------ | ---------------- | -------- | ----------- |
+| SBB          | Fare Provider    | 2.0.7    | implemented |
+| ..           |                  |          |
 
 
 ## Languages used by Implementing Parties
