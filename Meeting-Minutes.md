@@ -7,7 +7,7 @@ Link to
 ## 2024-02-09
 - Update of UIC Meeting in Rome.
 - Life Cycle of Major Versions, including sun setting of versions < Version 3.*
-  - As a group we decide to no longer work on specifications < Version 3.*
+  - As a group we decide to no longer work on specifications < Version 3.*, bug fixes only.
   - Legally we can not force parties to upgrade, that needs to be defined bi-lateral
 - Address Issues (#437) and (#446)
 - Address SBB issue
