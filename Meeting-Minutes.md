@@ -11,7 +11,7 @@ Link to
   - Legally we can not force parties to upgrade, that needs to be defined bi-lateral
 - Address Issues (#437) and (#446)
 - Address SBB issue
-- *Home Work*: Please update supported/planned version of OSDM implmentations
+- **Home Work**: Please update supported/planned version of OSDM implementations [Implementation Details](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details)
 
 
 ## 2024-02-02
