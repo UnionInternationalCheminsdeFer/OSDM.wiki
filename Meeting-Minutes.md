@@ -9,8 +9,9 @@ Link to
 - Life Cycle of Major Versions, including sun setting of versions < Version 3.*
   - As a group we decide to no longer work on specifications < Version 3.*, bug fixes only.
   - Legally we can not force parties to upgrade, that needs to be defined bi-lateral
+- Address SBB issue (#465)
+  > Patch defined for v. 3.2
 - Address Issues (#437) and (#446)
-- Address SBB issue
 - **Home Work**: Please update supported/planned version of OSDM implementations [Implementation Details](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details)
 
 
