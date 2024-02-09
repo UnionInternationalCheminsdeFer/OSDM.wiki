@@ -1,3 +1,11 @@
+## Implementations
+
+| Party        | Description      | Version (targeted) |
+| ------------ | ---------------- | -------------------|
+| SBB          | Fare Provider    | 2.0.7              |
+| ..           |                  |                    |
+
+
 ## Languages used by Implementing Parties
 
 Do better understand which languages and generators are used here's an overview of parties' tool chain.
@@ -24,20 +32,7 @@ Do better understand which languages and generators are used here's an overview 
 | Using Fare Provider API | Providing the OSDM API for Allocators                          |
 | Full Allocator Implementation | Combining the OSDM fare data (online and/or offline and providing the combined fares as Offers in the Reailer API |                   
 
-| Scope               | Party              | Status                         |
-| ------------------- | ------------------ | ------------------------------ |
-| OSDM Offline Import | DB                 | 09/2022 |
-| OSDM Offline Import | Trenitalia         | 09/2022 |
-| OSDM Offline Export | ÖBB                | 09/2022 |
-| OSDM Offline Export | SBB                | |
-| Providing Retailer API | SBB  | |
-| Providing Retailer API | BENE (SNCB,NS,DSB, CFL) | |
-| Providing Retailer API | ÖBB  | |
-| Providing Fair Provider API | ÖBB  | Pilot with SBB |
-| Providing Fair Provider API | SBB  |   |
-| Using Fair Provider API | SBB  |   |
-| Using Fair Provider API | SBB  |   |
-| To Be completed... | | |
+
 
 
 
