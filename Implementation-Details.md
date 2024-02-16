@@ -3,10 +3,11 @@
 | Party        | Description      | Versions | State       |
 | ------------ | ---------------- | -------- | ----------- |
 | SBB          | Fare Provider    | 2.0.7    | implemented |
+| Benerail     | Product provider | 3.0.2    | implementing|
 
 ## Languages used by Implementing Parties
 
-Do better understand which languages and generators are used here's an overview of parties' tool chain.
+To better understand which languages and generators are used here's an overview of parties' tool chain.
 
 | Party    | Language           | Code Generator  | Library | Application |
 | -------- | ------------------ | --------------- | ------- | ----------- |
@@ -15,4 +16,5 @@ Do better understand which languages and generators are used here's an overview 
 | UIC      | Java               | jsonschema2pojo | fasterxml | OSDM Offline Converter |
 | Entur    | Java               | protoc (NeTEx xsd as protobuf definition)  | Spring Boot| Account Based Ticketing|
 | OEBB Ticketshop    | Java               | OpenAPI Generator | Spring Boot/fasterxml Jackson | OSDM API |
+| Benerail | Java  | swagger-codegen | Springboot | OSDM Online API |
 
