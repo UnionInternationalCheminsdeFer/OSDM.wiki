@@ -18,6 +18,7 @@ Link to
 - Finalizing Version 3.2.
   - Andreas will provide PDF
   - Compile a release note passed on Items in GitHub
+- Adding Bileto and Bene *sandboxes* to page.
 - Scoping Version 3.3.
 - Check on OSDM's implementation details
 
