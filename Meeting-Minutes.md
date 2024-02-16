@@ -14,7 +14,10 @@ Link to
   - Need for a visual client by a distributor to convince skeptics:
     - Turnit is checking whether they can provide a client (3.0.3)
     - Sqills is checking whether they can provide a client (3.0.3)
+    - 
 - Finalizing Version 3.2.
+  - Andreas will provide PDF
+  - Compile a release note passed on Items in GitHub
 - Scoping Version 3.3.
 - Check on OSDM's implementation details
 
