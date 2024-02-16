@@ -14,7 +14,7 @@ Link to
   - Need for a visual client by a distributor to convince skeptics:
     - Turnit is checking whether they can provide a client (3.0.3)
     - Sqills is checking whether they can provide a client (3.0.3)
-    - 
+    > Patrick Heuget coordinates effort to provide a convincing demo on February, 28th
 - Finalizing Version 3.2.
   - Andreas will provide PDF
   - Compile a release note passed on Items in GitHub
