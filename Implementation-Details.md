@@ -2,9 +2,11 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
-| SBB          | Fare Provider       | 2.0.7    | implemented  |
+| ARRIVA vlaky | Fare Provider       | 1.2      | live (Bileto), reservations only |
 | Benerail     | Product provider    | 3.0.2    | implementing |
 | Bileto       | IT vendor, retailer | 1.2 (live), 3.2 (development) | implementing |
+| OneTicket    | Retailer            | 1.2 (live) | live, reservations only, consuming offers, distributing via non-OSDM API |
+| SBB          | Fare Provider       | 2.0.7    | implemented  |
 | SJ           | Provider/reseller   | 3.0.3    | implementing |
 
 ## Languages used by Implementing Parties
