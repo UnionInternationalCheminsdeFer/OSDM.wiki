@@ -1,8 +1,8 @@
 Here is the current road map:
 
 - `PI-11` (13.05.2024): scoped
-- `PI-10` (08.02.2024): bundeling [improvements](improvements)
-- `PI-9` (12.10.2023): delivered in V3.0.3 and 3.1 [improvements](improvements)
+- `PI-10` (08.02.2024): delivered in V.3.2
+- `PI-9` (12.10.2023): delivered in V.3.0.3 and V.3.1 
 - `PI-8` (07.06.2023): --
 - `PI-7` (09.02.2023): delivered in V.3.0
 - `PI-6` (28.10.2022): delivered in V.2.0
