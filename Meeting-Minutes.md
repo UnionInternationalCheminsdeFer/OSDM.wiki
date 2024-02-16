@@ -4,6 +4,12 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2024-02-16
+- Update of OSDM EC
+- Finalizing Version 3.2.
+- Scoping Version 3.3.
+- Check on OSDM's implementation details
+
 ## 2024-02-09
 - Update of UIC Meeting in Rome.
 - Life Cycle of Major Versions, including sun setting of versions < Version 3.*
@@ -45,7 +51,6 @@ Link to
   - [Booking `provisionalPrice` and `confirmedPrice`](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/439)
     > Improve description, @Rolan writes a patch
 
-
 ## 2024-01-05
 - Questions by DB
   - Mapping back from `BookingParts` to `OfferParts` (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/412)
@@ -56,6 +61,4 @@ Link to
     > Clarification on documentation needed, @ralfbayer-db provides a patch.
   - Transfer Legs and local transport (https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/407)
     > Clarification on documentation needed, @ralfbayer-db provides a patch.
-
- 
 
