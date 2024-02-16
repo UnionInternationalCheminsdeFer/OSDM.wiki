@@ -6,6 +6,14 @@ Link to
 
 ## 2024-02-16
 - Update of OSDM EC
+  - Concerns of skeptics:
+    1. Journey tied to railway so they favor their inventory 
+    2. Combination of offers only possible by railway only
+    3. Booking can not be cancelled
+    4. Lack of support for multi-modality
+  - Need for a visual client by a distributor to convince skeptics:
+    - Turnit is checking whether they can provide a client (3.0.3)
+    - Sqills is checking whether they can provide a client (3.0.3)
 - Finalizing Version 3.2.
 - Scoping Version 3.3.
 - Check on OSDM's implementation details
@@ -25,7 +33,7 @@ Link to
 - Bundle 3.2 release
 
 ## 2024-01-26
-- (Tunit) ReductionCardType (appliedReductionCardTypes) doesn't hold information of cardNumber and cardType #420
+- (Tunit) ReductionCardType (appliedReductionCardTypes) doesn't hold information of `cardNumber` and `cardType` #420
 - (Tunit) ReturnSearchParameters in tripSpecification is missing #434
 - (Tunit) Possibility to display saving/reduction amounts for all types of reductions in an offer and booking #419
 
