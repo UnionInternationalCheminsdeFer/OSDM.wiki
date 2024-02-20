@@ -14,7 +14,7 @@ One decision taken is to use as IATA a sceanrio identifier, allowing to use this
 * Certification scope : Question about what type of companies are in the scope Railways, 3rd party distributors and / or IT providers ?
 Currently, OTST team is focussing on Railways certification.  TRhere is a grey area between a Railway OSDM interface and a 3rd party distributor as a Railway can provide thrught its interface combine offers like a distributor. What can be certified will depend on what OTST team is capable to deliver. The target is to focuss on what is generated 80 % of the transaction volumes.
 
-*Scenario user's feed back: SBB used the stand alone seat reservation sceanrion to check its NOVA OSDM integration. A feedback presentation will be done next week
+* Scenario user's feed back: SBB used the stand alone seat reservation sceanrion to check its NOVA OSDM integration. A feedback presentation will be done next week
 
 
 ## 2024-01-30 Meeting
