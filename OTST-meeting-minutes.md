@@ -1,4 +1,22 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2024-02-20 Meeting
+
+* OTST environment inOSDM.IO : Still waiting for the domain name to finalise the setting to store the library in a dedicated domain name. Josef will check with Andreas the status of this domaine name creation.
+Odile tested the "how to" video to run the tests, found some issues that was fixed.
+Once this new environment will be ready, Odile and Pierre will use the content  of this new OSTST repository to test how to retrieve and run on postman sceanrios.
+
+* How to video : A new set of video was created by Tim. This new set will be reviewed to be run on final OTST environment. In the mean time, the temporary link to this video will be shared with Pierre to have his feed back (in 2 weeks) on potential issues he faced running the tests.
+
+* Scenario validation reporting: Discussion about what granularity msut be used to define the scope of a certification.
+Odile proposed to look at NDC catalogue https://retailing.iata.org/armi/docs/ as a reference. Odile will try to find someone in Amadeus knowing this process to present it. Patrick will do the same with IATA with Marie.
+One decision taken is to use as IATA a sceanrio identifier, allowing to use this identifier in the data file the company who wants to be validated will create to run his validation. The main advantage is to avoid impact on the validation tool each time a new scenario is created.
+
+* Certification scope : Question about what type of companies are in the scope Railways, 3rd party distributors and / or IT providers ?
+Currently, OTST team is focussing on Railways certification.  TRhere is a grey area between a Railway OSDM interface and a 3rd party distributor as a Railway can provide thrught its interface combine offers like a distributor. What can be certified will depend on what OTST team is capable to deliver. The target is to focuss on what is generated 80 % of the transaction volumes.
+
+*Scenario user's feed back: SBB used the stand alone seat reservation sceanrion to check its NOVA OSDM integration. A feedback presentation will be done next week
+
+
 ## 2024-01-30 Meeting
 
 * Validation scenario delivery : In 2023 the team delivered the 2 first scenarios and the development framework. To deliver all necessary scenario, OTST team is proposing to work with the test teams of each carriers implementing OSDM to work together and having them helping in developping the scenrios required for their internal validation using OTST framework.
