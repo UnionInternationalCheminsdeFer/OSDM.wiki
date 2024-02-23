@@ -6,6 +6,9 @@ Link to
 
 ## 2024-02-23
 - OSDM 3.2 has been shipped
+- short update on preparation of demo
+- open issues
+- last 45': discussion on how to model ancillaries
 
 ## 2024-02-16
 - Update of OSDM EC
