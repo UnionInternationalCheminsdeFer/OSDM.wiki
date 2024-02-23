@@ -8,6 +8,7 @@ Link to
 ## 2024-02-23
 - OSDM 3.2 has been shipped
 - short update on preparation of demo
+- up to 10:00: discussion on how to model ancillaries
 - open issues
 - if time allows: introduce language handling (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
 - last 45': discussion on how to model ancillaries
