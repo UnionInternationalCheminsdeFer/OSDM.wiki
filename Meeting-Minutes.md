@@ -7,11 +7,21 @@ Link to
 
 ## 2024-02-23
 - OSDM 3.2 has been shipped
-- short update on preparation of demo
+
 - up to 10:00: discussion on how to model ancillaries
+  > Grande plan to address the topic 
+  >
+  >  1. Structure the notion of ancillaries (--> [Airline Taxonomy](https://standards.atlassian.net/wiki/spaces/EASD/pages/574652545/Airline+Taxonomy))
+  >    
+  >  2. How to request ancillaries?
+  >
+  >  3. How to represent ancillaries in an offer?
+  >
+- short update on preparation of demo
+  > Preparation with samtrafiken on February, 28th to GD Move
 - open issues
 - if time allows: introduce language handling (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
-- last 45': discussion on how to model ancillaries
+
 
 ## 2024-02-16
 - Update of OSDM EC
