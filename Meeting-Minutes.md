@@ -1,5 +1,6 @@
 ## Upcoming
 - Best practice / experience of multi-inventory transaction handling (SJ)
+- proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
 
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
@@ -8,6 +9,7 @@ Link to
 - OSDM 3.2 has been shipped
 - short update on preparation of demo
 - open issues
+- if time allows: introduce language handling (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
 - last 45': discussion on how to model ancillaries
 
 ## 2024-02-16
