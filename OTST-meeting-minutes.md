@@ -1,4 +1,16 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2024-02-27 Meeting
+* OTST environment inOSDM.IO : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
+
+* OTST scenario for certification:  The proposal to use a scenario ref inbedded inside the customer data file was discussed. Confirmed as feasable allowing to have in one file under customer control the list of scenarios he is willing to run and associated customer dat to be used for this scenario. Based on it, Postman and Sqills tool can run automaticcally all listed scenario and provide results.
+It is highlighted that only the scenario reference is not enough, today each scenario includes also scenario type parameters (like both when runiing admission and resevation) Those parameters are still rrquired to fine tune the setting of the scenario behavior.
+
+For the results, Sqills will look at the possibility to have a report including a first chapter listing the overall scope to targeted certification using the scenario reference and scenario types informations.
+And then a second chapter providing a detailed report on the certificaation outcome
+
+* OTST certification scope : Some important use case from a distributor popint of view were discussed (like a technical ticket cancelation when aone of the ticket of a multiprovider solution is failing). Technically speaking this is not currently a mandatory OSDM functionnality, which does not prevent to have bilateral agreements to support it and request tobe cerrtified on this optional function.After discussion, this specific case can be discussed at the technical forum in the scope of error handling if someone is willing to make it mandatory.
+
+
 ## 2024-02-20 Meeting
 
 * OTST environment inOSDM.IO : Still waiting for the domain name to finalise the setting to store the library in a dedicated domain name. Josef will check with Andreas the status of this domaine name creation.
