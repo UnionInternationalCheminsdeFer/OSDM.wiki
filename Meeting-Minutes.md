@@ -8,6 +8,7 @@ Link to
 ## 2024-03-01
 - Quick update on demo preparation
 - Finalize work on language handling
+- Address issues identified by DB
 - Continue work on ancillary modelling
 
 ## 2024-02-23
