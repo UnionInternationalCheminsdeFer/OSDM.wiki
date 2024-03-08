@@ -7,6 +7,7 @@ Link to
 
 ## 2024-03-08
 - Discussed changes in On-Hold Offer endpoints https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/469 Suggested to align release offers and fulfillment cancellation https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/485
+- Proposed recommendation on having just a single refund offer in the booking in the same time. https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/437
 
 - Continue work on ancillary modelling
 
