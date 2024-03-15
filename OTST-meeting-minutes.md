@@ -4,8 +4,10 @@ OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemen
 * OTST scenarios and Sqill Test Tool : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
 > [!IMPORTANT]
 > Update the OTST solution to potentially run the same scenario multiple time with different data setting.
+
 > [!IMPORTANT]
 > Authentification, enrich the scenario to support more authetification processecus and versions
+
 > [!IMPORTANT]
 > Authentification : Need to define a minimum set of authentification to be certified (for security reasons) and even if normally out of scope OSDM
 
