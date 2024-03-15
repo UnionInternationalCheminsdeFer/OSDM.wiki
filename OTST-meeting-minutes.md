@@ -23,6 +23,8 @@ OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemen
    - Send a request with a version higher than supported one..and check the error message sent back
    - Send a request witha lower version and see behavior
    - ....
+- [ ] As all the scenarios required for negative and versioning tests are not yet available and OTST or PATRIC team does not have development capacity, we will check with teh first company asking for certification if they are willing to contruibute providing test scenarios (based on OTST framework) that will reviewed and validated by teh OTST team as compliant to be integrated in OTST catalog.
+
 ## 2024-02-27 Meeting
 * OTST environment inOSDM.IO : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
 
