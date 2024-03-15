@@ -1,4 +1,14 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2024-03-15 Meeting
+OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemens Gantert, Pierre Watier
+* OTST scenarios and Sqill Test Tool : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
+[!Action] Update the TOTST solution to potentially run the same scenario multiple time with different data setting.
+[!Action] Authentification, enrich the scenario to support more authetification processecus and versions
+[!Action] Authentification : Need to define a minimum set of authentification to be certified (for security reasons) and even if normally out of scope OSDM
+
+* OTST scenario for certification:  The proposal to use a scenario ref inbedded inside the customer data file was discussed. Confirmed as feasable allowing to have in one file under customer control the list of scenarios he is willing to run and associated customer dat to be used for this scenario. Based on it, Postman and Sqills tool can run automaticcally all listed scenario and provide results.
+It is highlighted that only the scenario reference is not enough, today each scenario includes also scenario type parameters (like both when runiing admission and resevation) Those parameters are still rrquired to fine tune the setting of the scenario behavior.
+
 ## 2024-02-27 Meeting
 * OTST environment inOSDM.IO : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
 
