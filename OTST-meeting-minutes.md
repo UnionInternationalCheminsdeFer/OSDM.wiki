@@ -5,10 +5,24 @@ OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemen
 - [ ] Update the OTST solution to potentially run the same scenario multiple time with different data setting.
 - [ ] Authentification, enrich the scenario to support more authetification processecus and versions
 - [ ] Authentification : Need to define a minimum set of authentification to be certified (for security reasons) and even if normally out of scope OSDM
+- [ ] In all scenario, it is necessary to add a schema checking assertion
+- [ ] In the scenario configuration, need to add a parameter to specify the OSDM version used
 
-* OTST scenario for certification:  The proposal to use a scenario ref inbedded inside the customer data file was discussed. Confirmed as feasable allowing to have in one file under customer control the list of scenarios he is willing to run and associated customer dat to be used for this scenario. Based on it, Postman and Sqills tool can run automaticcally all listed scenario and provide results.
-It is highlighted that only the scenario reference is not enough, today each scenario includes also scenario type parameters (like both when runiing admission and resevation) Those parameters are still rrquired to fine tune the setting of the scenario behavior.
+* **OTST scenario error report**:  The current test version of the OTST Test Tool includes HTML report, could integrate later a PDF version. For each scenario run, there will be a dedicated detailed report page§ with all information
+- [ ] Can we have access in the detailed report on the message content tested (referencing the link where to find the message content
+- [ ] If an error message is return by the called application, can this error code can be dosplayed 
+- [ ] As a certification could integrate several sceanrios, could we have a summary report providing for each scenario run its reference, the status (number of failed assertoons) and clicking on the number of failed assertion accessingt o the detailed report ?.Of course having on the other way the capability to retur to the Report summary from detailed report.
 
+* **PATRIC certification content**:  PATRIC team will define the minimum list of sceanarios allowing to provide a first certification level. It should integrate 
+1. Positive test
+   - Running the functional with a succesful results
+2. Negative test
+   - Requesting a funtionality not supported by the application and check error message provided
+   - like Bicycle, Meal, etc...
+1. Versioning test
+   - Send a request with a version higher than supported one..and check the error message sent back
+   - Send a request witha lower version and see behavior
+   - ....
 ## 2024-02-27 Meeting
 * OTST environment inOSDM.IO : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
 
