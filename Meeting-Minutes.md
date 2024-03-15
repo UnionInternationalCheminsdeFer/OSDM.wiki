@@ -11,6 +11,7 @@ Link to
 -- Josef to review if RFC 9547 is backward compatible with RFC 7807. If so, make PR to update docs https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/486
 -- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/361 tracking changes on error handling once all recommendations are compiled by the group
 - Initial results of discussion on bicycles as admissions vs ancillaries was presented. Participants willing to join contact Odile to get invite to the next session.
+- Providers, distributors, IT vendors are again encouraged to fill in the https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details and state their product support of OSDM
 
 
 ## 2024-03-08
