@@ -13,7 +13,8 @@ Link to
 - #402 check if documentation need an update on fulfillment process (see last comments)
 - #437 needs PR
 - #448 needs to find mime types for wallets, PR
-- #449 meeds PR
+- #449 needs PR
+- #362 needs PR
 
 ## 2024-03-22
 
