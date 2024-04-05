@@ -15,6 +15,7 @@ Link to
 - #448 needs to find mime types for wallets, PR
 - #449 needs PR
 - #362 needs PR
+- #494 Usual cases to be described to design more detailed webhook event. Odile will check how IATA NDC handles that.
 
 ## 2024-03-22
 
