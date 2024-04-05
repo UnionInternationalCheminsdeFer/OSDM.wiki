@@ -11,6 +11,9 @@ Link to
 - Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation (approved)
 - #361: new meeting will be planned to complete the error handling proposal
 - #402 check if documentation need an update on fulfillment process (see last comments)
+- #437 needs PR
+- #448 needs to find mime types for wallets, PR
+- #449 meeds PR
 
 ## 2024-03-22
 
