@@ -1,9 +1,10 @@
-## Upcoming
-- Best practice / experience of multi-inventory transaction handling (SJ) (proposed for Friday, 5th April 2024)
-- proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
-
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
+
+## 2024-04-05
+
+- Best practice / experience of multi-inventory transaction handling (SJ) (proposed for Friday, 5th April 2024)
+- proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
 
 ## 2024-03-22
 
@@ -11,6 +12,7 @@ Link to
 - Issue 488: clarification will be done by Andreas
 - Issue 490: Josef to propse flow authentication (Backend-to-Frontend), will provide branch with documentation
 - Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation
+
 ## 2024-03-15
 
 - RFC for Error detail
@@ -18,7 +20,6 @@ Link to
 -- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/361 tracking changes on error handling once all recommendations are compiled by the group
 - Initial results of discussion on bicycles as admissions vs ancillaries was presented. Participants willing to join contact Odile to get invite to the next session.
 - Providers, distributors, IT vendors are again encouraged to fill in the https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details and state their product support of OSDM
-
 
 ## 2024-03-08
 - Discussed changes in On-Hold Offer endpoints https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/469 Suggested to align release offers and fulfillment cancellation https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/485
