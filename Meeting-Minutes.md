@@ -5,14 +5,17 @@ Link to
 - Best practice / experience of multi-inventory transaction handling (SJ) (proposed for Friday, 5th April 2024)
 
 ## 2024-04-05
-- proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401
+- proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401 (to be discussed next week)
+- Issue 488: clarification will be done by Andreas (done already)
+- Issue 490: Josef to propse flow authentication (Backend-to-Frontend), will provide branch with documentation (proposal in 1-2 weeks)
+- Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation (approved)
 
 ## 2024-03-22
 
 - Issue 489: need to think about possible solutions
-- Issue 488: clarification will be done by Andreas
-- Issue 490: Josef to propse flow authentication (Backend-to-Frontend), will provide branch with documentation
-- Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation
+- Issue 488: clarification will be done by Andreas (done already)
+- Issue 490: Josef to propse flow authentication (Backend-to-Frontend), will provide branch with documentation (proposal in 1-2 weeks)
+- Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation (approved)
 
 ## 2024-03-15
 
