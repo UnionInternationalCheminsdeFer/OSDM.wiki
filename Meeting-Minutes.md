@@ -10,7 +10,7 @@ Link to
 - Issue 490: Josef to propse flow authentication (Backend-to-Frontend), will provide branch with documentation (proposal in 1-2 weeks)
 - Issue 491: Ralf proposed flow for authentication (Machine-to-Machine), will provide branch with documentation (approved)
 - #361: new meeting will be planned to complete the error handling proposal
-- #402 check if documentation need an update on fulfillment process
+- #402 check if documentation need an update on fulfillment process (see last comments)
 
 ## 2024-03-22
 
