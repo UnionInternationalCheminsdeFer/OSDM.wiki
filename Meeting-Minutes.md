@@ -8,6 +8,8 @@ Link to
 - Starter: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/502
 - proposal on language handling (#401)=> please review (benerail)
 - Does it make sense to have the a list of refundOffers in the post  response ? we would rather return only 1 refund offer, potentially referring multiple fulfillments (benerail)
+-- a valid usecase would be to get multiple refundoffer, all covering all the fulfillments but f ex different fulfillment methods associated with different amounts (f ex vouchers => 100% and cash =>90%). so we keep the array but all offers have to cover the complete scope of fulfillments
+
 - We are repeating complete fulfillments in refundoffers (also in get booking responses) does not seem very effiicent => should be changed like we did with products (benerail)
 - valid until in refund is mandatory but does not make sense on a confirmed refundOffer (benerail)
 - Should we still get something for get /booking where everything has been cancelled ? (benerail)
