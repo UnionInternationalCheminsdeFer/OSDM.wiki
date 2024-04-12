@@ -25,8 +25,12 @@ Link to
 >
 
 - valid until in refund is mandatory but does not make sense on a confirmed refundOffer (benerail)
-- Should we still get something for get /booking where everything has been cancelled ? (benerail)
+  - can be filled with confirmed on value
+- Should we still get something for get /booking where everything has been cancelled/refunded ? (benerail)
+  - Still get the booking
+  - We could introduce a flag indicating whether we only want to see active bookings or also cancelled ones
 - What is now the ancillary offer/booking process ? (benerail)
+  - to be put on the agenda of a future meeting
 
 
 
