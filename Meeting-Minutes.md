@@ -8,10 +8,15 @@ Link to
 - Starter: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/502
 
 >
-> PR is accepted by group. However we need to harmonize/clean up the accommodation sub type list.
+> PR is accepted by group and merged. However we need to harmonize/clean up the accommodation sub type list.
 >
 
 - proposal on language handling (#401)=> please review (benerail)
+
+>
+> PR is accepted by group and merged. Thanks Nicolas!
+>
+
 - Does it make sense to have the a list of `refundOffers` in the post response ? we would rather return only 1 refund offer, potentially referring multiple fulfillments (benerail)
 
 > a valid usecase would be to get multiple refundoffer, all covering all the fulfillments but f ex different fulfillment methods associated 
