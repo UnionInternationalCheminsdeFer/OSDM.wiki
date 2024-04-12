@@ -6,6 +6,9 @@ Link to
 
 ## 2024-04-12
 - Starter: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/502
+- proposal on language handling (#401)=> please review (benerail)
+- Does it make sense to have the a list of refundOffers in the post  response ? we would rather return only 1 refund offer, potentially referring multiple fulfillments (benerail)
+- We are repeating complete fulfillments in refundoffers (also in get booking responses) does not seem very effiicent => should be changed like we did with products
 
 ## 2024-04-05
 - proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401 (to be discussed next week)
