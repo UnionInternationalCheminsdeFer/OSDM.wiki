@@ -4,6 +4,9 @@ Link to
 ## 2024-05-12
 - Best practice / experience of multi-inventory transaction handling (SJ) (Will present on April 19 - 3 days after go-live!)
 
+## 2024-04-12
+- Starter: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/502
+
 ## 2024-04-05
 - proposal on languages handling is ready for discussion (benerail) => https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/401 (to be discussed next week)
 - Issue 488: clarification will be done by Andreas (done already)
