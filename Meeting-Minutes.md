@@ -14,23 +14,23 @@ Link to
 - proposal on language handling (#401)=> please review (benerail)
 - Does it make sense to have the a list of `refundOffers` in the post response ? we would rather return only 1 refund offer, potentially referring multiple fulfillments (benerail)
 
->
-> There are scenarios where more than on refund offer makes sense. However it must cover the complete fulfillment.
->
+> a valid usecase would be to get multiple refundoffer, all covering all the fulfillments but f ex different fulfillment methods associated 
+> with different amounts (f ex vouchers => 100% and cash =>90%). so we keep the array but all offers have to cover the complete scope of 
+> fulfillments
+> we still enforce the rule to have only one ongoing refundoffer at a time. one onging refund offer needs to be confirmed or deleted before another one can be added
 
 - We are repeating complete fulfillments in `refundoffers` (also in get booking responses) which does not seem very efficient => should be changed like we did with products (benerail)
 
->
-> 
->
+> it is another breaking change=> a good change to propose for v.4
+> we could however alreayd return the fulfillmentRef so we can already prepare the change
 
 - valid until in refund is mandatory but does not make sense on a confirmed refundOffer (benerail)
-  - can be filled with confirmed on value
+>  - can be filled with confirmed on value
 - Should we still get something for get /booking where everything has been cancelled/refunded ? (benerail)
-  - Still get the booking
-  - We could introduce a flag indicating whether we only want to see active bookings or also cancelled ones
+> - Still get the booking
+> - We could introduce a flag indicating whether we only want to see active bookings or also cancelled ones
 - What is now the ancillary offer/booking process ? (benerail)
-  - to be put on the agenda of a future meeting
+> - to be put on the agenda of a future meeting
 
 
 
