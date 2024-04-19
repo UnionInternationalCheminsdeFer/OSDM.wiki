@@ -3,6 +3,7 @@ Link to
 
 ## 2024-04-19
 - Best practice / experience of multi-inventory transaction handling (SJ) (Will present on April 19 - 3 days after go-live!)
+- Continue work on ancillary harmoinzation
 
 ## 2024-04-12
 - Starter: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/502
