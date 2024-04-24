@@ -10,8 +10,15 @@ OTST team disucssed the principals of the tender
 - [ ] Deliverables : The tender does not define a number of scenarios to be delivered, but more a process to request a scenario developpment and a pricing per scenario based on tee-shirt sizing principals. The rdelveloppemnt request will be managed on a "go with the flow" principal".
 - [ ] The team suggested to add in the Tee-shirt sizing elements not only added validation tests but also mofified "validation test" to evaluate the size of the developpment.
 - [ ]  The team suggested also to add in the process for the scenario price evaluation. A first step would be for the supplier to provide an estimation of the tee-shirt size after analysing the SFR document. but the final sizing will be reviewed after the developpemnt as potentially some new modification could have been introduced during the development phase and must be taken in account.
-- [ ]  
+- [ ]  The team suggested to provide more details on the documentation the external supplier must provide : Scenario Solution Document (SSD). The SDD should allow a company willing to use the scenario to understand what parameters they must provide  to launch the scenarios, what use case is tested and what elements are tested with which expected results.
+The SSD should also be the entry point for a developper willing to maintain the scenario to understand the scenario architecture. More detail could be found then after in the scenario code with remarks .
+
 * **Sqill Test Tool** :
+Tim booked a slot this week to test the last changes done on the 2 first scenarios and finalise theri intehration in the OSDM official environment.
+He will also during this slot validate the last version of the test tool, and officialised its delivery. 
+As a reminder, in a first stage, the Validation Tool will run on a Sqills operational environment, and later, Sqills will provide the tool inas an open source. At this stage the code will be availble on the official OSDM environment. Details on how this open source will be delivered and hosted will be discussed later.
+The team discussed about the namine to be given to the tool, and agreed on Osdm Validation Tool (OVT)
+
 ## 2024-03-15 Meeting
 OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemens Gantert, Pierre Watier
 * **OTST scenarios and Sqill Test Tool** : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
