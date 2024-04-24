@@ -16,8 +16,10 @@ The SSD should also be the entry point for a developper willing to maintain the 
 * **Sqill Test Tool** :
 Tim booked a slot this week to test the last changes done on the 2 first scenarios and finalise theri intehration in the OSDM official environment.
 He will also during this slot validate the last version of the test tool, and officialised its delivery. 
+
 As a reminder, in a first stage, the Validation Tool will run on a Sqills operational environment, and later, Sqills will provide the tool inas an open source. At this stage the code will be availble on the official OSDM environment. Details on how this open source will be delivered and hosted will be discussed later.
-The team discussed about the namine to be given to the tool, and agreed on Osdm Validation Tool (OVT)
+
+The team discussed about the namine to be given to the tool, and agreed on **O**sdm **V**alidation **T**ool (OVT)
 
 ## 2024-03-15 Meeting
 OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemens Gantert, Pierre Watier
