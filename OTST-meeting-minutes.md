@@ -1,4 +1,17 @@
 Link to [OTST Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzFlODgzMGUtZWQ0MC00YmViLTgyOWEtNWIxNTk4NjgxNDUz%40thread.v2/0?context=%7b%22Tid%22%3a%22471ae3d5-efe6-4c35-94e1-61ad5b9e43d5%22%2c%22Oid%22%3a%222e137f77-57d0-4f97-af81-a27e4031e16e%22%7d)
+## 2024-04-23 Meeting
+* **OTST scenarios development:
+
+P.Heuguet presented to the OSDM EC meeting the statuts with the difficulty to developp all scenarios required only based on the free time of OTST members participating on volontary basis. A lot was already done by the team delivering the scenario development framework, and on Sqills side the validation test tool.
+
+An  proposition was done to use an UIC budget to issue a tender requesting an external independant company to developp the scenarios. The OTST team is still responsible to define the scenarios to be developped (producing a Scenario Functional Raquirement document) and controling anthe developpment done by the external supplier, and validating the scenarios delivered.
+
+OTST team disucssed the principals of the tender 
+- [ ] Deliverables : The tender does not define a number of scenarios to be delivered, but more a process to request a scenario developpment and a pricing per scenario based on tee-shirt sizing principals. The rdelveloppemnt request will be managed on a "go with the flow" principal".
+- [ ] The team suggested to add in the Tee-shirt sizing elements not only added validation tests but also mofified "validation test" to evaluate the size of the developpment.
+- [ ]  The team suggested also to add in the process for the scenario price evaluation. A first step would be for the supplier to provide an estimation of the tee-shirt size after analysing the SFR document. but the final sizing will be reviewed after the developpemnt as potentially some new modification could have been introduced during the development phase and must be taken in account.
+- [ ]  
+* **Sqill Test Tool** :
 ## 2024-03-15 Meeting
 OTST UIC PATRIC team meeting ( P.Heuguet, Tim Van Den Berg, Josef Petrak, Clemens Gantert, Pierre Watier
 * **OTST scenarios and Sqill Test Tool** : The URL dedicated for OTST was provided " testing.osdm.io ". Josef and Tim will work together to migrate OTST environment on this official one.
