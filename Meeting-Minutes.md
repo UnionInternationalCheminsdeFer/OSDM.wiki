@@ -3,6 +3,11 @@ Link to
 
 ## 2024-05-10
 
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/542
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/437
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/449
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/469
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/533
 
 ## 2024-05-03
 See issues.
