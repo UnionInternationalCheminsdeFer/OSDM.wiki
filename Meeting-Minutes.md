@@ -4,6 +4,10 @@ Link to
 ## 2024-05-17
 
 - Welcome new members (Wiremind, Irish Rail and Rail Europe)
+- Reach out to Polish rail to join discussion and clarify #543
+- Resolved #533, #489
+- Clarification on GET /availabilities/place-map
+- Clarification on GET /coach-layouts/
 
 ## 2024-05-10
 
