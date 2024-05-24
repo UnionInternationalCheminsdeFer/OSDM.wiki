@@ -6,6 +6,8 @@ Link to
 
 ## 2024-05-24
 - Address open issues
+- Discussion on groups --> next step is to compile the requirements as part of an improvement
+- Discussion on merchandising of seats --> input from air distribution to see how they model this distribution map
 
 ## 2024-05-17
 - Welcome new members from Wiremind, Irish Rail and Rail Europe!
