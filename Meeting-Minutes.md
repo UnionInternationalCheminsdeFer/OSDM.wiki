@@ -5,6 +5,7 @@ Link to
 - Lessons learnt from air distribution standards (Massimiliano Maini)
 
 ## 2024-05-24
+- Address open issues
 
 ## 2024-05-17
 - Welcome new members from Wiremind, Irish Rail and Rail Europe!
