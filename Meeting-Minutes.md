@@ -3,11 +3,14 @@ Link to
 
 ## 2024-05-31
 - Lessons learnt from air distribution standards (Massimiliano Maini)
+- Address Topic #543 "Trains with changing service brands affecting pricing"
 
 ## 2024-05-24
 - Address open issues
 - Discussion on groups --> next step is to compile the requirements as part of an improvement
-- Discussion on merchandising of seats --> input from air distribution to see how they model this distribution map
+- Discussion on merchandising of seats 
+  - input from air distribution to see how they model this distribution map
+  - formulate an improvement
 
 ## 2024-05-17
 - Welcome new members from Wiremind, Irish Rail and Rail Europe!
