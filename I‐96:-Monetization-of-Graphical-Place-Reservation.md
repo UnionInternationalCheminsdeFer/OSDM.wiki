@@ -48,3 +48,9 @@ The aim is to reuse existing resources as good as possible.
 *To estimate by technical experts*
 
 MEDIUM
+
+
+### Analysis
+
+Use Case 1
+...
