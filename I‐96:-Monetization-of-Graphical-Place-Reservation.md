@@ -11,7 +11,7 @@ Different ideas and requirements exist to monetize graphical place reservation.
 
 ### Business Value
 
-For *carriers*
+For *parties*
 
 who *want to improve revenue*
 
