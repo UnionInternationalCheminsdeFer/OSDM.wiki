@@ -7,7 +7,7 @@ To fully support group reservations we need to understand the requirements and p
 ### Owner
 
 - Sebastian Maćkiewicz (PKP)
-- ...
+- Ralf Bayer (DB) - tbc
 
 ### Business Value
 
