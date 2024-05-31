@@ -3,6 +3,9 @@ Link to
 
 ## 2024-05-31
 - Lessons learnt from air distribution standards (Massimiliano Maini)
+- Added two more improvements: 
+  - [Full Support for Group Reservations](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9095:-Full-Support-for-Group-Reservations)
+  - [Monetization of Graphical Place Reservation](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9096:-Monetization-of-Graphical-Place-Reservation)
 - Address Topic #543 "Trains with changing service brands affecting pricing"
 
 ## 2024-05-24
