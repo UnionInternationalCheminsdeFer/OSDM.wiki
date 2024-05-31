@@ -7,7 +7,7 @@ Different ideas and requirements exist to monetize graphical place reservation.
 ### Owner
 
 - Linus Johannson (Turnit)
-- ...
+- Klaus Kovar (öBB)
 
 ### Business Value
 
