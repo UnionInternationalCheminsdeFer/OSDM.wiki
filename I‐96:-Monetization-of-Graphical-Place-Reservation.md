@@ -21,7 +21,7 @@ It is up to the provider system to calculate a selectionFee or not. The selectio
 Carriers want to have the possibility to add revenue on some more attractive places on the service when customer select the specific place.
 If the place is not selected, automatically place assignments can book the place without any fee added.
 
-By adding a selection fee as a fee or ancillary to the reservation at booking time if placeSelections are provided the revenue for the carrier will increase.
+The selection fee are added as a fee or ancillary (decision to take for the OSDM-group how to model it) to the reservation at booking time if placeSelections are provided the revenue for the carrier will increase.
 
 ### Business Outcomes
 
@@ -37,8 +37,6 @@ The price is displayed on each individual seat in the place map.
 
 ### Leading Indicators
 
-*The early measures that will help predict the business outcome hypothesis. For more on this topic, see the Innovation Accounting advanced topic article.*
-
 Existing place reservation monetization schemes are supported by OSDM but it is not that flexible. Especially when working on a pre booked offer.
 
 ### Nonfunctional Requirements
@@ -49,12 +47,15 @@ The feature is an optional add-on to the existing object PlacePosition.
 
 ### Specification Effort
 
-*To estimate by technical experts*
-
-MEDIUM
+SMAll to MEDIUM, depending on how peppered the provider system is.
 
 
 ### Analysis
 
 Use Case 1
 Carrier want to sell single row seats for a higher price in the 1:st class coach. At the same time, all seats in the first class coach shall have the same accommodationType and accommodationSubType to avoid presenting different 1:st class offers to the customer.
+
+Other reasons to ask for a selection fee can be:
+* Table space
+* Wider seat
+* others.....
