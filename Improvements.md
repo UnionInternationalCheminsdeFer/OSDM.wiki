@@ -50,7 +50,7 @@ Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 ## Backlog
 
 ### Epics
-
+- [I‐96-Monetization-of-Graphical-Place-Reservation](I‐96-Monetization-of-Graphical-Place-Reservation)
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
