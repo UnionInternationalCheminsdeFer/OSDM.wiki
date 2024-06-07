@@ -1,4 +1,21 @@
+
+## Backlog
+
+### Epics
+- [I‐96-Monetization-of-Graphical-Place-Reservation](I‐96-Monetization-of-Graphical-Place-Reservation)
+- [I‐95-Full-Support-for-Group-Reservations](I‐95-Full-Support-for-Group-Reservations)
+- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
+  samtrafiken, Sqills)
+- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
+  (DB)
+- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
+  (SBB, PKP, Avira)
+
+Template [I-xx-improvement-template](I-xx-improvement-template)
+---
+
 # Work in progress
+
 
 ## Scope of PI-10 (February 2024)
 
@@ -47,19 +64,7 @@ Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 
 
 
-## Backlog
 
-### Epics
-- [I‐96-Monetization-of-Graphical-Place-Reservation](I‐96-Monetization-of-Graphical-Place-Reservation)
-- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
-  samtrafiken, Sqills)
-- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
-  (DB)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
-  (SBB, PKP, Avira)
-
-Template [I-xx-improvement-template](I-xx-improvement-template)
----
 
 ## Scope of PI-8 (July 2023)
 
