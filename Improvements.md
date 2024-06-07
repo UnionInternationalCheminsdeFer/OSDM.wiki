@@ -1,9 +1,8 @@
-
 ## Backlog
 
 ### Epics
-- [I‐96-Monetization-of-Graphical-Place-Reservation](I‐96-Monetization-of-Graphical-Place-Reservation)
-- [I‐95-Full-Support-for-Group-Reservations](I‐95-Full-Support-for-Group-Reservations)
+- [I‐96 Monetization of Graphical Place Reservation](I‐96-Monetization-of-Graphical-Place-Reservation) (Turnit)
+- [I‐95 Full Support for Group-Reservations](I‐95-Full-Support-for-Group-Reservations) (PKP)
 - [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
   samtrafiken, Sqills)
 - [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
@@ -12,11 +11,9 @@
   (SBB, PKP, Avira)
 
 Template [I-xx-improvement-template](I-xx-improvement-template)
----
+
 
 # Work in progress
-
-
 ## Scope of PI-10 (February 2024)
 
 - [I-6 Add Support for New Mobility Services](I-6-Add-support-for-new-mobility-services)
@@ -27,7 +24,6 @@ Template [I-xx-improvement-template](I-xx-improvement-template)
   (Bileto, DB)
 - [I-73 Extend after sales conditions with permitted payment methods](I-73-Extend-after-sales-conditions-with-permitted-payment-methods)
   (DB)
-
 - [I-79 OJP Support for parallel trains](I-79-OJP-Support-for-parallel-trains)
   (öBB, SBB, DB) **update from OJP needed, talk to OJP expert**
 - [I‐94 Capability to handle split seat reservations on a leg](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/356)
@@ -42,12 +38,9 @@ Template [I-xx-improvement-template](I-xx-improvement-template)
 
 Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 
----
-
-
 ## Scope of PI-9 (October 2023)
 
-- [I-74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer] (modeled)
+- [I-74 Add support for change, remove and add reservations and ancillaries on a confirmed bookedOffer](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I-74-Add-support-for-change,-remove-and-add-reservations-and-ancillaries-on-a-confirmed-bookedOffer) (modeled)
 
 > * Deleting an admission in pre-booked offers
 > * Showing a breakdown of refund or exchange fees
@@ -60,10 +53,6 @@ Enabler template: [I-xx-improvement-template](I-xx-improvement-template)
 - [I-93 Product types](https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/I%E2%80%9093-Product-types) (modeled)
 
 ### Enablers
-
-
-
-
 
 
 ## Scope of PI-8 (July 2023)
