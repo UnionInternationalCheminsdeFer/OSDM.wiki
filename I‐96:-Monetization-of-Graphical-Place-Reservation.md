@@ -15,6 +15,7 @@ It is up to the provider system to calculate a selectionFee or not. The selectio
 
 - Linus Johannson (Turnit)
 - Klaus Kovar (öBB)
+- Guillaume Fregosi (Wiremind)
 
 ### Business Value
 
@@ -59,3 +60,5 @@ Other reasons to ask for a selection fee can be:
 * Table space
 * Wider seat
 * others.....
+
+Related topics: https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/478
