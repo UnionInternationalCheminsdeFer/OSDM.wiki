@@ -8,9 +8,12 @@ Link to
 
 ## 2024-06-14
 - OTST send out tender to find support to push the certification infrastructure. 
-  - Winner: xyz
+  - Winner: [Alten](https://www.alten.com/)
   - Home work: identify scenarios of special
 - Present results of error special group (lead: Tim)
+  - add a mandatory `title`
+  - add `problems` additionally and deprecate `warnings`
+  - update documentation, especially point out how problems or warning are modeled respectively
 - Remaining open tasks of 3.3
 - Discussion: OSDM 3.4 or 4.0
 
