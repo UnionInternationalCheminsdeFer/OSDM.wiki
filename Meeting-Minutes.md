@@ -7,7 +7,7 @@ Link to
 ## 2024-06-21
 - Clarify definitions on [roles](https://osdm.io/spec/roles/) and [business capabilites](https://osdm.io/spec/business-capabilities/) (Thanks Odile for pointing out)
 - Address [#593](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/593)
-- 
+- Land new Problems definition in OSDM 3.3.
 - Discussion: OSDM 3.4 or 4.0
 
 ## 2024-06-14
