@@ -8,8 +8,15 @@ Link to
 ## 2024-06-21
 - Clarify definitions on [roles](https://osdm.io/spec/roles/) and [business capabilites](https://osdm.io/spec/business-capabilities/) (Thanks Odile for pointing out)
 - Address [#593](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/593)
-- Land new Problems definition in OSDM 3.3.
-- Discussion: OSDM 3.4 or 4.0
+- Land new `Problem` definition in OSDM 3.3.
+- Discussion: OSDM 3.4 or 4.0 
+  - What would be the breaking changes
+    - Big ones: 
+      - fee
+      - fulfillment
+      - ancillary vs passenger type for bikes...
+      - initiation of after sale (refund on TCN, exchange on booking) 
+      - ...
 
 ## 2024-06-14
 - OTST send out tender to find support to push the certification infrastructure. 
