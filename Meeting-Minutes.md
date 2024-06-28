@@ -3,6 +3,8 @@ Link to
 
 ## 2024-07-05
 - Scoping of potential OSDM 4.0
+- Presentation for improved definition of **distributor**
+- User Guide for OSDM
 
 ## 2024-06-28
 - Fees
@@ -15,6 +17,8 @@ Link to
   | > moved to 3.4.0
 - Address refund on booking level
 - Workshop on certification testing 
+  - Idea of [Consumer Driven Contract (CDC)](https://microsoft.github.io/code-with-engineering-playbook/automated-testing/cdc-testing/) presented
+- Snälltåget is live using an OSDM API!
 
 ## 2024-06-21
 - Clarify definitions on [roles](https://osdm.io/spec/roles/) and [business capabilities](https://osdm.io/spec/business-capabilities/) (Thanks Odile for pointing out)
