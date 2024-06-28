@@ -12,6 +12,7 @@ Link to
    - Better: Fee *included* in amount vs. Fee *deducted* from amount
    - Needs better documentation 
 - Address [#489](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/489) to finalize 3.3.0
+  | > moved to 3.4.0
 - Address refund on booking level
 - Workshop on certification testing 
 
