@@ -6,6 +6,7 @@ Link to
 
 ## 2024-06-28
 - Address [#489](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/489) to finalize 3.3.0
+- Address refund on booking level
 - Workshop on certification testing 
 
 ## 2024-06-21
