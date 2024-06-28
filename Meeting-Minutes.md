@@ -5,6 +5,12 @@ Link to
 - Scoping of potential OSDM 4.0
 
 ## 2024-06-28
+- Fees
+  - Different type fees exist, e.g. on product level, on booking level, etc.
+  - Complex topic, needs a proper chapter of documentation, incl. examples
+- Topic: gross vs net fee 
+   - Better: Fee *included* in amount vs. Fee *deducted* from amount
+   - Needs better documentation 
 - Address [#489](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/489) to finalize 3.3.0
 - Address refund on booking level
 - Workshop on certification testing 
@@ -15,10 +21,10 @@ Link to
 - Land new `Problem` definition in OSDM 3.3.
 - Discussion: OSDM 3.4 or 4.0 
   - What would be the breaking changes
-    - Big ones: 
+    - Complex Topics: 
       - fee
       - fulfillment
-      - ancillary vs passenger type for bikes...
+      - ancillary vs passenger type for bikes ...
       - initiation of after sale (refund on TCN, exchange on booking) 
       - ...
 
