@@ -6,6 +6,7 @@ Link to
 - Presentation for improved definition of **distributor**
 - User Guide for OSDM
 - handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/601
+- handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/592
 
 ## 2024-06-28
 - Fees
