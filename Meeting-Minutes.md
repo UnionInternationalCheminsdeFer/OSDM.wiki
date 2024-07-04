@@ -5,6 +5,7 @@ Link to
 - Scoping of potential OSDM 4.0
 - Presentation for improved definition of **distributor**
 - User Guide for OSDM
+- handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/601
 
 ## 2024-06-28
 - Fees
