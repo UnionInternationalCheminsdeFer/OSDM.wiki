@@ -1,19 +1,14 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-## 2024-07-19
-- Distribusion joins the OSDM adventures
-
-## 2024-07-12
-- Input by Odile
-- Address questions
-
 ## 2024-07-05
 - Scoping of potential OSDM 4.0
 - Presentation for improved definition of **distributor**
 - User Guide for OSDM
 - handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/601
 - handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/592
+- handle https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/602
+
 
 ## 2024-06-28
 - Fees
