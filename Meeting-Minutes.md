@@ -5,7 +5,6 @@ Link to
 - Distribusion joins the OSDM adventures
 
 ## 2024-07-12
-- Merge of patches
 - Input by Odile
 - Address questions
 
