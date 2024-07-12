@@ -8,7 +8,7 @@ Link to
   - Go for version 4.0 has been given by OSDM executive committee. Expectation: Be finished by autumn 2024.
   - Rules for 4.0
     - Version 3.0 is still supported, there will be a 3.0.5+ branch
-    - Version <= 2.0 is being sun set
+    - Versions <= 2.0 are being sun set
     - **Home work**: Inform your management about the reason why.
   - Why are we doing it:
     1. Remove unused features
