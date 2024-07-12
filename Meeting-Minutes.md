@@ -5,11 +5,11 @@ Link to
 - Introduction of Martijn van der Graaf of Eurail.
 - Introduction of Distribusion joins the working group.
 - Update concerning OSDM 4.0.
-  - Go for version 4.0 has been given by OSDM executive committee.
+  - Go for version 4.0 has been given by OSDM executive committee. Expectation: Be finished by autumn 2024.
   - Rules for 4.0
     - Version 3.0 is still supported, there will be a 3.0.5+ branch
     - Version <= 2.0 is being sun set
-    - Home work: Inform your management about the reason why.
+    - **Home work**: Inform your management about the reason why.
   - Why are we doing it:
     1. Remove unused features
     2. "The should be only way to do the same thing" - remove ambiguous flows/interpretations 
@@ -21,10 +21,20 @@ Link to
       - ancillary vs passenger type for bikes ...
       - initiation of after sale (refund on TCN, exchange on booking) 
       - define maximal length of data structure
-       
- 
-
-- User Guide for OSDM
+      - update to latest OJP v. 2.0
+    - Modularisation / Extensions
+     - Conceptually vs. technically
+    - **Home work**: What do you and your organisation see in scope of 4.0
+ - Planning aspect
+   - Continue work during summer.
+   - **Home work**: Decide whether we need a workshop (virtually or physically) somewhere in September.
+- On Demand should be in next version
+  - Hard to do correct without an actual customer --> Clarify need
+- User Guide for OSDM - What can be improved?
+  - Linking of pages
+  - More use cases
+  - Search
+  - Clarify roles
 
 ## 2024-07-05
 - Scoping of potential OSDM 4.0
