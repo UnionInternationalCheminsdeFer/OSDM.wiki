@@ -2,9 +2,28 @@ Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
 ## 2025-07-12
-- Introduction Martijn van der Graaf of Eurail.
-- Introduction Distribusion joins the working group.
-- Update concerning OSDM 4.0
+- Introduction of Martijn van der Graaf of Eurail.
+- Introduction of Distribusion joins the working group.
+- Update concerning OSDM 4.0.
+  - Go for version 4.0 has been given by OSDM executive committee.
+  - Rules for 4.0
+    - Version 3.0 is still supported, there will be a 3.0.5+ branch
+    - Version <= 2.0 is being sun set
+    - Home work: Inform your management about the reason why.
+  - Why are we doing it:
+    1. Remove unused features
+    2. "The should be only way to do the same thing" - remove ambiguous flows/interpretations 
+    3. Remove deprecated attributes
+  - Potential Scope
+    - Complex Topics: 
+      - fee: Is fee a offer part?
+      - fulfillment: some renaming, improve flow
+      - ancillary vs passenger type for bikes ...
+      - initiation of after sale (refund on TCN, exchange on booking) 
+      - define maximal length of data structure
+       
+ 
+
 - User Guide for OSDM
 
 ## 2024-07-05
