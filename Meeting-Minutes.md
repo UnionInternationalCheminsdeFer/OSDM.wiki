@@ -35,7 +35,7 @@ Link to
   - More use cases
   - Search
   - Clarify roles
-  - Concepts / User Guide / Reference Manual
+  - Concepts / User Guide / Reference Manual  
 
 ## 2024-07-05
 - Scoping of potential OSDM 4.0
