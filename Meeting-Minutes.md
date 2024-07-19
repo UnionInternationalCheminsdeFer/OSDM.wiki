@@ -16,10 +16,18 @@ Link to
                    -- Offer search criteria for ancillaries, 
                    -- split passengers between humans and transportables (similar to version 1)
                    -- solution for dogs, bikes etc..
+        -- ÖBB: Reservation Fares and Reservation cleanup
+        -- Review Product parameters to make it simplern (Combination rules?)
+        -- Eurail:  Add a price in the product in case the product has a fixed price. 
+
        
    - **Home work**: Decide whether we need a workshop (virtually or physically)
         -- workshop:  DB yes, Bileto: yes, 
-        -- physical:  DB dificult,  Bileto: yes, 
+        -- physical:  DB difficult,  Bileto: yes, 
+
+Version 3.4_draft is available to create changes
+
+
 
 
 
