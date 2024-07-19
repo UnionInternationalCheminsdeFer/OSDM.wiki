@@ -20,12 +20,18 @@ Link to
         -- Review Product parameters to make it simplern (Combination rules?)
         -- Eurail:  Add a price in the product in case the product has a fixed price. 
 
+        Target Date February 2025
+
+        TODO: create 4.0_draft as a copy of 3.4_draft (ready next week)
+
        
    - **Home work**: Decide whether we need a workshop (virtually or physically)
         -- workshop:  DB yes, Bileto: yes, 
         -- physical:  DB difficult,  Bileto: yes, 
 
 Version 3.4_draft is available to create changes
+
+   - 3.4 needs to be made in parallel with 4.0. 
 
 
 
