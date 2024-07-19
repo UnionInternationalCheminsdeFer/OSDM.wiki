@@ -3,6 +3,27 @@ Link to
 
 ## 2025-07-19
 
+- Version 4.0:
+   - **Home work**: Inform your management about the reason why.
+        -- DB management accepted migration
+        -- Bileto is Ok for migration
+
+   - **Home work**: What do you and your organization see in scope of 4.0    
+        -- DB cleaning up the interface, make needed elements mandatory, make all arrays limited due to security, unify implementation options
+        -- FS add on demand services
+        -- Move to OpenApi from 3.0.3 to 3.10 (merge webhook description with rest of the API)
+        -- Bileto: 
+                   -- Offer search criteria for ancillaries, 
+                   -- split passengers between humans and transportables (similar to version 1)
+                   -- solution for dogs, bikes etc..
+       
+   - **Home work**: Decide whether we need a workshop (virtually or physically)
+        -- workshop:  DB yes, Bileto: yes, 
+        -- physical:  DB dificult,  Bileto: yes, 
+
+
+
+
 ## 2025-07-12
 
 - Introduction of Martijn van der Graaf of Eurail.
