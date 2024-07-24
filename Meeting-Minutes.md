@@ -9,20 +9,20 @@ Link to
 
 - Version 4.0:
    - **Home work**: Inform your management about the reason why.
-        -- DB management accepted migration
-        -- Bileto is Ok for migration
+     - DB management accepted migration
+     - Bileto is Ok for migration
 
    - **Home work**: What do you and your organization see in scope of 4.0    
-        -- DB cleaning up the interface, make needed elements mandatory, make all arrays limited due to security, unify implementation options
-        -- FS add on demand services
-        -- Move to OpenApi from 3.0.3 to 3.10 (merge webhook description with rest of the API)
-        -- Bileto: 
-                   -- Offer search criteria for ancillaries, 
-                   -- split passengers between humans and transportables (similar to version 1)
-                   -- solution for dogs, bikes etc..
-        -- ÖBB: Reservation Fares and Reservation cleanup
-        -- Review Product parameters to make it simplern (Combination rules?)
-        -- Eurail:  Add a price in the product in case the product has a fixed price. 
+     - DB cleaning up the interface, make needed elements mandatory, make all arrays limited due to security, unify implementation options
+     - FS add on demand services
+     - Move to OpenApi from 3.0.3 to 3.10 (merge webhook description with rest of the API)
+     - Bileto: 
+       - Offer search criteria for ancillaries, 
+       - split passengers between humans and transportables (similar to version 1)
+       - solution for dogs, bikes etc..
+     - ÖBB: Reservation Fares and Reservation cleanup
+        - Review Product parameters to make it simplern (Combination rules?)
+        - Eurail:  Add a price in the product in case the product has a fixed price. 
 
         Target Date February 2025
 
