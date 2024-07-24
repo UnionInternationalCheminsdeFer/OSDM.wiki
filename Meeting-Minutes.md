@@ -30,8 +30,8 @@ Link to
 
        
    - **Home work**: Decide whether we need a workshop (virtually or physically)
-        -- workshop:  DB yes, Bileto: yes, 
-        -- physical:  DB difficult,  Bileto: yes, 
+     - workshop:  DB yes, Bileto: yes, 
+       - physical:  DB difficult,  Bileto: yes, 
 
 Version 3.4_draft is available to create changes
 
