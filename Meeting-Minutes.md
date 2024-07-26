@@ -15,16 +15,10 @@ Link to
 
 
 - Need for mailing list?
-- Merge patches to different versions using `git cherry pick`
-  Flow:
-  1. add feature to `main`
-  2. checkout version **OSDM v.3.3* and cherry pick commit
-  ```bash
-   git checkout release/v330 v330
-   git cherry-pick X Y
-  ```
-   
-- Use git branches to version different API versions (much easier to back port features)
+- Merging patches to different versions - How do we do it?
+  - Proposal: Use git branches to version different API versions (much easier to back port features)
+
+
 - Model 4.0 back log
  
 
