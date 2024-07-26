@@ -4,6 +4,29 @@ Link to
 ## 2025-07-26
 - Version 4.0:
    - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
+   > Known Changes
+   >	PublishedLineName → PublishedServiceName 
+   >	OperatorRef muss in eine Gruppe gekapselt werden OperatorRefs 
+   >	Attribute/Text → Attribute/UserText 
+   >	TransferMode → TransferType 
+   >	Attribute/siri:xyzFacility müssen in Attribute/Facility gekapselt werden. 
+   >
+   > SBB would like to add `RefineTripRequest` and `ChangeTripRequest` and `StopPlaceRequest` 
+
+
+- Need for mailing list?
+- Merge patches to different versions using `git cherry pick`
+  Flow:
+  1. add feature to `main`
+  2. checkout version **OSDM v.3.3* and cherry pick commit
+  ```bash
+   git checkout release/v330 v330
+   git cherry-pick X Y
+  ```
+   
+- Use git branches to version different API versions (much easier to back port features)
+- Model 4.0 back log
+ 
 
 ## 2025-07-19
 
@@ -34,12 +57,7 @@ Link to
        - physical:  DB difficult,  Bileto: yes, 
 
 Version 3.4_draft is available to create changes
-
    - 3.4 needs to be made in parallel with 4.0. 
-
-
-
-
 
 
 ## 2025-07-12
