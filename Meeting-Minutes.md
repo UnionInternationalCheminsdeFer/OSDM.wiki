@@ -18,6 +18,8 @@ Link to
 - Merging patches to different versions - How do we do it?
   - Proposal: Use git branches to version different API versions (much easier to back port features)
 
+- OpenAPI 3.1.0 - Doest  
+  -**Home Work**: Double check whether this works with your Devs: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/migrate-to-openApi-3.1
 
 - Model 4.0 back log
  
