@@ -1,7 +1,7 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-## 2025-07-26
+## 2024-07-26
 - Version 4.0:
    - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
    > Known Changes
@@ -24,7 +24,7 @@ Link to
 - Model 4.0 back log
  
 
-## 2025-07-19
+## 2024-07-19
 
 - Version 4.0:
    - **Home work**: Inform your management about the reason why.
@@ -56,7 +56,7 @@ Version 3.4_draft is available to create changes
    - 3.4 needs to be made in parallel with 4.0. 
 
 
-## 2025-07-12
+## 2024-07-12
 
 - Introduction of Martijn van der Graaf of Eurail.
 - Introduction of Distribusion joins the working group.
