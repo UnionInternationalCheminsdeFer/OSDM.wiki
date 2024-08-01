@@ -17,6 +17,7 @@ Link to
 - Need for mailing list?
 - Merging patches to different versions - How do we do it?
   - Proposal: Use git branches to version different API versions (much easier to back port features)
+  - Other proposal: Keep current work process and be strict on backports: https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Development-Process
 
 - OpenAPI 3.1.0 - Doest  
   -**Home Work**: Double check whether this works with your Devs: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/migrate-to-openApi-3.1
