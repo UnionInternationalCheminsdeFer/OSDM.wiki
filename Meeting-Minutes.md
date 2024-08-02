@@ -9,6 +9,8 @@ Link to
 
 - #372 Trenitalia needs on demand services: Clemens will start the first draft
 
+- Bileto found that Complains API is not implementable due to bugs in design. Looking for other parties to formulate change requirements for 4.0
+
 ## 2024-07-26
 - Version 4.0:
    - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
