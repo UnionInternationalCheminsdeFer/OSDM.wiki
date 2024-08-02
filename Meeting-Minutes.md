@@ -13,6 +13,11 @@ Link to
 
 - #632 Some parties identify the clients only using JWT token data, other additionally by Requestor field (based on bilateral agreements). Making it optional in 4.0. Structure is not needed for ÖBB. Examples will be collected if structuring is needed.
 
+- #616 agreed as bug/needed improvement for code generation, fix for 3.4
+- #626 patch doc/openapi examples
+- #599 need to discuss with PKP IC
+- #603 proposal for change
+
 ## 2024-07-26
 - Version 4.0:
    - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
