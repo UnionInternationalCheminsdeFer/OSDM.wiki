@@ -7,6 +7,8 @@ Link to
 - start version 4.0 with OpenAPI 3.0
 - openapi 3.1 changes are kept in separate branch for testing, will be rebased later
 
+- #372 Trenitalia needs on demand services: Clemens will start the first draft
+
 ## 2024-07-26
 - Version 4.0:
    - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
