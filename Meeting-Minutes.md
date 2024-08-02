@@ -11,7 +11,7 @@ Link to
 
 - Bileto found that Complains API is not implementable due to bugs in design. Looking for other parties to formulate change requirements for 4.0
 
-- #632 Some parties identify the clients only using JWT token data, other additionally by Requestor field (based on bilateral agreements). Making it optional in 4.0. Structure is not needed for ÖBB.
+- #632 Some parties identify the clients only using JWT token data, other additionally by Requestor field (based on bilateral agreements). Making it optional in 4.0. Structure is not needed for ÖBB. Examples will be collected.
 
 ## 2024-07-26
 - Version 4.0:
