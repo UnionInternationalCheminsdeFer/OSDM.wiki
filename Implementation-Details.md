@@ -8,7 +8,7 @@
 | OneTicket    | Retailer            | 1.2 (live) | live, reservations only, consuming offers, distributing via non-OSDM API |
 | HitRail      | H2O Converter       | 2.0      | |
 | SBB          | Fare Provider       | 2.0.7    | implemented  |
-| SJ           | Provider/reseller   | 3.0.3    | implementing |
+| SJ           | Provider/reseller   | 3.0.3    | production |
 | SNCF         | Fare Provider       | 2.0      | production |
 | SNCF         | Fare Provider, Distributor | 3.2 | development |
 
