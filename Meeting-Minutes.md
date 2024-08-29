@@ -3,11 +3,11 @@ Link to
 
 ## 2024-08-23
 
-- Feedback on OpenAPI Code generators
+- #671 Feedback on OpenAPI Code generators
  
 ## 2024-08-16
 
-- status on openApi version 3.1 with used generators
+- #671 status on openApi version 3.1 with used generators
 
 ## 2024-08-09
 
