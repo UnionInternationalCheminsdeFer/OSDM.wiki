@@ -6,6 +6,8 @@ Link to
 - Patrick Heuguet updated on OTST scenario development; Alten works on refund scenarios - now 4 different use cases of refund of IRT. Alten will now work on similar scenarios for NRT. Planning for further scenarios ahead.
 - Suggestions for scenarios should be written to issues of repo https://github.com/UnionInternationalCheminsdeFer/OSDM-testing
 
+- Documentation should emphasize that minor versions in single major version track are backward compatible. There is currently distrust in BC. (in technical principles #378 ). There are suspected breaking changes between 3.0, 3.2. Need to investigate.
+
 ## 2024-08-23
 
 - #671 Feedback on OpenAPI Code generators
