@@ -10,6 +10,10 @@ Link to
 
 - #390 updated error handling recommended remove HTTP 405 and 406 in non breaking way, these statuses are handled by the general development framework.
 
+- GH issues are good way to maintain documentation of changes. Explore possibility of template for new issues, also guidance for new contributors so they provide means to contact them if they are not part of the technical group.
+
+
+
 ## 2024-08-23
 
 - #671 Feedback on OpenAPI Code generators
