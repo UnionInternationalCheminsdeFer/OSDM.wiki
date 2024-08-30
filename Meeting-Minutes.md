@@ -8,6 +8,8 @@ Link to
 
 - Documentation should emphasize that minor versions in single major version track are backward compatible. There is currently distrust in BC. (in technical principles #378 ). There are suspected breaking changes between 3.0, 3.2. Need to investigate.
 
+- #390 updated error handling recommended remove HTTP 405 and 406 in non breaking way, these statuses are handled by the general development framework.
+
 ## 2024-08-23
 
 - #671 Feedback on OpenAPI Code generators
