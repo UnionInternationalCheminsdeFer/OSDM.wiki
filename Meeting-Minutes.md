@@ -12,6 +12,7 @@ Link to
 
 - GH issues are good way to maintain documentation of changes. Explore possibility of template for new issues, also guidance for new contributors so they provide means to contact them if they are not part of the technical group.
 
+- #671 feedback on migration to openapi 3.1 is needed. Please test the branch in pull request #620.
 
 
 ## 2024-08-23
