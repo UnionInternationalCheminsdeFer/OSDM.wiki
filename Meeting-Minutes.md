@@ -10,6 +10,13 @@ Link to
   - Setup support is provided by [xatellite.space](https://xatellite.space/en) 
   - The web client will be open sourced!
   - We invite everybody to join and motivate their Devs and Business Member to join.
+  - Please contact Andreas or Patrick
+ - OTST
+   - IRT (Integrated Train ticket)
+   - NRT (Non Reservation Train ticket)
+   - TLT (Train Linked Ticket)
+ - Authentication 
+ - Findings be benerail 
 
 ## 2024-08-30
 
