@@ -5,7 +5,7 @@ Link to
 
 - Hackathlon in Berlin
   - SBB, DB and ÖBB organizes a [Dreiländerhack 2024](https://data.deutschebahn.com/opendata/Veranstaltungen/DreiLaenderHack-2024-12737424) which takes place from 30th of September until 2nd of October in Berlin. 
-  - Aim: To build a OSDM web client that allows to connect to all existing OSDM sandboxes
+  - Aim: To build a OSDM web client that allows to connect to all existing OSDM sandboxes (benerail already offically provides its sandbox)
   - The web client will be open sourced!
   - We invite everybody to join and motivate their Devs and Business Member to join.
 
