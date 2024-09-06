@@ -17,7 +17,9 @@ Link to
    - NRT (Non Reservation Train ticket) --> offer part type `ADMISSION`
    - TLT (Train Linked Ticket) --> product has an attribute `isTrainBound`
  - Authentication
- - Findings be benerail 
+   - Microsoft AD does not support random scopes
+ - Findings by benerail 
+   - issues reviewed and fixed 
 
 ## 2024-08-30
 
