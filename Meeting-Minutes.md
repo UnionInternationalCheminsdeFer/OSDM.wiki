@@ -9,13 +9,14 @@ Link to
   - Aim: To build a OSDM web client that allows to connect to all existing OSDM sandboxes (benerail already offically provides its sandbox)
   - Setup support is provided by [xatellite.space](https://xatellite.space/en) 
   - The web client will be open sourced!
-  - We invite everybody to join and motivate their Devs and Business Member to join.
+  - We invite everybody to join and motivate their Devs and Business Members to join.
   - Please contact Andreas or Patrick
- - OTST
-   - IRT (Integrated Train ticket)
-   - NRT (Non Reservation Train ticket)
-   - TLT (Train Linked Ticket)
- - Authentication 
+ - OTST - How to identify offer types?
+   - Generally vague definition
+   - IRT (Integrated Train Ticket) --> offer part type `ADMISSION` with a `RESERVATION`. `ADMISSION` has an attribute with `reservationIncluded`
+   - NRT (Non Reservation Train ticket) --> offer part type `ADMISSION`
+   - TLT (Train Linked Ticket) --> product has an attribute `isTrainBound`
+ - Authentication
  - Findings be benerail 
 
 ## 2024-08-30
