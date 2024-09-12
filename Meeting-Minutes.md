@@ -17,7 +17,7 @@ Link to
    - NRT (Non Reservation Train ticket) --> offer part type `ADMISSION`
    - TLT (Train Linked Ticket) --> product has an attribute `isTrainBound`
  - Authentication
-   - Microsoft AD does not support random scopes
+   - Microsoft AD has specific requirements for format of custom JWT token scopes
  - Findings by benerail 
    - issues reviewed and fixed 
 
