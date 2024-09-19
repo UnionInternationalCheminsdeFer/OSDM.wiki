@@ -1,68 +1,100 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2024-09-20
+
+- Master Data for Hackathon:
+  - We propose the following
+    [dummy master data for Austria, Germany and Switzerland](./master-data-hackathon.md).
+
 ## 2024-09-13
 
 - Review #664 https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/666
 
 ## 2024-09-06
 
-- Hackathlon in Berlin
-  - SBB, DB and ÖBB organizes a [Dreiländerhack 2024](https://data.deutschebahn.com/opendata/Veranstaltungen/DreiLaenderHack-2024-12737424) which takes place from 30th of September until 2nd of October in Berlin. 
+- Hackathon in Berlin
 
-  - Aim: To build a OSDM web client that allows to connect to all existing OSDM sandboxes (benerail already offically provides its sandbox)
-  - Setup support is provided by [xatellite.space](https://xatellite.space/en) 
+  - SBB, DB and ÖBB organizes a
+    [Dreiländerhack 2024](https://data.deutschebahn.com/opendata/Veranstaltungen/DreiLaenderHack-2024-12737424)
+    which takes place from 30th of September until 2nd of October in Berlin.
+
+  - Aim: To build a OSDM web client that allows to connect to all existing OSDM
+    sandboxes (benerail already officially provides its sandbox)
+  - Setup support is provided by [xatellite.space](https://xatellite.space/en)
   - The web client will be open sourced!
-  - We invite everybody to join and motivate their Devs and Business Members to join.
+  - We invite everybody to join and motivate their Devs and Business Members to
+    join.
   - Please contact Andreas or Patrick
- - OTST - How to identify offer types?
-   - Generally vague definition
-   - IRT (Integrated Train Ticket) --> offer part type `ADMISSION` with a `RESERVATION`. `ADMISSION` has an attribute with `reservationIncluded`
-   - NRT (Non Reservation Train ticket) --> offer part type `ADMISSION`
-   - TLT (Train Linked Ticket) --> product has an attribute `isTrainBound`
- - Authentication
-   - Microsoft AD has specific requirements for format of custom JWT token scopes
- - Findings by benerail 
-   - issues reviewed and fixed 
+
+- OTST - How to identify offer types?
+  - Generally vague definition
+  - IRT (Integrated Train Ticket) --> offer part type `ADMISSION` with a
+    `RESERVATION`. `ADMISSION` has an attribute with `reservationIncluded`
+  - NRT (Non Reservation Train ticket) --> offer part type `ADMISSION`
+  - TLT (Train Linked Ticket) --> product has an attribute `isTrainBound`
+- Authentication
+  - Microsoft AD has specific requirements for format of custom JWT token scopes
+- Findings by benerail
+  - issues reviewed and fixed
 
 ## 2024-08-30
 
-- Patrick Heuguet updated on OTST scenario development: Alten works on refund scenarios - now 4 different use cases of refund of IRT. Alten will now work on similar scenarios for NRT. Planning for further scenarios ahead.
-- Suggestions for scenarios should be written to issues of repo https://github.com/UnionInternationalCheminsdeFer/OSDM-testing
+- Patrick Heuguet updated on OTST scenario development: Alten works on refund
+  scenarios - now 4 different use cases of refund of IRT. Alten will now work on
+  similar scenarios for NRT. Planning for further scenarios ahead.
+- Suggestions for scenarios should be written to issues of repo
+  https://github.com/UnionInternationalCheminsdeFer/OSDM-testing
 
-- Documentation should emphasize that minor versions in single major version track are backward compatible. There is currently distrust in BC. (in technical principles #378 ). There are suspected breaking changes between 3.0, 3.2. Need to investigate.
+- Documentation should emphasize that minor versions in single major version
+  track are backward compatible. There is currently distrust in BC. (in
+  technical principles #378 ). There are suspected breaking changes between 3.0,
+  3.2. Need to investigate.
 
-- #390 updated error handling recommended remove HTTP 405 and 406 in non breaking way, these statuses are handled by the general development framework.
+- #390 updated error handling recommended remove HTTP 405 and 406 in non
+  breaking way, these statuses are handled by the general development framework.
 
-- GH issues are good way to maintain documentation of changes. Explore possibility of template for new issues, also guidance for new contributors so they provide means to contact them if they are not part of the technical group.
-- Friendly request to have your personal profiles at Github updated with name and company, so we know, who is requesting the changes in OSDM.
+- GH issues are good way to maintain documentation of changes. Explore
+  possibility of template for new issues, also guidance for new contributors so
+  they provide means to contact them if they are not part of the technical
+  group.
+- Friendly request to have your personal profiles at Github updated with name
+  and company, so we know, who is requesting the changes in OSDM.
 
-- #671 feedback on migration to openapi 3.1 is needed. Please test the branch in pull request #620.
+- #671 feedback on migration to openapi 3.1 is needed. Please test the branch in
+  pull request #620.
 
 ## 2024-08-23
 
 - #671 Feedback on OpenAPI Code generators
- 
+
 ## 2024-08-16
 
 - #671 status on openApi version 3.1 with used generators
 
 ## 2024-08-09
 
-- *Decision*: Back port processes are agreed on
-- 
+- _Decision_: Back port processes are agreed on
+-
 
 ## 2024-08-02
 
-- Josef presented a draft of development process detailing current work with emphasize on back-porting and patches, to be discussed later https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Development-Process
+- Josef presented a draft of development process detailing current work with
+  emphasize on back-porting and patches, to be discussed later
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Development-Process
 - start version 4.0 with OpenAPI 3.0
-- openapi 3.1 changes are kept in separate branch for testing, will be rebased later
+- openapi 3.1 changes are kept in separate branch for testing, will be rebased
+  later
 
 - #372 Trenitalia needs on demand services: Clemens will start the first draft
 
-- Bileto found that Complains API is not implementable due to bugs in design. Looking for other parties to formulate change requirements for 4.0
+- Bileto found that Complains API is not implementable due to bugs in design.
+  Looking for other parties to formulate change requirements for 4.0
 
-- #632 Some parties identify the clients only using JWT token data, other additionally by Requestor field (based on bilateral agreements). Making it optional in 4.0. Structure is not needed for ÖBB. Examples will be collected if structuring is needed.
+- #632 Some parties identify the clients only using JWT token data, other
+  additionally by Requestor field (based on bilateral agreements). Making it
+  optional in 4.0. Structure is not needed for ÖBB. Examples will be collected
+  if structuring is needed.
 
 - #616 agreed as bug/needed improvement for code generation, fix for 3.4
 - #626 patch doc/openapi examples
@@ -70,60 +102,71 @@ Link to
 - #603 proposal for change
 
 ## 2024-07-26
-- Version 4.0:
-   - KK: OJP 2.0 is ready/under review: are there changes we have to consider in version 4.0?
-   > Known Changes
-   >	PublishedLineName → PublishedServiceName 
-   >	OperatorRef muss in eine Gruppe gekapselt werden OperatorRefs 
-   >	Attribute/Text → Attribute/UserText 
-   >	TransferMode → TransferType 
-   >	Attribute/siri:xyzFacility müssen in Attribute/Facility gekapselt werden. 
-   >
-   > SBB would like to add `RefineTripRequest` and `ChangeTripRequest` and `StopPlaceRequest` 
 
+- Version 4.0:
+
+  - KK: OJP 2.0 is ready/under review: are there changes we have to consider in
+    version 4.0?
+    > Known Changes PublishedLineName → PublishedServiceName OperatorRef muss in
+    > eine Gruppe gekapselt werden OperatorRefs Attribute/Text →
+    > Attribute/UserText TransferMode → TransferType Attribute/siri:xyzFacility
+    > müssen in Attribute/Facility gekapselt werden.
+    >
+    > SBB would like to add `RefineTripRequest` and `ChangeTripRequest` and
+    > `StopPlaceRequest`
 
 - Need for mailing list?
 - Merging patches to different versions - How do we do it?
-  - Proposal: Use git branches to version different API versions (much easier to back port features)
-  - Other proposal: Keep current work process and be strict on backports: https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Development-Process
+
+  - Proposal: Use git branches to version different API versions (much easier to
+    back port features)
+  - Other proposal: Keep current work process and be strict on backports:
+    https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Development-Process
 
 - OpenAPI 3.1.0 - Doest  
-  -**Home Work**: Double check whether this works with your Devs: https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/migrate-to-openApi-3.1
+  -**Home Work**: Double check whether this works with your Devs:
+  https://github.com/UnionInternationalCheminsdeFer/OSDM/tree/migrate-to-openApi-3.1
 
 - Model 4.0 back log
- 
 
 ## 2024-07-19
 
 - Version 4.0:
-   - **Home work**: Inform your management about the reason why.
-     - DB management accepted migration
-     - Bileto is Ok for migration
 
-   - **Home work**: What do you and your organization see in scope of 4.0    
-     - DB cleaning up the interface, make needed elements mandatory, make all arrays limited due to security, unify implementation options
-     - FS add on demand services
-     - Move to OpenApi from 3.0.3 to 3.10 (merge webhook description with rest of the API)
-     - Bileto: 
-       - Offer search criteria for ancillaries, 
-       - split passengers between humans and transportables (similar to version 1)
-       - solution for dogs, bikes etc..
-     - ÖBB: Reservation Fares and Reservation cleanup
-        - Review Product parameters to make it simplern (Combination rules?)
-        - Eurail:  Add a price in the product in case the product has a fixed price. 
+  - **Home work**: Inform your management about the reason why.
 
-        Target Date February 2025
+    - DB management accepted migration
+    - Bileto is Ok for migration
 
-        TODO: create 4.0_draft as a copy of 3.4_draft (ready next week)
+  - **Home work**: What do you and your organization see in scope of 4.0
 
-       
-   - **Home work**: Decide whether we need a workshop (virtually or physically)
-     - workshop:  DB yes, Bileto: yes, 
-       - physical:  DB difficult,  Bileto: yes, 
+    - DB cleaning up the interface, make needed elements mandatory, make all
+      arrays limited due to security, unify implementation options
+    - FS add on demand services
+    - Move to OpenApi from 3.0.3 to 3.10 (merge webhook description with rest of
+      the API)
+    - Bileto:
+      - Offer search criteria for ancillaries,
+      - split passengers between humans and transportables (similar to
+        version 1)
+      - solution for dogs, bikes etc..
+    - ÖBB: Reservation Fares and Reservation cleanup
+
+      - Review Product parameters to make it simplern (Combination rules?)
+      - Eurail: Add a price in the product in case the product has a fixed
+        price.
+
+      Target Date February 2025
+
+      TODO: create 4.0_draft as a copy of 3.4_draft (ready next week)
+
+  - **Home work**: Decide whether we need a workshop (virtually or physically)
+    - workshop: DB yes, Bileto: yes,
+      - physical: DB difficult, Bileto: yes,
 
 Version 3.4_draft is available to create changes
-   - 3.4 needs to be made in parallel with 4.0. 
 
+- 3.4 needs to be made in parallel with 4.0.
 
 ## 2024-07-12
 
