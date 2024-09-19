@@ -5,7 +5,7 @@ Link to
 
 - Master Data for Hackathon:
   - We propose the following
-    [dummy master data for Austria, Germany and Switzerland](./master-data-hackathon.md).
+    [dummy master data for Austria, Germany and Switzerland](./master-data-hackathon).
 
 ## 2024-09-13
 
