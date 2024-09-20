@@ -57,6 +57,14 @@ https://www.sbb.ch/en?date=%222024-09-30%22&moment=%22ARRIVAL%22&selected_trip=4
 
 Please connect with Belgian content if possible.
 
+### Zürich - Linz - Praha
+
+https://www.sbb.ch/de?date=%222024-09-20%22&moment=%22DEPARTURE%22&p_cursor=%22M3xPRnxNVMK1MTTCtTQxMzk2M8K1NDEzOTYzwrU0MTQ2MjbCtTQxNDYyN8K1MMK1MMK1MjQ1wrU0MTM5MDnCtTXCtTDCtTLCtTDCtTDCtS0yMTQ3NDgzNjQ4wrUxwrUyfFBESMK1OTIzYzY5MDYyZjNlYmI3MzRkNzJjMjY0NDIwMjVhMWR8UkTCtTIwMDkyMDI0fFJUwrU5MDQwMHxVU8K1MHxSU8K1SU5JVA%3D%3D%22&selected_trip=4&stops=%5B%7B%22value%22%3A%225457076%22%2C%22type%22%3A%22ID%22%2C%22label%22%3A%22Praha%20hl.%20n.%22%7D%2C%7B%22value%22%3A%228503000%22%2C%22type%22%3A%22ID%22%2C%22label%22%3A%22Z%C3%BCrich%20HB%22%7D%5D&time=%2209%3A04%22
+
+### Zürich - Basel - Praha
+
+https://www.sbb.ch/de?date=%222024-09-20%22&moment=%22DEPARTURE%22&p_cursor=%22M3xPRnxNVMK1MTTCtTQxMzk2M8K1NDEzOTYzwrU0MTQ2MjbCtTQxNDYyN8K1MMK1MMK1MjQ1wrU0MTM5MDnCtTXCtTDCtTLCtTDCtTDCtS0yMTQ3NDgzNjQ4wrUxwrUyfFBESMK1OTIzYzY5MDYyZjNlYmI3MzRkNzJjMjY0NDIwMjVhMWR8UkTCtTIwMDkyMDI0fFJUwrU5MDQwMHxVU8K1MHxSU8K1SU5JVA%3D%3D%22&selected_trip=8&stops=%5B%7B%22value%22%3A%225457076%22%2C%22type%22%3A%22ID%22%2C%22label%22%3A%22Praha%20hl.%20n.%22%7D%2C%7B%22value%22%3A%228503000%22%2C%22type%22%3A%22ID%22%2C%22label%22%3A%22Z%C3%BCrich%20HB%22%7D%5D&time=%2209%3A04%22
+
 ## Frequencies
 
 Please let the trains run back and forth two to four times per day, except night
