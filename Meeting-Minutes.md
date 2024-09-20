@@ -3,7 +3,7 @@ Link to
 
 ## 2024-09-20
 
-- Master Data for Hackathon:
+- Dummy master data for Hackathon:
   - We propose the following
     [dummy master data for Austria, Germany and Switzerland](./master-data-hackathon).
 
