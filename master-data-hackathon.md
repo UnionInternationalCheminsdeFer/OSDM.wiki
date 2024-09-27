@@ -74,6 +74,7 @@ trains of course.
 # Stations
 
 | Station Name                  | Swiss UIC Code |
+|-------------------------------|----------------|
 | Aachen Hbf                    | 8015345        |
 | Altdorf UR                    | 8505113        |
 | Amstetten NÖ                  | 8101049        |
