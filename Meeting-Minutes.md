@@ -3,7 +3,7 @@ Link to
 
 ## 2024-09-27
 
-- State data loading for hack
+- State data loading for hackathon
 - SBB: add `TripChangeRequest` to OSDM #702
 
 ## 2024-09-20
