@@ -139,6 +139,7 @@ trains of course.
 | Frankfurt(M) Flughafen Fernbf | 8061676        |
 | Freiburg(Breisgau) Hbf        | 8014350        |
 | Frick                         | 8500305        |
+| Fulda                         | ?              |
 | Genève                        | 8501008        |
 | Hagen Hbf                     | 8008073        |
 | Hannover Hbf                  | 8013552        |
