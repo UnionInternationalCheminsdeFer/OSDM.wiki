@@ -69,3 +69,14 @@ https://www.sbb.ch/de?date=%222024-09-20%22&moment=%22DEPARTURE%22&p_cursor=%22M
 
 Please let the trains run back and forth two to four times per day, except night
 trains of course.
+
+
+# Stations
+
+| Station Name | Swiss UIC Code |
+|------|------|
+| Basel    |      |
+|      |      |
+|      |      |
+|      |      |
+
