@@ -73,10 +73,147 @@ trains of course.
 
 # Stations
 
-| Station Name | Swiss UIC Code |
-|------|------|
-| Basel    |      |
-|      |      |
-|      |      |
-|      |      |
-
+| Station Name                  | Swiss UIC Code |
+| Aachen Hbf                    | 8015345        |
+| Altdorf UR                    | 8505113        |
+| Amstetten NÖ                  | 8101049        |
+| Arth-Goldau                   | 8505004        |
+| Attnang-Puchheim              | 8101091        |
+| Bad Schandau                  | 8006006        |
+| Baden-Baden                   | 8014277        |
+| Balzers, Alter Pfarrhof       | 8574403        |
+| Balzers, Brückle              | 8574406        |
+| Balzers, Egerta               | 8574402        |
+| Balzers, Höfle                | 8574404        |
+| Balzers, Mälsnerdorf          | 8574405        |
+| Balzers, Rheinstrasse         | 8574407        |
+| Balzers, Roxy                 | 8574401        |
+| Balzers, Schlossweg           | 8574408        |
+| Balzers, Sportplatz           | 8581152        |
+| Bellinzona                    | 8505213        |
+| Bendern, Pinocchio            | 8574365        |
+| Bendern, Post                 | 8509612        |
+| Bendern, Under Atzig          | 8580488        |
+| Bendern, Widagass             | 8580200        |
+| Bern                          | 8507000        |
+| Bielefeld Hbf                 | 8013597        |
+| Bludenz                       | 8101230        |
+| Bookholzberg                  | 8006490        |
+| Bregenz                       | 8102336        |
+| Bruxelles-Midi                | 8814001        |
+| Bruxelles-Nord                | 8812005        |
+| Buchloe                       | 8002181        |
+| Bünde (Westf)                 | 8007722        |
+| Camnago-Lentate               | 8301316        |
+| Cantù-Cermenate               | 8301313        |
+| Carimate                      | 8301315        |
+| Chiasso                       | 8505307        |
+| Como Camerlata                | 8325432        |
+| Como S. Giovanni              | 8301307        |
+| Cucciago                      | 8301312        |
+| Darmstadt Hbf                 | 8011336        |
+| Decín hl. n.                  | 5455659        |
+| Desio                         | 8301320        |
+| Dresden Hbf                   | 8006050        |
+| Dresden-Neustadt              | 8006216        |
+| Eschen, Brühl                 | 8574383        |
+| Eschen, Dorfplatz             | 8509613        |
+| Eschen, Eintracht             | 8574346        |
+| Eschen, Haldengasse           | 8580490        |
+| Eschen, Kohlplatz             | 8574347        |
+| Feldkirch                     | 8101236        |
+| Feldkirch, Bahnhof            | 1200730        |
+| Feldkirch, Busplatz           | 1200732        |
+| Feldkirch, Landesgericht      | 1200746        |
+| Feldkirch, Schulzentrum       | 1200756        |
+| Frankfurt (Main) Hbf          | 8011068        |
+| Frankfurt(M) Flughafen Fernbf | 8061676        |
+| Frankfurt (Main) Süd          | 8011065        |
+| Freiburg(Breisgau) Hbf        | 8014350        |
+| Genève                        | 8501008        |
+| Hagen Hbf                     | 8008073        |
+| Hannover Hbf                  | 8013552        |
+| Imst-Pitztal                  | 8101206        |
+| Ins                           | 8504483        |
+| Interlaken Ost                | 8507492        |
+| Interlaken West               | 8507493        |
+| Köln Ehrenfeld                | 8015321        |
+| Köln Hbf                      | 8015458        |
+| Landeck-Zams                  | 8101212        |
+| Leipzig Hbf                   | 8023179        |
+| Liège-Guillemins              | 8841004        |
+| Liestal                       | 8500023        |
+| Limburg (Lahn) Süd            | 8032572        |
+| Lindau-Reutin                 | 8002301        |
+| Lissone-Muggiò                | 8301321        |
+| Lugano                        | 8505300        |
+| Luzern                        | 8505000        |
+| Mauren FL, Fallsgass          | 8579678        |
+| Mauren FL, Freihof            | 8574350        |
+| Mauren FL, Freiendorf         | 8574349        |
+| Mauren FL, Post               | 8509619        |
+| Mauren FL, Vogelparadies      | 8583075        |
+| Mauren FL, Wegacker           | 8574348        |
+| Memmingen                     | 8002253        |
+| Mendrisio                     | 8505305        |
+| Montabaur                     | 8019585        |
+| München Hbf                   | 8020347        |
+| München Hbf Gl. 27-36         | 8020348        |
+| Neuchâtel                     | 8504221        |
+| Offenburg                     | 8014309        |
+| Olten                         | 8500218        |
+| Praha hl. n.                  | 5457076        |
+| Praha-Holesovice              | 5457256        |
+| Riesa                         | 8006233        |
+| Sargans                       | 8509411        |
+| Schaan, Bahnhof               | 8509991        |
+| Schaan, Hilcona               | 8574364        |
+| Schaan, Ivoclar               | 8580529        |
+| Schaan, Laurentiusbad         | 8574388        |
+| Schaan, Quader                | 8582877        |
+| Schaan, Rosengarten           | 8580811        |
+| Schaan, Zentrum/LKW           | 8574387        |
+| Schaanwald, Industrie         | 8574351        |
+| Schaanwald, Waldstrasse       | 8574352        |
+| Schaanwald, Zollamt           | 8574353        |
+| Seregno                       | 8301318        |
+| Sesto S. Giovanni             | 8301325        |
+| Spiez                         | 8507483        |
+| St. Anton am Arlberg          | 8101222        |
+| St. Gallen                    | 8506302        |
+| St. Margrethen SG             | 8506314        |
+| St.Pölten Hbf                 | 8101032        |
+| Sursee                        | 8502007        |
+| Thun                          | 8507100        |
+| Tisis, Leopold-Scheel-Weg     | 1201613        |
+| Tisis, Letzestrasse           | 1201615        |
+| Tisis, Rappenwaldstrasse      | 1201623        |
+| Tisis, Töbeleweg              | 1201629        |
+| Trübbach, Dornau              | 8574409        |
+| Trübbach, Fährhütte           | 8582113        |
+| Tullnerfeld                   | 8110001        |
+| Triesen, Alte Post            | 8509629        |
+| Triesen, Argweg               | 8581003        |
+| Triesen, Bächlegatter         | 8574398        |
+| Triesen, Gartnetschhof        | 8574399        |
+| Triesen, Maschlina            | 8574396        |
+| Triesen, Messina              | 8580602        |
+| Triesen, Schule               | 8580201        |
+| Triesen, Säga                 | 8574400        |
+| Triesen, Sonnenkreisel        | 8581841        |
+| Ustí nad Labem hl. n.         | 5453179        |
+| Vaduz, Au                     | 8574393        |
+| Vaduz, Ebenholz/Universität   | 8509614        |
+| Vaduz, Hofkellerei            | 8574389        |
+| Vaduz, Mühleholz              | 8509620        |
+| Vaduz, Post                   | 8509985        |
+| Vaduz, Quäderle               | 8574390        |
+| Vaduz, Rütti                  | 8574394        |
+| Vaduz, Spital                 | 8574392        |
+| Vaduz, Städtle                | 8581000        |
+| Vöcklabruck                   | 8101093        |
+| Winterthur                    | 8506000        |
+| Wuppertal Hbf                 | 8008143        |
+| Zofingen                      | 8502001        |
+| Zürich Flughafen              | 8503016        |
+| Zürich HB                     | 8503000        |
