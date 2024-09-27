@@ -81,6 +81,7 @@ trains of course.
 | Arth-Goldau                   | 8505004        |
 | Attnang-Puchheim              | 8101091        |
 | Bad Schandau                  | 8006006        |
+| Baden                         | 8503504        |
 | Baden-Baden                   | 8014277        |
 | Balzers, Alter Pfarrhof       | 8574403        |
 | Balzers, Brückle              | 8574406        |
@@ -88,23 +89,27 @@ trains of course.
 | Balzers, Höfle                | 8574404        |
 | Balzers, Mälsnerdorf          | 8574405        |
 | Balzers, Rheinstrasse         | 8574407        |
+| Balzers, Rietstrasse          | 8509611        |
 | Balzers, Roxy                 | 8574401        |
 | Balzers, Schlossweg           | 8574408        |
 | Balzers, Sportplatz           | 8581152        |
+| Basel Bad Bf                  | 8500090        |
+| Basel SBB                     | 8500010        |
 | Bellinzona                    | 8505213        |
 | Bendern, Pinocchio            | 8574365        |
 | Bendern, Post                 | 8509612        |
 | Bendern, Under Atzig          | 8580488        |
 | Bendern, Widagass             | 8580200        |
+| Berlin Hbf                    | 8065969        |
+| Berlin-Spandau                | 8003025        |
 | Bern                          | 8507000        |
 | Bielefeld Hbf                 | 8013597        |
 | Bludenz                       | 8101230        |
-| Bookholzberg                  | 8006490        |
 | Bregenz                       | 8102336        |
+| Brugg AG                      | 8500309        |
 | Bruxelles-Midi                | 8814001        |
 | Bruxelles-Nord                | 8812005        |
 | Buchloe                       | 8002181        |
-| Bünde (Westf)                 | 8007722        |
 | Camnago-Lentate               | 8301316        |
 | Cantù-Cermenate               | 8301313        |
 | Carimate                      | 8301315        |
@@ -115,8 +120,10 @@ trains of course.
 | Darmstadt Hbf                 | 8011336        |
 | Decín hl. n.                  | 5455659        |
 | Desio                         | 8301320        |
+| Dietikon                      | 8503508        |
 | Dresden Hbf                   | 8006050        |
 | Dresden-Neustadt              | 8006216        |
+| Erfurt Hbf                    | 8016043        |
 | Eschen, Brühl                 | 8574383        |
 | Eschen, Dorfplatz             | 8509613        |
 | Eschen, Eintracht             | 8574346        |
@@ -128,45 +135,62 @@ trains of course.
 | Feldkirch, Landesgericht      | 1200746        |
 | Feldkirch, Schulzentrum       | 1200756        |
 | Frankfurt (Main) Hbf          | 8011068        |
-| Frankfurt(M) Flughafen Fernbf | 8061676        |
 | Frankfurt (Main) Süd          | 8011065        |
+| Frankfurt(M) Flughafen Fernbf | 8061676        |
 | Freiburg(Breisgau) Hbf        | 8014350        |
+| Frick                         | 8500305        |
 | Genève                        | 8501008        |
 | Hagen Hbf                     | 8008073        |
 | Hannover Hbf                  | 8013552        |
 | Imst-Pitztal                  | 8101206        |
+| Innsbruck Hbf                 | 8101187        |
 | Ins                           | 8504483        |
 | Interlaken Ost                | 8507492        |
 | Interlaken West               | 8507493        |
+| Karlsruhe Hbf                 | 8014228        |
+| Kerzers                       | 8504400        |
 | Köln Ehrenfeld                | 8015321        |
 | Köln Hbf                      | 8015458        |
 | Landeck-Zams                  | 8101212        |
+| Langen am Arlberg             | 8101223        |
 | Leipzig Hbf                   | 8023179        |
 | Liège-Guillemins              | 8841004        |
 | Liestal                       | 8500023        |
 | Limburg (Lahn) Süd            | 8032572        |
 | Lindau-Reutin                 | 8002301        |
+| Linz/Donau Hbf                | 8101073        |
 | Lissone-Muggiò                | 8301321        |
 | Lugano                        | 8505300        |
 | Luzern                        | 8505000        |
+| Mainz Hbf                     | 8019051        |
+| Mannheim Hbf                  | 8014008        |
 | Mauren FL, Fallsgass          | 8579678        |
-| Mauren FL, Freihof            | 8574350        |
 | Mauren FL, Freiendorf         | 8574349        |
+| Mauren FL, Freihof            | 8574350        |
 | Mauren FL, Post               | 8509619        |
 | Mauren FL, Vogelparadies      | 8583075        |
 | Mauren FL, Wegacker           | 8574348        |
 | Memmingen                     | 8002253        |
 | Mendrisio                     | 8505305        |
+| Milano Centrale               | 8301700        |
+| Milano Greco Pirelli          | 8301326        |
 | Montabaur                     | 8019585        |
+| Monza                         | 8301322        |
+| Morges                        | 8501037        |
 | München Hbf                   | 8020347        |
 | München Hbf Gl. 27-36         | 8020348        |
 | Neuchâtel                     | 8504221        |
 | Offenburg                     | 8014309        |
 | Olten                         | 8500218        |
+| Ötztal                        | 8101204        |
 | Praha hl. n.                  | 5457076        |
 | Praha-Holesovice              | 5457256        |
+| Rheinfelden                   | 8500301        |
 | Riesa                         | 8006233        |
+| Salzburg Hbf                  | 8101114        |
 | Sargans                       | 8509411        |
+| Sargans, Bahnhof              | 8574614        |
+| Sargans, Post                 | 8574413        |
 | Schaan, Bahnhof               | 8509991        |
 | Schaan, Hilcona               | 8574364        |
 | Schaan, Ivoclar               | 8580529        |
@@ -177,6 +201,7 @@ trains of course.
 | Schaanwald, Industrie         | 8574351        |
 | Schaanwald, Waldstrasse       | 8574352        |
 | Schaanwald, Zollamt           | 8574353        |
+| Schaanwald, Zuschg            | 8509625        |
 | Seregno                       | 8301318        |
 | Sesto S. Giovanni             | 8301325        |
 | Spiez                         | 8507483        |
@@ -190,18 +215,18 @@ trains of course.
 | Tisis, Letzestrasse           | 1201615        |
 | Tisis, Rappenwaldstrasse      | 1201623        |
 | Tisis, Töbeleweg              | 1201629        |
-| Trübbach, Dornau              | 8574409        |
-| Trübbach, Fährhütte           | 8582113        |
-| Tullnerfeld                   | 8110001        |
 | Triesen, Alte Post            | 8509629        |
 | Triesen, Argweg               | 8581003        |
 | Triesen, Bächlegatter         | 8574398        |
 | Triesen, Gartnetschhof        | 8574399        |
 | Triesen, Maschlina            | 8574396        |
 | Triesen, Messina              | 8580602        |
-| Triesen, Schule               | 8580201        |
 | Triesen, Säga                 | 8574400        |
+| Triesen, Schule               | 8580201        |
 | Triesen, Sonnenkreisel        | 8581841        |
+| Trübbach, Dornau              | 8574409        |
+| Trübbach, Fährhütte           | 8582113        |
+| Tullnerfeld                   | 8110001        |
 | Ustí nad Labem hl. n.         | 5453179        |
 | Vaduz, Au                     | 8574393        |
 | Vaduz, Ebenholz/Universität   | 8509614        |
@@ -213,8 +238,16 @@ trains of course.
 | Vaduz, Spital                 | 8574392        |
 | Vaduz, Städtle                | 8581000        |
 | Vöcklabruck                   | 8101093        |
+| Wels Hbf                      | 8101081        |
+| Wien Hbf                      | 8101003        |
+| Wien Hütteldorf               | 8101008        |
+| Wien Meidling                 | 8103107        |
+| Wien Westbahnhof              | 8101001        |
+| Wiesbaden Hbf                 | 8011018        |
 | Winterthur                    | 8506000        |
 | Wuppertal Hbf                 | 8008143        |
+| Yverdon-les-Bains             | 8504200        |
 | Zofingen                      | 8502001        |
+| Zürich Altstetten             | 8503001        |
 | Zürich Flughafen              | 8503016        |
 | Zürich HB                     | 8503000        |
