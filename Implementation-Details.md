@@ -4,13 +4,16 @@
 | ------------ | ------------------- | -------- | ------------ |
 | ARRIVA vlaky | Fare Provider       | 1.2      | live (Bileto), reservations only |
 | Benerail     | Product provider    | 3.0.2    | implementing |
-| Bileto       | IT vendor, retailer | 1.2 (live), 3.2 (development) | implementing |
-| OneTicket    | Retailer            | 1.2 (live) | live, reservations only, consuming offers, distributing via non-OSDM API |
-| HitRail      | H2O Converter       | 2.0      | |
-| SBB          | Fare Provider       | 2.0.7    | implemented  |
-| SJ           | Provider/reseller   | 3.0.3    | production |
+| Bileto       | IT vendor, retailer | 3.2      | production |
+| DB           | Provider/Retailer   | 3.3      | implementing |
+| HitRail      | H2O Converter       | 2.0      | production |
+| öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
+| SBB          | Fare Provider       | 2.0.7    | sunsetting  |
+| SBB          | Fare Provider       | 2.0.7    | implementing  |
+| SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
 | SNCF         | Fare Provider       | 2.0      | production |
 | SNCF         | Fare Provider, Distributor | 3.2 | development |
+| trenitalia   | Fare Provider, Distributor | 3.3 | development | 
 
 ## Languages used by Implementing Parties
 
