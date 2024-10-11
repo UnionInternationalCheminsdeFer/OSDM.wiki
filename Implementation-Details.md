@@ -8,6 +8,7 @@
 | DB           | Provider/Retailer   | 3.3      | implementing |
 | HitRail      | H2O Converter       | 2.0      | production |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
+| samtrafiken  | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | SBB          | Fare Provider       | 2.0.7    | sunsetting  |
 | SBB          | Fare Provider       | 3.4      | implementing  |
 | SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
