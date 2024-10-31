@@ -3,7 +3,7 @@ Link to
 
 ## 2024-10-31
 
-* #741 Fulfillment media type for bar code image fulfillment documents?
+* [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741) Fulfillment media type for bar code image fulfillment documents?
 
 ## 2024-10-10
 - Presentation of results of Berlin Hackathon including next steps.
