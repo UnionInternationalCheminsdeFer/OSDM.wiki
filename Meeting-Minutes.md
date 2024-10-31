@@ -4,6 +4,7 @@ Link to
 ## 2024-10-31
 
 * [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741) Fulfillment media type for bar code image fulfillment documents?
+* [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Add possibility to see validities for non-trip offers
 * [#719](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/719) Expectations on POST Offers in various scenarios
 
 ## 2024-10-10
