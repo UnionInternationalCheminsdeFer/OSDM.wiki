@@ -13,8 +13,6 @@ Denied. Already part of API.
 
 Agreed. Josef will make PR
 
-* [#719](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/719) Expectations on POST Offers in various scenarios
-
 * [#410](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/410) Unified way to express included, required, optional reservations in offer. Ralf will make PR
 
 * [#591](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/591) Ralf to update on discussed API limits
