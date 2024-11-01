@@ -19,6 +19,8 @@ Agreed. Josef will make PR
 
 Question: "If Offer contains standalone reservation or ancillary, when it is booked, this part is added automatically".
 
+* [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740) Ralf to lookup details on DB practice on upgrades
+
 ## 2024-10-10
 - Presentation of results of Berlin Hackathon including next steps.
 
