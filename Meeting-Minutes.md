@@ -4,7 +4,15 @@ Link to
 ## 2024-10-31
 
 * [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741) Fulfillment media type for bar code image fulfillment documents?
+
+Denied. Already part of API.
+
+[#743](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/743) To be completed to provide capability to request offers by product codes from the catalogue.
+
 * [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Add possibility to see validities for non-trip offers
+
+Agreed. Josef will make PR
+
 * [#719](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/719) Expectations on POST Offers in various scenarios
 
 ## 2024-10-10
