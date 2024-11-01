@@ -21,6 +21,8 @@ Question: "If Offer contains standalone reservation or ancillary, when it is boo
 
 * [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740) Ralf to lookup details on DB practice on upgrades
 
+* [#744](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/744) How to provide retailer with information what fare/product was used to price the admission using its proprietary code list
+
 ## 2024-10-10
 - Presentation of results of Berlin Hackathon including next steps.
 
