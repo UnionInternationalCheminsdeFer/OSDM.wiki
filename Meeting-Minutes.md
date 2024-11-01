@@ -19,6 +19,8 @@ Agreed. Josef will make PR
 
 * [#591](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/591) Ralf to update on discussed API limits
 
+Question: "If Offer contains standalone reservation or ancillary, when it is booked, this part is added automatically".
+
 ## 2024-10-10
 - Presentation of results of Berlin Hackathon including next steps.
 
