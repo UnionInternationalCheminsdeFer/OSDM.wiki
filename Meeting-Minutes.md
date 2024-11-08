@@ -9,6 +9,12 @@ Standalone call will be planned to split the issue, develop what is non-breaking
 
 * [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Resolved if `regionalValiditySummary` should be in abstract offer part - no, remove from reservations.
 
+* [ERA](https://www.era.europa.eu/content/analysis-distribution-rules-tap-osdm-and-recent-competition-cases) _Analysis of distribution rules in TAP, OSDM, and recent competition cases_
+
+DG COMP is concerned about Requestor field possibly discriminating distributors. eu travel tech can consult better description.
+
+* [#747](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/747) Provide stubs of Fulfillments in asynchronous post fulfillment response
+
 ## 2024-10-31
 
 * [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741) Fulfillment media type for bar code image fulfillment documents?
