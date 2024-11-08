@@ -17,7 +17,9 @@ DG COMP is concerned about Requestor field possibly discriminating distributors.
 
 * [#747](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/747) Provide stubs of Fulfillments in asynchronous post fulfillment response
 
-* [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739)
+* [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739) When price is not available, there isn't unified behavior
+
+* [#377](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/377) Josef to make PR
 
 ## 2024-10-31
 
