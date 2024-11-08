@@ -7,7 +7,7 @@ Link to
 
 Standalone call will be planned to split the issue, develop what is non-breaking, in OSDM 4.0, draft plan for stop having non-people passengers for transportables.
 
-
+* [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Resolved if `regionalValiditySummary` should be in abstract offer part - no, remove from reservations.
 
 ## 2024-10-31
 
