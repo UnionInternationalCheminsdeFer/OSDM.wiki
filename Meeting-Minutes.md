@@ -7,6 +7,8 @@ Link to
 
 Standalone call will be planned to split the issue, develop what is non-breaking, in OSDM 4.0, draft plan for stop having non-people passengers for transportables.
 
+[Doodle](https://doodle.com/meeting/participate/id/b623GDnb) to plan the next meeting
+
 * [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Resolved if `regionalValiditySummary` should be in abstract offer part - no, remove from reservations.
 
 * [ERA](https://www.era.europa.eu/content/analysis-distribution-rules-tap-osdm-and-recent-competition-cases) _Analysis of distribution rules in TAP, OSDM, and recent competition cases_
@@ -14,6 +16,8 @@ Standalone call will be planned to split the issue, develop what is non-breaking
 DG COMP is concerned about Requestor field possibly discriminating distributors. eu travel tech can consult better description.
 
 * [#747](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/747) Provide stubs of Fulfillments in asynchronous post fulfillment response
+
+* [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739)
 
 ## 2024-10-31
 
