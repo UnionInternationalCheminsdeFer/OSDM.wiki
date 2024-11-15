@@ -1,9 +1,25 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2024-11-22
+
+- Pass Product - Best Practices & Potential Improvements
+  - Martjin opens the discussion
+  - Who is interested: SBB, Bileto, Sqills, turnit, DB, (öBB)
+
+## 2024-11-15
+
+- Odile et al.: Passenger Types & Transportables (30")
+- SBB: Coach Layout (30")
+- On Demand Services (30")
+- H2O Converter as part of TAP/TSI (10")
+- Open Issues (20")
+
+- Requestor (digestif)
+
 ## 2024-11-08
 
-* [#382](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/382) Harmonization of transportable model could help inter-nmodality for Air-Rail (based on discussion between UIC and IATA).
+* [#382](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/382) Harmonization of transportable model could help inter-modality for Air-Rail (based on discussion between UIC and IATA).
 
 Standalone call will be planned to split the issue, develop what is non-breaking, in OSDM 4.0, draft plan for stop having non-people passengers for transportables.
 
