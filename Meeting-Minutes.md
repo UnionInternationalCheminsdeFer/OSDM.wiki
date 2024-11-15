@@ -1,6 +1,15 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2024-11-29
+
+  1. Modification of `OfferSearchCriteria` (hard)
+     - Modification on request parameters
+  2. Returning of offers --> Modification on `OfferPart` structure (work)
+     - impact analysis
+  3. Booking of the modified offers (work)
+     - impact analysis
+
 ## 2024-11-22
 
 - Pass Product - Best Practices & Potential Improvements
@@ -9,16 +18,16 @@ Link to
 
 ## 2024-11-15
 
-- Passenger Types & Transportables (30")
-  1. Classification and Modelling of Passengers & Ancillary Types
-  2. Modification of `OfferSearchCriteria`
+- Passenger Types & Transportables (30") (/)
+  1. Classification and Modelling of Passengers & Ancillary Types (easy)
+  2. Modification of `OfferSearchCriteria` (hard)
      - Modification on request parameters
-  3. Returning of offers --> Modification on `OfferPart` structure
+  3. Returning of offers --> Modification on `OfferPart` structure (work)
      - impact analysis
-  4. Booking of the modified offers
+  4. Booking of the modified offers (work)
      - impact analysis
-  5. Impact after sales
-  6. Impact on fares
+  5. Impact after sales (hard)
+  6. Impact on fares (work)
  
 - SBB: Coach Layout (30")
 - On Demand Services (30")
