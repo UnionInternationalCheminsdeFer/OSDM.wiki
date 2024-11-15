@@ -10,6 +10,13 @@ Link to
 ## 2024-11-15
 
 - Odile et al.: Passenger Types & Transportables (30")
+  1. Classification and Modelling of Passengers & Ancillary Types
+  2. Modification of `OfferSearchCriteria`
+  3. Returning of offers --> Modification on `OfferPart` structure
+     - impact analysis
+  4. Booking of the modified offers
+     - impact analysis
+
 - SBB: Coach Layout (30")
 - On Demand Services (30")
 - H2O Converter as part of TAP/TSI (10")
