@@ -1,7 +1,34 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-## 2024-11-29
+
+
+## 2025-01-10 - Focus: Fulfillments of Fares
+
+## 2024-12-14 
+- Clean-up
+- Get in Christmas mood
+
+## 2024-12-06 - Focus: On Demand: Scoping
+
+- Experts:
+  - Clemens
+  - Ralf
+  - trenitalia (tbd)
+  - Andreas
+
+- Aims:
+  - Make On-Demand Content (Bikes, Scooters,...) bookable via OSDM
+  - Price indication, needs tracking (time, route)
+  - Vehicle activation/deactivation flow
+  - First consumption, settlement after 
+    - Delkredere risk - how to manage?
+  - Billing (?)
+    - Who is sending the bill
+  - New after sales process
+    - Incorrect tracking leads to incorrect bills leads to customer complaints...
+
+## 2024-11-29 - Focus: Transportables
 
   1. Modification of `OfferSearchCriteria` (hard)
      - Modification on request parameters
