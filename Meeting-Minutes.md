@@ -42,6 +42,7 @@ Link to
 - Pass Product - Best Practices & Potential Improvements
   - Martjin opens the discussion
   - Who is interested: SBB, Bileto, Sqills, turnit, DB, (öBB)
+- Adding border point location information
 
 ## 2024-11-15
 
