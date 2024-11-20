@@ -36,13 +36,13 @@ Link to
      - impact analysis
   3. Booking of the modified offers (work)
      - impact analysis
+  4. Adding tariff border/border point location information
 
 ## 2024-11-22
 
 - Pass Product - Best Practices & Potential Improvements
   - Martjin opens the discussion
   - Who is interested: SBB, Bileto, Sqills, turnit, DB, (öBB)
-- Adding border point location information
 
 ## 2024-11-15
 
