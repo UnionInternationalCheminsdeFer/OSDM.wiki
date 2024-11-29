@@ -28,6 +28,7 @@ Link to
 
 1. Finalizing exchange taming
 2. Iteration of "transportable proposal"
+3. Pass Products
 
 ## 2024-11-29
 
