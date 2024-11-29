@@ -47,8 +47,10 @@ Link to
      - impact analysis
   3. Booking of the modified offers (work)
      - impact analysis
-  4. Addition of tariff border/border point location information
-  5. Addition of the original price in the currency used by the fare provider inside the price object
+
+### Other topics:
+  1. Addition of tariff border/border point location information
+  2. Addition of the original price in the currency used by the fare provider inside the price object
 
 ## 2024-11-22
 
