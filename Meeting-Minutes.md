@@ -5,11 +5,7 @@ Link to
 
 *Christmas and new Year Pause*
 
-## 2024-12-13 
-- Clean-up
-- Get in Christmas mood
-
-## 2024-12-06 - Focus: On Demand: Scoping
+## 2024-12-13 - Focus: On Demand: Scoping
 
 - Experts:
   - Clemens
@@ -28,17 +24,22 @@ Link to
   - New after sales process
     - Incorrect tracking leads to incorrect bills leads to customer complaints...
 
+## 2024-12-06
+
+1. Finalizing exchange taming
+2. Iteration of "transportable proposal"
+
 ## 2024-11-29
 
 ### Discussion on Exchange
-- The exchange operation is very powerful, potentially to powerful.
-  - It can be confusing, what to sent in.
+- The exchange operation is very powerful, potentially too powerful.
+  - It can be confusing to understand what to sent in.
   - It's unclear from the specification which business processes is supported by a given distributor or fare provider.
-- Changing attributes on passenger (age, sex,...) can lead to an invalid booking, if you don't
+- Changing attributes on a passenger (age, sex,...) can lead to an invalid booking. So doing a patch is highly critical.
 - trenitalia shoud join the discussion
 
 - Next step
-  - Look at different ways of explicitely modelling how exchange works.
+  - Look at different ways of explicitely modelling how exchange works to *tame the beast*.
 
 ### Focus: Transportables
   1. Modification of `OfferSearchCriteria` (hard)
@@ -47,6 +48,9 @@ Link to
      - impact analysis
   3. Booking of the modified offers (work)
      - impact analysis
+
+- Next step:
+  - Amadeus shares to publication with everbody.
 
 ### Other topics:
   1. Addition of tariff border/border point location information
