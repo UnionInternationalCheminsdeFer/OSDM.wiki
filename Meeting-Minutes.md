@@ -28,8 +28,19 @@ Link to
   - New after sales process
     - Incorrect tracking leads to incorrect bills leads to customer complaints...
 
-## 2024-11-29 - Focus: Transportables
+## 2024-11-29
 
+### Discussion on Exchange
+- The exchange operation is very powerful, potentially to powerful.
+  - It can be confusing, what to sent in.
+  - It's unclear from the specification which business processes is supported by a given distributor or fare provider.
+- Changing attributes on passenger (age, sex,...) can lead to an invalid booking, if you don't
+- trenitalia shoud join the discussion
+
+- Next step
+  - Look at different ways of explicitely modelling how exchange works.
+
+### Focus: Transportables
   1. Modification of `OfferSearchCriteria` (hard)
      - Modification on request parameters
   2. Returning of offers --> Modification on `OfferPart` structure (work)
