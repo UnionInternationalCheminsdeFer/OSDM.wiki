@@ -1,13 +1,14 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2025-01-17 - Focus: Fulfillments of Fares
+
+Requested by öBB.
+
 ## 2025-01-10 - Focus: Fulfillments of Fares
 
-*Christmas and new Year Pause*
-
-## 2024-12-13 - Focus: On Demand: Scoping
-
 - Experts:
+
   - Clemens
   - Ralf
   - trenitalia (tbd)
@@ -17,46 +18,114 @@ Link to
   - Make On-Demand Content (Bikes, Scooters,...) bookable via OSDM
   - Price indication, needs tracking (time, route)
   - Vehicle activation/deactivation flow
-  - First consumption, settlement after 
-    - Delkredere risk - how to manage?
+  - First consumption, settlement after
+    - Delcredere risk - how to manage?
   - Billing (?)
     - Who is sending the bill
   - New after sales process
-    - Incorrect tracking leads to incorrect bills leads to customer complaints...
+    - Incorrect tracking leads to incorrect bills leads to customer
+      complaints...
+
+## Christmas and new Year Pause
+
+## 2024-12-13 - Cleaning up
+
+1. Iteration of "transportable proposal"
+2. Pass Products
+3. Continue on currency conversion
 
 ## 2024-12-06
 
-1. Finalizing exchange taming
-2. Iteration of "transportable proposal"
-3. Pass Products
-4. Continue on currency conversion
+### 0. OTST: Delivery of initial test suite
+
+Everybody, please test the initial test suite and provide feedback.
+
+### 1. Presentation of OSDM Demo App by xatellite.space
+
+Thank you to [xatellite.space](https://xatellite.space) for building the OSDM
+Demo App.
+
+### 2. Clarification of Refund
+
+@Ralf adds more documentation on the refund process.
+
+### 3. Design Principles of OSDM Exchanges
+
+#### Principles
+
+1. **Same flow for all exchange processes**. Especially **conforming the
+   exchange offer is always the same**.
+2. `ExchangeOfferResponse` is always the same, only `ExchangeOfferRequest` are
+   different.
+3. Tailored requests to the most common use cases
+
+   - `PassengerExchangeOfferRequest`: Adds/removes/changes passengers.
+   - `TravelClassExchangeOfferRequest`: Changes level of services/travel.
+   - `TripExchangeOfferRequest`: Changes the whole trip.
+   - `GeneralExchangeOfferRequest`: Possibility to change everything, use at
+     your own risk.
+
+4. Modelling wise, we have an abstract `AbstractExchangeOfferRequest`, with
+   concrete sub classes.
+
+#### Exchange from a Set Point of View
+
+Let $P$ be the set of passengers, let $T$ be the trip and $S$ be a set of
+services. Let $ex(x)$ be the exchange offer function. The exchange function
+creates offers changing the before mentioned sets:
+
+- Passenger exchange offer flow:
+  - $ex_p (P,T,S)→(P',T,S)$ whereas a _total refund_ equals to $P'=∅$ and a
+    $|P'|<|P|$ equals a _partial refund_.
+- Trip exchange flow:
+  - $ex_l (P,T,S)→(P,T',S)$.
+- Service exchange flow:
+  - $ex_s (P,T,S)→(P,T,S')$.
+- General exchange flow:
+  - $ex(P,T,S)→(P',T',S')$.
+
+Other potential examples are: $ex_{l \circ p}(x)=ex_p (ex_l (x))$.
+
+_Next step_: Provide a patch for the exchange process.
+
+### 4 Discussion on Passed is open
+
+Please comment here:
+[Discussion on Pass Products](https://github.com/UnionInternationalCheminsdeFer/OSDM/discussions/765)
 
 ## 2024-11-29
 
 ### Discussion on Exchange
+
 - The exchange operation is very powerful, potentially too powerful.
   - It can be confusing to understand what to sent in.
-  - It's unclear from the specification which business processes is supported by a given distributor or fare provider.
-- Changing attributes on a passenger (age, sex,...) can lead to an invalid booking. So doing a patch is highly critical.
+  - It's unclear from the specification which business processes is supported by
+    a given distributor or fare provider.
+- Changing attributes on a passenger (age, sex,...) can lead to an invalid
+  booking. So doing a patch is highly critical.
 - trenitalia shoud join the discussion
 
 - Next step
-  - Look at different ways of explicitely modelling how exchange works to *tame the beast*.
+  - Look at different ways of explicitely modelling how exchange works to _tame
+    the beast_.
 
 ### Focus: Transportables
-  1. Modification of `OfferSearchCriteria` (hard)
-     - Modification on request parameters
-  2. Returning of offers --> Modification on `OfferPart` structure (work)
-     - impact analysis
-  3. Booking of the modified offers (work)
-     - impact analysis
+
+1. Modification of `OfferSearchCriteria` (hard)
+   - Modification on request parameters
+2. Returning of offers --> Modification on `OfferPart` structure (work)
+   - impact analysis
+3. Booking of the modified offers (work)
+   - impact analysis
 
 - Next step:
   - Amadeus shares to publication with everbody.
 
 ### Other topics:
-  1. Addition of tariff border/border point location information
-  2. Addition of the original price in the currency used by the fare provider inside the price object
+
+1. Addition of tariff border/border point location information
+2. Addition of the original price in the currency used by the fare provider
+   inside the price object
 
 ## 2024-11-22
 
@@ -67,6 +136,7 @@ Link to
 ## 2024-11-15
 
 - Passenger Types & Transportables (30") (/)
+
   1. Classification and Modelling of Passengers & Ancillary Types (easy)
   2. Modification of `OfferSearchCriteria` (hard)
      - Modification on request parameters
@@ -76,7 +146,7 @@ Link to
      - impact analysis
   5. Impact after sales (hard)
   6. Impact on fares (work)
- 
+
 - SBB: Coach Layout (30")
 - On Demand Services (30")
 - H2O Converter as part of TAP/TSI (10")
@@ -86,53 +156,77 @@ Link to
 
 ## 2024-11-08
 
-* [#382](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/382) Harmonization of transportable model could help inter-modality for Air-Rail (based on discussion between UIC and IATA).
+- [#382](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/382)
+  Harmonization of transportable model could help inter-modality for Air-Rail
+  (based on discussion between UIC and IATA).
 
-Standalone call will be planned to split the issue, develop what is non-breaking, in OSDM 4.0, draft plan for stop having non-people passengers for transportables.
+Standalone call will be planned to split the issue, develop what is
+non-breaking, in OSDM 4.0, draft plan for stop having non-people passengers for
+transportables.
 
-[Doodle](https://doodle.com/meeting/participate/id/b623GDnb) to plan the next meeting
+[Doodle](https://doodle.com/meeting/participate/id/b623GDnb) to plan the next
+meeting
 
-* [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Resolved if `regionalValiditySummary` should be in abstract offer part - no, remove from reservations.
+- [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742)
+  Resolved if `regionalValiditySummary` should be in abstract offer part - no,
+  remove from reservations.
 
-* [ERA](https://www.era.europa.eu/content/analysis-distribution-rules-tap-osdm-and-recent-competition-cases) _Analysis of distribution rules in TAP, OSDM, and recent competition cases_
+- [ERA](https://www.era.europa.eu/content/analysis-distribution-rules-tap-osdm-and-recent-competition-cases)
+  _Analysis of distribution rules in TAP, OSDM, and recent competition cases_
 
-DG COMP is concerned about Requestor field possibly discriminating distributors. eu travel tech can consult better description.
+DG COMP is concerned about Requestor field possibly discriminating distributors.
+eu travel tech can consult better description.
 
-* [#747](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/747) Provide stubs of Fulfillments in asynchronous post fulfillment response
+- [#747](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/747)
+  Provide stubs of Fulfillments in asynchronous post fulfillment response
 
-* [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739) When price is not available, there isn't unified behavior
+- [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739) When
+  price is not available, there isn't unified behavior
 
-* [#377](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/377) Josef to make PR
+- [#377](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/377)
+  Josef to make PR
 
 ## 2024-10-31
 
-* [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741) Fulfillment media type for bar code image fulfillment documents?
+- [#741](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/741)
+  Fulfillment media type for bar code image fulfillment documents?
 
 Denied. Already part of API.
 
-[#743](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/743) To be completed to provide capability to request offers by product codes from the catalogue.
+[#743](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/743) To be
+completed to provide capability to request offers by product codes from the
+catalogue.
 
-* [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Add possibility to see validities for non-trip offers
+- [#742](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/742) Add
+  possibility to see validities for non-trip offers
 
 Agreed. Josef will make PR
 
-* [#410](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/410) Unified way to express included, required, optional reservations in offer. Ralf will make PR
+- [#410](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/410)
+  Unified way to express included, required, optional reservations in offer.
+  Ralf will make PR
 
-* [#591](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/591) Ralf to update on discussed API limits
+- [#591](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/591) Ralf
+  to update on discussed API limits
 
-Question: "If Offer contains standalone reservation or ancillary, when it is booked, this part is added automatically".
+Question: "If Offer contains standalone reservation or ancillary, when it is
+booked, this part is added automatically".
 
-* [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740) Ralf to lookup details on DB practice on upgrades
+- [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740) Ralf
+  to lookup details on DB practice on upgrades
 
-* [#744](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/744) How to provide retailer with information what fare/product was used to price the admission using its proprietary code list
+- [#744](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/744) How
+  to provide retailer with information what fare/product was used to price the
+  admission using its proprietary code list
 
 ## 2024-10-10
+
 - Presentation of results of Berlin Hackathon including next steps.
 
 ## 2024-10-03
-- Add more graphical items for coach layouts #710
-- Direction is missing for internals in GET /coach-layouts response #709 
 
+- Add more graphical items for coach layouts #710
+- Direction is missing for internals in GET /coach-layouts response #709
 
 ## 2024-09-27
 
