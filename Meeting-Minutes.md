@@ -5,7 +5,7 @@ Link to
 
 Requested by öBB.
 
-## 2025-01-10 - Focus: Fulfillments of Fares
+## 2025-01-10 - Focus: On Demand
 
 - Experts:
 
@@ -28,7 +28,7 @@ Requested by öBB.
 
 ## Christmas and new Year Pause
 
-## 2024-12-13 - Cleaning up
+## 2024-12-13 - Finalizing Work
 
 1. Iteration of "transportable proposal"
 2. Pass Products
