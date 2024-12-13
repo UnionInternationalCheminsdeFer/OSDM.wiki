@@ -34,7 +34,17 @@ Requested by öBB.
 1. Iteration of "transportable proposal"
 2. Pass Products
 3. Continue on currency conversion
-4. Fulfillment at Distributor side
+    --> TODO create issue 
+    --> Solution:
+         - add accounting ref to fees
+         - add an array of price parts in original currency
+            - amount and currency
+            - exchange rate and scale per price part
+         - no rounding rules
+         - no additional currency in VAT
+4. BookingId in Fulfillment at Distributor side
+    --> The bookingId must be the one used by the Distributor.  TODO document the case in an issue.
+
 
 ## 2024-12-06
 
