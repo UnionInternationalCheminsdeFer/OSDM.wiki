@@ -1,9 +1,16 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
+## 2025-03...:
+
+- DB presentation on PRMs
+
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
 Requested by öBB.
+
+Other topics:
+ - language in Masterdata (version 4.0)
 
 ## 2025-01-10 - Focus: On Demand
 
@@ -50,6 +57,10 @@ other topics:
 4. BookingId in Fulfillment at Distributor side
     --> The bookingId must be the one used by the Distributor.  TODO document the case in an issue.
 
+5. Upgrade to 3.1 openApi
+
+    Decission: go forward with the migration in 4.0
+    
 
 ## 2024-12-06
 
