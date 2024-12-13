@@ -30,9 +30,11 @@ Requested by öBB.
 
 ## 2024-12-13 - Finalizing Work
 
+0. Version 3.5?                            --> Decide later on renaming to 3.5
 1. Iteration of "transportable proposal"
 2. Pass Products
 3. Continue on currency conversion
+4. Fulfillment at Distributor side
 
 ## 2024-12-06
 
