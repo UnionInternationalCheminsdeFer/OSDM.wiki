@@ -26,22 +26,27 @@ Requested by öBB.
     - Incorrect tracking leads to incorrect bills leads to customer
       complaints...
 
+other topics:
+  - Iteration of "transportable proposal" -- request parameter
+  - Pass Products
+
 ## Christmas and new Year Pause
 
 ## 2024-12-13 - Finalizing Work
 
 0. Version 3.5?                            --> Decide later on renaming to 3.5
 1. Iteration of "transportable proposal"
-2. Pass Products
 3. Continue on currency conversion
     --> TODO create issue 
     --> Solution:
-         - add accounting ref to fees
+         - add accounting ref to fares
          - add an array of price parts in original currency
             - amount and currency
             - exchange rate and scale per price part
          - no rounding rules
          - no additional currency in VAT
+         - --> version 3.5 and 4.0
+
 4. BookingId in Fulfillment at Distributor side
     --> The bookingId must be the one used by the Distributor.  TODO document the case in an issue.
 
