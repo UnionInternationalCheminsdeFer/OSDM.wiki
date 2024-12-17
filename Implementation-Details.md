@@ -2,7 +2,7 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
-| ARRIVA vlaky | Fare Provider       | 1.2      | live (Bileto), reservations only |
+| ARRIVA vlaky | Fare Provider       | 1.2      | sunsetting (Bileto), reservations only |
 | Benerail     | Product provider    | 3.0.2    | implementing |
 | Bileto       | IT vendor, retailer | 3.2      | production |
 | DB           | Provider/Retailer   | 3.3      | implementing |
