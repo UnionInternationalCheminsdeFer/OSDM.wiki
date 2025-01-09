@@ -3,7 +3,7 @@
 - [Home](./)
 - [Road Map](roadmap)
 - [Improvements](improvements)
-- [Meeting Minutes](meeting-minutes)
+- [Meeting Minutes 2025](meeting-minutes-2025)
   - [Meeting Minutes 2024](meeting-minutes-2024)
   - [Meeting Minutes 2023](meeting-minutes-2023)
   - [Meeting Minutes 2022](meeting-minutes-2022)
