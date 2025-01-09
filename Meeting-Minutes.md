@@ -36,6 +36,7 @@ Other topics:
 other topics:
   - Iteration of "transportable proposal" -- request parameter
   - Pass Products
+  - Graphical seat map and layoutIds question (discussion 817)
 
 ## Christmas and new Year Pause
 
