@@ -12,6 +12,11 @@ Requested by öBB.
 Other topics:
  - language in Masterdata (version 4.0)
 
+other topics:
+  - Iteration of "transportable proposal" -- request parameter
+  - Pass Products
+  - Graphical seat map and layoutIds question (discussion 817)
+
 ## 2025-01-10 - Focus: On Demand
 
 - Experts:
@@ -33,7 +38,3 @@ Other topics:
     - Incorrect tracking leads to incorrect bills leads to customer
       complaints...
 
-other topics:
-  - Iteration of "transportable proposal" -- request parameter
-  - Pass Products
-  - Graphical seat map and layoutIds question (discussion 817)
