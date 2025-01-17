@@ -7,7 +7,10 @@ Link to
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
-Requested by öBB.
+Fulfillment of fares
+- leads to an empty fulfillment
+- granularity: 1 fulfillment per section per passenger except you are doing collective pricing (analogously to the offer flow).
+
 
 Other topics:
  - language in Masterdata (version 4.0)
