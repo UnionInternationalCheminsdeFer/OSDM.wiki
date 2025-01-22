@@ -5,6 +5,10 @@ Link to
 
 - DB presentation on PRMs
 
+## 2025-01-24
+
+- Decision on [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804)
+
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
 Fulfillment of fares
