@@ -8,6 +8,7 @@ Link to
 ## 2025-01-24
 
 - Decision on [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804)
+- PR for [#775](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/775)
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
