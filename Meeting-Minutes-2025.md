@@ -5,6 +5,10 @@ Link to
 
 - DB presentation on PRMs
 
+## 2025-01-31
+
+- Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supprted endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
+
 ## 2025-01-24
 
 Note: PR on On Demand Services have been merged.
