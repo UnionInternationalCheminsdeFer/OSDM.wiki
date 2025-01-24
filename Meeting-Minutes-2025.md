@@ -15,6 +15,8 @@ Note: PR on On Demand Services have been merged.
 - Decision on [#827](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/827) --> Decision taken, JP will create a pull request
 - Discussion on ReservationGroup / AncillaryGroup: ID and Name are superfluous and should be removed. Klaus to open an issue.
 - Discussion on OfferPartReference / BookingPartReference: summary and _links attributes are superfluous and should be removed. Klaus to open an issue.
+- Question on "Reservation only requests" - what should be returned in different cases on such requests? Suggestion to be given by ÖBB.
+    - Additional question: how to express that reservations are mandatory in such a request?
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
