@@ -7,8 +7,14 @@ Link to
 
 ## 2025-01-24
 
-- Decision on [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804)
-- PR for [#775](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/775)
+Note: PR on On Demand Services have been merged.
+
+- Decision on [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804) --> Decision taken and documented in the issue. JP will create a pull request.
+- PR for [#775](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/775)  --> PR already merged, issue is closed.
+- Decision on [#849](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/849) --> Decision taken and flag to be removed. JP will create a pull request.
+- Decision on [#827](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/827) --> Decision taken, JP will create a pull request
+- Discussion on ReservationGroup / AncillaryGroup: ID and Name are superfluous and should be removed. Klaus to open an issue.
+- Discussion on OfferPartReference / BookingPartReference: summary and _links attributes are superfluous and should be removed. Klaus to open an issue.
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
