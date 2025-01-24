@@ -17,6 +17,12 @@ Note: PR on On Demand Services have been merged.
 - Discussion on OfferPartReference / BookingPartReference: summary and _links attributes are superfluous and should be removed. Klaus to open an issue.
 - Question on "Reservation only requests" - what should be returned in different cases on such requests? Suggestion to be given by ÖBB.
     - Additional question: how to express that reservations are mandatory in such a request?
+- Merged 3 outstanding PRs.
+- Please have a look at [PR](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/853) regarding [#816](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/816) and comment, please. Need to discuss this on 31.01.2025 and agree on it.
+- Discussion on [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850). Tim and Linus will check how it has been implemented in TurnitRide. Discuss further on 31.01.2025.
+- Discussion on [#848](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/848) --> provided some answers.
+- Teaser on [#838](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/838) --> discuss next week.
+- Discussion on [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820) --> agreed on new endpoint, need for another issue regarding a product tag masterdata endpoint (Martin@eurail).
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
