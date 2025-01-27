@@ -5,9 +5,15 @@ Link to
 
 - DB presentation on PRMs
 
-## 2025-01-31
+## 2025-02-07 - Focus on Ancillary 
 
-- Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supprted endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
+- Presentation by Odile & Gurpreet.
+
+## 2025-01-31 - Focus on Coach Layouts
+
+- Improved version of coach layouts - proposal by SBB.
+
+- Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supported endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
 
 ## 2025-01-24
 
