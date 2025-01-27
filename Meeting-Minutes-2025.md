@@ -13,6 +13,8 @@ Link to
 
 - Improved version of coach layouts - proposal by SBB.
 
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773
+
 - Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supported endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
 
 ## 2025-01-24
