@@ -11,6 +11,8 @@ Link to
 
 ## 2025-01-31 - Focus on Coach Layouts
 
+- Publication of 3.5 - Final Meeting would be on 13.2.
+
 - Improved version of coach layouts - proposal by SBB.
 
 - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773
