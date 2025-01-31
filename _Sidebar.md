@@ -9,5 +9,6 @@
   - [Meeting Minutes 2022](meeting-minutes-2022)
   - [Meeting Minutes 2021](meeting-minutes-2021)
 - [Test Scenarios](OSDM-Test)
-- [Implementation Details](Implementation-Details)
+- [Implementation](Implementation-Details)
+  - [Implementation by XYZ](implementation-by-XYZ)
 - [Lessons Learned by Implementing Parties](Lessons-Learned-by-Implementing-Parties)
