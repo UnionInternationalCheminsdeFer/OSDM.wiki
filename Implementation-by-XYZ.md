@@ -1,7 +1,8 @@
-Implementation Details XYZ
+Implementation Details
 
 - Date: 
 - Contact Person:
-- Implemented Role (Fare Provider, Distributor):
+- Implemented Role (Fare Provider | Distributor | Retailer):
 - Implemented Versions:
-- Implemented End Points:
+- Implemented Resources:
+
