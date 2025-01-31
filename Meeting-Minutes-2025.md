@@ -5,20 +5,37 @@ Link to
 
 - DB presentation on PRMs
 
-## 2025-02-14 - Publication of 3.5
 
-
-## 2025-02-07 - Focus on Ancillary 
-
-- Presentation by Odile & Gurpreet.
-
-## 2025-01-31 - Focus on Coach Layouts
-
-- Publication of 3.5 - Final Meeting would be on 13.2.
+## 2025-02-21 - Focus on Coach Layouts
 
 - Improved version of coach layouts - proposal by SBB.
 
+## 2025-02-14 - Publication of 3.5
+
+- Presentation by Odile & Gurpreet.
+
+## 2025-02-07 - Focus on Ancillary 
+
+- Improved version of coach layouts - proposal by SBB.
+
+## 2025-01-31
+
+- Publication of 3.5 - Final Meeting would be on 13.2.
+
 - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773
+  - We have scenarios
+    1. Overrule Code Unsupported
+    2. Overrule Code Not Applicable
+
+  - Both scenarios are replied via sending a *HTTP 200 OK* including a Problem
+
+- How to react if no offers are available?
+  - Two Option
+     1. *200* with empty offer list and problem details
+     2. *400* indicating no offers are available
+
+  - **Decision**: Option 1 
+  
 
 - Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supported endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
 
