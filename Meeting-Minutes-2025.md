@@ -40,14 +40,19 @@ Link to
   - @josef improves the documentation.
 
 - How to react if no offers are available?
-  - Two Option
+  - Two Options
      1. *200* with empty offer list and problem details
      2. *400* indicating no offers are available
 
   - **Decision**: Option 1 
   
-
 - Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supported endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
+
+  - Reasons to have such a list:
+    1. Tailoring of use cases to a given implementation 
+    2. Official point of contact
+    3. Reporting towards management or regulators, especially the ticketing roadmap. 
+
 
 ## 2025-01-24
 
