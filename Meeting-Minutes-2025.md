@@ -6,15 +6,13 @@ Link to
 - DB presentation on PRMs
 
 
-## 2025-02-21 - Focus on Coach Layouts
-
-- Improved version of coach layouts - proposal by SBB.
-
-## 2025-02-14 - Publication of 3.5
+## 2025-02-21 - Focus on Ancillary
 
 - Presentation by Odile & Gurpreet.
 
-## 2025-02-07 - Focus on Ancillary 
+## 2025-02-14 - Publication of 3.5
+
+## 2025-02-07 - Focus on Coach Layouts 
 
 - Improved version of coach layouts - proposal by SBB.
 
@@ -23,11 +21,23 @@ Link to
 - Publication of 3.5 - Final Meeting would be on 13.2.
 
 - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773
-  - We have scenarios
-    1. Overrule Code Unsupported
-    2. Overrule Code Not Applicable
+  - We have three scenarios, where we need to define the semantics:
 
-  - Both scenarios are replied via sending a *HTTP 200 OK* including a Problem
+     1. Overrule Code Unsupported (cancellation)
+     2. Overrule Code Not Applicable (cancellation) 
+     3. No Overrule Code Given & no offers are available for that product:
+
+    All scenarios are replied via sending a HTTP 200 OK with an empty offer list and a `Problem` describing the reason why the list of offers is empty. 
+
+    If the receiver changes the overrule code it should returned the `appliedOverruleCode` in the response.
+
+  - This semantics applies to the following 
+    - `/refund-offers`
+    - `/exchange-offers`
+    - `/release-offers`
+    - `/bookings/{bookingId}/cleanup` (No offer list is returned)  
+
+  - @josef improves the documentation.
 
 - How to react if no offers are available?
   - Two Option
