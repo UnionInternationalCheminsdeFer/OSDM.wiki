@@ -14,7 +14,8 @@ Link to
 
 ## 2025-02-07 - Focus on Coach Layouts 
 
-- Improved version of coach layouts - proposal by SBB.
+- Improved version of coach layouts - proposal by SBB
+- Graphical seat map and layoutIds - discussion 817
 
 ## 2025-01-31
 
