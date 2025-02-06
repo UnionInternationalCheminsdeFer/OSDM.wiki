@@ -1,10 +1,9 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-## 2025-03...:
+## 2025-03-07
 
 - DB presentation on PRMs
-
 
 ## 2025-02-21 - Focus on Ancillary
 
@@ -12,81 +11,127 @@ Link to
 
 ## 2025-02-14 - Publication of 3.5
 
-## 2025-02-07 - Focus on Coach Layouts 
+## 2025-02-07 - Focus on Coach Layouts
 
 - Improved version of coach layouts - proposal by SBB.
+
+- [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820)
+
+- [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850)
 
 ## 2025-01-31
 
 - Publication of 3.5 - Final Meeting would be on 13.2.
 
-- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773
+- [#773](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/773)
+
   - We have three scenarios, where we need to define the semantics:
 
-     1. Overrule Code Unsupported (cancellation)
-     2. Overrule Code Not Applicable (cancellation) 
-     3. No Overrule Code Given & no offers are available for that product:
+    1.  Overrule Code Unsupported (cancellation)
+    2.  Overrule Code Not Applicable (cancellation)
+    3.  No Overrule Code Given & no offers are available for that product:
 
-    All scenarios are replied via sending a HTTP 200 OK with an empty offer list and a `Problem` describing the reason why the list of offers is empty. 
+    All scenarios are replied via sending a HTTP 200 OK with an empty offer list
+    and a `Problem` describing the reason why the list of offers is empty.
 
-    If the receiver changes the overrule code it should returned the `appliedOverruleCode` in the response.
+    If the receiver changes the overrule code it should returned the
+    `appliedOverruleCode` in the response.
 
-  - This semantics applies to the following 
+  - This semantics applies to the following
+
     - `/refund-offers`
     - `/exchange-offers`
     - `/release-offers`
-    - `/bookings/{bookingId}/cleanup` (No offer list is returned)  
+    - `/bookings/{bookingId}/cleanup` (No offer list is returned)
 
-  - @josef improves the documentation.
+  - @pjosef improves the documentation.
 
 - How to react if no offers are available?
-  - Two Options
-     1. *200* with empty offer list and problem details
-     2. *400* indicating no offers are available
 
-  - **Decision**: Option 1 
-  
-- Discussion on an extension of the current online Implementation Guide (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details) (like: which roles are with which version implemented, supported endpoints, contact persons, supported authentication, implementation details like supported overrule codes, ... (ÖBB)
+  - Two Options
+
+    1.  _200_ with empty offer list and problem details
+    2.  _400_ indicating no offers are available
+
+  - **Decision**: Option 1
+
+- Discussion on an extension of the current online Implementation Guide
+  (https://github.com/UnionInternationalCheminsdeFer/OSDM/wiki/Implementation-Details)
+  (like: which roles are with which version implemented, supported endpoints,
+  contact persons, supported authentication, implementation details like
+  supported overrule codes, ... (ÖBB)
 
   - Reasons to have such a list:
-    1. Tailoring of use cases to a given implementation 
-    2. Official point of contact
-    3. Reporting towards management or regulators, especially the ticketing roadmap. 
 
+    1. Tailoring of use cases to a given implementation
+    2. Official point of contact
+    3. Reporting towards management or regulators, especially the ticketing
+       roadmap.
+
+  - **Decision**: Validate with management and provide sufficient privacy.
 
 ## 2025-01-24
 
 Note: PR on On Demand Services have been merged.
 
-- Decision on [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804) --> Decision taken and documented in the issue. JP will create a pull request.
-- PR for [#775](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/775)  --> PR already merged, issue is closed.
-- Decision on [#849](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/849) --> Decision taken and flag to be removed. JP will create a pull request.
-- Decision on [#827](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/827) --> Decision taken, JP will create a pull request
-- Discussion on ReservationGroup / AncillaryGroup: ID and Name are superfluous and should be removed. Klaus to open an issue.
-- Discussion on OfferPartReference / BookingPartReference: summary and _links attributes are superfluous and should be removed. Klaus to open an issue.
-- Question on "Reservation only requests" - what should be returned in different cases on such requests? Suggestion to be given by ÖBB.
-    - Additional question: how to express that reservations are mandatory in such a request?
+- Decision on
+  [#804](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/804) -->
+  Decision taken and documented in the issue. JP will create a pull request.
+- PR for
+  [#775](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/775) -->
+  PR already merged, issue is closed.
+- Decision on
+  [#849](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/849) -->
+  Decision taken and flag to be removed. JP will create a pull request.
+- Decision on
+  [#827](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/827) -->
+  Decision taken, JP will create a pull request
+- Discussion on ReservationGroup / AncillaryGroup: ID and Name are superfluous
+  and should be removed. Klaus to open an issue.
+- Discussion on OfferPartReference / BookingPartReference: summary and \_links
+  attributes are superfluous and should be removed. Klaus to open an issue.
+- Question on "Reservation only requests" - what should be returned in different
+  cases on such requests? Suggestion to be given by ÖBB.
+  - Additional question: how to express that reservations are mandatory in such
+    a request?
 - Merged 3 outstanding PRs.
-- Please have a look at [PR](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/853) regarding [#816](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/816) and comment, please. Need to discuss this on 31.01.2025 and agree on it.
-- Discussion on [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850). Tim and Linus will check how it has been implemented in TurnitRide. Discuss further on 31.01.2025.
-- Discussion on [#848](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/848) --> provided some answers.
-- Teaser on [#838](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/838) --> discuss next week.
-- Discussion on [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820) --> agreed on new endpoint, need for another issue regarding a product tag masterdata endpoint (Martin@eurail).
+- Please have a look at
+  [PR](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/853)
+  regarding
+  [#816](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/816) and
+  comment, please. Need to discuss this on 31.01.2025 and agree on it.
+- Discussion on
+  [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850). Tim
+  and Linus will check how it has been implemented in TurnitRide. Discuss
+  further on 31.01.2025.
+- Discussion on
+  [#848](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/848) -->
+  provided some answers.
+- Teaser on
+  [#838](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/838) -->
+  discuss next week.
+- Discussion on
+  [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820) -->
+  agreed on new endpoint, need for another issue regarding a product tag
+  masterdata endpoint (Martin@eurail).
 
 ## 2025-01-17 - Focus: Fulfillments of Fares
 
 Fulfillment of fares
-- leads to an empty fulfillment
-- granularity: 1 fulfillment per section per passenger except you are doing collective pricing (analogously to the offer flow).
 
+- leads to an empty fulfillment
+- granularity: 1 fulfillment per section per passenger except you are doing
+  collective pricing (analogously to the offer flow).
 
 Other topics:
- - language in Masterdata (version 4.0)
+
+- language in master data (version 4.0)
 
 other topics:
-  - Iteration of "transportable proposal" -- request parameter
-  - Pass Products
-  - Graphical seat map and layoutIds question (discussion 817)
+
+- Iteration of "transportable proposal" -- request parameter
+- Pass Products
+- Graphical seat map and layoutIds question (discussion 817)
 
 ## 2025-01-10 - Focus: On Demand
 
@@ -108,4 +153,3 @@ other topics:
   - New after sales process
     - Incorrect tracking leads to incorrect bills leads to customer
       complaints...
-
