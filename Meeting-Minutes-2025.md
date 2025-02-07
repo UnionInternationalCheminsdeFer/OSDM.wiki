@@ -18,9 +18,13 @@ Link to
 - What documentation is needed for a patch/features:
   - Update Requirements 
   - Update Business Processes
+  - Update Processes (*most important for other to understand how the flow)
   - Update Model (coarse granularly)
+    - First update Plantuml/SVG and then generate a PNG
+  - Update State Model
+    - First update Plantuml/SVG and then generate a PNG 
   - Update Code List
-  - Update Compliance
+  - Update Compliance (assuming optionality)
 
 - [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820)
 - [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850)
