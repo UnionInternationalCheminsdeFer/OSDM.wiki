@@ -9,15 +9,14 @@ Link to
 
 - Presentation by Odile & Gurpreet.
 
-## 2025-02-14 - Publication of 3.5
-
-## 2025-02-07 - Focus on Coach Layouts
-
+## 2025-02-14 - Focus on Coach Layouts & Publication of 3.5
 - Improved version of coach layouts - proposal by SBB
 - Graphical seat map and layoutIds - discussion 817
 
-- [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820)
+## 2025-02-07 - Focus on Open Issues
 
+- What documentation is needed for a patch?
+- [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820)
 - [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850)
 
 ## 2025-01-31
