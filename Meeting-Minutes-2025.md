@@ -15,7 +15,13 @@ Link to
 
 ## 2025-02-07 - Focus on Open Issues
 
-- What documentation is needed for a patch?
+- What documentation is needed for a patch/features:
+  - Update Requirements 
+  - Update Business Processes
+  - Update Model (coarse granularly)
+  - Update Code List
+  - Update Compliance
+
 - [#820](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/820)
 - [#850](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/850)
 
