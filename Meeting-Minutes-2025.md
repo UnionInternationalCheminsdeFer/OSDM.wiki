@@ -13,6 +13,10 @@ Link to
 - Improved version of coach layouts - proposal by SBB
 - Graphical seat map and layoutIds - discussion 817
 
+## 2025-02-13 Finalisation of OSDM 3.5.0
+
+- #850 Create PR with new field `amountToBePaid`
+
 ## 2025-02-07 - Focus on Open Issues
 
 - What documentation is needed for a patch/features:
