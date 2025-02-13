@@ -15,7 +15,11 @@ Link to
 
 ## 2025-02-13 Finalisation of OSDM 3.5.0
 
-- #850 Create PR with new field `amountToBePaid`
+- #850 Josef PR with new field `amountToBePaid`
+- #856 Andreas/Clemens PR with missing operationId for on-demand services API while working on it on 2025-02-14
+- #776 Josef PR documentation
+- #816 Ralf PR on reservation code lists
+
 
 ## 2025-02-07 - Focus on Open Issues
 
