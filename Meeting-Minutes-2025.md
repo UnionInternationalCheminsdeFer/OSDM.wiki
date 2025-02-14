@@ -12,6 +12,7 @@ Link to
 ## 2025-02-14 - Focus on Coach Layouts & Publication of 3.5
 - Improved version of coach layouts - proposal by SBB
 - Graphical seat map and layoutIds - discussion 817
+- Set rules about graphical seat map definition [866](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/866)
 
 ## 2025-02-13 Finalisation of OSDM 3.5.0
 
