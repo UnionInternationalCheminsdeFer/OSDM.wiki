@@ -17,7 +17,7 @@ Link to
 
 - #850 Josef PR with new field `amountToBePaid`
 - #856 Andreas/Clemens PR with missing operationId for on-demand services API while working on it on 2025-02-14
-- #776 Josef PR documentation
+- #766 Josef PR documentation
 - #816 Ralf PR on reservation code lists
 - #788 find the original issue and create PR, or move to 3.6.0/delete
 - #820 has PR, review on 2025-02-14 and approve, or complete
