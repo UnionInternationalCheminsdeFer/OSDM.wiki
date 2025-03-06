@@ -6,6 +6,7 @@ Link to
 ## 2025-03-07
 
 - DB presentation on PRMs
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/896 (ÖBB)
 
 ## 2025-02-28 - Finalizing Version 3.5
 
