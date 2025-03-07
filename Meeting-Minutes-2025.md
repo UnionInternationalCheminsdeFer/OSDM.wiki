@@ -10,11 +10,11 @@ Link to
 
 ## 2025-03-07 - Finally finalizing Version 3.
 - Finished coach deck layout
-see Github project: https://github.com/orgs/UnionInternationalCheminsdeFer/projects/1
+- Details see Github project: https://github.com/orgs/UnionInternationalCheminsdeFer/projects/1
 
 ## 2025-02-28 - Finalizing Version 3.5
 
-see Github project: https://github.com/orgs/UnionInternationalCheminsdeFer/projects/1
+- Details see Github project: https://github.com/orgs/UnionInternationalCheminsdeFer/projects/1
 
 ## 2025-02-14 - Focus on Coach Layouts & Publication of 3.5
 - Improved version of coach layouts - proposal by SBB
