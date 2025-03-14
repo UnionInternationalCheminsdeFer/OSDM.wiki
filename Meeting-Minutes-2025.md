@@ -1,16 +1,18 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTY2YzgzNWEtNjZkZC00OTI3LTljOWItYmQ3YmFhOGZiZmU5%40thread.v2/0?context=%7b%22Tid%22%3a%22a1a72d9c-49e6-4f6d-9af6-5aafa1183bfd%22%2c%22Oid%22%3a%22dc1bcca5-c3cb-4e1c-b2ae-4617c581d59b%22%7d)
 
-- Presentation by Odile & Gurpreet.
+## 2025-03-28
+
 
 ## 2025-03-21
 
- - TI request on transient refund offer
+ - DB presentation on PRMs
+ - Presentation by Odile & Gurpreet.
 
 ## 2025-03-15 - Scoping Next Version
 - Scoping version 3.6 or (4.0)
-- DB presentation on PRMs
 - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/896 (ÖBB)
+- TI request on transient refund offer (#916)
 
 ## 2025-03-07 - Finally finalizing Version 3.
 - Finished coach deck layout
