@@ -3,6 +3,10 @@ Link to
 
 - Presentation by Odile & Gurpreet.
 
+## 2025-03-21
+
+ - TI request on transient refund offer
+
 ## 2025-03-15 - Scoping Next Version
 - Scoping version 3.6 or (4.0)
 - DB presentation on PRMs
