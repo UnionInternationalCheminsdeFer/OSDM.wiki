@@ -3,6 +3,7 @@ Link to
 
 ## 2025-03-28
 
+ - improve handling of trip replacements on provider side (#902)
 
 ## 2025-03-21
 
