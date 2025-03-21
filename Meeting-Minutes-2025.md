@@ -18,7 +18,7 @@ Link to
 
  - Presentation by Amadeus (Odile & Gurpreet)
    - Slides can be found here:
-   - Next step
+   - Next steps:
      - revise type and sub type code list for ancillaries --> consult members which type and sub type are actual being used
      - use product search to get ancillary --> adding types and sub types to products  
 
