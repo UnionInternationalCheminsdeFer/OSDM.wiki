@@ -17,10 +17,10 @@ Link to
        - in offer request (see `PRMNeedType` and modelling of disability documents as reduction cards)
 
  - Presentation by Amadeus (Odile & Gurpreet)
-  - Slides can be found here:
-  - Next step
-    - revise type and sub type code list for ancillaries --> consult members which type and sub type are actual being used
-    - use product search to get ancillary --> adding types and sub types to products  
+   - Slides can be found here:
+   - Next step
+     - revise type and sub type code list for ancillaries --> consult members which type and sub type are actual being used
+     - use product search to get ancillary --> adding types and sub types to products  
 
 ## 2025-03-15 - Scoping Next Version
 - Scoping version 3.6 or (4.0)
