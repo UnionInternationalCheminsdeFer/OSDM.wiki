@@ -1,6 +1,7 @@
 Here is the current road map:
 
-- `PI-13` (12.02.2025): to be delivered
+- `PI-14` (25.06.2025): in planning
+- `PI-13` (12.02.2025): delivered in V.3.5
 - `PI-12` (09.11.2024): delivered in V.3.4
 - `PI-11` (13.05.2024): delivered in V.3.3
 - `PI-10` (08.02.2024): delivered in V.3.2
