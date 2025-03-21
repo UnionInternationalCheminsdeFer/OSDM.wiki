@@ -6,9 +6,15 @@ Link to
  - improve handling of trip replacements on provider side (#902)
 
 ## 2025-03-21
-
  - DB presentation on PRMs
- - Presentation by Odile & Gurpreet
+   - Slides can be found here: 
+   - Documentation page "Accessibility & PRMs" needed
+     - Clarify PRM needs
+     - Point to relevant part in specification: 
+       - in trip planning (see `BaseTripPolicyFilter` and `TripMobilityFilter` in `TripSearchCriteria`) 
+       - in offer request (see `PRMNeedType` and modelling of disability documents as reduction cards)
+
+ - Presentation by Amadeus (Odile & Gurpreet)
  - TI request on transient refund offer (#916)
 
 ## 2025-03-15 - Scoping Next Version
