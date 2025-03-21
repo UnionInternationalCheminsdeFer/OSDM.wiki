@@ -9,7 +9,7 @@ Link to
 
 ## 2025-03-21 - Focus on PRMs and Ancillaries
  - DB presentation on PRMs
-   - Slides can be found here: 
+   - Slides can be found here: [PRM in OSDM.pdf](https://github.com/user-attachments/files/19387110/PRM.in.OSDM.pdf)
    - Documentation page "Accessibility & PRMs" needed
      - Clarify PRM needs
      - Point to relevant part in specification: 
