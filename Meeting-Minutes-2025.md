@@ -6,7 +6,6 @@ Link to
  - TI request on transient refund offer (#916)
  - TI questions (#928, #929)
  - Use of accounting Reference (#929)
- - tripSearchCriteria usage clarification with product and fares
  - improve handling of trip replacements on provider side (#902)
  - Exchange state model inconsistency (#939). Align with current implementations
 
