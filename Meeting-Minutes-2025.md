@@ -1,13 +1,16 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+## 2025-04-04
+
+ - Exchange state model inconsistency (#939). Align with current implementations
+
 ## 2025-03-28
 
  - TI request on transient refund offer (#916)
  - TI questions (#928, #929)
  - Use of accounting Reference (#929)
  - improve handling of trip replacements on provider side (#902)
- - Exchange state model inconsistency (#939). Align with current implementations
 
 ## 2025-03-21 - Focus on PRMs and Ancillaries
  - DB presentation on PRMs
