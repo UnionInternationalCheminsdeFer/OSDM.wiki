@@ -3,6 +3,7 @@ Link to
 
 ## 2025-04-04
 
+ - TI Question on AnonymousPassengerSpecification (#927)
  - Exchange state model inconsistency (#939). Align with current implementations
 
 ## 2025-03-28
