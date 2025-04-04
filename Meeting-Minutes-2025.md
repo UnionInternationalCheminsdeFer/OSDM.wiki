@@ -8,6 +8,7 @@ Link to
 ## 2025-04-04
 
  - Incomplete list of Booking Part states (#959) 
+ - Missing `stopBehavior` in POST trips collection/POST offers (#956)
  - TI Question on AnonymousPassengerSpecification (#927)
  - Exchange state model inconsistency (#939). Align with current implementations
 
