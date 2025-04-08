@@ -3,7 +3,7 @@ Link to
 
 ## 2025-04-11
 
- - #790 fees ad fares as booking parts - initial draft
+ - #790 fees and fares as booking parts - initial draft
 
 
 ## 2025-04-04
