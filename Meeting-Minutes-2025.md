@@ -5,6 +5,7 @@ Link to
 ## 2025-04-25
 
   - discussion on ancillaries
+  - discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
 
 ## 2025-04-18 - no meeting
 
