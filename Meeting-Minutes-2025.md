@@ -4,6 +4,7 @@ Link to
 
 ## 2025-04-25
 
+  - discussion on Default direction on internals #977
   - discussion on ancillaries
   - discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
   - Should the summary oof Flexibility be mandatory (Question from OTST)
