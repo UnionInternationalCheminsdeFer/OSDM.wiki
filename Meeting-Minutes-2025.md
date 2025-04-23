@@ -4,6 +4,7 @@ Link to
 
 ## 2025-04-25
 
+  - Organisation of next meetings, planning the release of 3.6 (12.6.2025)
   - discussion on Default direction on internals #977
   - discussion on ancillaries
   - discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
