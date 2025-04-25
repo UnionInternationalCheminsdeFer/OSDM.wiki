@@ -14,7 +14,7 @@ Link to
 ## 2025-05-09 --> RB/JP/AS?
 
   - Document Accessability #944
-  
+  - Discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
 
 ## 2025-05-02 - No Meeting
 
@@ -23,7 +23,6 @@ Link to
   - Organisation of next meetings, planning the release of 3.6 (12.6.2025)
   - discussion on Default direction on internals #977
   - discussion on ancillaries
-  - discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
   - Should the summary oof Flexibility be mandatory (Question from OTST)
 
 ## 2025-04-18 - no meeting
