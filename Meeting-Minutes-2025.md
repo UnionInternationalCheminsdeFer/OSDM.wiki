@@ -13,6 +13,9 @@ Link to
 
 ## 2025-05-09 --> RB/JP/AS?
 
+  - Document Accessability #944
+  
+
 ## 2025-05-02 - No Meeting
 
 ## 2025-04-25
