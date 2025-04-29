@@ -1,14 +1,4 @@
-## Backlog
-
-### Epics
-- [I‐96 Monetization of Graphical Place Reservation](I‐96-Monetization-of-Graphical-Place-Reservation) (Turnit)
-- [I‐95 Full Support for Group-Reservations](I‐95-Full-Support-for-Group-Reservations) (PKP)
-- [I-66 Support for BoB standard](I-66-Support-for-BoB-standard) (SJ,
-  samtrafiken, Sqills)
-- [I-17 Add support for stock paper management](I-17-Add-support-for-stock-paper-management)
-  (DB)
-- [I-33 Support pricing in different currencies](I-33-Support-pricing-in-different-currencies)
-  (SBB, PKP, Avira)
+## Since February 2024 the backlog is managed via the github issues in the specification [project](https://github.com/orgs/UnionInternationalCheminsdeFer/projects/1)
 
 Template [I-xx-improvement-template](I-xx-improvement-template)
 
