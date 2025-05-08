@@ -15,6 +15,7 @@ Link to
 
   - Document Accessability #944
   - Discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/993 (ÖBB/DB)
 
 ## 2025-05-02 - No Meeting
 
