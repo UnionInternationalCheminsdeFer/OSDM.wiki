@@ -11,11 +11,16 @@ Link to
 
 ## 2025-05-16 --> RB/JP/AS?
 
-## 2025-05-09 --> RB/JP/AS?
+## 2025-05-09
 
-  - Document Accessability #944
-  - Discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4)
-  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/993 (ÖBB/DB)
+  - Document Accessability #944 --> postponed to next week
+  - Discussion on #967 / #772   refund amounts in RefundOffer, BookingPart, Booking (version 4) - see comment.
+  - https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/993 (ÖBB/DB) -> resolved, Ralf to create PR.
+  - Discussion on Applied Reductions (#991/#992) -> see comments
+  - Discussion on Change Log / Release Notes (#990) - thank you for the offer, and we will revisit this with Clemens and/or Andreas when they are back
+  - Improvements #987 / #988 on patch behaviour / nullables
+  - looked at other isues and merge requests
+  
 
 ## 2025-05-02 - No Meeting
 
