@@ -12,8 +12,13 @@ Link to
 ## 2025-05-16
 
   - Document Accessability #944 --> Ralf showed document, will create PR
-  - Currency conversion 
+  - Currency conversion --> already resolved, see Price.appliedCurrencyConversion from 3.5 onwards
   - look at other issues and merge requests
+    -- PlaceProperty codelist related field usage and description inconsistency
+ [#996](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/996)
+       the changes would be breaking, so moved the issue to 4.0.0.
+  - looked at other issues and pull requests
+
 
 ## 2025-05-09
 
