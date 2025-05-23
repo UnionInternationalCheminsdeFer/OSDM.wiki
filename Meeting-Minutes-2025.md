@@ -1,13 +1,19 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
-## 2025-06-12 - Finalization Meeting (Paris)
+## 2025-06-12 - Finalization Meeting (Paris, at UIC premises)
 
 ## 2025-06-06
+  - Offer Overview endpoint proposal (#599 Josef)
+  - Exchange/Refund price places (#772, Ralf)
 
 ## 2025-05-30 - No Meeting 
 
 ## 2025-05-23
+
+  - Discussion on error endpoint (#997)
+  - Questionss on Errors/Warnings/Problems (#1010)
+  - Issues and PRs
 
 ## 2025-05-16
 
