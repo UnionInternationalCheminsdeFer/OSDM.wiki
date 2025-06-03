@@ -7,6 +7,7 @@ Link to
   - Offer Overview endpoint proposal (#599 Josef)
   - Exchange/Refund price places (#772, Ralf)
   - requestedInformation grammar (#1024, Klaus)
+  - requiredCards in Fares (#1025, Patrick)
 
 ## 2025-05-30 - No Meeting 
 
