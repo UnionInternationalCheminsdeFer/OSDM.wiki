@@ -9,10 +9,22 @@ Link to
 ## 2025-06-12 - Finalization Meeting (Paris, at UIC premises)
 
 ## 2025-06-06
-  - Offer Overview endpoint proposal (#599 Josef)
-  - Exchange/Refund price places (#772, Ralf)
-  - requestedInformation grammar (#1024, Klaus)
   - requiredCards in Fares (#1025, Patrick)
+  - requestedInformation grammar (#1024, Klaus)
+  - Exchange/Refund price places (#772, Ralf)
+  - Offer Overview endpoint proposal (#599, Josef)
+  - TransportableType (#1017, Velvette)
+  - Code list suggestions (#1018, Velvette)
+  - Aligning Code lists and API (#1016, Velvette)
+  - Errors and problems page (#1010, Velvette and Ralf)
+  - Seating preferences for Ancillaries (#1013, Velvette)
+  - Headers (#921, Ralf)
+  - Aligning PassengerTypes (#962, Velvette)
+  - Medium/Media (#1020, Kevin)
+  - Attributes without URN (#1009, Ralf)
+  
+  - 
+  - 
 
 ## 2025-05-30 - No Meeting 
 
