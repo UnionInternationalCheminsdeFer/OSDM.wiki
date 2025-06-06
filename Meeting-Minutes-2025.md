@@ -22,9 +22,6 @@ Link to
   - Aligning PassengerTypes (#962, Velvette)
   - Medium/Media (#1020, Kevin)
   - Attributes without URN (#1009, Ralf)
-  
-  - 
-  - 
 
 ## 2025-05-30 - No Meeting 
 
