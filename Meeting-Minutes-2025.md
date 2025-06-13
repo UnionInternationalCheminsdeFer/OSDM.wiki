@@ -8,7 +8,19 @@ Link to
 
 ## 2025-06-13  
 
- - TODO: improve the generated change log in v3.6 release. Each a linked contributor should do this for his changes
+ - TODO: improve the generated change log in v3.6 release. Each a linked contributor should do this for their own changes, see
+   - [Change Log](https://github.com/UnionInternationalCheminsdeFer/OSDM/releases/tag/v3.6)
+   - [Comparison between releases 3.5 and 3.6](https://github.com/UnionInternationalCheminsdeFer/OSDM/compare/v3.5...v3.6)
+ - Issues discussed:
+   - [#1052](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1052)
+   - [#967](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/967)
+   - [#756](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/756)
+   - [#846](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/846)
+   - [#749](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/749)
+   - [#1012](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1012)
+   - [#1053](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1053)
+   - [#786](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/786)
+
 
 
 ## 2025-06-12 - Finalization Meeting (Paris, at UIC premises)
@@ -40,8 +52,8 @@ Link to
 
   - Document Accessability #944 --> Ralf showed document, will create PR
   - Currency conversion --> already resolved, see Price.appliedCurrencyConversion from 3.5 onwards
-  - look at other issues and merge requests
-    -- PlaceProperty codelist related field usage and description inconsistency
+  - looked at other issues and merge requests
+    - PlaceProperty codelist related field usage and description inconsistency
  [#996](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/996)
        the changes would be breaking, so moved the issue to 4.0.0.
   - looked at other issues and pull requests
