@@ -6,6 +6,7 @@ Link to
 
 * [#1062](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1062) AncillaryGroup/ReservationGroup id, name
 * [#1063](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1063) ReservationRelation.isIncluded in OSDM 3.X
+* Ensuring Backward Compatibility in OSDM API Design (v3.6 example)
 
 ## 2025-06-20 - No meeting
 
