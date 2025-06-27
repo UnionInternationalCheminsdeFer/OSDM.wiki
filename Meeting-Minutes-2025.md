@@ -7,9 +7,36 @@ Link to
 
 ## 2025-06-27
 
+Changelog provided by Velvette, see here: tbd
+
+Issues discussed:
+
 * [#1062](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1062) AncillaryGroup/ReservationGroup id, name
 * [#1063](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1063) ReservationRelation.isIncluded in OSDM 3.X
-
+* [#1042](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1042)
+* [#1068](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1068)
+* [#1059](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1059)
+* [#1065](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1065)
+* [#847](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/847)
+* [#1052](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1052)
+* [#838](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/838)
+* [#1013](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1013)
+* [#902](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/902)
+* [#490](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/490)
+* [#746](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/746) - related to #1010
+* [#506](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/506)
+* [#758](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/758)
+* [#852](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/852)
+* [#862](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/862)
+* [#1049](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1049) - related to #599
+* [#1051](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1051)
+* [#543](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/543)
+* [#574](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/574)
+* [#719](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/719)
+* [#723](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/723)
+* [#757](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/757)
+* [#485](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/485)
+* [#752](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/752)
 
 ## 2025-06-20 - No meeting
 
