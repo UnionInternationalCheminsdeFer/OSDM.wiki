@@ -7,6 +7,9 @@ Link to
 
 ## 2025-07-11
 
+
+## 2025-07-04
+
 * Is it possible to understand the reasons for the absence of available offers in the offer search (POST offers response)?
 
    TODO: extend the code list
@@ -19,15 +22,6 @@ Link to
 * List of Implementations:
     - remove versions and state
     - add logos (also on first OSDM page)
-
-
-
-    
-
-
-## 2025-07-04
-
-
 
 ## 2025-06-27
 
