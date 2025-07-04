@@ -1,9 +1,25 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
-## 2025-07-04
+## 2025-07-18
 
 * Ensuring Backward Compatibility in OSDM API Design (v3.6 example)
+
+## 2025-07-11
+
+* Is it possible to understand the reasons for the absence of available offers in the offer search (POST offers response)?
+
+   TODO: extend the code list
+         - fully booked
+         - booking not yet open
+         - booking already closed
+         - booking temporarily closed
+         - ....
+
+
+## 2025-07-04
+
+
 
 ## 2025-06-27
 
