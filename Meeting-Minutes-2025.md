@@ -16,6 +16,14 @@ Link to
          - booking temporarily closed
          - ....
 
+* List of Implementations:
+    - remove versions and state
+    - add logos (also on first OSDM page)
+
+
+
+    
+
 
 ## 2025-07-04
 
