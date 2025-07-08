@@ -3,7 +3,7 @@ Link to
 
 ## 2025-07-18
 
-* Ensuring Backward Compatibility in OSDM API Design (v3.6 example)
+
 
 ## 2025-07-11
 
