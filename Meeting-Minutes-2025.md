@@ -7,12 +7,8 @@ Link to
 
 ## 2025-07-11
 
-
-## 2025-07-04
-
 Issues discusssed: 
 
-* [#902](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/902)
 * [#1063](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1063)
 * [#1076](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1076)
 * [#1078](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1078) (results from Discussion #818)
@@ -32,6 +28,12 @@ Issues discusssed:
 * [#927](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/927)
 * [#621](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/621) (Pull Request #1074)
 * [#543](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/543)
+
+
+## 2025-07-04
+
+
+* [#902](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/902)
 
 * Is it possible to understand the reasons for the absence of available offers in the offer search (POST offers response)?
 
