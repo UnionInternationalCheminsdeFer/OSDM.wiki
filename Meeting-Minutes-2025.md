@@ -9,6 +9,23 @@ Link to
 
 ## 2025-07-18
 
+Issues discussed:
+
+* [#1084](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1084)
+* [#1088](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1088)
+* [#1087](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1087)
+* [#758](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/758)
+* [#723](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/723)
+* [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740)
+
+Pull Requests discussed:
+
+* [#1091](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1091)
+* [#1074](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1074)
+* [#1089](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1089)
+* [#1077](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1077)
+* [#1055](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1055)
+
 ## 2025-07-11
 
 Issues discusssed: 
