@@ -5,6 +5,8 @@ Link to
 
 - Discussion on the semantics of Leg in OSDM and OJP 2.0 and how to align them.
 
+Decission: Leg in OSDM will stay to be the entire section where the passenger stays in one service on his seat. 
+
 
 
 ## 2025-07-18
