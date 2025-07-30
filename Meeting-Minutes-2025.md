@@ -5,7 +5,22 @@ Link to
 
 - Discussion on the semantics of Leg in OSDM and OJP 2.0 and how to align them.
 
-Decission: Leg in OSDM will stay to be the entire section where the passenger stays in one service on his seat. 
+Decision: Leg in OSDM will stay to be the entire section where the passenger stays in one service on his seat.
+
+Other issues discussed:
+
+* [#1094](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1094)
+* [#1076](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1076)
+* [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740)
+* [#758](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/758)
+* [#752](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/752)
+* [#950](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/950)
+* [#1093](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1093)
+* [#739](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/739)
+* [#746](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/746)
+* [#927](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/927)
+* [#743](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/743)
+
 
 
 
