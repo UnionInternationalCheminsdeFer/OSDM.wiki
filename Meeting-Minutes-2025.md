@@ -3,6 +3,34 @@ Link to
 
 ## 2025-08-01
 
+Issues discussed (mostly housekeeping, some PRs merged):
+
+* [#740](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/740)
+* [#790](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/790)
+* [#1103](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1103)
+* [#621](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/621)
+* [#599](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/599)
+* [#1049](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1049)
+* [#1051](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1051)
+* [#700](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/700)
+* [#731](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/731)
+* [#914](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/914)
+* [#400](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/400)
+* [#752](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/752)
+* [#1047](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1047)
+
+More detailed discussion on these:
+
+* [#927](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/927)
+* [#743](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/743)
+* [#1083](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1083)
+* [#1094](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1094)
+* [#838](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/838)
+* [#1062](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1062)
+* [#852](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/852)
+* [#1088](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1088)
+
+
 ## 2025-07-25
 
 - Discussion on the semantics of Leg in OSDM and OJP 2.0 and how to align them.
