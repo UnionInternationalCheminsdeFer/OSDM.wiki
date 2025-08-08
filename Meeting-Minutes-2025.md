@@ -1,6 +1,23 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+## 2025-08-08
+
+Issues discussed:
+
+* [#1088](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1088)
+* [#1120](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1120)
+* [#1121](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1121)
+* [#621](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/621)
+* [#847](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/847)
+* [#1013](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1013)
+* [#1068](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1068)
+* [#485](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/485)
+* [#1053](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1053)
+* [#566](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/566)
+* [#506](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/506)
+
+
 ## 2025-08-01
 
 Issues discussed (mostly housekeeping, some PRs merged):
