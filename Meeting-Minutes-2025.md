@@ -4,7 +4,7 @@ Link to
 ## 2025-15-08
 
 - booking of return trips
-- finallizing booking preparation step
+- finalizing booking preparation step
 
 Issues discussed:
 
