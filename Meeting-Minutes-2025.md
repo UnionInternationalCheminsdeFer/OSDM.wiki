@@ -6,6 +6,18 @@ Link to
 - booking of return trips
 - finallizing booking preparation step
 
+Issues discussed:
+
+* [#621](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/621)
+* [#1053](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1053)
+* [#1088](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1088)
+* [#1130](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1130)
+* [#950](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/950)
+* [#746](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/746)
+
+The finalisation meeting for version 3.7 will be held in London on the October 16th. If
+you want an invitation to the meeting (either virtual or in person), please contact
+Clemens Gantert.
 
 ## 2025-08-08
 
