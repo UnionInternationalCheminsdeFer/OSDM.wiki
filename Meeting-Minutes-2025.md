@@ -7,13 +7,14 @@ Link to
 - approving the prepare endpoint
 
 - clarify relations and constrictions between tripCoverage on offer level and on offerPartLevel
-
   - is it allowed to provide it on part level only?
   - must the coverage on part level be a subset of the coverage on offer level?
 
 - preparation for OSDM EC meeting 9.9.
-
   - what should be announced to the EC?
+
+- Aligning enum with code list for PRM v3.4 and 3.5
+ - https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1135
 
 
  
