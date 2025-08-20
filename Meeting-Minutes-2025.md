@@ -13,7 +13,8 @@ Link to
 - preparation for OSDM EC meeting 9.9.
   - what should be announced to the EC?
 
-- Aligning enum with code list for PRM v3.4 and 3.5: https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1135
+- Aligning enum with code list for PRM v3.4 and 3.5: [#1135](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1135)
+
 
 
  
