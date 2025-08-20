@@ -4,6 +4,8 @@ Link to
 
 ## 2025-15-08
 
+- approving the prepare endpoint
+
 - clarify relations and constrictions between tripCoverage on offer level and on offerPartLevel
 
   - is it allowed to provide it on part level only?
