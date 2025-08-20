@@ -9,6 +9,10 @@ Link to
   - is it allowed to provide it on part level only?
   - must the coverage on part level be a subset of the coverage on offer level?
 
+- preparation for OSDM EC meeting 9.9.
+
+  - what should be announced to the EC?
+
 
  
 
