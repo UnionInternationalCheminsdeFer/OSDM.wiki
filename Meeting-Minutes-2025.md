@@ -16,6 +16,18 @@ Link to
 - Aligning enum with code list for PRM v3.4 and 3.5: [#1135](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1135)
 
 
+Issues discussed:
+
+* [#1013](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1013)
+* [#1138](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1138)
+* [#754](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/754)
+* [#996](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/996)
+* [#1053](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1053)
+* [#1127](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1127)
+* [#503](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/503)
+* [#506](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/506)
+* [#950](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/950)
+* [#1136](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1136)
 
  
 
