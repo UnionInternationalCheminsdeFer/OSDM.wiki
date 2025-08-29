@@ -3,8 +3,8 @@ Link to
 
 ## 2025-08-29
 
-- Allow bulk operations on passengers (see: #1142)
-- Discussion on how to activate passes (see: #1143) 
+- Allow bulk operations on passengers (see: [#1142](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1142))
+- Discussion on how to activate passes (see: [#1143](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1143))
 
 ## 2025-08-22
 
