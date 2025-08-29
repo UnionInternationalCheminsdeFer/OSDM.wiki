@@ -6,7 +6,7 @@ Link to
 - Allow bulk operations on passengers (see: [#1142](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1142))
 - Discussion on how to activate passes (see: [#1143](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1143))
 - #1139
-- question OBB: what is in VAT.percentage when VAT.amount is the calculated tax amount #1144
+- question OBB: what is in VAT.percentage when VAT.amount is the calculated tax amount [#1144](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1144)
 
 ## 2025-08-22
 
