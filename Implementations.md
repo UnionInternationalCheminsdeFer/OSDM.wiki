@@ -14,7 +14,7 @@
 | SBB          | Fare Provider       | 3.4      | implementing  |
 | SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
 | SNCF         | Fare Provider       | 2.0      | production |
-| SNCF         | Fare Provider, Distributor | 3.4 | production |
+| SNCF         | Fare Provider, Distributor | 3.4 | implemented |
 | trenitalia   | Fare Provider, Distributor | 3.3 | development | 
 
 ## Languages used by Implementing Parties
