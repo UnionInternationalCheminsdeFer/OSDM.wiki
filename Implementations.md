@@ -12,11 +12,12 @@
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 | SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
+| Silverrail   | Retailer | 3.0.5 | in production |
 | SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
 | SJ           | Retailer, Distributor & Provider   | 3.4.0    | implemented |
 | SNCF         | Fare Provider       | 2.0      | production |
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
-| trenitalia   | Fare Provider, Distributor | 3.3 | development | 
+| trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | turnit       | solution provider | 3.0.5 | in production |
 
 ## Languages used by Implementing Parties
