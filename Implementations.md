@@ -17,6 +17,8 @@
 | SJ           | Retailer, Distributor & Provider   | 3.4.0    | implemented |
 | SNCF         | Fare Provider       | 2.0      | production |
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
+| Sqills       | solution provider | 3.4 | production |
+| Sqills       | solution provider | 3.7 | implementing  |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | turnit       | solution provider | 3.0.5 | in production |
 
