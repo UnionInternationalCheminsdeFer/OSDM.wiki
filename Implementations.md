@@ -28,7 +28,7 @@ To better understand which languages and generators are used here's an overview 
 
 | Party    | Language           | Code Generator  | Library | Application |
 | -------- | ------------------ | --------------- | ------- | ----------- |
-| Bileto (ARR, GE, ZUB) | PHP 8+ / Java 21 | [OpenAPI Generator](https://openapi-generator.tech/), `spring` generator | Nette, Apitte, Doctrine / Spring Boot | Online API 1.2.0 (sunsetting) / 3.4.0 (sandbox+upgrade) |
+| Bileto (ARR, GE, ZUB) | Java 21 | [OpenAPI Generator](https://openapi-generator.tech/), `spring` generator | Spring Boot |  3.4.0 (sandbox+upgrade) |
 | SBB      | Java (Spring Boot) | swagger-codegen | | |
 | UIC      | Java               | jsonschema2pojo | fasterxml | OSDM Offline Converter |
 | Entur    | Java               | protoc (NeTEx xsd as protobuf definition)  | Spring Boot| Account Based Ticketing|
