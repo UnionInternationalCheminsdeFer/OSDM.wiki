@@ -2,20 +2,22 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
-| ARRIVA vlaky | Fare Provider       | 1.2      | sunsetting (Bileto), reservations only |
+| ARRIVA vlaky | Fare Provider       | 3.7      | production |
 | Benerail     | Product provider    | 3.0.2    | production |
 | Benerail     | retailer            | 3.4      | production |
-| Bileto       | IT vendor, retailer | 3.2      | production |
+| Bileto       | IT vendor, retailer | 3.7      | production |
 | DB           | Provider/Retailer   | 3.4      | production |
 | HitRail      | H2O Converter       | 2.0      | production |
+| paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
-| samtrafiken  | Retailer, Distributor & Fare Provider | 3.3 | implemented |
-| SBB          | Fare Provider       | 2.0.7    | sunsetting  |
-| SBB          | Fare Provider       | 3.4      | implementing  |
+| samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
+| SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
 | SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
+| SJ           | Retailer, Distributor & Provider   | 3.4.0    | implemented |
 | SNCF         | Fare Provider       | 2.0      | production |
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
 | trenitalia   | Fare Provider, Distributor | 3.3 | development | 
+| turnit       | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 
 ## Languages used by Implementing Parties
 
