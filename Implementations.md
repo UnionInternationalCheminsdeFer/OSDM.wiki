@@ -2,10 +2,9 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
-| ARRIVA vlaky | Fare Provider       | 3.7      | production |
 | Benerail     | Product provider    | 3.0.2    | production |
 | Benerail     | retailer            | 3.4      | production |
-| Bileto       | solution provider   | 3.7      | production |
+| Bileto       | solution provider, distributor, retailer   | 3.7      | production |
 | DB           | Provider/Retailer   | 3.4      | production |
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
 | HitRail      | H2O Converter       | 2.0      | production |
