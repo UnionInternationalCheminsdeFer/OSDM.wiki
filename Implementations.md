@@ -7,7 +7,9 @@
 | Benerail     | retailer            | 3.4      | production |
 | Bileto       | solution provider   | 3.7      | production |
 | DB           | Provider/Retailer   | 3.4      | production |
+| Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
 | HitRail      | H2O Converter       | 2.0      | production |
+| HitRail      | H2O Converter       | 3.4     | implementing  |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
