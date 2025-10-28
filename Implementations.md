@@ -2,13 +2,13 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
-| Benerail     | Product provider    | 3.0.2    | production |
-| Benerail     | retailer            | 3.4      | production |
-| Bileto       | solution provider, distributor, retailer   | 3.7      | production |
-| DB           | Provider/Retailer   | 3.4      | production |
+| Benerail     | Product provider    | 3.0.2    | in production |
+| Benerail     | retailer            | 3.4      | in production |
+| Bileto       | solution provider, distributor, retailer   | 3.7      | in production |
+| DB           | Provider/Retailer   | 3.4      | in production |
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
-| HitRail      | H2O Converter       | 2.0      | production |
-| HitRail      | H2O Converter       | 3.4     | implementing  |
+| HitRail      | H2O Converter       | 2.0      | in production |
+| HitRail      | H2O Converter       | 3.4      | implementing  |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | ressys       | solution provider | 2.0 | in production |
@@ -16,11 +16,11 @@
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 | SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
 | Silverrail   | Retailer | 3.0.5 | in production |
-| SJ           | Retailer, Distributor & Provider   | 3.0.3    | production |
+| SJ           | Retailer, Distributor & Provider   | 3.0.3    | in production |
 | SJ           | Retailer, Distributor & Provider   | 3.4.0    | implemented |
-| SNCF         | Fare Provider       | 2.0      | production |
+| SNCF         | Fare Provider       | 2.0      | in production |
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
-| Sqills       | solution provider | 3.4 | production |
+| Sqills       | solution provider | 3.4 | in production |
 | Sqills       | solution provider | 3.7 | implementing  |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | turnit       | solution provider | 3.0.5 | in production |
