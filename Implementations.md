@@ -11,6 +11,8 @@
 | HitRail      | H2O Converter       | 3.4     | implementing  |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
+| ressys       | solution provider | 2.0 | in production |
+| ressys       | solution provider | 3.5 | implemented |
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 | SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
 | Silverrail   | Retailer | 3.0.5 | in production |
