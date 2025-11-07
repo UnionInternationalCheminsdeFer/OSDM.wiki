@@ -2,6 +2,7 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
+| A-Train/Arlanda express | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Benerail     | Product provider    | 3.0.2    | in production |
 | Benerail     | retailer            | 3.4      | in production |
 | Bileto       | solution provider, distributor, retailer   | 3.7      | in production |
@@ -21,8 +22,11 @@
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
 | Sqills       | solution provider | 3.4 | in production |
 | Sqills       | solution provider | 3.7 | implementing  |
+| Trainplanet     | Retailer & Distributor | 3.0.5 | in production |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | turnit       | solution provider | 3.0.5 | in production |
+| VY Train     | Retailer, Distributor & Provider | 3.0.5 | in production |
+| VY Bus       | Retailer, Distributor & Provider | 3.0.5 | in production |
 
 ## Languages used by Implementing Parties
 
