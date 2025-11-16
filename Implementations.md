@@ -10,6 +10,8 @@
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
 | HitRail      | H2O Converter       | 2.0      | in production |
 | HitRail      | H2O Converter       | 3.4      | implementing  |
+| Iryo      | Product Provider       | 3.3     | in production  |
+| Iryo      | Product Provider       | 3.4     | implementing  |
 | Koleje Dolnośląskie | Retailer     | 3.5      | in production |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
