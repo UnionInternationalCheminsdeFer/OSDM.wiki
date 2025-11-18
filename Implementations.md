@@ -30,6 +30,12 @@
 | turnit       | solution provider | 3.0.5 | in production |
 | VY Train     | Retailer, Distributor & Provider | 3.0.5 | in production |
 | VY Bus       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Arenaways       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Twiliner       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Transport for New South Wales       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
+
 
 ## Languages used by Implementing Parties
 
@@ -43,4 +49,4 @@ To better understand which languages and generators are used here's an overview 
 | Entur    | Java               | protoc (NeTEx xsd as protobuf definition)  | Spring Boot| Account Based Ticketing|
 | OEBB Ticketshop    | Java               | OpenAPI Generator | Spring Boot/fasterxml Jackson | OSDM API |
 | Benerail | Java  | swagger-codegen | Springboot | OSDM Online API |
-
+| Turnit | .Net  | | | OSDM Online API |
