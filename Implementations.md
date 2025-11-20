@@ -27,7 +27,8 @@
 | Sqills       | solution provider | 3.7 | implementing  |
 | Trainplanet     | Retailer & Distributor | 3.0.5 | in production |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
-| turnit       | solution provider | 3.0.5 | in production |
+| Turnit       | solution provider | 3.0.5 | in production |
+| Turnit       | solution provider | 3.7 | implementing  |
 | VY Train     | Retailer, Distributor & Provider | 3.0.5 | in production |
 | VY Bus       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Arenaways       | Retailer, Distributor & Provider | 3.0.5 | in production |
@@ -35,6 +36,8 @@
 | Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Transport for New South Wales       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
+| Slovak Lines       | Retailer, Distributor & Provider | 3.0.5 | implementing |
 
 
 ## Languages used by Implementing Parties
