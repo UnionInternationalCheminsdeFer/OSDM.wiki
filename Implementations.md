@@ -2,12 +2,15 @@
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
+| Arenaways       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | A-Train/Arlanda express | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Benerail     | Product provider    | 3.0.2    | in production |
 | Benerail     | retailer            | 3.4      | in production |
 | Bileto       | solution provider, distributor, retailer   | 3.7      | in production |
 | DB           | Provider/Retailer   | 3.2.2 / 3.4      | in production |
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
+| Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
+| Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | HitRail      | H2O Converter       | 2.0      | in production |
 | HitRail      | H2O Converter       | 3.4      | implementing  |
 | Iryo      | Product Provider       | 3.3     | in production  |
@@ -15,6 +18,7 @@
 | Koleje Dolnośląskie | Retailer     | 3.5      | in production |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
+| Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | ressys       | solution provider | 3.6 | in production |
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 | SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
@@ -25,20 +29,15 @@
 | SNCF         | Fare Provider, Distributor | 3.4 | implemented |
 | Sqills       | solution provider | 3.4 | in production |
 | Sqills       | solution provider | 3.7 | implementing  |
+| Slovak Lines       | Retailer, Distributor & Provider | 3.0.5 | implementing |
+| Snalltaget      | Product Provider   | 3.0.5 | in production  |
 | Trainplanet     | Retailer & Distributor | 3.0.5 | in production |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | Turnit       | solution provider | 3.0.5 | in production |
 | Turnit       | solution provider | 3.7 | implementing  |
+| Twiliner       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | VY Train     | Retailer, Distributor & Provider | 3.0.5 | in production |
 | VY Bus       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Arenaways       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Twiliner       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Transport for New South Wales       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
-| Slovak Lines       | Retailer, Distributor & Provider | 3.0.5 | implementing |
-
 
 ## Languages used by Implementing Parties
 
