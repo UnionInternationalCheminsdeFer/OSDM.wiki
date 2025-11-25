@@ -19,7 +19,7 @@
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
-| Region Sud -France | Retailer, Distributor & Provider | ___ | in production |
+| Region Sud -France | Retailer, Distributor & Provider | 3.7 | implementing |
 | ressys       | solution provider | 3.6 | in production |
 | samtrafiken  | Retailer, Distributor & Fare Provider | 3.0.5 | in production |
 | SBB          | Distributor, Fare Provider       | 3.4      | implementing  |
@@ -28,12 +28,12 @@
 | SJ           | Retailer, Distributor & Provider   | 3.4.0    | implemented |
 | SNCF         | Fare Provider       | 2.0      | in production |
 | SNCF         | Fare Provider, Distributor | 3.4 | implementing |
-| SNCF Connect | Retailer | ___ | in production |
+| SNCF Connect | Retailer | 3.7 | implementing |
 | Sqills       | solution provider | 3.4 | in production |
 | Sqills       | solution provider | 3.7 | implementing  |
 | Slovak Lines       | Retailer, Distributor & Provider | 3.0.5 | implementing |
 | Snalltaget      | Product Provider   | 3.0.5 | in production  |
-| TESMO | solution provider | ___ | implementing |
+| TESMO | solution provider | 3.7 | implementing |
 | Trainplanet     | Retailer & Distributor | 3.0.5 | in production |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
 | Turnit       | solution provider | 3.0.5 | in production |
