@@ -7,6 +7,7 @@
 | Benerail     | Product provider    | 3.0.2    | in production |
 | Benerail     | retailer            | 3.4      | in production |
 | Bileto       | solution provider, distributor, retailer   | 3.7      | in production |
+| ČD           | Retailer, Distributor & Fare Provider | 3.7 | implementing |
 | DB           | Provider/Retailer   | 3.2.2 / 3.4      | in production |
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
 | Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
