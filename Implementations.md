@@ -1,5 +1,7 @@
 ## State of Implementations
 
+Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/tools/implementations/)
+
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
 | Arenaways       | Retailer, Distributor & Provider | 3.0.5 | in production |
