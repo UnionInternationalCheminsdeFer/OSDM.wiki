@@ -1,6 +1,6 @@
 ## State of Implementations
 
-Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/tools/implementations/)
+Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/tools/implementations/).
 
 | Party        | Description         | Versions | State        |
 | ------------ | ------------------- | -------- | ------------ |
