@@ -15,7 +15,8 @@ Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/too
 | Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
 | Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | HitRail      | H2O Converter       | 2.0      | in production |
-| HitRail      | H2O Converter       | 3.4      | implementing  |
+| HitRail      | H2O Converter       | 3.4      | in production |
+| HitRail      | H2O Converter       | 3.5      | in production |
 | Iryo      | Product Provider       | 3.3     | in production  |
 | Iryo      | Product Provider       | 3.4     | implementing  |
 | Koleje Dolnośląskie | Retailer     | 3.5      | in production |
