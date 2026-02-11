@@ -23,7 +23,7 @@ Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/too
 | Koleje Dolnośląskie | Retailer     | 3.5      | in production |
 | MAV-START | Retailer, Distributor  | 3.8      | implementing |
 | paxone       | solution provider | 3.6 | implemented |
-| öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
+| öBB          | Retailer, Distributor & Fare Provider | 3.4.5 | in production |
 | Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
 | Region Sud -France | Retailer, Distributor & Provider | 3.7 | implementing |
 | ressys       | solution provider | 3.6 | in production |
