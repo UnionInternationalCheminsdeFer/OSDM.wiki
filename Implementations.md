@@ -14,12 +14,14 @@ Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/too
 | Eurail       | Retailer, Distributor & Fare Provide   | 3.6      | implementing |
 | Etihad Rail Mobility       | Retailer, Distributor & Provider | 3.0.5 | implementing |
 | Flygbussarna       | Retailer, Distributor & Provider | 3.0.5 | in production |
+| Helenic Train      | Provider | 3.6 | implementing |
 | HitRail      | H2O Converter       | 2.0      | in production |
 | HitRail      | H2O Converter       | 3.4      | in production |
 | HitRail      | H2O Converter       | 3.5      | in production |
 | Iryo      | Product Provider       | 3.3     | in production  |
 | Iryo      | Product Provider       | 3.4     | implementing  |
 | Koleje Dolnośląskie | Retailer     | 3.5      | in production |
+| MAV-START | Retailer, Distributor  | 3.8      | implementing |
 | paxone       | solution provider | 3.6 | implemented |
 | öBB          | Retailer, Distributor & Fare Provider | 3.3 | implemented |
 | Red Coach       | Retailer, Distributor & Provider | 3.0.5 | in production |
@@ -40,6 +42,7 @@ Now also presented on OSDM Home Page: [OSDM Implementations](https://osdm.io/too
 | TESMO | solution provider | 3.7 | implementing |
 | Trainplanet     | Retailer & Distributor | 3.0.5 | in production |
 | trenitalia   | Fare Provider, Distributor | 3.3 | in production | 
+| trenitalia   | Fare Provider, Distributor | 3.6 | implementing | 
 | Turnit       | solution provider | 3.0.5 | in production |
 | Turnit       | solution provider | 3.7 | implementing  |
 | Twiliner       | Retailer, Distributor & Provider | 3.0.5 | in production |
