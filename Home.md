@@ -10,6 +10,7 @@
 
 ### Meeting Minutes
 
+- [Meeting Minutes 2026](./meeting-minutes-2026)
 - [Meeting Minutes 2025](./meeting-minutes-2025)
 - [OTST Meeting Minutes](./OTST-meeting-minutes)
 
