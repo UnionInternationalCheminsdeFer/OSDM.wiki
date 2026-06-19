@@ -15,3 +15,7 @@ Link to
   - Mathieu, Klaus, Sami, __Adam__, Balasz, Nicolas, Angelo
 - Transportable (2026-07-10)
   - __Andreas__, all the others
+
+### Sommer Break: 2026-07-17 to 2026-08-14
+
+- Next meeting after summer break: __2026-08-21__
