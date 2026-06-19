@@ -5,12 +5,13 @@ Link to
 
 ### Workshops Needed
 
-- PRM
-  - #1444 
-- Person / Passenger Type
-- Payment with focus on retailer
-  - #1431
-- Regulatory Conditions / Bilaterial Agreements
-  - #1354
-- Graphical Place Reservations
-  - #1450, #1423, #1457, #1458
+- PRM (2026-06-26) - Group A
+  - Mathieu, __Angelo__, Adam, Clemens
+- Payment with focus on Retailer (2026-06-26) - Group B 
+  - Manuel, __Sami__, Roland, xyz
+- Regulatory Conditions / Billaterial Agreements (2026-07-03) - Group A
+  - __Manuel__, Clemens, Linus
+- Graphical Place Reservations (2026-07-03) - Group B
+  - Mathieu, Klaus, Sami, __Adam__, Balasz, Nicolas, Angelo
+- Transportable (2026-07-10)
+  - __Andreas__, all the others
