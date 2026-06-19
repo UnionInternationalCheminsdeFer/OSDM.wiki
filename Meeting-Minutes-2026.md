@@ -3,11 +3,11 @@ Link to
 
 ## OSDM V.3.11
 
-### Workshops needed
+### Workshops Needed
 
 - Payment with focus on retailer
-   - #1431
+  - #1431
 - Regulatory Conditions / Bilaterial Agreements
   - #1354
 - Graphical Place Reservations
-   - #1423, #1457, #1458
+  - #1450, #1423, #1457, #1458
