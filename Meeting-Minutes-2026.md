@@ -5,6 +5,8 @@ Link to
 
 ### Workshops Needed
 
+- Person / Passenger Type
+  - #1444
 - Payment with focus on retailer
   - #1431
 - Regulatory Conditions / Bilaterial Agreements
