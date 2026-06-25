@@ -6,7 +6,7 @@ Link to
 ### Workshops Needed
 
 - PRM (2026-06-26) - Group A
-  - Mathieu, __Angelo__, Adam, Clemens
+  - Mathieu, __Angelo__, Adam, Clemens, __Ralf__
 - Payment with focus on Retailer (2026-06-26) - Group B 
   - Manuel, __Sami__, Roland, xyz
 - Regulatory Conditions / Billaterial Agreements (2026-07-03) - Group A
