@@ -3,11 +3,15 @@ Link to
 
 # OSDM V.3.11
 
+## 2026-08-21: Representation of Service Classes to Consumers (todo Angelo)
+-Lead: Angelo
+
+
 ## 2026-08-21: Place Allocation for mixed Accommodation Sub Type (#1415)
 ### Needs
-   1. Reservation consisting of elements with multiple accommodation sub type need to be supported
-   2. For a place multiple accommodation sub types need to be supported.
-   3. Consistent implementation for offer, booking and availability. (Fare Reservation vs. Product Reservation)
+  1. Reservation consisting of elements with multiple accommodation sub type need to be supported
+  2. For a place multiple accommodation sub types need to be supported.
+  3. Consistent implementation for offer, booking and availability. (Fare Reservation vs. Product Reservation) 
 
 ### Requirements
   - Keeping place allocation "consistent" across offer and booking phase. 
@@ -20,6 +24,7 @@ Link to
       - Add an additional list to refer multiple accommodation sub types
   - After Sale Phase
     - Exchange similar to offering/booking flow.
+- Leads: Klaus, Adem, Ralf
 
 
 ## Workshops Needed
