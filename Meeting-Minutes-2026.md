@@ -7,7 +7,7 @@ Link to
 ### Needs
    1. Reservation consisting of elements with multiple accommodation sub type need to be supported
    2. For a place multiple accommodation sub types need to be supported.
-   3. Consistent implementation for offer, booking and availability. (Fare Reservation" vs. Product Reservation)
+   3. Consistent implementation for offer, booking and availability. (Fare Reservation vs. Product Reservation)
 
 ### Requirements
   - Keeping place allocation "consistent" across offer and booking phase. 
