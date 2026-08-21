@@ -3,10 +3,10 @@ Link to
 
 # OSDM V.3.11
 
-## 2026-08-21: Design of Place Allocation of mixed Sub Type (#1415)
+## 2026-08-21: Design of Place Allocation of mixed Accommodation Sub Type (#1415)
 - *Needs*
    1. Reservation consisting of elements with multiple accommodation sub type need to be supported
-   2. For a place multiple place element sub types need to be supported.
+   2. For a place multiple accommodation sub types need to be supported.
    3. Consistent implementation for offer, booking and availability. (Fare Reservation" vs. Product Reservation)
 
 - *Requirements*
@@ -15,7 +15,9 @@ Link to
   - Offer Phase
     - *Todo*: Description of recommended action, no need for new elements
   - Booking Phase
-    - _Improvement_: Turn `PlaceAllocation` to into a list.
+    - _Improvements_: 
+      - Turn `PlaceAllocation` to into a list. (N1)
+      - Add an additional list to refer multiple accommodation sub types
   - After Sale Phase
     - Exchange similar to offering/booking flow.
 
