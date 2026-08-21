@@ -3,7 +3,7 @@ Link to
 
 # OSDM V.3.11
 
-## 2026-08-21: Design of Place Allocation of mixed Accommodation Sub Type (#1415)
+## 2026-08-21: Place Allocation for mixed Accommodation Sub Type (#1415)
 - *Needs*
    1. Reservation consisting of elements with multiple accommodation sub type need to be supported
    2. For a place multiple accommodation sub types need to be supported.
