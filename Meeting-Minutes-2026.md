@@ -4,12 +4,12 @@ Link to
 # OSDM V.3.11
 
 ## 2026-08-21: Place Allocation for mixed Accommodation Sub Type (#1415)
-- *Needs*
+### Needs
    1. Reservation consisting of elements with multiple accommodation sub type need to be supported
    2. For a place multiple accommodation sub types need to be supported.
    3. Consistent implementation for offer, booking and availability. (Fare Reservation" vs. Product Reservation)
 
-- *Requirements*
+### Requirements
   - Keeping place allocation "consistent" across offer and booking phase. 
     - _Improvement_: Make a possible a single combined reservation booking
   - Offer Phase
