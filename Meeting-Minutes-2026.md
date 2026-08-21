@@ -3,7 +3,7 @@ Link to
 
 # OSDM V.3.11
 
-## 2026-08-21: Representation of Service Classes to Consumers (todo Angelo)
+## 2026-08-21: Representation of Service Classes to Consumers (#1588)
 -Lead: Angelo
 
 
