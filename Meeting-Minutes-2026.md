@@ -1,6 +1,28 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+# OSDM V.3.12
+
+During Scoping of V.3.12 the following points were raised:
+
+- 3.x has reached a very mature state. Most parties are satisfied with their current implementation
+- Questions are posed whether we have to release new versions on a 3 month pace.
+  - Various members noted that maybe **2 releases per year** are sufficient: Next step: discuss/inform business representatives
+
+- To Do
+  - Specify/Document the changes from 3.x to 4.0
+  - Reach out to PKP which have started work on _unreleased_ v.4.0
+  - Find out about the transformer O2O work Hitrail has promised/is doing
+
+- Focus of V.3.12
+  1. Fix modeling of transportable (Andreas, Adam, Klaus, Roland)    
+  2. Fix web hooks which are currently broken (Manuel, Ralf, Roland)
+  3. Seat map as ancillary service (Ralf, Mathieu)
+  4. "Direct" booking (Manuel, Olivier)
+  5. Requesting additional offers on a booked offer (Sami)
+  6. Address small issues
+  7. Address issues on documentation and code lists.
+
 # OSDM V.3.11
 
 ## 2026-08-21: Representation of Service Classes to Consumers (#1588)
