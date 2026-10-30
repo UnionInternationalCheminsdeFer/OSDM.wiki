@@ -15,6 +15,7 @@ During Scoping of V.3.12 the following points were raised:
   - Find out about the transformer O2O work Hitrail has promised/is doing
 
 - Focus of V.3.12
+  0. Document the modularization work and introduce the concept of extensions
   1. Fix modeling of transportable (Andreas, Adam, Klaus, Roland)    
   2. Fix web hooks which are currently broken (Manuel, Ralf, Roland)
   3. Seat map as ancillary service (Ralf, Mathieu)
