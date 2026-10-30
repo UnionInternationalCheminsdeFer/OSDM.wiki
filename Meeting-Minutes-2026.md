@@ -15,14 +15,14 @@ During Scoping of V.3.12 the following points were raised:
   - Find out about the transformer O2O work Hitrail has promised/is doing
 
 - Focus of V.3.12
-  0. Document the modularization work and introduce the concept of extensions
-  1. Fix modeling of transportable (Andreas, Adam, Klaus, Roland)    
-  2. Fix web hooks which are currently broken (Manuel, Ralf, Roland)
-  3. Seat map as ancillary service (Ralf, Mathieu)
-  4. "Direct" booking (Manuel, Olivier)
-  5. Requesting additional offers on a booked offer (Sami)
-  6. Address small issues
-  7. Address issues on documentation and code lists.
+  1. Document the modularization work and introduce the concept of extensions
+  2. Fix modeling of transportable (Andreas, Adam, Klaus, Roland)    
+  3. Fix web hooks which are currently broken (Manuel, Ralf, Roland)
+  4. Seat map as ancillary service (Ralf, Mathieu)
+  5. "Direct" booking (Manuel, Olivier)
+  6. Requesting additional offers on a booked offer (Sami)
+  7. Address small issues
+  8. Address issues on documentation and code lists.
 
 # OSDM V.3.11
 
