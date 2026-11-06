@@ -17,6 +17,7 @@ During Scoping of V.3.12 the following points were raised:
 - Focus of V.3.12
   1. Document the modularization work and introduce the concept of extensions
   2. Fix modeling of transportable (Andreas, Adam, Klaus, Roland)    
+     [https://osdm.io/spec/transportable/](Transportable)
   3. Fix web hooks which are currently broken (Manuel, Ralf, Roland)
   4. Seat map as ancillary service (Ralf, Mathieu)
   5. "Direct" booking (Manuel, Olivier)
