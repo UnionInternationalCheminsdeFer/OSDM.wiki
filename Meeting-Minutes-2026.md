@@ -6,11 +6,17 @@ Link to
 During Scoping of V.3.12 the following points were raised:
 
 - OSDM 3.x has reached a very mature state. Most parties are satisfied with their current implementation
-- Questions are posed whether we have to release new versions on a 3 month pace.
-  - Various members noted that maybe **2 releases per year** are sufficient: Next step: discuss/inform business representatives
+- Questions are posed whether we have to release new versions on a 4 month pace.
+  - Various members noted that maybe **2 releases per year** are sufficient.
+  - Let's decide 8 weeks before a PSS meeting whether we release a new version.
 
 - To Do
-  - Specify/Document the changes from 3.x to 4.0
+  - Specify/Document the changes from v.3.x to v.4.0
+    - OSDM 4.0-pre
+      - deprecation removed, typos fixed
+      - Fees harmonized
+      - Trip to OJP
+      - Cleanup in exchange design
   - Reach out to PKP which have started work on _unreleased_ v.4.0
   - Find out about the transformer O2O work Hitrail has promised/is doing
 
