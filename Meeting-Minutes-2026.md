@@ -1,6 +1,8 @@
 Link to
 [Team Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ2YmQwYjgtYWExYi00ZTliLWJmNTEtY2U0YjM2ZDU1YTZl%40thread.v2/0?context=%7b%22Tid%22%3a%222cda5d11-f0ac-46b3-967d-af1b2e1bd01a%22%2c%22Oid%22%3a%227563c65f-40d6-4e34-9428-ec2f0e54c891%22%7d)
 
+## 2026-11-20: Friday session will be use as workshop for: IRS 90918-1 Negative reply codes -> OSDM error codes (#1599)
+
 # Scoping OSDM V.3.12
 
 During Scoping of V.3.12 the following points were raised:
