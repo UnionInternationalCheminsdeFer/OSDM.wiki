@@ -5,8 +5,9 @@ Link to
 - [Exchange operation (exchange offer vs exchange booked offer and backport decision issue #1697)](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1710) ~2h
 
 ## 2026-12-04
-- Exchange operation (exchange offer vs exchange booked offer and backport decision issue #1697) ~1h
 - Continue on IRS 90918-1 Negative reply codes -> OSDM error codes (#1599) ~1h
+- Exchange operation (exchange offer vs exchange booked offer and backport decision issue #1697) ~45m
+- https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1606 ~15m
 
 ## 2026-11-27
 - Friday session will be use as workshop for issue #1710: Handling Fares in OSDM due to changes introduced with: https://osdm.io/spec/handling-reservations/#Fare-Reservations-and-Interoperability-with-IRS-90918-1
